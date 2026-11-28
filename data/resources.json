@@ -1,0 +1,135 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "PVWatts solar production calculator",
+   "url": "https://pvwatts.nlr.gov/",
+   "note": "Estimate how much electricity panels on your roof would produce.",
+   "match": [
+    "output",
+    "production",
+    "size",
+    "sizing",
+    "how many panel",
+    "kwh",
+    "roof",
+    "monitoring",
+    "shade",
+    "orientation"
+   ],
+   "default": true
+  },
+  {
+   "name": "DSIRE incentives database",
+   "url": "https://dsireusa.org/",
+   "note": "Look up state and utility solar incentives and net metering rules.",
+   "match": [
+    "incentive",
+    "rebate",
+    "policy",
+    "net metering",
+    "utility",
+    "tax credit",
+    "hoa",
+    "state law",
+    "by state"
+   ],
+   "default": true
+  },
+  {
+   "name": "Homeowner's guide to going solar (DOE)",
+   "url": "https://www.energy.gov/cmei/systems/homeowners-guide-solar",
+   "note": "Official checklist from site assessment to signing a contract.",
+   "match": [
+    "go solar",
+    "homeowner",
+    "planning",
+    "contractor",
+    "installer",
+    "quote",
+    "selection",
+    "worth"
+   ],
+   "default": true
+  },
+  {
+   "name": "Solar power for your home (FTC)",
+   "url": "https://consumer.ftc.gov/articles/solar-power-your-home",
+   "note": "How to compare bids, financing, leases and contracts, and spot solar scams.",
+   "match": [
+    "scam",
+    "contract",
+    "sales",
+    "door to door",
+    "lease",
+    "loan",
+    "financing",
+    "ppa",
+    "quote",
+    "review",
+    "payback"
+   ]
+  },
+  {
+   "name": "NABCEP certified installer directory",
+   "url": "https://directories.nabcep.org/",
+   "note": "Find installers who hold the industry's main professional certification.",
+   "match": [
+    "installer",
+    "installation",
+    "contractor",
+    "certified",
+    "professional"
+   ]
+  },
+  {
+   "name": "SolarAPP+ instant permitting",
+   "url": "https://www.gosolarapp.org/",
+   "note": "Check whether your town issues instant online solar permits.",
+   "match": [
+    "permit",
+    "inspection",
+    "code"
+   ]
+  },
+  {
+   "name": "Solar energy and storage basics (DOE)",
+   "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics",
+   "note": "How batteries store solar power and how solar connects to the grid.",
+   "match": [
+    "battery",
+    "batteries",
+    "storage",
+    "backup",
+    "powerwall",
+    "outage"
+   ]
+  },
+  {
+   "name": "Charging an EV at home (DOE AFDC)",
+   "url": "https://afdc.energy.gov/fuels/electricity-charging-home",
+   "note": "Home charger levels, costs and installation basics.",
+   "match": [
+    "ev",
+    "electric vehicle",
+    "charging",
+    "charger"
+   ]
+  },
+  {
+   "name": "Community solar basics (DOE)",
+   "url": "https://www.energy.gov/cmei/systems/community-solar-basics",
+   "note": "How renters and shaded homes can subscribe to a shared solar project.",
+   "match": [
+    "community solar",
+    "shared",
+    "renter",
+    "apartment",
+    "condo",
+    "shade",
+    "subscription"
+   ]
+  }
+ ]
+}
