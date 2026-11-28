@@ -16,5 +16,20 @@
       "savings"
     ],
     "desc": "Estimate how much you could save by switching your home to solar."
+  },
+  {
+    "label": "Quote Checklist",
+    "url": "/solar-quote-checklist/",
+    "icon": "📋",
+    "match": [
+      "quote",
+      "installer",
+      "cost",
+      "financing",
+      "lease",
+      "warranty",
+      "price"
+    ],
+    "desc": "Compare solar bids line by line before you sign, with a free PDF."
   }
 ]
