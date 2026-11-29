@@ -78,3 +78,8 @@ Speaking of monitoring: if you don't have a home energy monitor or aren't regula
 If you want to check whether your system's current output is within normal range, the math is simple. Take your system's original rated capacity in watts, multiply by your local peak sun hours per day (NREL's PVWatts tool gives you this by zip code), then adjust for your system's efficiency factor (typically 80% to 85% for a well-installed system), and multiply by 365 to get an annual production estimate.
 
 Then apply a degradation factor for how old the system is. After 10 years at 0.5% annual degradation, you'd expect output around 95% of the original estimate. After 25 years, around 88%. If your actual production is running 15% below original estimates in year 8, something other than normal degradation is happening. Could be a failed microinverter, could be a shading issue, could be panel damage. Worth investigating rather than assuming it's just aging.
+
+## Further reading
+
+- [Photovoltaic Lifetime Project (NLR)](https://www.nlr.gov/pv/lifetime): Field data on how fast panels lose output over the years.
+- [Solar power for your home (FTC)](https://consumer.ftc.gov/articles/solar-power-your-home): How to compare bids, financing, leases and contracts, and spot solar scams.

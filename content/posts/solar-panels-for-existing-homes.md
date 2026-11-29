@@ -110,3 +110,8 @@ A [home energy monitor](https://www.amazon.com/s?k=home+energy+monitor&tag=conte
 Maintenance costs stay low. The biggest lifetime expense is usually inverter replacement around year 12 to 15 for string inverters. Budget $1,500 to $2,500 for that swap. Microinverters, which sit on each panel individually, typically carry 25-year warranties and skip this problem entirely.
 
 Retrofitting solar onto an existing home means more decisions than the marketing suggests. None of it's beyond reach though if you ask the right questions, collect multiple quotes, and do basic math. The technology's mature, incentives are still strong, and a well-designed system delivers. You just need to go in with your eyes open.
+
+## Further reading
+
+- [Tracking the Sun (Berkeley Lab)](https://emp.lbl.gov/tracking-the-sun): Installed-price and system data for millions of U.S. home solar and storage systems.
+- [Solar photovoltaic system design basics (DOE)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics): How panels, inverters and mounting fit together in a home system.

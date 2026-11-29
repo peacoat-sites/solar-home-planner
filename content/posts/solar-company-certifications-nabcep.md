@@ -117,3 +117,8 @@ Consider adding a [home energy monitor](https://www.amazon.com/s?k=home+energy+m
 If you're thinking about battery storage or EV charging down the road, ask whether the company's certified staff also holds NABCEP's Battery Storage credential or has experience with Level 2 EVSE installation. These are different skill sets. A great PV installer isn't automatically qualified to size and configure a battery system.
 
 The residential solar industry is growing fast, and that growth attracts contractors better at marketing than installation. NABCEP certification won't guarantee a perfect project, but it gives you a concrete, verifiable standard to anchor your evaluation to. Do the five-minute directory check before any sales presentation. It's the easiest filter you have, and it costs nothing.
+
+## Further reading
+
+- [DSIRE incentives database](https://dsireusa.org/): Look up state and utility solar incentives and net metering rules.
+- [PVWatts solar production calculator](https://pvwatts.nlr.gov/): Estimate how much electricity panels on your roof would produce.

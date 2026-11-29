@@ -146,3 +146,8 @@ On contractor red flags if you hire part of it out: walk away from anyone withou
 ---
 
 The cheapest way to go solar is the way that matches your actual skills, gets permitted right, and uses quality equipment with real warranty backing. Cut corners on any of those three and the savings disappear fast. Do them right and you've got a legitimate path to a fully working grid-tied system for under $5,000 with a three to five year payback instead of a decade. Worth doing the work.
+
+## Further reading
+
+- [Tracking the Sun (Berkeley Lab)](https://emp.lbl.gov/tracking-the-sun): Installed-price and system data for millions of U.S. home solar and storage systems.
+- [Solar photovoltaic system design basics (DOE)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics): How panels, inverters and mounting fit together in a home system.

@@ -122,3 +122,8 @@ They don't apply uniformly to renters or condo owners. If you don't own the roof
 ---
 
 Right to solar laws are genuinely powerful protections, but they're not magic shields. They work best when you understand exactly what your state law says, document every step of your HOA interaction, and work with a contractor who knows the local regulatory terrain. Go in informed, keep your paperwork clean, and you'll be in a much stronger position if anyone tries to make your solar installation their problem.
+
+## Further reading
+
+- [Homeowner's guide to going solar (DOE)](https://www.energy.gov/cmei/systems/homeowners-guide-solar): Official checklist from site assessment to signing a contract.
+- [Solar power for your home (FTC)](https://consumer.ftc.gov/articles/solar-power-your-home): How to compare bids, financing, leases and contracts, and spot solar scams.

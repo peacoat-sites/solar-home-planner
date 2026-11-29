@@ -115,3 +115,8 @@ Here's how you actually configure a working solar-to-car charging setup once har
 **Step 5: Review monthly.** After your first full billing cycle, compare your utility bill to your monitoring app's data. You should see reduced midday import and ideally a net metering credit. If you're not seeing surplus during your target window, your load profile or panel shading needs investigation.
 
 The gap between "I have solar" and "I'm actually fueling my car with sunlight" is mostly a scheduling and hardware integration problem, not a technology problem. The tools exist. With a properly sized array, a smart EVSE, and some attention to your utility's rate structure, you can close that gap practically and permanently. Run your numbers first. Sign the contracts second.
+
+## Further reading
+
+- [ENERGY STAR certified EV chargers](https://www.energystar.gov/products/ev_chargers): Level 2 chargers certified to use less energy in standby.
+- [Homeowner's guide to going solar (DOE)](https://www.energy.gov/cmei/systems/homeowners-guide-solar): Official checklist from site assessment to signing a contract.

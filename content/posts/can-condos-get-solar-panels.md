@@ -112,3 +112,8 @@ One option worth a quick note: portable or balcony solar. Products like plug-in 
 ---
 
 Condos and solar are genuinely complicated, but they're not incompatible. The path that makes sense for you depends heavily on your state, your HOA's governance culture, your building's electrical infrastructure, and how much energy you're willing to spend advocating for a rooftop system versus just subscribing to community solar and moving on. Both are legitimate choices. Know your options, read your governing documents, and don't let a contractor who's never worked with a condo building tell you this is routine. It isn't, but it's solvable.
+
+## Further reading
+
+- [Homeowner's guide to going solar (DOE)](https://www.energy.gov/cmei/systems/homeowners-guide-solar): Official checklist from site assessment to signing a contract.
+- [Solar power for your home (FTC)](https://consumer.ftc.gov/articles/solar-power-your-home): How to compare bids, financing, leases and contracts, and spot solar scams.

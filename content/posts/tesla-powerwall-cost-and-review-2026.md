@@ -100,3 +100,9 @@ Quotes that don't mention interconnection timeline. Some utility territories tak
 No load analysis before recommending units. An installer who suggests two Powerwalls for a 1,200 square foot home without checking your peak loads is upselling, not engineering.
 
 Get at least three quotes. EnergySage's marketplace is legitimately useful. Homeowners can save $2,000 to $4,000 on identical systems by getting competitive bids.
+
+## Further reading
+
+- [Tracking the Sun (Berkeley Lab)](https://emp.lbl.gov/tracking-the-sun): Installed-price and system data for millions of U.S. home solar and storage systems.
+- [Power outages (Ready.gov)](https://www.ready.gov/power-outages): How to prepare for and stay safe during a power outage.
+- [Solar photovoltaic system design basics (DOE)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics): How panels, inverters and mounting fit together in a home system.

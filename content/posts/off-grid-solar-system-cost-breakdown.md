@@ -128,3 +128,9 @@ Reviewers of off-grid proposals routinely flag the same warning signs. Here's wh
 **Flooded lead-acid batteries sold as "equivalent" to lithium.** They're not equivalent. They require regular watering, have ventilation requirements, and in cold climates lose significant capacity. If someone's selling you AGM or flooded lead-acid as a cost-saving measure, make sure you understand the real 10-year cost comparison.
 
 **No mention of the 30% federal tax credit.** The federal 30% Residential Clean Energy Credit (Section 25D) no longer applies to off-grid solar systems installed after December 31, 2025. If your system was installed and completed by that date, you may still be able to claim or amend a return to capture that credit. For systems installed in 2026 or later, no federal tax credit is available for homeowner-owned systems.
+
+## Further reading
+
+- [Tracking the Sun (Berkeley Lab)](https://emp.lbl.gov/tracking-the-sun): Installed-price and system data for millions of U.S. home solar and storage systems.
+- [Solar photovoltaic system design basics (DOE)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics): How panels, inverters and mounting fit together in a home system.
+- [Power outages (Ready.gov)](https://www.ready.gov/power-outages): How to prepare for and stay safe during a power outage.

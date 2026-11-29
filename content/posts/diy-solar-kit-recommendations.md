@@ -133,3 +133,8 @@ Note: These are kit costs only. Add $0.30 to $0.70 per watt for racking, wiring,
 ---
 
 DIY solar isn't for everyone. If you're not comfortable on a roof, not willing to read a permit application, or not prepared to learn enough electrical basics to pass an inspection, hiring a contractor is the right call. But if you're the kind of person who rewires their own outlets, builds decks, and reads spec sheets for fun, a quality solar kit is a legitimate path to a 25-year energy asset that you built yourself. The savings are real, the technology is proven, and the resources to do it right have never been better.
+
+## Further reading
+
+- [Solar photovoltaic system design basics (DOE)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics): How panels, inverters and mounting fit together in a home system.
+- [Tracking the Sun (Berkeley Lab)](https://emp.lbl.gov/tracking-the-sun): Installed-price and system data for millions of U.S. home solar and storage systems.

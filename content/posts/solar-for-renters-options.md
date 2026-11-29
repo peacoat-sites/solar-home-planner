@@ -87,3 +87,8 @@ If you're in California, Colorado, Florida, or about 25 other states with solar 
 The honest summary of where renters stand right now: community solar is the best deal on the table if your state offers it. Portable and plug-in options are useful supplements, especially if you're handy and willing to do some homework on your utility's rules. And the landlord conversation is worth having at least once, framed correctly, before you assume it's impossible.
 
 Your electricity bill doesn't care whether you own the roof.
+
+## Further reading
+
+- [DSIRE incentives database](https://dsireusa.org/): Look up state and utility solar incentives and net metering rules.
+- [PVWatts solar production calculator](https://pvwatts.nlr.gov/): Estimate how much electricity panels on your roof would produce.

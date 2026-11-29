@@ -208,3 +208,8 @@ Have your installer do a visual inspection every 3-5 years, especially after maj
 - **Consider a solar-ready EV charger.**
 
 *Photo by [Kindel Media](https://www.pexels.com/@kindelmedia) on Pexels*
+
+## Further reading
+
+- [Tracking the Sun (Berkeley Lab)](https://emp.lbl.gov/tracking-the-sun): Installed-price and system data for millions of U.S. home solar and storage systems.
+- [Solar photovoltaic system design basics (DOE)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics): How panels, inverters and mounting fit together in a home system.

@@ -91,3 +91,8 @@ If you're seriously considering solar and want to understand the basics before t
 Energy monitors like the Sense Energy Monitor or Emporia Vue are worth considering before or alongside a solar installation. Understanding exactly where your electricity goes helps you right-size a system and catch inflated production numbers.
 
 If you take one thing from this, let it be this: skepticism is not cynicism. Asking hard questions before you sign a 25-year contract isn't difficult. It's responsible. The right solar installer will welcome every single question.
+
+## Further reading
+
+- [Homeowner's guide to going solar (DOE)](https://www.energy.gov/cmei/systems/homeowners-guide-solar): Official checklist from site assessment to signing a contract.
+- [NABCEP certified installer directory](https://directories.nabcep.org/): Find installers who hold the industry's main professional certification.

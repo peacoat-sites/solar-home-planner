@@ -79,3 +79,8 @@ EnergySage's market data shows the average solar-plus-storage system in 2026 run
 Switching to a TOU rate isn't always a win, even with solar and an EV. Some households have flat usage patterns that can't easily shift: medical equipment running continuously, elderly family members home during peak hours, a home-based business operating 9 to 5. A household pulling 2 kWh during peak hours on a flat rate at $0.28/kWh might do better than the same household pulling the same load at $0.52/kWh on TOU, even if they save a little overnight.
 
 Request 12 months of interval usage data from your utility (most provide this now as a downloadable CSV or through Green Button Connect) and model it against your TOU options before switching. California utilities are required to give you this. Many others are too, under FERC Order 878. If your utility offers an online rate comparison tool, use it, but also verify the underlying assumptions, as these tools can undercount peak loads.
+
+## Further reading
+
+- [Electricity prices explained (EIA)](https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php): What drives electricity rates, including time-of-day pricing.
+- [ENERGY STAR certified EV chargers](https://www.energystar.gov/products/ev_chargers): Level 2 chargers certified to use less energy in standby.

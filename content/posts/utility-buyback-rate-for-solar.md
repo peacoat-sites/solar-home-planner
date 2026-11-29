@@ -104,3 +104,8 @@ Watch for proposals that assume retail-rate exports without documenting that you
 Ask to see the tariff schedule the proposal is based on. If the contractor can't produce it, that's telling.
 
 The buyback rate question doesn't have a universal answer, and anyone who tells you it's simple is probably selling something. What I'd leave you with is this: before the panels go on your roof, read your utility's actual tariff document. It's dry, it's bureaucratic, and it might be the most financially important hour of research you do on this whole project.
+
+## Further reading
+
+- [Electricity prices explained (EIA)](https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php): What drives electricity rates, including time-of-day pricing.
+- [Solar power for your home (FTC)](https://consumer.ftc.gov/articles/solar-power-your-home): How to compare bids, financing, leases and contracts, and spot solar scams.

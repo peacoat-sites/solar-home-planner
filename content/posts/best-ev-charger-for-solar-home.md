@@ -95,3 +95,8 @@ You might be wondering why I'm bringing up installation logistics in a charger a
 **Permit requirements.** Yes, EV charger installations require a permit in most jurisdictions. Any electrician who tells you to skip it is waving a red flag in your face. The permit protects you at resale and ensures the work meets code. Budget $50 to $150 for the permit fee.
 
 The Solar Energy Industries Association has been tracking the growth of solar-plus-EV households, and that combination now represents one of the fastest-growing residential energy configurations in the country. Utilities are taking notice, and some are now offering specific rate incentives for solar owners who charge during peak production hours. Check with your utility before you finalize your charging schedule.
+
+## Further reading
+
+- [ENERGY STAR certified EV chargers](https://www.energystar.gov/products/ev_chargers): Level 2 chargers certified to use less energy in standby.
+- [Homeowner's guide to going solar (DOE)](https://www.energy.gov/cmei/systems/homeowners-guide-solar): Official checklist from site assessment to signing a contract.

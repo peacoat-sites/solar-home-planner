@@ -131,3 +131,8 @@ EnergySage's market data shows the national average solar installation cost runn
 Utility interconnection is separate from permitting. Your utility has to approve your system for grid connection, and they'll issue a Permission to Operate (PTO) letter before you turn it on. Operating a grid-tied system without PTO is a code violation and can result in being disconnected from the grid.
 
 Do this homework before you request a single quote, and you'll walk into every conversation knowing what you actually need. You'll catch upsells, spot undersized equipment, and be able to ask specific questions instead of nodding along. Contractors who know their stuff will respect it. The ones who get defensive or dismissive when you bring your own numbers? That's information too.
+
+## Further reading
+
+- [Solar photovoltaic system design basics (DOE)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics): How panels, inverters and mounting fit together in a home system.
+- [Homeowner's guide to going solar (DOE)](https://www.energy.gov/cmei/systems/homeowners-guide-solar): Official checklist from site assessment to signing a contract.

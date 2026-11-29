@@ -108,3 +108,8 @@ For a typical home running essential loads only (fridge, lights, phone charging,
 If you take one thing away, it's the distinction between a battery that buys you time and a system that actually keeps you going. The former is worth having. The latter requires real planning, honest load math, and ideally a second opinion from someone who isn't trying to sell you a specific product.
 
 My neighbor got batteries installed six months after that derecho. Two Powerwalls, a 9 kW array, a properly configured critical loads panel. I helped her pick her circuits. Last spring, when her neighborhood lost power for four days in an ice storm, she didn't lose a single thing in her freezer.
+
+## Further reading
+
+- [Power outages (Ready.gov)](https://www.ready.gov/power-outages): How to prepare for and stay safe during a power outage.
+- [Solar photovoltaic system design basics (DOE)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics): How panels, inverters and mounting fit together in a home system.

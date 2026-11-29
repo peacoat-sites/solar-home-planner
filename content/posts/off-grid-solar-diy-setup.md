@@ -114,3 +114,8 @@ A home energy monitor connected to your system gives you real-time visibility in
 Consider your water and HVAC loads carefully. A well pump and an air conditioner are system killers if you don't plan for them. A 1/2 HP submersible pump can pull 750-1,000W during start-up. A window AC unit might run 800-1,400W continuously. These loads alone can double or triple your system requirements.
 
 Off-grid solar isn't a product you buy. It's a system you design, build, and manage. The homeowners who thrive with it are the ones who treat it like the engineering project it is, learn their system deeply, and plan conservatively. Start with a thorough load audit, don't skimp on battery capacity, fuse everything properly, and keep a generator in reserve for the hard weeks. Do those things, and you'll produce your own power for 25 years without ever sending a check to the utility company again.
+
+## Further reading
+
+- [Solar photovoltaic system design basics (DOE)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics): How panels, inverters and mounting fit together in a home system.
+- [Solar power for your home (FTC)](https://consumer.ftc.gov/articles/solar-power-your-home): How to compare bids, financing, leases and contracts, and spot solar scams.

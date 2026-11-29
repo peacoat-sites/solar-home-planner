@@ -124,3 +124,8 @@ Reviewing proposals on behalf of homeowners reveals consistent patterns worth kn
 ---
 
 The grid isn't getting more reliable. Extreme weather events are longer and more frequent, utility infrastructure is aging, and in many parts of the country, planned outages are now routine during summer. A properly sized whole home solar backup system is a legitimate hedge against all of that. It's also a significant investment that rewards homeowners who understand what they're buying. Ask the hard questions before you sign anything, and make sure the system on paper matches the life you actually live.
+
+## Further reading
+
+- [Power outages (Ready.gov)](https://www.ready.gov/power-outages): How to prepare for and stay safe during a power outage.
+- [Solar photovoltaic system design basics (DOE)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics): How panels, inverters and mounting fit together in a home system.
