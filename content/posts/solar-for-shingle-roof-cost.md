@@ -72,7 +72,7 @@ One more thing on the shingle side: if you have **architectural shingles** (the 
 | Permits, inspections, interconnection | 6-10% | $1,500-$2,500 |
 | Installer overhead and margin | Remainder | Variable |
 
-I spent a week last year pulling apart itemized proposals from six different installers in a mid-sized Texas market. Here's roughly where the cost breaks down on a $25,000 gross system:
+Here's roughly where the cost breaks down on a $25,000 gross system:
 
 - **Panels**: 25-30% of total cost ($6,200-$7,500)
 - **Labor**: 20-25% ($5,000-$6,250)
