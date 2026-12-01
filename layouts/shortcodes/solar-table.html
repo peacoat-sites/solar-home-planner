@@ -1,4 +1,4 @@
-{{/* Solar production potential by state from NREL PVWatts. Usage: {{< solar-table >}} */}}
+{{/* Solar production potential by state (NASA POWER) with savings at each state's EIA residential price. Usage: {{< solar-table >}} */}}
 {{ $d := site.Data.solar_states }}
 {{ if and $d $d.states }}
 <div class="solar-table-wrap" style="margin:32px 0;border:1px solid var(--border,#e7e5e4);border-radius:12px;overflow:hidden">
@@ -10,6 +10,7 @@
         <th style="padding:11px 18px;font-weight:700">State</th>
         <th style="padding:11px 12px;font-weight:700;text-align:center">Peak Sun Hours/day</th>
         <th style="padding:11px 12px;font-weight:700;text-align:center">Annual Production</th>
+        <th style="padding:11px 12px;font-weight:700;text-align:center">Avg Rate</th>
         <th style="padding:11px 18px;font-weight:700;text-align:right">Est. Yearly Savings</th>
       </tr>
     </thead>
@@ -20,6 +21,7 @@
         <td style="padding:11px 18px;font-weight:600">{{ .state }}</td>
         <td style="padding:11px 12px;text-align:center"><span style="display:inline-block;min-width:44px;padding:3px 8px;border-radius:20px;background:{{ $color }}1a;color:{{ $color }};font-weight:700">{{ .sun_hours }}</span></td>
         <td style="padding:11px 12px;text-align:center;color:var(--muted,#57534e)">{{ .annual_kwh }} kWh</td>
+        <td style="padding:11px 12px;text-align:center;color:var(--muted,#57534e)">{{ with .cents }}{{ printf "%.1f" . }}¢{{ end }}</td>
         <td style="padding:11px 18px;text-align:right;font-weight:700">${{ .est_savings }}</td>
       </tr>
       {{ end }}
@@ -27,7 +29,7 @@
   </table>
   </div>
   <div style="padding:10px 18px;font-size:11px;color:var(--muted,#78716c);background:var(--surface2,#f5f2ec)">
-    {{ $d.system }} · Savings estimated at ${{ $d.rate_assumption }}/kWh (national avg); actual rates vary by utility · Source: <a href="https://pvwatts.nrel.gov/" rel="nofollow noopener" target="_blank" style="color:inherit;text-decoration:underline">NREL PVWatts</a>
+    {{ $d.system }} · Savings use each state's average residential price per kWh ({{ $d.rate_period }}) and assume full retail credit for all production; your utility's rates and export credits will differ · Sources: <a href="https://power.larc.nasa.gov/" rel="noopener" target="_blank" style="color:inherit;text-decoration:underline">NASA POWER</a>, <a href="https://www.eia.gov/electricity/monthly/" rel="noopener" target="_blank" style="color:inherit;text-decoration:underline">U.S. EIA</a>
   </div>
 </div>
 {{ end }}

@@ -1,104 +1,122 @@
 {
   "title": "Solar Production Potential by State",
   "system": "6 kW residential rooftop (80% performance ratio)",
-  "rate_assumption": 0.17,
-  "source": "NASA POWER (power.larc.nasa.gov)",
+  "rate_period": "year to date through September 2026",
+  "us_cents": 18.19,
+  "as_of": "2026-12-01",
+  "source": "NASA POWER (power.larc.nasa.gov) and U.S. EIA Electric Power Monthly",
   "states": [
     {
       "state": "Arizona",
       "sun_hours": 5.8,
       "annual_kwh": 10245,
-      "est_savings": 1742
+      "cents": 15.3,
+      "est_savings": 1567
     },
     {
       "state": "California",
       "sun_hours": 5.6,
       "annual_kwh": 9891,
-      "est_savings": 1681
+      "cents": 32.35,
+      "est_savings": 3200
     },
     {
       "state": "Nevada",
       "sun_hours": 5.6,
       "annual_kwh": 9830,
-      "est_savings": 1671
+      "cents": 13.35,
+      "est_savings": 1312
     },
     {
       "state": "New Mexico",
       "sun_hours": 5.5,
       "annual_kwh": 9684,
-      "est_savings": 1646
+      "cents": 15.53,
+      "est_savings": 1504
     },
     {
       "state": "Florida",
       "sun_hours": 5.0,
       "annual_kwh": 8780,
-      "est_savings": 1493
+      "cents": 15.25,
+      "est_savings": 1339
     },
     {
       "state": "Colorado",
       "sun_hours": 4.9,
       "annual_kwh": 8498,
-      "est_savings": 1445
+      "cents": 16.92,
+      "est_savings": 1438
     },
     {
       "state": "Texas",
       "sun_hours": 4.8,
       "annual_kwh": 8431,
-      "est_savings": 1433
+      "cents": 16.01,
+      "est_savings": 1350
     },
     {
       "state": "Georgia",
       "sun_hours": 4.5,
       "annual_kwh": 7907,
-      "est_savings": 1344
+      "cents": 15.58,
+      "est_savings": 1232
     },
     {
       "state": "North Carolina",
       "sun_hours": 4.5,
       "annual_kwh": 7836,
-      "est_savings": 1332
+      "cents": 15.0,
+      "est_savings": 1175
     },
     {
       "state": "Ohio",
       "sun_hours": 3.9,
       "annual_kwh": 6875,
-      "est_savings": 1169
+      "cents": 18.84,
+      "est_savings": 1295
     },
     {
       "state": "New York",
       "sun_hours": 3.9,
       "annual_kwh": 6869,
-      "est_savings": 1168
+      "cents": 29.17,
+      "est_savings": 2004
     },
     {
       "state": "Illinois",
       "sun_hours": 3.8,
       "annual_kwh": 6735,
-      "est_savings": 1145
+      "cents": 19.22,
+      "est_savings": 1294
     },
     {
       "state": "Massachusetts",
       "sun_hours": 3.8,
       "annual_kwh": 6681,
-      "est_savings": 1136
+      "cents": 30.27,
+      "est_savings": 2022
     },
     {
       "state": "Michigan",
       "sun_hours": 3.8,
       "annual_kwh": 6641,
-      "est_savings": 1129
+      "cents": 21.88,
+      "est_savings": 1453
     },
     {
       "state": "Oregon",
       "sun_hours": 3.7,
       "annual_kwh": 6427,
-      "est_savings": 1093
+      "cents": 15.49,
+      "est_savings": 996
     },
     {
       "state": "Washington",
       "sun_hours": 3.4,
       "annual_kwh": 5988,
-      "est_savings": 1018
+      "cents": 14.47,
+      "est_savings": 866
     }
   ]
 }
