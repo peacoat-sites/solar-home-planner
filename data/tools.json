@@ -31,5 +31,18 @@
       "price"
     ],
     "desc": "Compare solar bids line by line before you sign, with a free PDF."
+  },
+  {
+    "label": "Solar Payback by State",
+    "url": "/solar-payback-by-state/",
+    "icon": "📊",
+    "match": [
+      "payback",
+      "worth it",
+      "roi",
+      "electricity rates",
+      "pay for themselves"
+    ],
+    "desc": "Years for solar to pay for itself in your state at today's electricity prices."
   }
 ]
