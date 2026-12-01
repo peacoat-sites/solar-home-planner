@@ -46,7 +46,7 @@ What these laws typically allow is "reasonable restrictions." That phrase does a
 
 Here's where it gets trickier: if you're in Alabama, Georgia, or another state without solar access protections, your HOA has considerably more power. Your CC&Rs are essentially a contract you signed when you bought the home, and they can enforce aesthetic standards more aggressively.
 
-Before you do anything, search for "[your state] [solar access law](/can-hoa-deny-solar-panels/)" or "[your state] solar rights HOA." The Database of State Incentives for Renewables and Efficiency (DSIRE) at dsireusa.org is the most reliable source.
+Before you do anything, search for "[your state] solar access law" or "[your state] solar rights HOA." The Database of State Incentives for Renewables and Efficiency (DSIRE) at dsireusa.org is the most reliable source.
 
 ## What HOAs Can Legitimately Require
 
@@ -104,7 +104,7 @@ When getting quotes, ask directly: "Have you installed solar in HOA communities 
 
 Also ask about NABCEP certification. The North American Board of Certified Energy Practitioners is the industry's most credible credential. [Solar company certifications and what NABCEP actually means](/solar-company-certifications-nabcep/) is worth reading before you hire anyone. HOAs often look more favorably on licensed, certified contractors.
 
-For a broader look at evaluating bids, [comparing solar bids and what to look for](/how-to-get-solar-quotes/) covers the line items you need to check: equipment specs, warranty terms, everything.
+When you evaluate bids, check every line item: equipment specs, warranty terms, everything.
 
 [EnergySage's market data](https://news.energysage.com/) shows homeowners who compare multiple quotes save an average of 20% on system cost. In an HOA context, getting several bids also gives you backup options if one installer can't handle the approval process smoothly.
 

@@ -2,7 +2,7 @@
 title: "Hiring A Solar Installer? Watch For These Red Flags"
 date: 2026-05-24T15:32:09.833671+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Avoid costly mistakes with your solar investment. Discover the top red flags when hiring a solar installer to protect your home and ensure a quality installatio"
 image: "/img/heroes/7654405.jpg"
 categories: ["Solar Contractor Selection"]

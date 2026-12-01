@@ -2,7 +2,7 @@
 title: "The Bare Minimum: What Off-Grid Solar Really Needs"
 date: 2026-06-30T23:46:49.190129+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn the minimum components needed for an off grid solar system including panel size, battery capacity, inverter specs, and charge controller ratings."
 image: "/img/heroes/5322775.jpg"
 categories: ["Off-Grid & Backup Power"]

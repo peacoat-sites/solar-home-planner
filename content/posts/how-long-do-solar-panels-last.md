@@ -2,7 +2,7 @@
 title: "Solar Panels Last Longer Than You Think"
 date: 2026-06-07T23:38:37.138260+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how long solar panels last, what affects their lifespan, and how to maximise performance so you get the most from your renewable energy investment."
 image: "/img/heroes/37372077.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]

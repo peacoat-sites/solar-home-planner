@@ -3,7 +3,7 @@ title: "Why Your Electric Bill Is Still High With Solar Panels"
 date: 2026-07-08T23:38:22.262277+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Solar panels but still paying too much? Discover the most common reasons your electric bill stays high and what you can do to fix it fast."
 image: "/img/heroes/9875442.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]

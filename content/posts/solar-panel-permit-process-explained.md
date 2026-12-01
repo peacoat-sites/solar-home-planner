@@ -45,7 +45,7 @@ A solar permit application isn't just an online form. The complete package typic
 - **Equipment spec sheets**: Cut sheets for panels, inverter, and racking showing UL listings and technical specs.
 - **Utility interconnection application**: Submitted separately to your utility, this includes system specs, a single-line diagram, and sometimes a protection relay study for larger systems.
 
-If your installer hands you an application missing the single-line diagram or uses a generic structural letter that doesn't reference your actual roof, that's a red flag. I've covered more of these warning signs in detail at [red flags when hiring a solar installer](/red-flags-when-hiring-solar-installer/).
+If your installer hands you an application missing the single-line diagram or uses a generic structural letter that doesn't reference your actual roof, that's a red flag. I've covered more of these warning signs in detail at red flags when hiring a solar installer.
 
 ## The Step-by-Step Permit Timeline
 
@@ -62,7 +62,7 @@ If your installer hands you an application missing the single-line diagram or us
 Here's what the realistic sequence looks like, using a typical grid-tied residential system:
 
 **Step 1: Pre-application design work (1-3 weeks)**
-Your installer measures your roof, pulls satellite imagery, possibly orders a structural assessment, and draws up site plans and schematics. Older or non-standard roofs make this stage longer. The [roof type you have](/best-roof-type-for-solar-panels/) actually affects how complicated this design phase becomes.
+Your installer measures your roof, pulls satellite imagery, possibly orders a structural assessment, and draws up site plans and schematics. Older or non-standard roofs make this stage longer. The roof type you have actually affects how complicated this design phase becomes.
 
 **Step 2: Permit application submission (1 day, then waiting)**
 The application goes to your local building department in person or online. Over-the-counter permits (same-day approvals) exist in some jurisdictions for straightforward systems under a certain size, often 10 kW or less. Most places take 5 business days to 6 weeks to review.
@@ -97,7 +97,7 @@ Second mistake: not asking for copies of the permit and inspection records. You'
 
 Third mistake: assuming a permit was actually pulled. Homeowners are sometimes told a permit is "in process" for weeks. They called the building department directly and there was no application on file. Call and verify. Give them your address, not just the contractor's name.
 
-If you want to know what else to watch for when evaluating a contractor, the checklist at [is my solar installer legit](/red-flags-when-hiring-solar-installer/) is worth reading before you sign anything.
+If you want to know what else to watch for when evaluating a contractor, the checklist at is my solar installer legit is worth reading before you sign anything.
 
 One more practical note: once your system is permitted, installed, and running, keep an eye on its performance. If production drops unexpectedly, that's not a permit issue, but act on it quickly. There's a solid troubleshooting walkthrough at [my solar panels stopped working: what to do](/my-solar-panels-stopped-working-what-to-do/) that covers diagnostic steps.
 

@@ -2,7 +2,7 @@
 title: "Flat Roof Solar: Installation Guide for Homeowners"
 date: 2026-05-27T19:59:34.204792+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how solar panels work on flat roof homes, the best mounting systems available, and how to maximize energy output with the ideal tilt angle for your set"
 image: "/img/heroes/7693200.jpg"
 categories: ["Solar for Home Types"]

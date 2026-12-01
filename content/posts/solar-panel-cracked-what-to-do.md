@@ -2,7 +2,7 @@
 title: "Cracked Solar Panel? Here's What To Do Next"
 date: 2026-06-29T23:33:36.154149+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discovered a cracked solar panel? Learn what steps to take immediately, whether to repair or replace it, and how to stay safe and protect your investment."
 image: "/img/heroes/9229395.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]

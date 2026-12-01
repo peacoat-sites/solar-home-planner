@@ -39,7 +39,7 @@ That experience is pretty representative of how solar panel warranty claims actu
 
 Most residential panels come with two separate warranties, and conflating them is the first mistake most homeowners make.
 
-The **product warranty** (also called the materials or equipment warranty) covers physical defects in the panel itself: delamination, [cracked back sheets](/solar-panel-cracked-what-to-do/), cell corrosion, frame separation, junction box failures. Hanwha Q CELLS currently offers 12 years on most of their residential line. SunPower's Maxeon panels carry 25 years on the product side. LG, before they exited the solar business, was at 25 years too. Most other tier-one brands sit between 10 and 15 years.
+The **product warranty** (also called the materials or equipment warranty) covers physical defects in the panel itself: delamination, cracked back sheets, cell corrosion, frame separation, junction box failures. Hanwha Q CELLS currently offers 12 years on most of their residential line. SunPower's Maxeon panels carry 25 years on the product side. LG, before they exited the solar business, was at 25 years too. Most other tier-one brands sit between 10 and 15 years.
 
 The **performance warranty** is different. It guarantees the panel will produce at least a specified percentage of its rated output over time, typically 80 to 87 percent at the 25-year mark. If your panels are measurably underproducing relative to that curve, you have a legitimate performance claim. These are harder to prove because you have to account for shading, soiling, inverter losses, and seasonal variation before you can isolate genuine panel degradation.
 

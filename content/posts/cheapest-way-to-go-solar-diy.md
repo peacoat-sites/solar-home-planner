@@ -25,7 +25,7 @@ author_title: "Inverters and Wiring"
 author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most solar articles start the same way: "Go solar and slash your electric bill!" Then they skip right past the part where you drop $25,000 on a contractor and wait 8-10 years to break even. There's another route. It's not for everyone, but if you're handy with electrical work and willing to handle permits yourself, a [DIY solar installation](/diy-solar-panel-installation-guide/) can cut your total cost by 40-60% compared to hiring it out. The average contractor charges $3.00-$3.50 per watt before incentives, per EnergySage data. A competent DIYer can hit $1.00-$1.50 per watt in equipment costs. On a 6kW system, that's $18,000-$21,000 versus $6,000-$9,000. Here's how to actually get there.
+Most solar articles start the same way: "Go solar and slash your electric bill!" Then they skip right past the part where you drop $25,000 on a contractor and wait 8-10 years to break even. There's another route. It's not for everyone, but if you're handy with electrical work and willing to handle permits yourself, a DIY solar installation can cut your total cost by 40-60% compared to hiring it out. The average contractor charges $3.00-$3.50 per watt before incentives, per EnergySage data. A competent DIYer can hit $1.00-$1.50 per watt in equipment costs. On a 6kW system, that's $18,000-$21,000 versus $6,000-$9,000. Here's how to actually get there.
 
 ## Understand What "DIY Solar" Actually Means
 
@@ -37,7 +37,7 @@ Most solar articles start the same way: "Go solar and slash your electric bill!"
 
 DIY solar isn't one thing. It's a spectrum depending on your skills, your state's rules, and how much risk you'll tolerate.
 
-One end: buy a plug-in kit, stick panels on your roof, done. Other end: design a [full grid-tied system](/diy-solar-panel-installation-guide/), pull permits, run conduit, handle the utility interconnection yourself. The first is easiest and cheapest but limits your system size. The second gets the biggest savings but demands real electrical knowledge and bureaucratic patience.
+One end: buy a plug-in kit, stick panels on your roof, done. Other end: design a full grid-tied system, pull permits, run conduit, handle the utility interconnection yourself. The first is easiest and cheapest but limits your system size. The second gets the biggest savings but demands real electrical knowledge and bureaucratic patience.
 
 Here's what each actually looks like:
 

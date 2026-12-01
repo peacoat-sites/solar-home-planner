@@ -35,7 +35,7 @@ That smaller load translates directly to a smaller, cheaper system. You're not l
 
 The National Renewable Energy Laboratory has published extensive data showing that small-load off-grid systems have some of the fastest payback periods in residential solar, especially when you factor in avoided grid connection costs. For rural tiny home owners, that math is almost always a slam dunk.
 
-The roof situation on a tiny home does create some constraints. Most tiny homes on wheels have metal roofs, which are actually excellent for solar, both structurally and thermally. If your home is on a foundation, you've got more flexibility, including ground-mount options that let you track the sun more effectively. You can read more about [how your roof type affects your solar options](/best-roof-type-for-solar-panels/) before you commit to a mounting strategy.
+The roof situation on a tiny home does create some constraints. Most tiny homes on wheels have metal roofs, which are actually excellent for solar, both structurally and thermally. If your home is on a foundation, you've got more flexibility, including ground-mount options that let you track the sun more effectively.
 
 ## Sizing Your System: Don't Guess, Calculate
 
@@ -102,7 +102,7 @@ Here's a reasonable step-by-step for a DIY off-grid tiny home solar install:
 
 **Step 6: Test and commission.** Verify polarity before connecting batteries. Use a clamp meter to confirm charging current from panels. Monitor for heat at connections during the first few charge cycles.
 
-For more detailed wiring guidance, the full [DIY solar panel installation guide](/diy-solar-panel-installation-guide/) walks through the technical steps with specific wire gauge recommendations and safety checks.
+For more detailed wiring guidance, the full DIY solar panel installation guide walks through the technical steps with specific wire gauge recommendations and safety checks.
 
 ## Permits, Regulations, and the HOA Problem
 

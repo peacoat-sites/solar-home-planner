@@ -26,7 +26,7 @@ faqs:
     a: "Generally no, not for off-grid systems. Some jurisdictions with battery storage permitting requirements may ask for documentation during inspection, but routine monitoring is not a NEC or IBC requirement for off-grid residential. Check your local AHJ (Authority Having Jurisdiction) if you're pulling a permit, since requirements vary significantly by county."
 ---
 
-Nobody tells you how lonely a dead monitor screen feels at 11 PM when your [batteries are](/home-batteries-are-booming-while-solar-stalls-what-it-means-for-you/) reading something that doesn't make sense and the nearest grid connection is forty miles away.
+Nobody tells you how lonely a dead monitor screen feels at 11 PM when your batteries are reading something that doesn't make sense and the nearest grid connection is forty miles away.
 
 If you're living off-grid, or building a system right now, you've probably already figured out that monitoring isn't optional. It's the difference between catching a failing charge controller before it takes out your battery bank and discovering the problem after three cloudy days left you completely dark. You might be wondering which monitoring system is actually worth the money, whether you even need a dedicated unit or if the app that came with your inverter is good enough, and what all those numbers you're staring at actually mean for your system's health. Here's what I tell people who ask me that question: the answer depends almost entirely on your system's architecture, and most of the generic advice out there ignores that entirely.
 

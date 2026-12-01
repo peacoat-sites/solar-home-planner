@@ -46,7 +46,7 @@ The scenario that actually works well: 8–10 kW solar array, two Powerwalls, a 
 
 ## Powerwall 2 vs. Powerwall 3: Which One You Have Changes Everything
 
-If you've got a Powerwall 2 installed pre-2024, your system uses a separate [solar inverter](/solar-inverter-troubleshooting-guide/). The Powerwall just stores and dispatches DC power through its own inverter. Fine system, but the EV integration is entirely managed through the app and the Wall Connector's scheduling features.
+If you've got a Powerwall 2 installed pre-2024, your system uses a separate solar inverter. The Powerwall just stores and dispatches DC power through its own inverter. Fine system, but the EV integration is entirely managed through the app and the Wall Connector's scheduling features.
 
 Powerwall 3 changes the architecture. It integrates the solar inverter directly into the unit, handles up to 20A of solar input across six independent MPPT channels, and supports up to 4 units stacked. More relevantly for EV owners, the Powerwall 3's higher continuous power output (11.5 kW vs. 5 kW for Powerwall 2) means it can actually sustain Level 2 charging on its own during an outage, something the Powerwall 2 struggles with unless you limit the Wall Connector to around 24A or less.
 
@@ -83,7 +83,7 @@ Costs here reflect pre-credit pricing, using EnergySage's current market data fo
 
 ## What the Federal Incentives Actually Cover
 
-The 30% Residential Clean Energy Credit covered the Powerwall when installed alongside a new [solar system](/what-size-solar-system-for-2000-sq-ft-house/). What tripped up a homeowner in Colorado: he added a Powerwall 12 months after his solar install and expected the same credit. That credit is no longer available for homeowners whose installation was completed after December 31, 2025. The Wall Connector itself ($395 retail) does not qualify for the residential credit. The EV charger credit (Form 8911) covers 30% of equipment and installation costs for a qualified EVSE, up to $1,000 for homeowners, for property placed in service by June 30, 2026, but check current IRS guidance because eligibility rules around charging location have been refined.
+The 30% Residential Clean Energy Credit covered the Powerwall when installed alongside a new solar system. What tripped up a homeowner in Colorado: he added a Powerwall 12 months after his solar install and expected the same credit. That credit is no longer available for homeowners whose installation was completed after December 31, 2025. The Wall Connector itself ($395 retail) does not qualify for the residential credit. The EV charger credit (Form 8911) covers 30% of equipment and installation costs for a qualified EVSE, up to $1,000 for homeowners, for property placed in service by June 30, 2026, but check current IRS guidance because eligibility rules around charging location have been refined.
 
 The Solar Energy Industries Association tracks incentive updates regularly and their state policy database is worth bookmarking if you're in the middle of a purchasing decision.
 

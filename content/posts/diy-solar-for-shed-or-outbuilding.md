@@ -110,7 +110,7 @@ Wire 12V DC outlets directly to the charge controller's load output for low-powe
 
 Check all connections with a multimeter before energizing. Confirm the charge controller is reading panel voltage and battery voltage correctly. Plug in a small load and verify the inverter output.
 
-For a more comprehensive walkthrough with diagrams, the [DIY solar panel installation guide](/diy-solar-panel-installation-guide/) goes deeper on the technical side.
+For a more comprehensive walkthrough with diagrams, the DIY solar panel installation guide goes deeper on the technical side.
 
 ## Permits, Codes, and HOA Rules (Don't Skip This)
 

@@ -2,7 +2,7 @@
 title: "Home Batteries Are Booming While Solar Stalls: What It Means for You"
 date: 2026-07-19T23:29:25.754699+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Home battery storage is growing fast while solar installations slow. Learn why this shift matters for your energy independence, costs, and renewable energy futu"
 image: "/img/heroes/38171120.jpg"
 categories: ["trending"]

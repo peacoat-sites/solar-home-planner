@@ -2,7 +2,7 @@
 title: "Microinverter vs String Inverter: Which Solar Setup Wins"
 date: 2026-06-12T00:00:21.172413+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Compare microinverters vs string inverters on cost, efficiency, shading performance, and reliability to find the best solar inverter for your home or business."
 image: "/img/heroes/37860727.jpg"
 categories: ["Solar Equipment Deep Dives"]

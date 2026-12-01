@@ -2,7 +2,7 @@
 title: "Solar Batteries Hit Record Attach Rates as Federal Credit Disappears"
 date: 2026-06-19T00:09:07.269180+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover why solar battery attach rates are surging to record highs as the federal tax credit expires and homeowners rush to maximize savings before the deadlin"
 image: "/img/heroes/9875439.jpg"
 categories: ["trending"]

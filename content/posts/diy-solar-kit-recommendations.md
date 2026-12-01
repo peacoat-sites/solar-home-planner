@@ -43,7 +43,7 @@ Before you buy any kit, you need to know:
 - Your local permitting requirements
 - Your utility's interconnection rules and any capacity limits on exported power
 
-The [DIY solar panel installation guide](/diy-solar-panel-installation-guide/) on this site walks through the site assessment process in detail. Do that first.
+The DIY solar panel installation guide on this site walks through the site assessment process in detail. Do that first.
 
 ## How to Size Your System Before You Shop
 

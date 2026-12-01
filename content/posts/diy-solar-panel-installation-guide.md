@@ -2,7 +2,7 @@
 title: "Install Your Own Solar Panels: A Homeowner's Guide"
 date: 2026-05-24T20:48:30.434146+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Install solar panels yourself with our comprehensive DIY guide. Learn step-by-step instructions, safety tips, tools needed, and cost savings. Start today!"
 image: "/img/heroes/14384695.jpg"
 categories: ["DIY Solar"]

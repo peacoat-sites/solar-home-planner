@@ -107,7 +107,7 @@ There are scenarios where a battery isn't optional, even if the payback period l
 
 **You're in California under NEM 3.0.** The avoided-cost export rates make solar-only systems significantly less valuable at night. The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) has noted that pairing storage with solar is increasingly the default recommendation in markets with low export compensation. A battery isn't just a nice-to-have, it's how you make the system work as intended.
 
-**You have critical medical equipment at home.** If someone in your house depends on a CPAP, oxygen concentrator, or home dialysis machine, [backup power](/solar-backup-power-during-outage/) isn't a luxury. The math changes completely.
+**You have critical medical equipment at home.** If someone in your house depends on a CPAP, oxygen concentrator, or home dialysis machine, backup power isn't a luxury. The math changes completely.
 
 **You're going off-grid or building new in a remote location.** Grid connection costs can run $10,000 to $50,000 or more depending on distance from utility infrastructure. A robust solar plus battery system often pencils out ahead of a grid connection on pure economics, not just resilience.
 

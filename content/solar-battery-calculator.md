@@ -50,4 +50,4 @@ Battery-only installations (without adding solar panels) are possible and someti
 
 If you have not yet calculated your solar panel sizing or estimated your savings from solar, start with our [solar savings and payback calculator](/solar-savings-calculator/) before deciding on battery storage. Understanding your solar production first helps you size both the panels and the batteries together rather than treating them as separate decisions.
 
-For more background on how residential solar systems are designed and installed, the [best roof type for solar panels](/best-roof-type-for-solar-panels/) guide covers structural and orientation considerations that affect both panel placement and where battery systems can be wall-mounted.
+For more background on how residential solar systems are designed and installed, the best roof type for solar panels guide covers structural and orientation considerations that affect both panel placement and where battery systems can be wall-mounted.

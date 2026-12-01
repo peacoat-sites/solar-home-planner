@@ -33,7 +33,7 @@ Planning to go solar is one of the best decisions a homeowner can make. Whether 
 
 ## Start Here
 
-Not sure where to begin? Start with our guide on [choosing a solar company](/how-to-choose-a-solar-company/). It's the single most important decision you'll make in your solar journey.
+Not sure where to begin? The most important decision you'll make in your solar journey is selecting the right solar company.
 
 Or if you already know what you want, use the navigation above to jump straight to your area of interest.
 

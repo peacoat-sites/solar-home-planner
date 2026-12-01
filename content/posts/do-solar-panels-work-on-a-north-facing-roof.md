@@ -2,7 +2,7 @@
 title: "North Facing Solar Panels: How Much Power Do They Generate?"
 date: 2026-07-07T23:28:55.761428+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "North facing solar panels can still generate usable electricity. Learn how much output to expect, when it makes sense, and how to maximise your return."
 image: "/img/heroes/9638475.jpg"
 categories: ["Solar for Home Types"]

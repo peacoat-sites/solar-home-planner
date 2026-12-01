@@ -2,7 +2,7 @@
 title: "Monocrystalline vs Polycrystalline Panels: Efficiency Facts"
 date: 2026-06-06T23:37:35.334797+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Compare monocrystalline vs polycrystalline solar panels by efficiency, cost, and lifespan to find the best option for your home energy needs."
 image: "/img/heroes/6876535.jpg"
 categories: ["Solar Equipment Deep Dives"]

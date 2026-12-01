@@ -36,7 +36,7 @@ I've sat across from homeowners in Phoenix who have a perfectly shaded-free roof
 
 ## How Each System Actually Works
 
-SolarEdge uses what's called a DC-optimized [string inverter](/microinverter-vs-string-inverter-comparison/) setup. Each panel gets a small power optimizer attached to it, which handles shade mitigation and monitoring at the panel level. All that optimized DC power then runs to a single central inverter, usually mounted on your garage wall or near your electrical panel. The optimizer is roughly the size of a thick paperback book; the inverter itself is maybe the size of a carry-on suitcase.
+SolarEdge uses what's called a DC-optimized string inverter setup. Each panel gets a small power optimizer attached to it, which handles shade mitigation and monitoring at the panel level. All that optimized DC power then runs to a single central inverter, usually mounted on your garage wall or near your electrical panel. The optimizer is roughly the size of a thick paperback book; the inverter itself is maybe the size of a carry-on suitcase.
 
 Enphase goes a different direction entirely. Each panel gets its own microinverter, a palm-sized unit mounted directly on the racking underneath the panel. The conversion from DC to AC happens right there, on the roof. Nothing routes back to a central box on your wall.
 

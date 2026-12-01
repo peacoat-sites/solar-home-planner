@@ -2,7 +2,7 @@
 title: "Community Solar vs Rooftop Solar: Which Fits Your Home"
 date: 2026-06-17T23:58:43.711020+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Compare community solar vs rooftop solar to find the best option for your home. Learn about costs, savings, installation, and which fits your lifestyle."
 image: "/img/heroes/18012555.jpg"
 categories: ["Solar Access & Community"]

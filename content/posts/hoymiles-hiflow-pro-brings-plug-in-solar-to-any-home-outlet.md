@@ -15,7 +15,7 @@ slug: "hoymiles-hiflow-pro-brings-plug-in-solar-to-any-home-outlet"
 affiliate_disclosure: true
 ---
 
-Your neighbor just walked over with a single [solar panel](/solar-panel-cracked-what-to-do/) propped against his fence and asked if he could "just plug it in." Six months ago, the honest answer was "sort of, but you're in a gray area." As of July 15, 2026, the answer is finally a clean yes, at least if he's running a Hoymiles HiFlow Pro.
+Your neighbor just walked over with a single solar panel propped against his fence and asked if he could "just plug it in." Six months ago, the honest answer was "sort of, but you're in a gray area." As of July 15, 2026, the answer is finally a clean yes, at least if he's running a Hoymiles HiFlow Pro.
 
 Hoymiles launched the HiFlow Pro this month as the first microinverter in the US certified to UL 3700, which is the first dedicated North American safety standard built specifically for plug-in photovoltaic systems. That distinction matters more than it might sound. Before UL 3700 existed, plug-in solar products in the US were either untested against any relevant standard or shoehorned into certifications designed for different equipment. Those setups raised serious safety concerns. A product that carries UL 3700 has been tested for anti-islanding, output limits, and the kind of backfeed scenarios that worry utilities and fire marshals. According to the [Hoymiles official product release](https://www.hoymiles.com/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html), setup runs through Bluetooth and Wi-Fi in under 60 seconds.
 
@@ -29,7 +29,7 @@ What most people don't realize is how much legal and insurance ambiguity existed
 
 The HiFlow Pro hits 99.8% static MPPT efficiency and 99.5% dynamic MPPT efficiency, and it operates across a temperature range of -40°C to +65°C. That second number covers pretty much every US climate, from a Phoenix patio in August to a Vermont balcony railing in February. The wide thermal range isn't marketing filler. It means you can leave this thing mounted through winter without nursing it indoors like a houseplant.
 
-The unit can run up to four inverters in parallel across separate outlets, scaling to 1,200W total. That's not going to eliminate your [utility bill](/why-is-my-electric-bill-still-high-with-solar/), but it can meaningfully offset a chunk of it, especially if you're a renter who's been completely locked out of solar until now.
+The unit can run up to four inverters in parallel across separate outlets, scaling to 1,200W total. That's not going to eliminate your utility bill, but it can meaningfully offset a chunk of it, especially if you're a renter who's been completely locked out of solar until now.
 
 ## The State Legislation Map Right Now
 
@@ -62,7 +62,7 @@ Use a proper mounting rail rated for wind in your area. Don't trust a panel zip-
 
 Also: your outlet matters. These units plug into a standard 120V outlet, but you want one that's on a dedicated or lightly loaded circuit, and you want to confirm the outlet and its wiring are in good shape before you start pushing power through it. If the outlet is old, loose, or wired with aluminum, get an electrician to look at it first. That's a $75 service call that could save you a real headache.
 
-The broader shift here is real. Residential [rooftop solar](/community-solar-vs-rooftop-solar/) just hit a rough patch after the Section 25D expiration, and products like the HiFlow Pro are filling a gap that genuinely needed to be filled. If you've been waiting for plug-in solar to be something you could point to and say "this is a legitimate product with a legitimate safety standard," that moment arrived on July 15, 2026.
+The broader shift here is real. Residential rooftop solar just hit a rough patch after the Section 25D expiration, and products like the HiFlow Pro are filling a gap that genuinely needed to be filled. If you've been waiting for plug-in solar to be something you could point to and say "this is a legitimate product with a legitimate safety standard," that moment arrived on July 15, 2026.
 
 ## Sources
 - [Electrek, The US's first UL 3700 balcony solar microinverter is here](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/) (July 20, 2026)

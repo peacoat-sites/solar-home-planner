@@ -59,7 +59,7 @@ Texas passed Senate Bill 1938 in 2021, which made solar restrictions by HOAs une
 
 States with weaker protections? They simply allow HOAs to "reasonably regulate" solar without defining what reasonable means. That ambiguity is a lawyer's playground.
 
-If you live in an HOA community, read up on [HOA solar panel rules](/hoa-solar-panel-rules/) before you get a single quote. The rules vary dramatically by state, and your CC&Rs may impose requirements you don't expect. If you're wondering whether your HOA can actually deny your application outright, the answer in most states is no. But check the full breakdown on [whether an HOA can deny solar panels](/can-hoa-deny-solar-panels/) to be sure.
+If you live in an HOA community, read up on [HOA solar panel rules](/hoa-solar-panel-rules/) before you get a single quote. The rules vary dramatically by state, and your CC&Rs may impose requirements you don't expect. If you're wondering whether your HOA can actually deny your application outright, the answer in most states is no. But check the full breakdown on whether an HOA can deny solar panels to be sure.
 
 ## How Solar Access Rights Work in Practice
 
@@ -111,11 +111,11 @@ You've submitted your solar installation application and they've denied it or lo
 
 These laws have real gaps, and you should go in with clear eyes.
 
-They don't guarantee your system will be profitable. They guarantee you can install. If your roof is heavily shaded by mature trees that predate any easement, or if your roof faces the wrong direction, state law won't help your energy production numbers. Understanding your site's solar viability is a separate and earlier question. If shading is a concern, start with a look at [solar for homes with trees and shade](/solar-for-home-with-trees-and-shade/) before you commit.
+They don't guarantee your system will be profitable. They guarantee you can install. If your roof is heavily shaded by mature trees that predate any easement, or if your roof faces the wrong direction, state law won't help your energy production numbers. Understanding your site's solar viability is a separate and earlier question. If shading is a concern, assess whether your home receives adequate sunlight before you commit.
 
 They don't override building codes or utility interconnection rules. You still need permits. You still need to pass inspection. Your utility can still impose interconnection requirements and net metering caps that limit your return on investment.
 
-They don't protect you from poor contractor choices. A bad installer can give you a system that underperforms regardless of what the law says about your right to have one. According to EnergySage's market data, homeowners who get at least three quotes save an average of $5,000 to $10,000 on their installation. Getting multiple quotes isn't just about price, it's about vetting the installer. Before you sign anything, review the [red flags to watch for when hiring a solar installer](/red-flags-when-hiring-solar-installer/).
+They don't protect you from poor contractor choices. A bad installer can give you a system that underperforms regardless of what the law says about your right to have one. According to EnergySage's market data, homeowners who get at least three quotes save an average of $5,000 to $10,000 on their installation. Getting multiple quotes isn't just about price, it's about vetting the installer. Before you sign anything, review the red flags to watch for when hiring a solar installer.
 
 They don't apply uniformly to renters or condo owners. If you don't own the roof, the analysis changes completely. The [legal landscape for condo solar installations](/can-condos-get-solar-panels/) is its own complicated subject.
 

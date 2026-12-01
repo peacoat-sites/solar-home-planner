@@ -2,7 +2,7 @@
 title: "Decode Your Solar Proposal: A Buyer's Guide"
 date: 2026-06-04T12:25:59.188340+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to read a solar proposal with confidence. Understand system size, costs, savings estimates, and key terms before signing any solar energy agreement."
 image: "/img/heroes/7054517.jpg"
 categories: ["Solar Planning Tools"]

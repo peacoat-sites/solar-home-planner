@@ -2,7 +2,7 @@
 title: "How Long Until Solar Panels Pay For Themselves"
 date: 2026-06-01T15:36:50.165650+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how long solar panels take to pay for themselves, what affects the payback period, and how to calculate your own return on investment."
 image: "/img/heroes/9800008.jpg"
 categories: ["Solar Policy & Utility Issues"]

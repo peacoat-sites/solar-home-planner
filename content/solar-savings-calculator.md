@@ -52,4 +52,4 @@ For the sharpest numbers, find your actual electricity rate on a recent utility 
 
 If you are also considering battery backup, check out our [solar battery sizing calculator](/solar-battery-calculator/) to estimate how much storage you need to cover your essential loads during an outage.
 
-For a deeper look at the solar installation process itself, our guide on [choosing the right roof type for solar panels](/best-roof-type-for-solar-panels/) covers how roof age, material, and pitch affect both installation cost and long-term performance.
+Roof age, material, and pitch affect both installation cost and long-term performance.

@@ -2,7 +2,7 @@
 title: "Calculate Your Ideal Solar Battery Size in Minutes"
 date: 2026-06-16T23:55:16.417773+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Calculate the right solar battery size for your home with our easy tool. Find out how many kWh you need based on usage, panels, and backup hours."
 image: "/img/heroes/9875422.jpg"
 categories: ["Off-Grid & Backup Power"]

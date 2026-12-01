@@ -36,7 +36,7 @@ I've talked to dozens of homeowners in their 70s and early 80s who've gone solar
 
 Here's the part most solar salespeople gloss over: the 30% federal Investment Tax Credit (ITC) is only useful if you actually owe federal income tax. If your total income is Social Security plus a small pension, there's a real chance your federal tax liability is low enough that you can't use the full credit, or any of it.
 
-A common mistake is overlooking how the [federal credit](/solar-batteries-hit-record-attach-rates-as-federal-credit-disappears/) works for people with little federal tax liability. Someone with only Social Security income and a small IRA distribution might have no tax liability after the standard deduction. In that case, the 30% credit is functionally worthless in a cash purchase scenario.
+A common mistake is overlooking how the federal credit works for people with little federal tax liability. Someone with only Social Security income and a small IRA distribution might have no tax liability after the standard deduction. In that case, the 30% credit is functionally worthless in a cash purchase scenario.
 
 What changes the math is financing. If you take a solar loan through a lender and you don't have enough tax liability to claim the federal solar credit, some loan structures (sometimes called "dealer fee" or "tax credit bridge" loans) are built around the assumption that you'll apply the credit to your loan balance in year one. If you can't do that, your monthly payment jumps and the numbers fall apart. Note that the federal residential solar credit is no longer available for systems installed after December 31, 2025, so loans structured around that credit should be scrutinized carefully. Ask specifically about this before you sign anything.
 

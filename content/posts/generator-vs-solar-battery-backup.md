@@ -2,7 +2,7 @@
 title: "Battery Backup vs. Generator: Which Powers Your Home"
 date: 2026-05-27T06:23:45.043020+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Compare generator vs solar battery backup to find the best power solution for your home. Explore cost, reliability, noise, and efficiency to make the right choi"
 image: "/img/heroes/9875421.jpg"
 categories: ["Off-Grid & Backup Power"]

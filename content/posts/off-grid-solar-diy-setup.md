@@ -79,13 +79,13 @@ This isn't a complete wiring manual, but this sequence reflects how a real insta
 
 **Step 1: Design your system on paper first.** Draw your full wiring diagram before you touch a single wire. Include panel strings, charge controller, battery bank, inverter, disconnect switches, and fusing locations. Every connection should be documented.
 
-**Step 2: Install your mounting structure.** Whether that's roof-mounted racking, ground mounts, or a pole mount, this needs to be solid. If you're roof-mounting, make sure your roof material is compatible. Some roofing surfaces handle solar hardware better than others, and [understanding which roof types work best for solar panels](/best-roof-type-for-solar-panels/) can save you from expensive mistakes.
+**Step 2: Install your mounting structure.** Whether that's roof-mounted racking, ground mounts, or a pole mount, this needs to be solid. If you're roof-mounting, make sure your roof material is compatible. Some roofing surfaces handle solar hardware better than others, and understanding which roof types work best for solar panels can save you from expensive mistakes.
 
 **Step 3: Mount and wire your panels.** Connect panels in series to increase voltage, in parallel to increase amperage, or in series-parallel combinations to hit your charge controller's input specs. Read your charge controller's datasheet and stay within its voltage limits. Exceeding the max input voltage even momentarily will kill it.
 
 **Step 4: Install your charge controller.** Mount it close to the battery bank, in a ventilated location. Wire the battery connection first, then the solar array.
 
-**Step 5: Build your battery bank.** This is where proper fusing is critical. Use appropriately rated fuses or breakers on every positive connection. Batteries can source thousands of amps in a short circuit. A cable fault without proper fusing is a fire. For hands-on guidance through the full wiring process, the [DIY solar panel installation guide](/diy-solar-panel-installation-guide/) covers the specifics in detail.
+**Step 5: Build your battery bank.** This is where proper fusing is critical. Use appropriately rated fuses or breakers on every positive connection. Batteries can source thousands of amps in a short circuit. A cable fault without proper fusing is a fire. For hands-on guidance through the full wiring process, the DIY solar panel installation guide covers the specifics in detail.
 
 **Step 6: Install the inverter.** Keep the cable run between your battery bank and inverter as short as possible, under 6 feet if you can manage it. Use the correct wire gauge. At 48V with a 3,000W inverter, you're pulling about 62 amps on the DC side. Use at minimum 2 AWG cable for short runs, and size up for longer distances.
 
@@ -97,7 +97,7 @@ Here's where a lot of DIYers get sloppy. If your cabin is remote, nobody's comin
 
 The NEC Article 690 covers solar photovoltaic systems specifically. It dictates wiring methods, overcurrent protection, grounding, labeling, and disconnects. If your system feeds a structure with living space, it needs to meet these standards.
 
-Whether you need a permit depends entirely on your jurisdiction. Rural unincorporated land often has minimal requirements, but if you're in a county with building codes, a permit is likely required even for off-grid systems. Call your county building department and ask directly. If you're thinking about doing the entire installation yourself, you'll want to read through [whether DIY solar installation is legal and practical in your situation](/diy-solar-panel-installation-guide/) before you commit.
+Whether you need a permit depends entirely on your jurisdiction. Rural unincorporated land often has minimal requirements, but if you're in a county with building codes, a permit is likely required even for off-grid systems. Call your county building department and ask directly. If you're thinking about doing the entire installation yourself, check whether DIY solar installation is legal and practical in your situation before you commit.
 
 The SEIA tracks state-level permitting trends, and while the trend is toward simplified permit processes, requirements still vary enormously by county and city.
 

@@ -2,7 +2,7 @@
 title: "How Often Should You Clean Solar Panels?"
 date: 2026-06-14T23:45:03.261540+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how often solar panels need cleaning to maintain peak efficiency. Discover the best cleaning schedule based on location, weather, and panel type."
 image: "/img/heroes/8312917.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]

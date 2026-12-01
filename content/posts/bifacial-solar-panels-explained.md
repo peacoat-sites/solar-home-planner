@@ -2,7 +2,7 @@
 title: "How Bifacial Solar Panels Boost Your System's Power"
 date: 2026-06-26T23:42:15.645323+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Bifacial solar panels capture sunlight on both sides to boost energy output. Learn how they work, their benefits, and if they suit your home or business."
 image: "/img/heroes/11644973.jpg"
 categories: ["Solar Equipment Deep Dives"]

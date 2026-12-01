@@ -25,7 +25,7 @@ author_title: "Energy Efficiency"
 author_bio: "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-You've just gotten [three solar quotes](/how-to-get-solar-quotes/). The prices are all over the map, the salespeople all sound confident, and every company's website says they're "certified professionals" with "expert installers." So how do you actually tell the difference between a contractor who knows what they're doing and one who's going to leave you with a system that fails inspection, voids your roof warranty, or produces 20% less power than promised? The answer often comes down to one credential most homeowners have never heard of: NABCEP.
+You've just gotten three solar quotes. The prices are all over the map, the salespeople all sound confident, and every company's website says they're "certified professionals" with "expert installers." So how do you actually tell the difference between a contractor who knows what they're doing and one who's going to leave you with a system that fails inspection, voids your roof warranty, or produces 20% less power than promised? The answer often comes down to one credential most homeowners have never heard of: NABCEP.
 
 ## What NABCEP Actually Is (And Why It's Not Just a Logo)
 
@@ -37,7 +37,7 @@ Here's where it gets tricky. The organization offers several different credentia
 
 **NABCEP PV Associate:** Entry-level credential. Education plus a written exam, but zero field experience required. These are people early in their careers. You'll see some companies listing NABCEP Associates in their marketing in ways designed to make it sound equal to a PVIP. Read the fine print.
 
-**NABCEP Accredited Company:** Company-level designation. To keep it, the company must employ enough NABCEP-certified individuals relative to their installation volume, follow quality standards, and stay in compliance. This is the one to look for when you're [vetting the solar company](/how-to-choose-a-solar-company/) itself, not just one person on the crew.
+**NABCEP Accredited Company:** Company-level designation. To keep it, the company must employ enough NABCEP-certified individuals relative to their installation volume, follow quality standards, and stay in compliance. This is the one to look for when you're vetting the solar company itself, not just one person on the crew.
 
 The Solar Energy Industries Association (SEIA) consistently points to NABCEP as the benchmark for professional quality in residential installation. That tells you it's not some niche insider thing. It's what the industry uses as a baseline.
 

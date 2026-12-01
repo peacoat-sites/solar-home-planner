@@ -2,7 +2,7 @@
 title: "Solar for Homes With Trees and Shade: What to Know"
 date: 2026-05-24T14:44:49.832495+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Solar panels for homes with trees and shade: Learn how to maximize energy production, assess tree coverage, and optimize placement for shaded properties."
 image: "/img/heroes/7693231.jpg"
 categories: ["Solar for Home Types"]

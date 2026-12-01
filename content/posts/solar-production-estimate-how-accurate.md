@@ -25,7 +25,7 @@ faqs:
     a: "Treat it as a rough planning tool, not a contract. It depends on assumptions about electricity rate inflation, your household consumption staying relatively stable, and accurate degradation modeling. The further out the projection, the wider the real uncertainty range. Focus on the 7–10 year payback calculation first; the long-term numbers are illustrative at best."
 ---
 
-[Solar production](/why-is-my-solar-production-low-today/) estimates are almost always optimistic. Not wildly off, but consistently skewed in one direction, and that matters when you're deciding whether a $25,000 system actually pencils out for your household. The honest answer: a well-run estimate from a competent installer using good software is typically within 10–20% of actual first-year production, but several variables can push that gap much wider, and most homeowners never find out why.
+Solar production estimates are almost always optimistic. Not wildly off, but consistently skewed in one direction, and that matters when you're deciding whether a $25,000 system actually pencils out for your household. The honest answer: a well-run estimate from a competent installer using good software is typically within 10–20% of actual first-year production, but several variables can push that gap much wider, and most homeowners never find out why.
 
 The gap isn't random noise. It has predictable causes, and once you understand them, you can read a proposal critically instead of just comparing monthly payment quotes.
 

@@ -43,7 +43,7 @@ Two configurations deliver genuine whole home backup:
 
 **Solar with a hybrid inverter and battery.** One inverter handles both solar input and battery charging. Cleaner installation, fewer compatibility headaches. The Enphase IQ System, SolarEdge Home Hub, and Outback Radian are real-world examples. This is the architecture most installers recommend for a new installation today.
 
-What whole home backup is *not*: a [generator with a transfer switch](/generator-vs-solar-battery-backup/), a single Powerwall with a "whole home" marketing sticker, or a grid-tied system with no storage at all.
+What whole home backup is *not*: a generator with a transfer switch, a single Powerwall with a "whole home" marketing sticker, or a grid-tied system with no storage at all.
 
 ## Sizing: The Part Where Most Quotes Get It Wrong
 

@@ -31,7 +31,7 @@ Most solar cost articles will tell you the average American home system runs $25
 
 A grid-tied system is simple: panels, inverter, interconnection. The utility grid handles backup power. You pay for panels and a single piece of hardware.
 
-Off-grid removes the grid as a backup. That means your system has to supply 100% of your needs, including cloudy weeks, winter's short days, and the surge load when your well pump kicks on. You need more panels, a battery bank sized for multiple [days of autonomy](/how-much-battery-storage-for-off-grid-home/), a charge controller, a proper inverter-charger, and often a backup generator. Every one of those components costs real money.
+Off-grid removes the grid as a backup. That means your system has to supply 100% of your needs, including cloudy weeks, winter's short days, and the surge load when your well pump kicks on. You need more panels, a battery bank sized for multiple days of autonomy, a charge controller, a proper inverter-charger, and often a backup generator. Every one of those components costs real money.
 
 Total off-grid system costs for a full-time residence typically run $45,000-$95,000 installed. Smaller cabins and weekend retreats can land in the $15,000-$35,000 range. The spread is wide because the variables are enormous: your location's sun hours, your load, your days-of-autonomy target, and whether you're building on flat ground or a steep roof with rough access.
 

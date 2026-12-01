@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most "best solar panels" articles are written by people who've never been on a roof. They rank modules by efficiency percentage and wattage as if those numbers tell you anything useful about actually installing the things yourself. They don't.
 
-What matters for a [DIY install](/diy-solar-panel-installation-guide/) is different: panel weight, frame dimensions, junction box placement, whether the connectors are pre-attached, how forgiving the module is when your mounting rails aren't perfectly level. Efficiency is almost irrelevant if the panel is a bear to handle solo on a 6:12 pitch.
+What matters for a DIY install is different: panel weight, frame dimensions, junction box placement, whether the connectors are pre-attached, how forgiving the module is when your mounting rails aren't perfectly level. Efficiency is almost irrelevant if the panel is a bear to handle solo on a 6:12 pitch.
 
 I've done enough installs (and made enough mistakes on my own roof first) to have opinions here. This is what I'd actually buy.
 

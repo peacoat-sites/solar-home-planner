@@ -2,7 +2,7 @@
 title: "Stop Solar Panel Hot Spots Before They Kill Efficiency"
 date: 2026-07-02T23:35:40.529571+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to identify and fix solar panel hot spots to prevent damage, improve efficiency, and extend the lifespan of your solar energy system."
 image: "/img/heroes/4254161.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]

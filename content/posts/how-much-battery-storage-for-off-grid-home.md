@@ -2,7 +2,7 @@
 title: "Battery Storage Sizing: The Off-Grid Home Guide"
 date: 2026-05-29T03:57:22.899562+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how much battery storage your off grid home needs. Learn key factors like energy usage, backup days, and system size to choose the right battery bank."
 image: "/img/heroes/37177070.jpg"
 categories: ["Off-Grid & Backup Power"]

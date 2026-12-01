@@ -106,7 +106,7 @@ Here's a practical process I recommend to every client before they get their fir
 
 **Step 5: Get at least three quotes and ask each installer to itemize which incentives they've included in their savings projections.** EnergySage's market data shows that homeowners who compare multiple quotes save an average of 20% on system cost. That matters as much as any state rebate.
 
-**Step 6: Run your own payback calculation.** Use the total net system cost after all incentives, your utility rate, and your annual production estimate to calculate payback. Our [solar payback period calculator](/how-long-until-solar-panels-pay-for-themselves/) makes this straightforward.
+**Step 6: Run your own payback calculation.** Use the total net system cost after all incentives, your utility rate, and your annual production estimate to calculate payback. Our solar payback period calculator makes this straightforward.
 
 ## Sources
 

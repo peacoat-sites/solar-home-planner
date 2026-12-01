@@ -50,7 +50,7 @@ Efficiency is a useful shorthand, not a verdict.
 
 Three main cell technologies dominate the residential market right now, and understanding them explains most of what you'll see on spec sheets.
 
-[Monocrystalline panels](/monocrystalline-vs-polycrystalline-panels/) are made from a single silicon crystal. The manufacturing process is more controlled, which means fewer impurities and more paths for electrons to move freely. Most monocrystalline panels on the market today run between 19% and 23% efficiency. SunPower's Maxeon line sits at the top around 22.8%. Panasonic's EverVolt HK series hits around 22.2%. REC's Alpha Pure-R panels come in around 22.3%. These are genuinely premium products.
+Monocrystalline panels are made from a single silicon crystal. The manufacturing process is more controlled, which means fewer impurities and more paths for electrons to move freely. Most monocrystalline panels on the market today run between 19% and 23% efficiency. SunPower's Maxeon line sits at the top around 22.8%. Panasonic's EverVolt HK series hits around 22.2%. REC's Alpha Pure-R panels come in around 22.3%. These are genuinely premium products.
 
 Polycrystalline panels, made from multiple silicon crystals fused together, used to be the workhorse of the residential market. Efficiencies typically ranged from 15% to 17%. They've fallen out of favor mostly because the price gap between poly and mono has narrowed enough that the extra efficiency of mono makes sense for most installs. You'll still see poly on low-budget installs or rural agricultural applications.
 

@@ -2,7 +2,7 @@
 title: "Keep Your Lights On: Solar Backup Power During Outages"
 date: 2026-05-20T01:40:58.974330+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Stay powered during outages with solar backup systems. Learn how solar panels and battery storage keep your home running when the grid goes down. Get started to"
 image: "/img/heroes/3639037.jpg"
 categories: ["Off-Grid & Backup Power"]
