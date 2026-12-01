@@ -1,0 +1,688 @@
+{
+ "title": "Solar Payback by State: Electricity Prices and Sun",
+ "as_of": "EIA prices year to date through September 2026; NASA POWER long-term solar climatology; retrieved 2026-11-30",
+ "source": "U.S. Energy Information Administration and NASA POWER",
+ "source_url": "https://www.eia.gov/electricity/monthly/",
+ "findings": [
+  "U.S. homes paid an average of 18.19 cents per kWh for electricity (year to date through September 2026), up 6.1% from a year earlier.",
+  "Among the 31 states with full retail net metering, a $3.00-per-watt system with no federal tax credit pays for itself fastest in Rhode Island (8.8 yrs), Massachusetts (8.9 yrs), Maine (9.1 yrs).",
+  "Slowest among those states: Washington (18.9 yrs), Nebraska (18.4 yrs), Montana (17.8 yrs). In 6 of them, payback comes within 10 years.",
+  "High-price states such as Hawaii and California use net billing, which pays less for exported power, so their figures here are best cases: real payback depends on how much of your solar you use at home.",
+  "Payback is shorter when your quote is lower: at $2.50 per watt every figure falls by about a sixth, and at $3.50 it rises by a sixth."
+ ],
+ "bars": {
+  "title": "Fastest payback at $3.00 per watt, full net metering states (years)",
+  "items": [
+   {
+    "label": "Rhode Island",
+    "value": 8.8,
+    "display": "8.8 yrs"
+   },
+   {
+    "label": "Massachusetts",
+    "value": 8.9,
+    "display": "8.9 yrs"
+   },
+   {
+    "label": "Maine",
+    "value": 9.1,
+    "display": "9.1 yrs"
+   },
+   {
+    "label": "New York",
+    "value": 9.4,
+    "display": "9.4 yrs"
+   },
+   {
+    "label": "Connecticut",
+    "value": 9.6,
+    "display": "9.6 yrs"
+   },
+   {
+    "label": "District of Columbia",
+    "value": 10.0,
+    "display": "10.0 yrs"
+   },
+   {
+    "label": "New Hampshire",
+    "value": 10.2,
+    "display": "10.2 yrs"
+   },
+   {
+    "label": "New Jersey",
+    "value": 10.9,
+    "display": "10.9 yrs"
+   },
+   {
+    "label": "New Mexico",
+    "value": 11.7,
+    "display": "11.7 yrs"
+   },
+   {
+    "label": "Maryland",
+    "value": 11.9,
+    "display": "11.9 yrs"
+   },
+   {
+    "label": "Vermont",
+    "value": 12.3,
+    "display": "12.3 yrs"
+   },
+   {
+    "label": "Pennsylvania",
+    "value": 12.5,
+    "display": "12.5 yrs"
+   }
+  ]
+ },
+ "note": "Residential price = EIA average residential price, year to date through September 2026. Output = NASA POWER annual average solar radiation at the state's 2020 population center x 365 days x 80% system performance, per kW of panels (flat-plate estimate; tilted roofs usually produce somewhat more). Savings assume a 6 kW system whose output offsets electricity at the residential price; in states with net billing or no statewide net metering, exported power earns less, so payback is longer and those figures are marked + as best cases. Payback = installed price x system size / yearly savings, with no federal tax credit and no state rebates.",
+ "search_placeholder": "Search your state…",
+ "filters": [
+  {
+   "key": "policy",
+   "label": "Export credit"
+  }
+ ],
+ "columns": [
+  {
+   "key": "state",
+   "label": "State",
+   "primary": true
+  },
+  {
+   "key": "cents",
+   "label": "Price (¢/kWh)"
+  },
+  {
+   "key": "chg",
+   "label": "vs last year"
+  },
+  {
+   "key": "per_kw",
+   "label": "kWh per kW"
+  },
+  {
+   "key": "savings",
+   "label": "Savings/yr (6 kW)"
+  },
+  {
+   "key": "pb250",
+   "label": "Payback at $2.50/W"
+  },
+  {
+   "key": "pb300",
+   "label": "at $3.00/W"
+  },
+  {
+   "key": "pb350",
+   "label": "at $3.50/W"
+  },
+  {
+   "key": "policy",
+   "label": "Export credit"
+  }
+ ],
+ "rows": [
+  {
+   "state": "Hawaii",
+   "cents": "46.64",
+   "chg": "+15.6%",
+   "per_kw": "1,659",
+   "savings": "$4,641",
+   "pb250": "3.2+ yrs",
+   "pb300": "3.9+ yrs",
+   "pb350": "4.5+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "California",
+   "cents": "32.35",
+   "chg": "+3.7%",
+   "per_kw": "1,630",
+   "savings": "$3,165",
+   "pb250": "4.7+ yrs",
+   "pb300": "5.7+ yrs",
+   "pb350": "6.6+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "Rhode Island",
+   "cents": "29.14",
+   "chg": "+0.4%",
+   "per_kw": "1,165",
+   "savings": "$2,038",
+   "pb250": "7.4 yrs",
+   "pb300": "8.8 yrs",
+   "pb350": "10.3 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Massachusetts",
+   "cents": "30.27",
+   "chg": "+0.2%",
+   "per_kw": "1,114",
+   "savings": "$2,022",
+   "pb250": "7.4 yrs",
+   "pb300": "8.9 yrs",
+   "pb350": "10.4 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Maine",
+   "cents": "30.33",
+   "chg": "+10.3%",
+   "per_kw": "1,082",
+   "savings": "$1,968",
+   "pb250": "7.6 yrs",
+   "pb300": "9.1 yrs",
+   "pb350": "10.7 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "New York",
+   "cents": "29.17",
+   "chg": "+11.3%",
+   "per_kw": "1,100",
+   "savings": "$1,925",
+   "pb250": "7.8 yrs",
+   "pb300": "9.4 yrs",
+   "pb350": "10.9 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Connecticut",
+   "cents": "27.44",
+   "chg": "-9.2%",
+   "per_kw": "1,141",
+   "savings": "$1,878",
+   "pb250": "8.0 yrs",
+   "pb300": "9.6 yrs",
+   "pb350": "11.2 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "District of Columbia",
+   "cents": "24.96",
+   "chg": "+16.4%",
+   "per_kw": "1,203",
+   "savings": "$1,801",
+   "pb250": "8.3 yrs",
+   "pb300": "10.0 yrs",
+   "pb350": "11.7 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "New Hampshire",
+   "cents": "27.12",
+   "chg": "+14.0%",
+   "per_kw": "1,083",
+   "savings": "$1,762",
+   "pb250": "8.5 yrs",
+   "pb300": "10.2 yrs",
+   "pb350": "11.9 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "New Jersey",
+   "cents": "24.14",
+   "chg": "+7.7%",
+   "per_kw": "1,145",
+   "savings": "$1,658",
+   "pb250": "9.0 yrs",
+   "pb300": "10.9 yrs",
+   "pb350": "12.7 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Arizona",
+   "cents": "15.30",
+   "chg": "+0.7%",
+   "per_kw": "1,694",
+   "savings": "$1,555",
+   "pb250": "9.6+ yrs",
+   "pb300": "11.6+ yrs",
+   "pb350": "13.5+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "New Mexico",
+   "cents": "15.53",
+   "chg": "+4.6%",
+   "per_kw": "1,652",
+   "savings": "$1,539",
+   "pb250": "9.7 yrs",
+   "pb300": "11.7 yrs",
+   "pb350": "13.6 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Maryland",
+   "cents": "21.34",
+   "chg": "+11.6%",
+   "per_kw": "1,181",
+   "savings": "$1,512",
+   "pb250": "9.9 yrs",
+   "pb300": "11.9 yrs",
+   "pb350": "13.9 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Vermont",
+   "cents": "24.02",
+   "chg": "+7.1%",
+   "per_kw": "1,014",
+   "savings": "$1,462",
+   "pb250": "10.3 yrs",
+   "pb300": "12.3 yrs",
+   "pb350": "14.4 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Michigan",
+   "cents": "21.88",
+   "chg": "+9.1%",
+   "per_kw": "1,106",
+   "savings": "$1,452",
+   "pb250": "10.3+ yrs",
+   "pb300": "12.4+ yrs",
+   "pb350": "14.5+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "Pennsylvania",
+   "cents": "21.24",
+   "chg": "+11.8%",
+   "per_kw": "1,127",
+   "savings": "$1,436",
+   "pb250": "10.4 yrs",
+   "pb300": "12.5 yrs",
+   "pb350": "14.6 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Colorado",
+   "cents": "16.92",
+   "chg": "+8.6%",
+   "per_kw": "1,384",
+   "savings": "$1,405",
+   "pb250": "10.7 yrs",
+   "pb300": "12.8 yrs",
+   "pb350": "14.9 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Texas",
+   "cents": "16.01",
+   "chg": "+5.0%",
+   "per_kw": "1,405",
+   "savings": "$1,350",
+   "pb250": "11.1+ yrs",
+   "pb300": "13.3+ yrs",
+   "pb350": "15.6+ yrs",
+   "policy": "No statewide mandate"
+  },
+  {
+   "state": "Florida",
+   "cents": "15.25",
+   "chg": "+0.8%",
+   "per_kw": "1,462",
+   "savings": "$1,337",
+   "pb250": "11.2 yrs",
+   "pb300": "13.5 yrs",
+   "pb350": "15.7 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Illinois",
+   "cents": "19.22",
+   "chg": "+9.2%",
+   "per_kw": "1,140",
+   "savings": "$1,314",
+   "pb250": "11.4 yrs",
+   "pb300": "13.7 yrs",
+   "pb350": "16.0 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Nevada",
+   "cents": "13.35",
+   "chg": "+1.8%",
+   "per_kw": "1,626",
+   "savings": "$1,302",
+   "pb250": "11.5+ yrs",
+   "pb300": "13.8+ yrs",
+   "pb350": "16.1+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "Alabama",
+   "cents": "16.53",
+   "chg": "+3.0%",
+   "per_kw": "1,309",
+   "savings": "$1,299",
+   "pb250": "11.5+ yrs",
+   "pb300": "13.9+ yrs",
+   "pb350": "16.2+ yrs",
+   "policy": "No statewide mandate"
+  },
+  {
+   "state": "Delaware",
+   "cents": "18.08",
+   "chg": "+6.9%",
+   "per_kw": "1,188",
+   "savings": "$1,288",
+   "pb250": "11.6 yrs",
+   "pb300": "14.0 yrs",
+   "pb350": "16.3 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Wisconsin",
+   "cents": "19.09",
+   "chg": "+5.6%",
+   "per_kw": "1,125",
+   "savings": "$1,288",
+   "pb250": "11.6 yrs",
+   "pb300": "14.0 yrs",
+   "pb350": "16.3 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "South Carolina",
+   "cents": "15.97",
+   "chg": "+6.3%",
+   "per_kw": "1,331",
+   "savings": "$1,276",
+   "pb250": "11.8+ yrs",
+   "pb300": "14.1+ yrs",
+   "pb350": "16.5+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "Ohio",
+   "cents": "18.84",
+   "chg": "+12.7%",
+   "per_kw": "1,128",
+   "savings": "$1,275",
+   "pb250": "11.8 yrs",
+   "pb300": "14.1 yrs",
+   "pb350": "16.5 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Virginia",
+   "cents": "17.03",
+   "chg": "+12.5%",
+   "per_kw": "1,246",
+   "savings": "$1,274",
+   "pb250": "11.8 yrs",
+   "pb300": "14.1 yrs",
+   "pb350": "16.5 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Georgia",
+   "cents": "15.58",
+   "chg": "+4.5%",
+   "per_kw": "1,332",
+   "savings": "$1,245",
+   "pb250": "12.0+ yrs",
+   "pb300": "14.5+ yrs",
+   "pb350": "16.9+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "Alaska",
+   "cents": "27.38",
+   "chg": "+4.6%",
+   "per_kw": "742",
+   "savings": "$1,219",
+   "pb250": "12.3 yrs",
+   "pb300": "14.8 yrs",
+   "pb350": "17.2 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Mississippi",
+   "cents": "14.98",
+   "chg": "+7.9%",
+   "per_kw": "1,337",
+   "savings": "$1,202",
+   "pb250": "12.5+ yrs",
+   "pb300": "15.0+ yrs",
+   "pb350": "17.5+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "Kansas",
+   "cents": "15.33",
+   "chg": "+6.8%",
+   "per_kw": "1,297",
+   "savings": "$1,193",
+   "pb250": "12.6 yrs",
+   "pb300": "15.1 yrs",
+   "pb350": "17.6 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Indiana",
+   "cents": "17.04",
+   "chg": "+7.8%",
+   "per_kw": "1,159",
+   "savings": "$1,185",
+   "pb250": "12.7+ yrs",
+   "pb300": "15.2+ yrs",
+   "pb350": "17.7+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "North Carolina",
+   "cents": "15.00",
+   "chg": "+7.7%",
+   "per_kw": "1,298",
+   "savings": "$1,168",
+   "pb250": "12.8+ yrs",
+   "pb300": "15.4+ yrs",
+   "pb350": "18.0+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "Wyoming",
+   "cents": "14.09",
+   "chg": "+6.4%",
+   "per_kw": "1,341",
+   "savings": "$1,134",
+   "pb250": "13.2 yrs",
+   "pb300": "15.9 yrs",
+   "pb350": "18.5 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Oklahoma",
+   "cents": "14.01",
+   "chg": "+6.5%",
+   "per_kw": "1,336",
+   "savings": "$1,123",
+   "pb250": "13.4+ yrs",
+   "pb300": "16.0+ yrs",
+   "pb350": "18.7+ yrs",
+   "policy": "No statewide mandate"
+  },
+  {
+   "state": "Utah",
+   "cents": "13.21",
+   "chg": "+1.9%",
+   "per_kw": "1,403",
+   "savings": "$1,112",
+   "pb250": "13.5+ yrs",
+   "pb300": "16.2+ yrs",
+   "pb350": "18.9+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "Minnesota",
+   "cents": "16.54",
+   "chg": "+4.0%",
+   "per_kw": "1,110",
+   "savings": "$1,101",
+   "pb250": "13.6 yrs",
+   "pb300": "16.3 yrs",
+   "pb350": "19.1 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Louisiana",
+   "cents": "13.28",
+   "chg": "+6.1%",
+   "per_kw": "1,362",
+   "savings": "$1,085",
+   "pb250": "13.8+ yrs",
+   "pb300": "16.6+ yrs",
+   "pb350": "19.3+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "South Dakota",
+   "cents": "14.75",
+   "chg": "+10.6%",
+   "per_kw": "1,222",
+   "savings": "$1,081",
+   "pb250": "13.9+ yrs",
+   "pb300": "16.6+ yrs",
+   "pb350": "19.4+ yrs",
+   "policy": "No statewide mandate"
+  },
+  {
+   "state": "Missouri",
+   "cents": "14.49",
+   "chg": "+6.9%",
+   "per_kw": "1,239",
+   "savings": "$1,077",
+   "pb250": "13.9 yrs",
+   "pb300": "16.7 yrs",
+   "pb350": "19.5 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "West Virginia",
+   "cents": "15.64",
+   "chg": "+1.4%",
+   "per_kw": "1,135",
+   "savings": "$1,065",
+   "pb250": "14.1 yrs",
+   "pb300": "16.9 yrs",
+   "pb350": "19.7 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Oregon",
+   "cents": "15.49",
+   "chg": "+0.4%",
+   "per_kw": "1,145",
+   "savings": "$1,064",
+   "pb250": "14.1 yrs",
+   "pb300": "16.9 yrs",
+   "pb350": "19.7 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Arkansas",
+   "cents": "13.85",
+   "chg": "+7.7%",
+   "per_kw": "1,278",
+   "savings": "$1,062",
+   "pb250": "14.1 yrs",
+   "pb300": "17.0 yrs",
+   "pb350": "19.8 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Iowa",
+   "cents": "14.60",
+   "chg": "+5.7%",
+   "per_kw": "1,194",
+   "savings": "$1,046",
+   "pb250": "14.3 yrs",
+   "pb300": "17.2 yrs",
+   "pb350": "20.1 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Tennessee",
+   "cents": "13.73",
+   "chg": "+3.6%",
+   "per_kw": "1,263",
+   "savings": "$1,040",
+   "pb250": "14.4+ yrs",
+   "pb300": "17.3+ yrs",
+   "pb350": "20.2+ yrs",
+   "policy": "No statewide mandate"
+  },
+  {
+   "state": "Kentucky",
+   "cents": "14.12",
+   "chg": "+8.0%",
+   "per_kw": "1,211",
+   "savings": "$1,026",
+   "pb250": "14.6+ yrs",
+   "pb300": "17.5+ yrs",
+   "pb350": "20.5+ yrs",
+   "policy": "Net billing (reduced)"
+  },
+  {
+   "state": "Montana",
+   "cents": "14.28",
+   "chg": "+10.4%",
+   "per_kw": "1,183",
+   "savings": "$1,014",
+   "pb250": "14.8 yrs",
+   "pb300": "17.8 yrs",
+   "pb350": "20.7 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Idaho",
+   "cents": "13.14",
+   "chg": "+12.0%",
+   "per_kw": "1,249",
+   "savings": "$985",
+   "pb250": "15.2+ yrs",
+   "pb300": "18.3+ yrs",
+   "pb350": "21.3+ yrs",
+   "policy": "No statewide mandate"
+  },
+  {
+   "state": "Nebraska",
+   "cents": "13.03",
+   "chg": "+7.8%",
+   "per_kw": "1,255",
+   "savings": "$981",
+   "pb250": "15.3 yrs",
+   "pb300": "18.4 yrs",
+   "pb350": "21.4 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "Washington",
+   "cents": "14.47",
+   "chg": "+11.4%",
+   "per_kw": "1,098",
+   "savings": "$953",
+   "pb250": "15.7 yrs",
+   "pb300": "18.9 yrs",
+   "pb350": "22.0 yrs",
+   "policy": "Full retail (1:1)"
+  },
+  {
+   "state": "North Dakota",
+   "cents": "12.62",
+   "chg": "+6.6%",
+   "per_kw": "1,144",
+   "savings": "$866",
+   "pb250": "17.3+ yrs",
+   "pb300": "20.8+ yrs",
+   "pb350": "24.3+ yrs",
+   "policy": "Net billing (reduced)"
+  }
+ ]
+}
