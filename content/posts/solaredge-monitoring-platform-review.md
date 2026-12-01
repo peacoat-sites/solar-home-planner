@@ -92,7 +92,7 @@ What SolarEdge has that some competitors don't is the ecosystem: if you add EV c
 
 ## Sources
 
-- [SolarEdge Monitoring Portal Documentation](https://www.solaredge.com/en/products/monitoring): Official technical specs, communication protocols, and user guide for the mySolarEdge app and web portal.
+- [SolarEdge Monitoring Platform](https://www.solaredge.com/en/products/software-tools/monitoring-platform): Official SolarEdge page for the mySolarEdge app and web portal
 - [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): Industry-standard tool for estimating expected solar production, useful for benchmarking against monitored output data.
 - [SEIA U.S. Solar Market Insight](https://www.seia.org/research-resources/solar-market-insight-report): Quarterly data on residential solar adoption, net metering policy, and system performance trends.
 - [SolarEdge Technologies Q1 2026 Investor Report](https://investors.solaredge.com/): Production figures, product roadmap updates, and monitoring platform deployment numbers.

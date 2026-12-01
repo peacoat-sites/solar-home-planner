@@ -89,9 +89,9 @@ Panel-level monitoring can catch a failing bypass diode before you notice any dr
 
 - [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Partial shade impact modeling on residential PV arrays; MLPE production gain data
 - [EnergySage Solar Marketplace](https://news.energysage.com/): 2025–2026 installer quote data; average system cost by technology type
-- SolarEdge Technologies HD-Wave Inverter Technical Specifications (2025): Optimizer compatibility, warranty terms, efficiency ratings
-- Enphase Energy IQ8 Microinverter Data Sheet (2025): 25-year warranty documentation, shade tolerance specs
-- Lawrence Berkeley National Laboratory "Tracking the Sun" report (2025): Installed cost benchmarks by system type and state
+- [SolarEdge, Home Wave (HD-Wave) Single Phase Inverter with SetApp Datasheet (North America)](https://knowledge-center.solaredge.com/sites/kc/files/se-solaredge-home-wave-inverter-with-setapp-datasheet-nam.pdf): SolarEdge inverter datasheet
+- [Enphase, IQ8 Series Microinverters Data Sheet](https://enphase.com/download/iq8-and-iq8-microinverters-data-sheet): Official Enphase data sheet for IQ8 microinverters
+- [Lawrence Berkeley National Laboratory, Tracking the Sun](https://emp.lbl.gov/tracking-the-sun): Installed cost benchmarks for distributed solar systems
 
 ---
 

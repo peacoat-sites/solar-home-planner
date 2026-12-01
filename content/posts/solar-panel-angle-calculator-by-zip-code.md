@@ -111,5 +111,5 @@ The one exception is off-grid cabins and RV/tiny home installs where every kilow
 - [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): Free online tool providing location-specific optimal tilt, azimuth, and annual production estimates using Typical Meteorological Year data.
 - [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Primary source for U.S. solar irradiance data, optimal tilt research, and TMY weather datasets used by professional installers.
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): DOE resource covering panel orientation, tilt, and system sizing for residential installations.
-- Global Solar Atlas (World Bank Group): International solar resource mapping tool with tilt optimization data for any coordinates, useful for cross-checking PVWatts outputs.
-- Solar Energy Industries Association (SEIA), U.S. Solar Market Insight 2025/2026: Industry production and installation data used for system output benchmarks.
+- [Global Solar Atlas](https://globalsolaratlas.info/): World Bank Group solar resource mapping tool, useful for cross-checking PVWatts outputs
+- [SEIA/Wood Mackenzie, U.S. Solar Market Insight 2025 Year in Review](https://seia.org/research-resources/solar-market-insight-report-2025-year-in-review/): SEIA report on U.S. solar market and installation data.

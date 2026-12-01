@@ -74,6 +74,6 @@ The EZ1-LV is a legitimate product solving a real access problem. It won't repla
 - [APsystems opens direct U.S. sales of EZ1 microinverter for DIY plug-in solar](https://pv-magazine-usa.com/2026/02/10/apsystems-opens-direct-u-s-sales-of-ez1-microinverter-for-diy-plug-in-solar/) (February 10, 2026)
 - [APsystems EZ1 Plug-in Microinverter (DIY)](https://usa.apsystems.com/product/ez1-microinverter/) (July 2026)
 - [Solar Market Insight Report Q2 2026](https://seia.org/research-resources/solar-market-insight-report-q2-2026/) (July 2026)
-- [APsystems EZ1-LV balcony solar microinverter](https://www.pv-magazine.com/2026/07/18/apsystems-introduces-plug-in-microinverter-for-u-s-balcony-solar/) (July 18, 2026)
+- [pv magazine USA: APsystems introduces plug-in microinverter for U.S. balcony and DIY solar markets](https://pv-magazine-usa.com/2026/07/17/apsystems-introduces-plug-in-microinverter-for-u-s-balcony-and-diy-solar-markets/): Article on the APsystems plug-in microinverter (July 17, 2026)
 
 *Photo: [Job1505 De waal](https://www.pexels.com/@job1505-de-waal-461434964) via Pexels*

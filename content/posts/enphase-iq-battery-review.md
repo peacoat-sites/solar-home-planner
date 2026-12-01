@@ -87,11 +87,9 @@ Ten years, 70% capacity retention. Every major manufacturer offers essentially t
 
 ## Sources
 
-- [Enphase Energy product specifications](https://enphase.com/homeowners/storage): Official IQ Battery 5P and 10T specs, July 2026
 - [EnergySage Solar + Storage Marketplace Report](https://news.energysage.com/): Installed cost data, installer quote trends
 - [NREL: Solar Performance Monitoring](https://www.nrel.gov/): Research on microinverter-level monitoring and fault detection
-- California SGIP Program (CPUC): Incentive levels and eligibility for battery storage
-- Enphase Enlighten platform documentation: Storm Guard, consumption monitoring, IQ System Controller 3 specs
+- [CPUC, Self-Generation Incentive Program (SGIP)](https://www.cpuc.ca.gov/sgip): California program page on incentives for battery storage
 
 ---
 

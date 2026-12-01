@@ -104,9 +104,8 @@ If your array is 150+ feet from the panel, use a licensed electrician for that w
 
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry data on permitting costs and residential solar installation trends
 - [U.S. Department of Energy, Office of Energy Efficiency and Renewable Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Homeowner's guide to going solar, including grid connection and permitting basics
-- IronRidge XR100 Installation Manual (current 2026 edition): Structural specs, torque values, and engineering documentation for residential ground mount racking
-- National Electrical Code (NEC) Article 690: Solar photovoltaic systems, governing electrical installation requirements for PV
-- NRCA/IBHS Frost Depth Map (2023 update): Regional soil frost line data for footing depth planning across US climate zones
+- [IronRidge Ground Mount Installation Manual](https://files.ironridge.com/groundmounting/brochures/IronRidge_Ground_Mount_Installation_Manual.pdf): IronRidge installation manual for ground mount racking
+- [NEC Article 690, Solar Photovoltaic (PV) Systems](https://up.codes/s/solar-photovoltaic-pv-systems): Electrical code requirements for PV installations (UpCodes copy; official source is NFPA 70)
 
 ---
 

@@ -70,6 +70,6 @@ The broader pattern here is real. Bloomberg reported in June 2026 that residenti
 ## Sources
 - [Solar Company Bankruptcies 2026: Full List of Closures & Failures, Solar Equity Solutions](https://solarequitysolutions.com/guide/solar-company-bankruptcies/) (July 2026)
 - [The Complete List of Solar Bankruptcies and Business Closures, Solar Insure](https://www.solarinsure.com/the-complete-list-of-solar-bankruptcies-and-business-closures) (May 2026)
-- [US Residential Solar Installations Set to Stall for Years, Bloomberg](https://www.bloomberg.com/news/articles/2026-06-15/us-residential-solar-installations-set-to-stall-for-years) (June 15, 2026)
+- [Bloomberg, US Residential Solar Installations Set to Stall for Years](https://www.bloomberg.com/news/articles/2026-06-15/us-residential-solar-installations-set-to-stall-for-years): Article reporting a BNEF projection of 4.1 GW in 2026
 - [Sunnova Asset Sale Approved, PV Tech](https://www.pv-tech.org/us-bankruptcy-court-approves-sunnova-asset-sale/) (August 2025)
 - [Solar Market Insight Report Q2 2026, SEIA](https://seia.org/research-resources/solar-market-insight-report-q2-2026/) (July 2026)

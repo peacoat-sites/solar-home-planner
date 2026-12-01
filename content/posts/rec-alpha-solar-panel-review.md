@@ -92,6 +92,5 @@ Also: pay attention to whether they're pairing the Alpha panels with a microinve
 
 - [NREL Photovoltaic Degradation Rates](https://www.nrel.gov/): Research on real-world panel degradation, used to contextualize the 0.25% annual rate claim
 - [EnergySage Solar Market Intel Report](https://news.energysage.com/): Installer ratings, installed cost per watt ranges, and consumer quote data as of 2026
-- REC Group Alpha Series Product Datasheet (July 2026 version): Manufacturer specifications for efficiency, temperature coefficient, and warranty terms
-- IEA Photovoltaic Power Systems Programme (PVPS) Task 13: Long-term performance and reliability of photovoltaic systems
-- Lawrence Berkeley National Laboratory "Tracking the Sun" Report: U.S. residential solar pricing and system configuration trends
+- [IEA-PVPS Research Tasks](https://iea-pvps.org/research-tasks/): Overview page of the IEA Photovoltaic Power Systems Programme research tasks.
+- [Lawrence Berkeley National Laboratory, Tracking the Sun](https://emp.lbl.gov/tracking-the-sun): Report on U.S. distributed solar pricing and system configuration trends

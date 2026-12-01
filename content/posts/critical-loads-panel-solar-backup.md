@@ -90,6 +90,5 @@ The practical difference in most outage scenarios is small. Where it matters: if
 
 - [U.S. Department of Energy - Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Official guidance on interconnection, permits, and battery storage standards including IEEE 1547 and UL 9540 compliance.
 - [EnergySage Market Data](https://news.energysage.com/): Aggregated installer pricing, battery sizing trends, and consumer quote comparisons updated quarterly.
-- [National Electrical Code (NEC) Article 706](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-for-electrical-code): Governs energy storage systems in residential applications, including critical loads panel wiring requirements.
-- Tesla Powerwall 3 Installation Manual (2025): Specifies Gateway 3 transfer switch behavior, surge capacity, and critical loads panel wiring configurations.
-- Enphase IQ System Controller 3 Installation and Operation Manual (2025): Covers microgrid interconnection, backup circuit configuration, and multi-battery expansion.
+- [Tesla Powerwall 3 Installation Manual with Gateway 3](https://energylibrary.tesla.com/docs/Public/EnergyStorage/Powerwall/3/InstallManual/Gateway/3/en-us/GUID-074A42C9-1C00-4D06-960C-001C523D8D1C.html): Tesla Energy Library install manual, including load panel wiring
+- [Enphase IQ System Controller 3 INT Quick Install Guide](https://enphase.com/en-au/download/iq-system-controller-3-int-quick-install-guide): Enphase installation guide for the IQ System Controller 3

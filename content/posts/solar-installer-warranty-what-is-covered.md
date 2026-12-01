@@ -102,9 +102,8 @@ The third question separates real full-service companies from ones that will lea
 
 - [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Research on panel degradation rates and long-term performance data for silicon PV modules.
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry data on installer market patterns, warranty standards, and contractor business lifecycle trends.
-- Enphase Energy Warranty Documentation (current): IQ8 microinverter warranty terms including registration requirements and throughput limits.
-- Tesla Powerwall 3 Warranty (2025): Capacity retention terms, cycle policies, and coverage exclusions.
-- California Contractors State License Board (CSLB): Bond requirements and license verification for California solar contractors.
+- [Enphase Energy, IQ8 Microinverter Limited Warranty (Turks and Caicos version)](https://enphase.com/download/2025-09-30-turks-and-caicos-iq8-microinverter-warranty): Enphase IQ8 microinverter warranty document, regional version.
+- [California Contractors State License Board (CSLB)](https://www.cslb.ca.gov/): State contractor licensing agency; license verification and bond information for contractors
 
 ---
 

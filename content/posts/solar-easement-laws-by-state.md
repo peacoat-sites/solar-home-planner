@@ -102,11 +102,9 @@ The U.S. Department of Energy's [Homeowner's Guide to Going Solar](https://www.e
 
 ## Sources
 
-- [NREL State Solar Policy Database](https://www.nrel.gov/state-local-tribal/basics-solar-policies.html): National Renewable Energy Laboratory's tracking of state-level solar access and easement statutes
 - [U.S. Department of Energy Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Federal overview of solar considerations including access rights
 - [EnergySage Solar Market Intelligence Report](https://news.energysage.com/): Market data on solar adoption by state and the policy factors that drive it
-- California Civil Code §714: California's solar easement and HOA restriction statute, the most-cited model in the country
-- National Conference of State Legislatures (NCSL) Solar Rights Compilation: State-by-state legislative summary of solar access laws, updated periodically
+- [California Civil Code §714](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=714): California statute on solar energy system restrictions in covenants and HOA rules.
 
 ---
 

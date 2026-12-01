@@ -67,7 +67,7 @@ The financial case for home batteries in 2026 is genuinely different than it was
 - [Storage-first models and VPP integration define post-ITC solar market, PV Magazine USA](https://pv-magazine-usa.com/tag/residential/) (November 3, 2026)
 - [Virtual Power Plant California: What Your Home Battery Earns in 2026, NRG Clean Power](https://nrgcleanpower.com/learning-center/virtual-power-plant-california-2/) (November 2026)
 - [Trump and the 30% Solar Tax Credit: What's Left in 2026, Solar.com](https://www.solar.com/learn/trump-and-the-fate-of-the-30-solar-tax-credit/) (November 19, 2026)
-- [More Americans Are Installing Home Batteries, Bloomberg](https://www.bloomberg.com/news/articles/2026-07-01/us-home-battery-installations-boosted-by-state-incentives) (July 1, 2026)
+- [Bloomberg, More Americans Are Installing Home Batteries](https://www.bloomberg.com/news/articles/2026-07-01/us-home-battery-installations-boosted-by-state-incentives): Article on home battery installations and state incentives
 - [Solar Battery Tax Credit 2026: What Changed After the OBBBA, Solar Permit Solutions](https://www.solarpermitsolutions.com/blog/solar-battery-tax-credit-2026) (2026)
 - [The Rise of Virtual Power Plants: How Solar and Batteries Can Create More Value, Astronergy](https://www.astronergy.com/the-rise-of-virtual-power-plants-how-solar-and-batteries-can-create-more-value/) (2026)
 

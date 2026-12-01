@@ -91,8 +91,7 @@ One thing I'll say clearly: if your installer hands you a proposal without showi
 - [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): National Renewable Energy Laboratory's free solar production modeling tool, used by installers and researchers nationwide
 - [U.S. Department of Energy Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Official DOE guidance on site assessment, shade, and system sizing for residential installations
 - [EnergySage Market Data](https://news.energysage.com/): Solar marketplace data on installer pricing, system design trends, and consumer outcomes, updated regularly
-- Solmetric Corporation: Technical documentation for the SunEye 210 instrument, including accuracy specifications and Solar Access Value methodology
-- NREL Technical Report: "Shading Losses in Solar PV Systems" (NREL/TP-6A20-xxx): Industry-referenced analysis of how partial shading affects string vs. module-level inverter systems
+- [Solmetric SunEye 200 Series (210) User's Guide](https://www.solmetric.com/wp-content/uploads/2024/01/Solmetric-SunEye-200-Series-Users-Guide_en_2016.pdf): Official user guide for the SunEye 210 covering solar access calculations
 
 ---
 

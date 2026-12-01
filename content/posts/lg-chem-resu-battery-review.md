@@ -108,4 +108,3 @@ Vague answers about commissioning. The RESU requires proper commissioning with t
 - [National Renewable Energy Laboratory (NREL) Battery Storage Report](https://www.nrel.gov/): Analysis of residential battery economics, payback periods, and ITC impact in U.S. utility markets.
 - [EnergySage Solar + Storage Marketplace Data](https://news.energysage.com/): Aggregated installer quotes and pricing trends for residential battery storage, including RESU-specific data.
 - [UL 9540 Standard for Energy Storage Systems](https://www.ul.com/): Safety certification standard used for evaluating residential battery installations for permit purposes.
-- California Energy Commission (CEC) Approved Battery Storage List (2026): State-specific compliance resource used by California installers and plan check reviewers.

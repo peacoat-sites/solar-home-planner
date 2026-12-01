@@ -82,8 +82,6 @@ Always ask for a copy of the proposed permit application before you sign a contr
 
 - [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Long-term PV degradation tracking and cell technology performance studies
 - [U.S. Department of Energy Homeowner's Guide to Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): System sizing guidance and installer vetting tools
-- [Lawrence Berkeley National Laboratory, Tracking the Sun report](https://emp.lbl.gov/tracking-sun): Annual installed price data for residential PV systems by state and system size
-- Maxeon Solar Technologies product specifications and warranty documentation (2026 edition, reviewed August 2026)
-- U.S. Energy Information Administration, Electric Power Monthly: Retail residential electricity price averages
+- [U.S. Energy Information Administration, Electric Power Monthly](https://www.eia.gov/electricity/monthly/): Monthly data on electricity, including average retail prices by sector
 
 *Photo: [Kindel Media](https://www.pexels.com/@kindelmedia) via Pexels*

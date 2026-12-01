@@ -99,4 +99,3 @@ New Jersey homeowner, complex Victorian roofline → Sunroof projected 14 panels
 - [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): The primary federal research source on solar irradiance, state policy tracking, and system performance data.
 - [EnergySage Market Intelligence Report](https://news.energysage.com/): Annual data on installer quotes, system costs, and consumer solar behavior across the U.S.
 - [Lawrence Berkeley National Laboratory, "Tracking the Sun"](https://emp.lbl.gov/tracking-the-sun): Longitudinal dataset on installed PV system characteristics and pricing trends.
-- State Public Utilities Commission filings (California CPUC, Nevada PUCN, and others): Primary sources for current net metering and net billing rules.

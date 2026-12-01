@@ -75,11 +75,11 @@ Adding panels also avoids the permitting complexity of a full system tear-down a
 
 ## Sources
 
-- **NREL (National Renewable Energy Laboratory):** PVWatts Calculator documentation and research on photovoltaic degradation rates
-- **U.S. Department of Energy, Office of Energy Efficiency & Renewable Energy:** Homeowner's Guide to Going Solar
-- **IEC 61215:** International standard for crystalline silicon terrestrial photovoltaic modules (qualification testing and type approval)
-- **EnergySage:** Marketplace data and solar pricing reports for U.S. residential installations
-- **IRS:** Publication on residential clean energy credits (for current ITC rate and eligible property definitions)
+- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): NREL tool for estimating photovoltaic system energy production
+- [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowner-s-guide-going-solar): Official DOE Solar Energy Technologies Office guide for homeowners
+- [IEC 61215:2005, Crystalline silicon terrestrial photovoltaic modules: Design qualification and type approval](https://webstore.iec.ch/en/publication/4928): IEC standard, superseded by the IEC 61215-1/-2 series.
+- [EnergySage](https://www.energysage.com/): Online marketplace for comparing residential solar and clean home energy options
+- [IRS: Instructions for Form 5695, Residential Energy Credits](https://www.irs.gov/pub/irs-pdf/i5695.pdf): Official IRS guidance on the residential clean energy credit and eligible property
 
 ---
 

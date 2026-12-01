@@ -70,7 +70,7 @@ The IQ9N is a genuinely better microinverter than what came before it, and the G
 
 ## Sources
 
-- [Enphase Energy Launches IQ9N Microinverters with GaN Technology for U.S. Residential Solar](https://newsroom.enphase.com/news-releases/news-release-details/enphase-energy-launches-iq9n-microinverters-gan-technology-us) (June 23, 2026)
+- [Enphase Energy Launches IQ9N Microinverters with GaN Technology for U.S. Residential Solar](https://www.theglobeandmail.com/investing/markets/stocks/ENPH/pressreleases/2601479/enphase-energy-launches-iq9n-microinverters-with-gan-technology-for-us-residential-solar/): Syndicated Enphase press release
 - [Enphase debuts latest microinverter for US residential solar market](https://www.solarpowerworldonline.com/2026/06/enphase-debuts-latest-microinverter-for-us-residential-solar-market/) (June 23, 2026)
 - [US sees record Q1 2026 energy storage installations amid rosy outlook](https://www.utilitydive.com/news/us-sees-record-q1-2026-energy-storage-installations-amid-rosy-outlook/823547/) (June 2026)
 - [Solar Market Insight Report Q2 2026](https://seia.org/research-resources/solar-market-insight-report-q2-2026/) (June 2026)

@@ -108,6 +108,4 @@ The [U.S. Department of Energy's homeowner guide to going solar](https://www.ene
 
 - [U.S. Department of Energy, Office of Energy Efficiency & Renewable Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Homeowner's Guide to Going Solar, official resource covering system monitoring and production expectations.
 - [EnergySage Solar Market Intelligence Report](https://news.energysage.com/): Aggregated data on residential solar installation trends, monitoring system performance, and common production issues.
-- [SolarEdge Inverter Installation and Operation Guide](https://www.solaredge.com/us/products/residential/inverters): Official technical documentation for display readings, fault codes, and MPPT parameters.
-- [Fronius Primo Technical Description](https://www.fronius.com/en-us/usa/photovoltaics): Inverter display navigation, event log access, and thermal derating specifications.
-- [Enphase Enlighten Manager Help Center](https://enphase.com/homeowners/resources): Panel-level monitoring documentation and microinverter fault diagnosis.
+- [SolarEdge, Home Hub Inverter Single Phase Installation Guide (North America)](https://knowledge-center.solaredge.com/sites/kc/files/se-home-hub-inverter-single-phase-installation-guide-nam.pdf): Official SolarEdge installation guide for the Home Hub inverter

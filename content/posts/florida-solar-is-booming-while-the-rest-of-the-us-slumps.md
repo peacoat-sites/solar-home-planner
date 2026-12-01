@@ -62,7 +62,7 @@ Florida's boom is real, but booms attract people who want to capitalize on homeo
 The honest takeaway is that Florida figured out something the rest of the country should have figured out years ago: the technology isn't what slows down home solar. The paperwork is. If your state's legislators want to know why Florida is adding megawatts while their constituents are canceling contracts, they can start with a five-business-day permit deadline and work backward from there.
 
 ## Sources
-- [Why Florida's Residential Solar Industry Started 2026 So Strong](https://www.bloomberg.com/news/articles/2026-07-28/why-florida-s-residential-solar-industry-started-2026-so-strong) (July 28, 2026)
+- [Bloomberg, Why Florida's Residential Solar Industry Started 2026 So Strong](https://www.bloomberg.com/news/articles/2026-07-28/why-florida-s-residential-solar-industry-started-2026-so-strong): Article on Florida residential solar
 - [Florida Solar Surge: 110MW Added Despite National Downturn](https://www.briefs.co/news/florida-solar-surge-defies-national-downturn/) (July 28, 2026)
 - [As US Residential Solar Industry Craters, Florida Bucks Trend](https://www.insurancejournal.com/news/southeast/2026/07/28/879331.htm) (July 28, 2026)
 - [Solar Market Insight Report Q2 2026](https://seia.org/research-resources/solar-market-insight-report-q2-2026/) (July 2026)

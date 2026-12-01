@@ -108,8 +108,8 @@ If you want to go deeper on the installation side of things, NREL's own [PVWatts
 - [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): Official tool with TMY3/TMY4 weather data documentation and methodology notes
 - [NREL System Advisor Model (SAM)](https://sam.nrel.gov/): More detailed performance modeling for those who want to go beyond PVWatts' inputs
 - [Solar Energy Industries Association (SEIA), 2026 Solar Market Insight](https://www.seia.org/): Industry benchmark data including panel degradation rates and installation trends
-- NREL, "Best Practices for Operation and Maintenance of Photovoltaic and Energy Storage Systems" (3rd ed.): Component-level loss factor data underlying PVWatts' derate methodology
-- NREL, Typical Meteorological Year (TMY) Data documentation: Explains how the 30-year weather averages used in PVWatts are constructed and their regional limitations
+- [NREL/SunSpec/PNNL (2018), Best Practices for Operation and Maintenance of Photovoltaic and Energy Storage Systems, 3rd Ed.](https://docs.nrel.gov/docs/fy19osti/73822.pdf): NREL-hosted O&M best practices guide for PV and storage systems.
+- [NREL (2008), Users Manual for TMY3 Data Sets](https://docs.nrel.gov/docs/fy08osti/43156.pdf): Official documentation of Typical Meteorological Year data sets and how they are constructed
 
 ---
 

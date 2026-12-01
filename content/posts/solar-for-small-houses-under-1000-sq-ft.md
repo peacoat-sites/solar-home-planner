@@ -88,7 +88,7 @@ For a [home energy monitor](https://www.amazon.com/s?k=home+energy+monitor&tag=)
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): State-by-state net metering policy tracking and installation cost trends.
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Permitting, interconnection, and federal incentive overviews.
 - [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): Used for production estimates based on location and system configuration.
-- Lawrence Berkeley National Laboratory, *Tracking the Sun* report: Annual dataset on installed solar system costs by state, system size, and sector.
+- [Lawrence Berkeley National Laboratory, Tracking the Sun](https://emp.lbl.gov/tracking-the-sun): Annual report and dataset on installed solar system pricing and characteristics
 
 ---
 

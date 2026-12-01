@@ -90,4 +90,4 @@ Third, check whether your state is in an active net metering proceeding. If it i
 - [EnergySage Market Data](https://news.energysage.com/): Solar marketplace annual data on installation costs, battery pricing, and contractor quotes nationwide
 - [U.S. Department of Energy, Office of Energy Efficiency and Renewable Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Homeowner's guide with federal incentive and policy framework overview
 - [California Public Utilities Commission, NEM 3.0 Decision](https://docs.cpuc.ca.gov/): The CPUC's April 2023 final decision restructuring California's net metering tariff
-- National Conference of State Legislatures: Ongoing tracking of state-level energy legislation including net metering reform proceedings
+- [National Conference of State Legislatures](https://www.ncsl.org/): Research and tracking of state legislation, including energy policy

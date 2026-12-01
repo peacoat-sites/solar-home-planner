@@ -105,7 +105,7 @@ A worked example of a bad deal caught early: A 77-year-old homeowner in Albuquer
 - [EnergySage Solar Marketplace](https://news.energysage.com/): Market pricing data and consumer survey reports, current as of 2026
 - [U.S. Department of Energy, Weatherization Assistance Program](https://www.energy.gov/scep/wap/weatherization-assistance-program): Income eligibility and program scope for WAP
 - [Internal Revenue Service, Form 5695](https://www.irs.gov/forms-pubs/about-form-5695): Residential Energy Credits, including ITC eligibility rules
-- [USDA Rural Energy for America Program (REAP)](https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-guaranteed-loans-grants): Grant and loan program details for rural energy
+- [USDA Rural Development, REAP Renewable Energy Systems & Energy Efficiency Improvement Guaranteed Loans](https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-guaranteed-loans): Official USDA REAP program page
 
 ---
 

@@ -94,9 +94,8 @@ The [U.S. Department of Energy's homeowner solar guide](https://www.energy.gov/e
 
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Official DOE resource covering system monitoring, warranties, and homeowner rights.
 - [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Module-level performance benchmarking data and climate-adjusted production standards.
-- Enphase Energy IQ7 Series Technical Reference Manual (2023): Warranty terms, registration requirements, and operating temperature thresholds.
-- Lawrence Berkeley National Laboratory, "Tracking the Sun" annual report: Field failure rates and system performance data across U.S. residential installations.
-- APsystems DS3 Installation and User Manual (2024): Warranty scope and exclusion terms for dual-module microinverters.
+- [Lawrence Berkeley National Laboratory, Tracking the Sun](https://emp.lbl.gov/tracking-the-sun): LBNL annual report series on pricing and characteristics of U.S. distributed solar installations.
+- [APsystems Microinverter DS3 Series User Manual for APAC (Rev 1.5, 2025)](https://global.apsystems.com/wp-content/uploads/2025/04/4303019112_APsystems-Microinverter-DS3-series-for-APAC-User-manual_-Rev1.5_2025-03-04.pdf): User manual for the APsystems DS3 dual-module microinverter.
 
 ---
 

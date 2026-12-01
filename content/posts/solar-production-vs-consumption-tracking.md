@@ -105,7 +105,6 @@ EnergySage's market data suggests homeowners who understand their consumption pa
 - [EnergySage Market Data](https://news.energysage.com/): Annual solar marketplace reports including homeowner satisfaction, system sizing trends, and monitoring preferences
 - [California Public Utilities Commission, NEM 3.0 Decision](https://www.cpuc.ca.gov/): Official documentation of net billing tariff structure changes effective 2023
 - [Lawrence Berkeley National Laboratory, "Tracking the Sun" report](https://emp.lbl.gov/tracking-the-sun): Annual dataset on residential and small commercial PV system characteristics including monitoring adoption rates
-- Emporia Energy and Sense Labs product documentation (2025-2026): Technical specifications for CT-clamp based consumption monitoring hardware
 
 ---
 

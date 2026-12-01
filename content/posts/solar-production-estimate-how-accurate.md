@@ -87,11 +87,11 @@ Estimates based on your current electricity bill rather than your roof. Using yo
 
 ## Sources
 
-- **NREL PVWatts Calculator**: Free online tool from the National Renewable Energy Laboratory for estimating residential solar output by location, system size, and orientation. Available at pvwatts.nrel.gov.
-- **U.S. Department of Energy, Office of Energy Efficiency and Renewable Energy**: "A Homeowner's Guide to Going Solar" covers production estimation, installer selection, and monitoring.
-- **Solar Energy Industries Association (SEIA)**: Industry research and consumer resources on panel technology and degradation, available at seia.org.
-- **National Solar Radiation Database (NSRDB)**: The underlying irradiance dataset behind PVWatts, maintained by NREL.
-- **Aurora Solar**: Commercial software documentation on shading analysis methods used by residential installers.
+- [NREL PVWatts Calculator](https://pvwatts.nrel.gov): Free online tool from NREL for estimating solar system energy output by location, size, and orientation
+- [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/cmei/systems/homeowners-guide-solar): Official DOE guide for homeowners considering solar
+- [Solar Energy Industries Association (SEIA)](https://seia.org/): Solar industry trade association with research and consumer resources
+- [National Solar Radiation Database (NSRDB)](https://nsrdb.nrel.gov): NREL solar irradiance dataset
+- [Aurora Solar](https://aurorasolar.com/): Solar design and sales software used by installers, including shading analysis
 
 ---
 

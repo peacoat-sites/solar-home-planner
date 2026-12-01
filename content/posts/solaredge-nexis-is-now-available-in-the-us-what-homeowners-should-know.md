@@ -70,6 +70,6 @@ If you're shopping for storage right now, Nexis belongs on your shortlist. Just 
 - [SolarEdge Opens Orders Nationwide for SolarEdge Nexis](https://corporate.solaredge.com/en/news-and-media/local-announcements/SolarEdge-Launches-Nexis-Orders-Across-the-U.S) (July 13, 2026)
 - [SolarEdge says its new 'Lego-like' home battery installs in under 30 minutes](https://electrek.co/2026/07/09/solaredge-says-its-new-lego-like-home-battery-installs-in-under-30-minutes/) (July 9, 2026)
 - [SolarEdge's modular inverter + storage solution enters US market](https://www.solarpowerworldonline.com/2026/07/solaredges-modular-inverter-storage-solution-enters-us-market/) (July 2, 2026)
-- [US Home Battery Storage is Booming Even as Solar Stalls](https://www.bloomberg.com/news/newsletters/2026-07-01/us-home-battery-storage-is-booming-even-as-solar-stalls) (July 1, 2026)
+- [Bloomberg, US Home Battery Storage is Booming Even as Solar Stalls](https://www.bloomberg.com/news/newsletters/2026-07-01/us-home-battery-storage-is-booming-even-as-solar-stalls): Bloomberg newsletter on home battery storage and solar
 - [Solar energy storage in 2026: everything you need to know](https://aurorasolar.com/home-solar/blog/energy-101/storing-solar-energy-everything-you-need-to-know) (May 8, 2026)
 - [US sees record Q1 2026 energy storage installations](https://www.utilitydive.com/news/us-sees-record-q1-2026-energy-storage-installations-amid-rosy-outlook/823547/) (June 26, 2026)

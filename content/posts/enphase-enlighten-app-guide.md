@@ -86,11 +86,10 @@ The [U.S. Department of Energy's homeowner solar guide](https://www.energy.gov/e
 
 ## Sources
 
-- [Enphase Energy](https://enphase.com/homeowners/resources): Official Enlighten app documentation, Envoy setup guides, and IQ microinverter specs
 - [U.S. Department of Energy, Office of Energy Efficiency & Renewable Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Homeowner's Guide to Going Solar, covering monitoring, production, and utility interconnection
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry data on residential solar performance benchmarks and consumer guidance
 - [National Renewable Energy Laboratory (NREL)](https://pvwatts.nrel.gov/): PVWatts Calculator, the tool underlying Enphase's production estimates by location
-- [Enphase Installer Network](https://enphase.com/installer-network): Locating certified installers for CT clamp additions, warranty claims, and hardware upgrades
+- [Enphase Installer Network](https://enphase.com/en-in/homeowners/enphase-installer-network): Enphase page for finding installers in its installer network
 
 ---
 

@@ -101,9 +101,7 @@ Off-grid is not a regulatory escape hatch. It's a different regulatory path. A s
 
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Official resource covering permitting basics, interconnection, and the federal ITC for residential solar.
 - [EnergySage Solar Market Intelligence Report](https://news.energysage.com/): Installer survey data on regional permitting timelines, average system costs, and DIY vs. contractor cost comparisons.
-- National Electrical Code (NEC) Article 690, NFPA 70: The governing electrical standard for PV system installations in the U.S., referenced by virtually all AHJs.
-- DSIRE (Database of State Incentives for Renewables & Efficiency), dsireusa.org: State-by-state database of solar rights laws, HOA restrictions, and applicable tax incentives, updated regularly.
-- California Civil Code Section 714 and Florida Statute 163.04: State-level solar access laws frequently referenced in HOA disputes.
+- [DSIRE (Database of State Incentives for Renewables & Efficiency)](https://dsireusa.org/): Database of state and federal incentives and policies for renewables and efficiency
 
 ---
 

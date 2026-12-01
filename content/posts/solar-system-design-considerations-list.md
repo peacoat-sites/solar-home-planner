@@ -98,8 +98,7 @@ Inverters are where I'd spend the extra attention. A string inverter failure on 
 - [U.S. Department of Energy, Homeowners Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Federal overview of incentives, net metering, and installation basics
 - [EnergySage Solar Market Intel Report](https://news.energysage.com/): Quarterly data on installed costs, system sizes, and equipment trends across U.S. markets
 - [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): Free tool for estimating solar production by location and system configuration
-- Database of State Incentives for Renewables & Efficiency (DSIRE), dsireusa.org: State-by-state incentive database, updated regularly
-- California Public Utilities Commission, NEM 3.0 Decision (2022): Regulatory framework for California net metering that reshaped battery economics statewide
+- [DSIRE, Database of State Incentives for Renewables & Efficiency](https://dsireusa.org/): State-by-state database of incentives and policies for renewables and efficiency
 
 ---
 

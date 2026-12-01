@@ -83,11 +83,9 @@ If you want to understand your permit pathway before you sign anything, look up 
 
 ## Sources
 
-- [NREL: SolarAPP+ Automated Permitting Platform](https://www.nrel.gov/state-local-tribal/solarapp.html): Documentation on jurisdictions using automated solar permitting, with adoption maps and research on permit timeline reductions.
+- [NREL SolarAPP+](https://solarapp.nrel.gov/): NREL's Solar Automated Permit Processing Plus platform for automated solar permitting
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry research and policy tracking on solar permitting and interconnection timelines, including utility queue reform.
 - [ICC (International Code Council)](https://www.iccsafe.org/): Publishes the model building codes that most AHJs adopt; relevant to understanding what's in a local permit review.
-- [Your State Energy Office]: Each state's energy or public utilities commission publishes solar-specific permitting guidance and may track average timelines.
-- [Your local AHJ's building department website]: The only source for your actual current permit review time, fee schedule, and submittal checklist.
 
 ---
 

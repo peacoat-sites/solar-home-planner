@@ -96,5 +96,5 @@ Consider a hypothetical example: a homeowner has a 1963 split-level in a local h
 
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Official overview of solar incentives, ITC eligibility, and installation considerations for residential homeowners.
 - [National Renewable Energy Laboratory (NREL), U.S. Solar Photovoltaic System and Energy Storage Cost Benchmarks](https://www.nrel.gov/): Annual benchmarking data on installed solar costs by market segment and home type.
-- [Consumer Product Safety Commission, Aluminum Wiring in Homes](https://www.cpsc.gov/safety-education/safety-guides/home/aluminum-wiring): Documentation on the risks of aluminum branch circuit wiring and remediation requirements.
+- [CPSC, Safety Recommendations for Aluminum Wiring in Homes](https://www.cpsc.gov/content/cpsc-safety-recommendations-for-aluminum-wiring-in-homes): CPSC guidance on aluminum wiring hazards and repair recommendations
 - [Federal Pacific Electric / Stab-Lok Panel Documentation, ESFi (Electrical Safety Foundation International)](https://www.esfi.org/): Background on problematic panel brands common in mid-century homes.
