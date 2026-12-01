@@ -20,7 +20,7 @@ The confusion persists in online buyer communities, where people often reference
 
 ## The Real Sticker Shock: What a $30,000 System Costs Now
 
-Let's just say it plainly. A system that would have run you roughly $21,000 after the federal credit last year now costs $30,000 if you're paying cash or financing. That's not a rounding error. That's $9,000 that used to flow back to you at tax time, gone. Solar Permit Solutions put it simply in their February 2026 breakdown: the typical buyer just absorbed the full hit, no phase-down, no warning.
+Let's just say it plainly. A system that would have run you roughly $21,000 after the federal credit last year now costs $30,000 if you're paying cash or financing. That's not a rounding error. That's $9,000 that used to flow back to you at tax time, gone. Solar Permit Solutions put it simply in their February 2026 breakdown: the typical buyer just absorbed the full hit, no phase-down, no warning. To see how long a system takes to pay back in your state at current electricity prices, see [solar payback by state](/solar-payback-by-state/).
 
 For a lot of households, this changes the math significantly. A 10-year payback that looked reasonable in 2025 might stretch to 13 or 14 years in a weak-incentive state. The system still works. The electricity it produces is still real. But the pure financial case took a serious hit, and anyone who pretends otherwise is trying to close a sale, not help you make a good decision.
 
