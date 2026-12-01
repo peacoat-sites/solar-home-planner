@@ -16,7 +16,7 @@ faqs:
  - q: "Does solar add value to a home in any state?"
    a: "Generally yes, and a 2019 Zillow study found that solar homes sold for about 4.1% more on average. But that premium varies by state, local buyer awareness, and whether you own the system outright. Leased systems can complicate a home sale considerably."
  - q: "What's the minimum electricity rate where solar makes sense?"
-   a: "I usually tell homeowners that below 10 to 11 cents per kWh, the math gets very tight and payback periods can stretch past 15 years, making the investment hard to justify. Above 14 to 15 cents, solar almost always makes solid financial sense with good sun exposure and net metering."
+   a: "As a general rule, below 10 to 11 cents per kWh the math gets very tight and payback periods can stretch past 15 years, making the investment hard to justify. Above 14 to 15 cents, solar almost always makes solid financial sense with good sun exposure and net metering. Check your own rate on a recent bill before relying on either range."
  - q: "Do I need full sun exposure for solar to be worth it?"
    a: "Not perfect sun, no. A south-facing roof with no shading between 9 AM and 3 PM in a state with 4+ peak sun hours per day is enough to build a viable system. What kills ROI faster than clouds is shading from trees or nearby structures, or a poorly oriented roof (north-facing in the northern hemisphere generates almost nothing useful)."
 author: "David Torres"
@@ -64,7 +64,7 @@ Here's what most people don't realize. The [Solar Energy Industries Association 
 
 Every state benefits from federal solar incentives, but the 30% Residential Clean Energy Credit (Section 25D) is no longer available for systems whose installation was completed after December 31, 2025. Not a deduction. A credit. The distinction matters enormously.
 
-But here's what a lot of homeowners miss: if your federal tax liability is less than $7,500 in a given year, you can only claim what you owe. The unused portion rolls forward one year, then it's gone. I've talked to retirees on fixed income who were sold systems partly on a big tax credit they couldn't actually use. Before you run numbers on any incentive, run your tax numbers first.
+But here's what a lot of homeowners miss: if your federal tax liability is less than $7,500 in a given year, you can only claim what you owe. The unused portion rolls forward one year, then it's gone. This catches people on fixed incomes, such as retirees whose taxable income is low, who get sold a system partly on a big tax credit they can't actually use. Before you run numbers on any incentive, run your tax numbers first.
 
 State-level incentives stack on top of any applicable federal credit, and that's where real differentiation happens. A few things worth checking for any state you're considering:
 
@@ -91,7 +91,7 @@ If you're thinking about monitoring your system's output yourself, a home energy
 
 The honest answer is that state-level generalizations only get you so far. Your specific utility matters more than your state label. A homeowner in Sacramento Municipal Utility District gets different net metering treatment than a PG&E customer 40 miles away.
 
-Here's the sequence I walk homeowners through:
+Here's a sequence that works for most homeowners:
 
 1. Look up your utility's net metering tariff. Not the state policy. Your specific utility. Google "[your utility name] net metering tariff" and read the actual document.
 2. Pull 12 months of electricity bills and find your average monthly kWh usage. This tells you what system size you actually need.

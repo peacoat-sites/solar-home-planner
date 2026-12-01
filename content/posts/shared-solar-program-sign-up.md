@@ -26,7 +26,7 @@ faqs:
     a: "Expect 30–90 days from signing before your first credit appears. The utility needs to link your account to the project's generation data, and if the project is still under construction, it could be longer. Ask the developer for an estimated 'commercial operation date' and factor that into your expectations."
 ---
 
-Forty-three percent of American households can't put solar panels on their roof. That's not a rounding error. That's nearly half the country locked out of the most accessible residential energy technology in a generation, because they rent, live under a restrictive HOA, have too much shade, or own a roof that structurally won't support a rack system. I used to think community solar was a consolation prize for people who couldn't do the "real" thing. I was wrong, and the numbers changed my mind.
+Forty-three percent of American households can't put solar panels on their roof. That's not a rounding error. That's nearly half the country locked out of the most accessible residential energy technology in a generation, because they rent, live under a restrictive HOA, have too much shade, or own a roof that structurally won't support a rack system. It's easy to write community solar off as a consolation prize for people who can't do the "real" thing. The numbers say otherwise: for these households, it is often the only way to get solar savings at all.
 
 Shared solar, also called community solar, lets you subscribe to a share of an off-site solar array and receive credits on your utility bill for your portion of the power it generates. No panels. No roof work. No $25,000 upfront. And as of July 2026, the U.S. Department of Energy reports that community solar programs are now available in 43 states, up from just 19 states in 2018. That's a massive shift in access, and most people signing up for electricity service have no idea these programs exist.
 
@@ -42,7 +42,7 @@ What most people don't realize is that there are two basic pricing models:
 
 **Bill credit model:** You pay nothing upfront; the program takes a discount off your utility credits (say, you receive credits worth $1.00 in utility value and pay $0.90 for them). This one's simpler and more common for low-to-moderate income programs.
 
-The devil is in the contract terms. I've reviewed a dozen of these agreements over the past few years, and the things that sting people are: automatic rollover clauses, exit penalties (sometimes as high as $250-$300), and caps on how many credits can apply per billing cycle. Read the term length. A 20-year contract for a renter is a bad deal regardless of the savings rate.
+The devil is in the contract terms. The things that most often sting subscribers are automatic rollover clauses, exit penalties (sometimes as high as $250-$300), and caps on how many credits can apply per billing cycle. Before signing, find each of these in the agreement and ask the developer to point to the exact clause. Read the term length too. A 20-year contract for a renter is a bad deal regardless of the savings rate.
 
 ## State-by-state availability changes everything
 
@@ -67,7 +67,7 @@ This is where I want to be specific, because the process varies by state and it 
 
 **Step one: Confirm your utility is a participating provider.** Not every utility in a community solar state works with every project. Go to your state's Public Utilities Commission website or the NREL's community solar directory (nrel.gov) and search by zip code. This takes about 4 minutes and saves you from filling out an application for a program your utility won't honor.
 
-**Step two: Check waitlists.** Popular projects, especially in Massachusetts and New York, have waitlists running 6-18 months. A reader named Sandra from Rochester emailed me last spring to say she'd been on a waitlist for 14 months before getting her enrollment confirmation. That's frustrating but not unusual. Sign up anyway. The credits are worth waiting for.
+**Step two: Check waitlists.** Popular projects, especially in Massachusetts and New York, have waitlists running 6-18 months. A wait of a year or more is frustrating but not unusual. Ask each developer how long the current wait is and whether you can join several lists at once. Sign up anyway. The credits are worth waiting for.
 
 **Step three: Compare developers, not just programs.** The state program is the framework; the developer is who you're actually contracting with. Developers like Ampion, Nexamp, Arcadia, and Solstice all operate in multiple states. Their contract terms, exit flexibility, and customer service quality differ considerably. Nexamp has a reputation for cleaner exit terms. Arcadia's platform is slick and useful for tracking credits. I'd read reviews on the Better Business Bureau and Google before signing with anyone.
 

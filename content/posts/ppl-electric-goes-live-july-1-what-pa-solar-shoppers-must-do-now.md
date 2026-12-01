@@ -25,7 +25,7 @@ I'll be honest: a rate at $0.192/kWh isn't unusual by national standards. What m
 
 For the 1.5 million homes and businesses PPL serves across the Lehigh Valley, Lancaster, Harrisburg, Scranton, and Wilkes-Barre, that rising rate actually strengthens the solar math. Every kilowatt-hour you generate and consume yourself is a kilowatt-hour you don't buy at $0.192. Self-consumption value is real and growing. The complication, and it's a serious one, is what happens to the power you don't self-consume, the surplus that flows back to the grid.
 
-## The Net Metering Threat Is the Part That Actually Worries Me
+## The Net Metering Threat Is the Part That Matters Most
 
 | Scenario | Export Credit Value | Annual Export Value (5 kW system, 20% export) | Impact |
 | --- | --- | --- | --- |

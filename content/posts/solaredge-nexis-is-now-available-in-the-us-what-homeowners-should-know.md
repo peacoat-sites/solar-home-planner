@@ -19,7 +19,7 @@ Most homeowners shopping for solar right now are making a decision they probably
 
 ## What Nexis Actually Is (and Why the Modular Part Matters)
 
-The headline feature is the "Simple-Click" battery architecture. No wiring between modules. You stack them, click them together, and you're done. Electrek reported on July 9, 2026, that installers are completing full system setups in under 30 minutes, compared to several hours for a traditional battery install like a Tesla Powerwall or Enphase IQ Battery setup. As someone who's done my share of electrical work in tight garage spaces with conduit runs that never quite fit, that claim jumped out at me.
+The headline feature is the "Simple-Click" battery architecture. No wiring between modules. You stack them, click them together, and you're done. Electrek reported on July 9, 2026, that installers are completing full system setups in under 30 minutes, compared to several hours for a traditional battery install like a Tesla Powerwall or Enphase IQ Battery setup. Tight garage spaces and conduit runs that don't line up are where battery installs usually lose time, so a wiring-free stack is worth asking about. Ask your installer how long they expect your specific install to take, and whether your wall space, panel location, and conduit route would let them hit that number.
 
 The capacity range runs from 5 kWh on the low end up to 80 kWh, which is genuinely wide. The inverter handles up to 13 kW grid-tied and 14.5 kW off-grid, supporting solar arrays from 3.8 kW to 13 kW. That covers the vast majority of residential systems. The Lego analogy the company uses is a little cutesy, but it's accurate. You start small and add modules later as your needs or budget change.
 

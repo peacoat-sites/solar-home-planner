@@ -48,7 +48,7 @@ The hardware itself isn't exotic. You're typically looking at a 100A or 125A sub
 | Dual Powerwall 3 | 27 kWh | 1,500W | 22+ hours | General backup | Unspecified |
 | Powerwall 3 or Enphase IQ 5P | 13.5 kWh | 3,500W startup surge | Continuous | Well pump operation | Rural Vermont |
 
-Here's where I see the most expensive mistakes. People overload their critical loads panel because they treat it like an opportunity to back up everything "important." Then they wonder why their battery drains in three hours.
+The most expensive mistake is overloading the critical loads panel. It's tempting to treat it as a chance to back up everything "important," but every extra circuit shortens the time your battery lasts. For example, a 13.5 kWh battery feeding a 4,500W load would be drained in about three hours (13.5 kWh divided by 4.5 kW), which is a fraction of what the same battery delivers at 1,500W.
 
 The math is straightforward but requires honesty about your actual loads.
 
@@ -56,7 +56,7 @@ Start by listing every circuit you want to back up. Get the amperage rating from
 
 Take that continuous load estimate and multiply by how many hours you want backup coverage. If you want 24 hours of protection during a winter outage at 1,500W average: that's 36 kWh. One Powerwall 3 at 13.5 kWh won't cover that. Two will. This is why EnergySage's market data consistently shows homeowners buying two batteries when serious about backup rather than just peak shaving.
 
-What I tell people: if you're only funding one battery for now, keep your critical loads panel ruthlessly lean. Refrigerator, one bathroom outlet, three or four lights, router, phone charging. That's it. You can always add circuits to the subpanel later.
+If you're only funding one battery for now, keep your critical loads panel ruthlessly lean. Refrigerator, one bathroom outlet, three or four lights, router, phone charging. That's it. You can always add circuits to the subpanel later, so start with the essentials and expand once you've seen how the battery performs.
 
 **Worked example 1:** A client in Phoenix wanted to run her refrigerator, two ceiling fans, a CPAP machine, and four LED circuits during monsoon outages. Calculated load: ~900W continuous. One 10 kWh battery. Duration estimate at 900W average: roughly 10-11 hours, accounting for inverter efficiency losses (usually 93-95%). She added a second battery six months later and now has 22+ hours of realistic coverage.
 

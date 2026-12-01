@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most homeowners buying solar get handed a production estimate built around a 0.5% annual degradation rate and told not to worry about it. I used to repeat that number myself. What I found when I actually went looking at real field data is that the story is a fair bit messier than that, and the difference between a good panel and a mediocre one over 25 years is worth understanding before you sign anything.
+Most homeowners buying solar get handed a production estimate built around a 0.5% annual degradation rate and told not to worry about it. Real field data is a fair bit messier than that number suggests, and the difference between a good panel and a mediocre one over 25 years is worth understanding before you sign anything. Ask the installer which degradation rate the estimate assumes and whether it comes from the panel's warranty or from field data.
 
 Here's the short version: your panels will produce less power every year. That's guaranteed, physics, not a defect. The question is how much less, and that depends on factors most sales reps won't mention because they don't affect the quote they're trying to close.
 
@@ -40,7 +40,7 @@ The result is a panel that was rated at 400 watts when new might produce 392 wat
 
 I'll be honest: the 0.5% annual degradation rate you see in most sales presentations is real, but it describes premium monocrystalline panels made by reputable manufacturers under good conditions. The National Renewable Energy Laboratory (NREL) has published field studies showing median degradation rates around 0.5% to 0.6% per year across thousands of systems, but the range in that data runs from roughly 0.3% to over 1.0% depending on panel type, climate, and installation quality. That tail matters.
 
-Older polycrystalline panels, some thin-film technologies, and panels manufactured in facilities with looser quality control tend to land toward the higher end. What surprised me when I dug into this was how much climate plays into it. Desert climates with extreme UV and heat accelerate degradation, particularly in the encapsulant. Coastal environments introduce salt and humidity stress. The Pacific Northwest sounds gentle, but freeze-thaw cycling does real microcrack damage over time. Nowhere is completely easy on panels.
+Older polycrystalline panels, some thin-film technologies, and panels manufactured in facilities with looser quality control tend to land toward the higher end. Climate also plays a large part. Desert climates with extreme UV and heat accelerate degradation, particularly in the encapsulant. Coastal environments introduce salt and humidity stress. The Pacific Northwest sounds gentle, but freeze-thaw cycling does real microcrack damage over time. Nowhere is completely easy on panels, so match the panel's rated temperature coefficient and warranty terms to your local conditions.
 
 There's also a phenomenon called LID: light-induced degradation. During the first few hours to days of sun exposure, most crystalline silicon panels lose 1% to 3% of their rated output as certain impurities in the silicon stabilize. This isn't counted as part of the annual degradation rate in most warranties. It just happens, it's baked in, and you should know about it. After LID, the gradual long-term decline takes over.
 

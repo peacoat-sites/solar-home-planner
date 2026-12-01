@@ -18,7 +18,7 @@ My neighbor lost power for 11 days during a derecho storm last summer. She had s
 
 Here's why: she had no battery. Her grid-tied system shut off automatically the moment the utility lines went down, which is exactly how it's supposed to work (a safety feature to protect line workers). But she didn't know that. Her installer had mentioned a "solar backup" in a vague, optimistic way, and she'd assumed that meant something it didn't.
 
-That story drives a lot of what I want to cover here. The question "how long does a solar battery last during an outage" is actually two questions hiding inside one. How big is your battery? And what the heck are you running on it?
+The question "how long does a solar battery last during an outage" is actually two questions hiding inside one. How big is your battery? And what are you running on it?
 
 The answer ranges from three hours to three weeks. Both are technically correct.
 
@@ -43,9 +43,9 @@ There's another spec everyone glosses over: continuous power output, separate fr
 
 ## Solar matters way more than most people realize
 
-I'll be honest: I underestimated this early on. People fixate on battery size and completely ignore solar input, which is the thing that determines whether your outage is a 24-hour annoyance or a weeks-long non-issue.
+Most people fixate on battery size and ignore solar input, which is the thing that determines whether your outage is a 24-hour annoyance or a weeks-long non-issue.
 
-A battery in the dark is a finite resource. Once drained, it's done. But pair it with even modest solar (6-8 kW of panels) and a hybrid inverter, and it recharges meaningfully every sunny day. Here's what caught me off guard: how fast this changes everything. During a February outage in the Pacific Northwest with 3-4 hours of usable sun and conservative consumption, a homeowner with a 13.5 kWh Powerwall and a 7 kW array could put back 15-20 kWh on a decent day. A complete recharge. That means if you're careful about nighttime loads, you can ride out indefinitely long outages, not just a few days.
+A battery in the dark is a finite resource. Once drained, it's done. But pair it with even modest solar (6-8 kW of panels) and a hybrid inverter, and it recharges meaningfully every sunny day. That changes the math fast. Say, as an example, a winter outage in the Pacific Northwest with 3-4 hours of usable sun and conservative consumption. A home with a 13.5 kWh Powerwall and a 7 kW array could put back an estimated 15-20 kWh on a decent day, which is a complete recharge. That means if you're careful about nighttime loads, you can ride out very long outages, not just a few days.
 
 It's not guaranteed. Cloudy weather ruins the math. Winter in Seattle beats summer in Phoenix. But the principle holds: solar input is the multiplier on your battery, and any installer who doesn't model this for your specific location and roof angle is selling you short.
 
@@ -53,7 +53,7 @@ EnergySage's market data shows homeowners pairing batteries with 8-12 kW systems
 
 ## The real variables nobody puts on a spec sheet
 
-**Your [critical loads panel](/critical-loads-panel-solar-backup/) configuration.** Most battery installs don't back up your whole house. They back up a subpanel (sometimes called a critical loads panel or backup panel) that feeds select circuits. If nobody thought hard about which circuits make the cut, you might have your home theater backed up but not your well pump. I've audited installs where homeowners didn't even realize their master bedroom outlets weren't on the backup circuits. Get the load list in writing before the install happens.
+**Your [critical loads panel](/critical-loads-panel-solar-backup/) configuration.** Most battery installs don't back up your whole house. They back up a subpanel (sometimes called a critical loads panel or backup panel) that feeds select circuits. If nobody thought hard about which circuits make the cut, you might have your home theater backed up but not your well pump. Bedroom outlets are another common miss, so ask for a circuit-by-circuit list and check that every room you'd use during an outage is on it. Get the load list in writing before the install happens.
 
 **Temperature.** Lithium iron phosphate (LFP) batteries, what most residential systems use today, perform reasonably in the cold but start losing capacity below 32°F. If your battery sits in an unconditioned garage in Minnesota, it won't deliver rated capacity during a January ice storm. This is a real problem that nobody talks about enough.
 
@@ -65,7 +65,7 @@ EnergySage's market data shows homeowners pairing batteries with 8-12 kW systems
 
 The U.S. Department of Energy recommends calculating your daily energy needs before sizing any backup system. It's practical advice. The problem is most homeowners don't know their actual consumption, and many installers just recommend whatever battery the manufacturer is pushing that quarter.
 
-Here's how I walk people through it. Pull your utility bills for the last 12 months and find your highest daily usage month (usually July or August). Divide that month's kWh by 30. That's your worst-case daily draw. Cut it by 40-50% to simulate outage mode where you're skipping the dryer and dishwasher. That number is your minimum daily battery requirement.
+Here's a simple way to work it out. Pull your utility bills for the last 12 months and find your highest daily usage month (usually July or August). Divide that month's kWh by 30. That's your worst-case daily draw. Cut it by 40-50% to simulate outage mode where you're skipping the dryer and dishwasher. That number is your minimum daily battery requirement. For example, a month with 900 kWh works out to 30 kWh per day, and a 40-50% cut leaves 15-18 kWh per day.
 
 For most three-bedroom homes, that lands somewhere between 8 and 15 kWh per day. One Powerwall handles short outages with discipline. Two batteries give you actual resilience. Three or more, combined with decent solar, and you're effectively weather-independent for most storms.
 
@@ -107,7 +107,7 @@ For a typical home running essential loads only (fridge, lights, phone charging,
 
 If you take one thing away, it's the distinction between a battery that buys you time and a system that actually keeps you going. The former is worth having. The latter requires real planning, honest load math, and ideally a second opinion from someone who isn't trying to sell you a specific product.
 
-My neighbor got batteries installed six months after that derecho. Two Powerwalls, a 9 kW array, a properly configured critical loads panel. I helped her pick her circuits. Last spring, when her neighborhood lost power for four days in an ice storm, she didn't lose a single thing in her freezer.
+Here's what a well-planned setup looks like. Say a home adds two Powerwalls, a 9 kW array, and a properly configured critical loads panel with the circuits chosen deliberately. In a multi-day ice storm outage, that home can keep the freezer and other essentials running instead of losing the food inside. The planning is what makes the difference.
 
 ## Further reading
 

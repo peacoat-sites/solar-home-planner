@@ -26,9 +26,9 @@ faqs:
     a: "In most states, no. 36 states currently have property tax exemptions for solar systems, meaning the added home value from solar doesn't increase your assessed value for tax purposes. Check your specific state's exemption status through DSIRE before assuming it applies to you."
 ---
 
-Most people who contact me about solar have already spent three weeks watching YouTube videos and gotten three wildly different quotes. You're probably somewhere in that spiral right now, trying to figure out which number to trust and whether the salesperson who kept talking about "energy independence" actually knows what they're doing.
+Most people who start researching solar have already spent weeks watching YouTube videos and collected three wildly different quotes. You're probably somewhere in that spiral right now, trying to figure out which number to trust and whether the salesperson who kept talking about "energy independence" actually knows what they're doing.
 
-Here's what I tell people at that stage: the confusion usually isn't about solar being complicated. It's that most of the information out there is organized around selling you something, not around helping you understand the problem. So let's fix that. What follows is how I actually think through a residential solar design, in the order it matters.
+Here's the thing to know at this stage: the confusion usually isn't about solar being complicated. It's that most of the information out there is organized around selling you something, not around helping you understand the problem. So let's fix that. What follows is a way to think through a residential solar design, in the order it matters.
 
 Good system design starts with your real electricity consumption, not your roof. It ends with a number that makes financial sense for your specific situation, not someone else's case study. Everything in between is tradeoffs.
 
@@ -40,13 +40,13 @@ Pull twelve months of electricity bills before you talk to anyone. Not just the 
 
 The average U.S. household uses around 10,500 kWh per year according to [EnergySage's market data](https://news.energysage.com/), but homes in Phoenix with pool pumps and two electric vehicles may run 24,000 kWh, while homes in Vermont might use as little as 5,800 kWh. National averages are almost useless at the individual level. Your number is your number.
 
-One thing that trips people up here: if you're planning to add an EV in the next two years, build that load into your design now. A Tesla Model 3 adds roughly 3,000-4,500 kWh per year depending on your commute. Undersizing your system to match today's usage and then adding charging later means paying for two rounds of design and permitting. I've watched people make this mistake, including one reader from Sacramento who emailed me earlier this year after adding a Ford F-150 Lightning and realizing her 5.4kW system couldn't cover it.
+One thing that trips people up here: if you're planning to add an EV in the next two years, build that load into your design now. A Tesla Model 3 adds roughly 3,000-4,500 kWh per year depending on your commute. Undersizing your system to match today's usage and then adding charging later means paying for two rounds of design and permitting. For example, say a homeowner sizes a 5.4kW system around current bills, then buys a Ford F-150 Lightning. The extra charging load can easily outrun what that array produces. Ask your installer to quote the system with and without the EV load, so you can see what the extra panels cost now versus later.
 
 ## What Your Roof Actually Tells You
 
 Here's where the design gets physical. Roof orientation, tilt, and shading aren't abstract. They're the numbers your installer should be pulling from a shade analysis tool like Aurora Solar or PVWatts, not estimating by eye.
 
-South-facing arrays at a tilt between 15° and 40° are the textbook answer. But the textbook isn't always right for your financial situation. A true south array maximizes production. An east/west split, where you put panels on both roof faces, spreads production across more of the day and can actually align better with time-of-use utility rates that peak in late afternoon. I've designed east/west splits for homes in California where the homeowner was on a TOU rate and the west-facing array alone paid back faster than a south-facing array would have.
+South-facing arrays at a tilt between 15° and 40° are the textbook answer. But the textbook isn't always right for your financial situation. A true south array maximizes production. An east/west split, where you put panels on both roof faces, spreads production across more of the day and can actually align better with time-of-use utility rates that peak in late afternoon. If you're on a TOU rate, ask your installer to model both layouts against your rate schedule. In some cases a west-facing array alone can pay back faster than a south-facing one, because it produces more during the expensive late-afternoon hours.
 
 Shading is the one thing that will genuinely wreck a system if it's ignored. A single tree branch hitting one corner of a string-wired system at 2pm can drop the output of your entire array, not just that one panel. This is why microinverters (Enphase IQ8 series, around $180-220 per unit) or DC power optimizers (SolarEdge, around $70-90 per unit plus a central inverter) matter on shaded roofs. On a completely unshaded roof, a standard string inverter from Fronius or SMA will serve you fine and cost less.
 

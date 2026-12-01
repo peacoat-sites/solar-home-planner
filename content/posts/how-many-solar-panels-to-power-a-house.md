@@ -46,7 +46,7 @@ Here's the number that actually drives everything: your annual kilowatt-hour (kW
 
 Pull up your last 12 months of electric bills. Most utilities let you see this online. You're looking for total annual consumption. According to the U.S. Energy Information Administration, the average American household uses about 10,500 kWh per year, or roughly 875 kWh per month. But that average tells you almost nothing about your specific house.
 
-I consulted on a 1,800 square foot home in suburban Phoenix that was pulling 2,200 kWh per month because of an old 5-ton AC unit running hard nine months out of the year. Three miles away, a 2,400 square foot house with a newer heat pump and gas appliances was using 680 kWh a month. Same climate. Wildly different solar needs. Square footage is basically meaningless.
+Two houses in the same climate can have wildly different solar needs. Say a 1,800 square foot home in suburban Phoenix has an old 5-ton AC unit running hard nine months of the year and pulls 2,200 kWh per month (a hypothetical example). A 2,400 square foot house a few miles away with a newer heat pump and gas appliances might use only 680 kWh a month. Same climate, and the larger house needs far less solar. Square footage is basically meaningless. Check your own bills for the big drivers, such as an aging air conditioner, electric resistance heat, or a pool pump, because those explain most of the gap.
 
 Get your number first. If you don't have 12 months of bills, your utility can usually provide usage history. It takes five minutes and it's worth it.
 
@@ -66,7 +66,7 @@ But panels don't operate at theoretical efficiency. Heat, dust, wiring losses, a
 
 10,500 kWh / 526 = about 20 panels
 
-That's an 8-kilowatt system, which is fairly typical for average consumption. Most whole-home installations I see run between 6 kW and 12 kW, or somewhere around 15 to 30 panels depending on panel wattage.
+That's an 8-kilowatt system, which is fairly typical for average consumption. Most whole-home installations run between 6 kW and 12 kW, or somewhere around 15 to 30 panels depending on panel wattage.
 
 Peak sun hours make a dramatic difference in system sizing. Take that same home and drop it in Seattle (3.1 peak sun hours) versus Phoenix (6.5 peak sun hours), and you're looking at 29 panels versus 14 panels for identical electricity needs. That's a $10,000 to $15,000 difference.
 
@@ -78,7 +78,7 @@ Here's where I get opinionated.
 
 **Factor one: what you're planning to add to your home.** If you're buying an EV in the next two years, or you're swapping a gas furnace for a heat pump, your electricity consumption is going to spike. A Chevy Equinox EV driven 12,000 miles a year will add roughly 3,000 to 4,000 kWh to your annual consumption. A cold-climate heat pump replacing gas heat can add 4,000 to 8,000 kWh depending on your climate and house size.
 
-I can't count how many homeowners I've talked to who sized their system for today's usage, added an EV six months after installation, and now they're still buying grid electricity every month. You can't easily add panels later in some cases (roof constraints, inverter capacity limits), and retrofitting is always more expensive per watt than getting it right the first time. Size for your 5-year life, not your life today.
+A common mistake is sizing a system for today's usage, adding an EV six months after installation, and then still buying grid electricity every month. You can't easily add panels later in some cases (roof constraints, inverter capacity limits), and retrofitting is always more expensive per watt than getting it right the first time. Size for your 5-year life, not your life today. Before you sign, ask the installer whether the inverter and roof layout leave room for expansion.
 
 **Factor two: your net metering policy.** This one is genuinely complicated because it varies so much by state and even by individual utility. If your utility offers full retail net metering (you get credited at the same rate you pay for electricity), you can reasonably size your system to produce 100% or even 110% of your annual usage. You overproduce in summer, bank credits, and draw them down in winter. It works.
 
@@ -102,7 +102,7 @@ A 20-panel, 8 kW system in 2024 runs somewhere between $20,000 and $28,000 befor
 
 Payback periods nationally run between 7 and 12 years right now, depending on your local electricity rates, incentives, and net metering policy. The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) has a solid breakdown of what incentives are available and how to stack them. Read it before you talk to any installer.
 
-One thing worth tracking after installation: a home energy monitor like the Emporia Vue 2 (around $70 on [Amazon](https://www.amazon.com/s?k=home+energy+monitor), and yes, the site may earn a commission if you buy through that link) lets you see exactly which appliances are eating your electricity and whether your panels are covering it. I've had readers tell me this single device helped them discover a malfunctioning pool pump adding $90 a month to their bill, which was quietly undermining their solar savings.
+One thing worth tracking after installation: a home energy monitor like the Emporia Vue 2 (around $70 on [Amazon](https://www.amazon.com/s?k=home+energy+monitor), and yes, the site may earn a commission if you buy through that link) lets you see exactly which appliances are eating your electricity and whether your panels are covering it. For example, a malfunctioning pool pump quietly drawing power around the clock could add tens of dollars a month to your bill and undermine your solar savings. A monitor makes that kind of constant draw easy to spot. Check your overnight baseline usage for anything unexpectedly high.
 
 ---
 

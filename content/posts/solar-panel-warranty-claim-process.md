@@ -26,7 +26,9 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-A homeowner I worked with last year had a Hanwha Q CELLS panel that cracked along the back sheet, no storm, no impact, just a hot Arizona summer doing what Arizona summers do. The panel was four years old, well within the 12-year product warranty. She had her original purchase invoice, her installation records, a timestamped photo from the day she noticed it, and the installer's business card. Should have been a clean claim. Instead she spent six weeks trading emails with a warranty department that kept asking for documents she'd already sent, then tried to tell her the crack was "physical damage" (excluded) rather than a manufacturing defect. She got it resolved, but only because she knew what she was entitled to and pushed back with specific language from the warranty document itself.
+Picture a hypothetical case. A Hanwha Q CELLS panel cracks along the back sheet with no storm and no impact, just a hot Arizona summer. The panel is four years old, well within the 12-year product warranty. The owner has the original purchase invoice, the installation records, a timestamped photo from the day the crack appeared, and the installer's business card. It should be a clean claim. Instead, the warranty department keeps asking for documents that were already sent, then says the crack is "physical damage" (excluded) rather than a manufacturing defect. This is a common way claims stall. The fix is to know what the warranty entitles you to and to answer with specific language from the warranty document itself, quoting the defect definitions and the exclusion the manufacturer cites.
+
+That pattern is typical of how solar panel warranty claims go. The warranty is real. The coverage is real. Getting it honored without turning it into a part-time job requires knowing the process before you need it.
 
 That experience is pretty representative of how solar panel warranty claims actually go. The warranty is real. The coverage is real. Getting it honored without turning it into a part-time job requires knowing the process before you need it.
 
@@ -73,7 +75,7 @@ Once you've identified a potential defect, here's what a methodical claim proces
 
 **Be specific about what you're requesting.** A replacement panel? A prorated refund? Reimbursement for the labor to replace it? Labor coverage varies significantly by manufacturer, and it's often negotiated. SunPower and REC Group tend to be better about including labor costs in claims. Others will replace the panel and leave you to find someone to install it.
 
-If the claim is denied and you believe it shouldn't be, request the denial in writing with the specific exclusion clause they're citing. Then respond point by point. That's exactly what my Arizona homeowner did, and it worked.
+If the claim is denied and you believe it shouldn't be, request the denial in writing with the specific exclusion clause the manufacturer is citing. Then respond point by point, quoting the warranty language and attaching evidence that the damage is a defect rather than outside physical damage. A written, specific rebuttal is much harder to brush aside than a phone call.
 
 ## The Contractor Red Flags That Kill Claims Later
 

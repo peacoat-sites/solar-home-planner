@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Something got under your panels. Maybe you heard scratching in the early morning and traced it back to the roof. Maybe a neighbor warned you about pigeons nesting under their array. Maybe you're not even sure there's a problem yet, but you're about to get solar installed and you want to do this right the first time. Whatever brought you here, you're asking the right question before things get expensive.
 
-Here's what I tell people who call me after the fact: bird and critter damage to solar systems is almost entirely preventable, and almost entirely ignored until it's already happened. The installers who leave this conversation out of the quote process aren't necessarily cutting corners on the panels themselves. They just know critter guard isn't glamorous, it's not in most standard packages, and most homeowners don't know to ask for it.
+Bird and critter damage to solar systems is almost entirely preventable, and almost entirely ignored until it's already happened. The installers who leave this conversation out of the quote process aren't necessarily cutting corners on the panels themselves. They just know critter guard isn't glamorous, it's not in most standard packages, and most homeowners don't know to ask for it.
 
 Ask for it.
 
@@ -55,13 +55,13 @@ Critter guard is a galvanized steel mesh that's attached around the perimeter of
 
 The mesh is typically sold in rolls, pre-cut kits, or as clip-on systems designed for specific racking products. The clip-on systems, like the [IronRidge Critter Guard](https://www.amazon.com/s?k=solar+critter+guard+mesh+kit&tag=contentportfo-20) or similar generic mesh kits (the site may earn a commission on purchases through these links), use a plastic or aluminum clip that attaches directly to the panel frame without penetrating the roof. That's important. You want zero additional roof penetrations if you can avoid them.
 
-Foam backer rod is sometimes sold as a cheaper alternative. Don't do it. Foam compresses, breaks down in UV exposure, and doesn't stop a determined squirrel for more than about two weeks. I've heard the sales pitch that it's "just as effective" and I've also seen what happens in year two. Stick with metal mesh.
+Foam backer rod is sometimes sold as a cheaper alternative. Don't do it. Foam compresses, breaks down in UV exposure, and doesn't stop a determined squirrel for more than about two weeks. If a seller claims it's just as effective as metal, ask how it holds up to chewing and sun after a full year outdoors. Stick with metal mesh.
 
 The mesh gauge matters. You want something in the 1/4 inch to 1/2 inch opening range. Larger openings let juvenile birds through. Smaller openings can restrict airflow more than necessary, though honestly airflow restriction is a minor concern compared to what a nest does.
 
 ## Getting It Installed: DIY vs. Adding It to Your Solar Contract
 
-If you're getting a new system installed, push hard to have critter guard included in the contract before installation day. Adding it during the original installation takes maybe an extra hour per 20 panels. Adding it after the fact, once the racking is bolted down and everything is wired, takes longer and costs more because access is tighter. I've quoted both, and the retrofit job is consistently more annoying for everyone involved.
+If you're getting a new system installed, push hard to have critter guard included in the contract before installation day. Adding it during the original installation takes maybe an extra hour per 20 panels. Adding it after the fact, once the racking is bolted down and everything is wired, takes longer and costs more because access is tighter. Ask for the mesh as a line item in the original quote so you can compare its price against a later retrofit.
 
 Expect to pay somewhere in the $300 to $700 range for critter guard on a typical 20 to 30 panel residential system, depending on your market and installer margins. Some companies bundle it. Most don't. If a quote is silent on critter guard, just ask: "Is perimeter mesh included?" If it's not, ask to add it. The cost is trivial relative to the system cost and even more trivial relative to a squirrel chew-through repair.
 

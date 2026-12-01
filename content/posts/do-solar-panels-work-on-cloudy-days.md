@@ -29,7 +29,7 @@ Most people assume solar panels basically shut down on cloudy days. That assumpt
 
 Here's what actually happens: solar panels generate electricity from diffuse light, not direct sunlight. Clouds scatter and filter photons, sure, but they don't block all of them. On a typical overcast day, a well-installed residential system might produce somewhere between 10% and 25% of its rated output. On a lightly overcast day, closer to 50%. Those aren't my numbers, by the way. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has published detailed irradiance data going back decades, and the relationship between cloud cover and panel output is well-documented and, honestly, more forgiving than the solar skeptics will admit.
 
-What surprised me, though, was something I stumbled onto while sizing a system for a client in Vermont a few years back: sometimes panels actually produce *more* power during partial cloud cover than on a clear day. It's called the "edge of cloud" effect. When the sun is partially obscured and the edge of a cloud acts like a lens, concentrating and redirecting diffuse light, you can get a brief spike in irradiance beyond the standard 1000 W/m² used in panel ratings. I'd heard about this theoretically, but seeing it on a live monitoring dashboard for the first time genuinely caught me off guard.
+One more surprise: sometimes panels produce *more* power during partial cloud cover than on a clear day. It's called the "edge of cloud" effect. When the sun is partially obscured and the edge of a cloud acts like a lens, concentrating and redirecting light, you can get a brief spike in irradiance beyond the standard 1000 W/m² used in panel ratings. If you have a live monitoring dashboard, watch it on a partly cloudy day. Short spikes above your usual clear-day peak are normal, not a sign of a faulty meter. They also matter for equipment: an inverter sized close to the array's rated output may clip these spikes.
 
 <div class="value-module">
   <div class="vm-head">Cloudy-Day Output by Cloud Type</div>
@@ -66,7 +66,7 @@ If you already have solar, check your monitoring app on a cloudy day. Most syste
 
 One thing I tell everyone: get a home energy monitor if you don't have panel-level monitoring already. Something like the [Emporia Vue](https://www.amazon.com/s?k=Emporia+Vue+energy+monitor&tag=contentportfo-20) (around $80-100) gives you real-time whole-home data and lets you correlate your solar production against weather events. *(Note: this site may earn a commission on qualifying Amazon purchases.)* Watching that data through the seasons teaches you more about your system than any installer conversation will.
 
-What I found with my own system over the first full year of monitoring: my December production in the mid-Atlantic region was about 35% of my July production. December here means short days, low sun angle, and frequent cloud cover. But 35% of peak summer is still electricity. That's still grid power I'm not buying.
+Seasonal swings are large, so expect them. For example, say a system in the mid-Atlantic region produces 1,000 kWh in July. If December comes in at about 35% of that, you would see roughly 350 kWh. That is a hypothetical figure, but the pattern is typical: December brings short days, low sun angle, and frequent cloud cover. Still, 35% of peak summer is still electricity, and it is grid power you're not buying. Compare your own December and July totals after a full year of monitoring to see where your system lands.
 
 ## How to Think About System Sizing in Cloudy Climates
 
@@ -82,7 +82,7 @@ I'll admit that battery storage math in cloudy climates gets complicated fast. I
 
 ## Seasonal Expectations vs. Seasonal Reality
 
-Winter disappoints people who weren't given realistic expectations. I've gotten emails from homeowners genuinely convinced their system was broken because January production was so much lower than August. It wasn't broken. It was November in Ohio.
+Winter disappoints people who weren't given realistic expectations. A common mistake is assuming the system is broken because winter production is far lower than summer production. Short days, a low sun angle, and frequent cloud cover all cut output, so a big seasonal gap is normal. Before you call an installer, compare your monthly production to the projected monthly figures in your proposal. If the numbers track the projection, the system is working as designed.
 
 The mental shift you need: stop thinking about daily production and start thinking about annual production. Your utility bill is annual. Your loan payment is annual. The question isn't "did I produce enough today" but "am I on track for the year." Most monitoring platforms show you a running annual total versus your projected annual total. That's the number that matters.
 

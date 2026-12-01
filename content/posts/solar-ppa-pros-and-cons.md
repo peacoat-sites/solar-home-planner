@@ -27,7 +27,7 @@ lastmod: 2026-11-24T12:00:00Z
 ---
 You got a knock on the door, or maybe an email, from a solar company offering to put panels on your roof for free. No upfront cost, no equipment to buy, just sign here and start saving. It sounds almost too good to be true, which is exactly why you're here researching it before you commit. Good instinct. A solar Power Purchase Agreement, or PPA, is one of the most misunderstood financial products in residential energy, and the people selling them aren't always going to walk you through the parts that could complicate your life five years from now.
 
-Let me tell you what I tell people when they sit down with me after getting that pitch.
+Here is what to know before you answer that pitch: read the contract terms, not the sales summary, and compare the offer against what an owned system would cost.
 
 ## What a Solar PPA Actually Is (And How It's Different From Buying)
 
@@ -59,7 +59,7 @@ Here's where I need to be blunt.
 
 **The rate escalator can erode your savings.** Many PPAs include an annual escalator, typically 1-3%, written into the contract. Sounds small. But at 2.9% over 20 years, your per-kWh rate nearly doubles. If utility rates don't rise as fast as projected, or if technology makes solar cheaper (which it has, dramatically), you could end up paying above-market rates in the back half of your contract.
 
-**[Selling your home gets complicated](/transferring-solar-lease-when-selling-home/).** This is the one that surprises people most. If you want to sell your house with 14 years left on a PPA, you've got options: transfer the contract to the buyer (which requires buyer approval and credit qualification), buy out the system at fair market value (which the company sets, not you), or prepay the remaining contract balance. Buyers who don't understand solar can balk. Real estate agents have told me deals fall through over this. It's not common, but it happens.
+**[Selling your home gets complicated](/transferring-solar-lease-when-selling-home/).** This is the one that surprises people most. If you want to sell your house with 14 years left on a PPA, you've got options: transfer the contract to the buyer (which requires buyer approval and credit qualification), buy out the system at fair market value (which the company sets, not you), or prepay the remaining contract balance. Buyers who don't understand solar can balk, and a deal can stall or fall through if the buyer can't qualify or doesn't want the contract. It's not common, but it happens. Before you sign, ask the company for its transfer process and fees in writing, and ask a local real estate agent how buyers in your area view solar contracts.
 
 **Output risk is yours.** You pay for the electricity the panels produce, per kilowatt-hour. If it's a cloudy year, you produce less and pull more from the grid at full utility rates. You're not guaranteed a specific production level in most PPAs.
 

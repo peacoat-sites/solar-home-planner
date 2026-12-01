@@ -28,7 +28,7 @@ faqs:
 
 Most homeowners assume solar is a young person's game. You know, buy the system, wait 25 years for payback, enjoy the savings in retirement. But if you're already retired and on a fixed income, you might think the window has closed. I'm going to push back on that pretty hard.
 
-I've talked to dozens of homeowners in their 70s and early 80s who've gone solar in the last few years, and the honest truth is that a well-structured solar deal can start saving money in month one. No waiting. No 25-year horizon required. The financing options and incentive programs available today, particularly for lower-income seniors, are genuinely different from what existed even five years ago.
+A well-structured solar deal can start saving money in month one, even if you are in your 70s or 80s. No waiting. No 25-year horizon required. The financing options and incentive programs available today, particularly for lower-income seniors, are genuinely different from what existed even five years ago. The test is simple: compare the proposed monthly payment or PPA cost against your current average electric bill, and only move forward if the payment is lower.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The federal solar tax credit ended for homeowner-owned systems installed after December 31, 2025, so low-income seniors who owe little tax may need loan or lease alternatives to capture any remaining value.</li><li style="margin:5px 0">USDA and HUD programs, plus state-level weatherization grants, can layer with any applicable credits to bring net costs down in some cases.</li><li style="margin:5px 0">A $0-down solar loan or lease can produce immediate bill savings if your current utility bill exceeds roughly $100/month.</li><li style="margin:5px 0">Social Security income alone does not disqualify you from most solar financing, lenders increasingly count it as stable income.</li><li style="margin:5px 0">Seniors in HOA communities still have federally protected solar rights in most states, though you'll need to navigate the approval process.</li></ul></div>
 
@@ -48,7 +48,7 @@ This is where the real opportunity is for seniors on fixed incomes, and it's gen
 
 The Low Income Home Energy Assistance Program (LIHEAP) is the one people know. But there's also the Weatherization Assistance Program (WAP), administered through the DOE, which can cover insulation, air sealing, and in some states, solar water heating. Income limits for WAP are generally 200% of the federal poverty level. A single senior household at that threshold in 2026 earns roughly $29,000/year or less.
 
-What surprised me more was the USDA Rural Energy for America Program (REAP). This is primarily a grant-and-loan program for agricultural operations and rural small businesses, but rural homeowners often don't know it exists as a supplemental option through their rural co-op utilities. If you're on a rural electric cooperative, call them directly and ask about any solar incentive or bill credit programs. Some co-ops are running their own community solar programs with income-tiered pricing.
+One program worth knowing about is the USDA Rural Energy for America Program (REAP). It is primarily a grant-and-loan program for agricultural operations and rural small businesses, so most homeowners will not qualify directly. Still, rural homeowners often don't know that their rural co-op utilities may offer related options. If you're on a rural electric cooperative, call them directly and ask about any solar incentive or bill credit programs. Some co-ops are running their own community solar programs with income-tiered pricing.
 
 Then there's the Inflation Reduction Act's Low-Income Communities Bonus Credit program. This one's technical, but it stacks an additional 10-20% credit on top of the baseline ITC for solar projects in qualified low-income areas or serving low-income households. Nonprofits and community solar developers can pass this value along to subscribers. EnergySage's market data shows community solar subscriptions saving participants an average of 5-15% on their electricity bills with no installation required, which is a particularly good fit for seniors in condos or apartments.
 
@@ -75,7 +75,7 @@ For a senior who genuinely can't use the ITC, that gross cost column is closer t
 
 ## HOA Rules and the Solar Rights You Actually Have
 
-A lot of retired homeowners I talk to live in HOA communities, and they immediately assume solar is off the table. Usually it's not.
+Many retired homeowners live in HOA communities and assume solar is off the table. Usually it's not.
 
 As of July 2026, 26 states have solar access laws that limit or prohibit HOAs from banning solar outright. Florida, California, Texas, Arizona, Colorado, and most Sun Belt states are covered. The laws vary: some just say the HOA can't deny you, others let HOAs impose "reasonable" aesthetic restrictions (panel placement, color of racking, etc.).
 

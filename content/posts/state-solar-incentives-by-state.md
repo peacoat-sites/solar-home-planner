@@ -14,7 +14,7 @@ faqs:
  - q: "Can I claim both a state tax credit and the federal credit on the same system?"
    a: "Yes. Most state credits are designed to stack with federal incentives. In New York, for example, you can claim the 25% state credit alongside any applicable federal incentives, which is one reason New York has some of the best payback numbers in the country. Just confirm you have sufficient tax liability to absorb the credit, or understand the carry-forward rules if you don't."
  - q: "How do I know if my installer is telling me about all available incentives?"
-   a: "The honest answer is you often don't, until you do your own homework first. Run through DSIRE before your first quote call. That way, if an installer misses a significant utility rebate or SREC program in your area, you'll catch it. In my experience, most installers are thorough on the big items but sometimes miss smaller utility rebates that still add up to real money."
+   a: "The honest answer is you often don't, until you do your own homework first. Run through DSIRE before your first quote call. That way, if an installer misses a significant utility rebate or SREC program in your area, you'll catch it. Installers tend to cover the big state programs well, but smaller utility, co-op, or municipal rebates are easy to overlook and can still add up to real money, so ask each installer to list every incentive they included and compare that list against what DSIRE shows for your zip code."
  - q: "Are SREC markets available in my state?"
    a: "Active SREC markets as of 2025 exist primarily in New Jersey, Maryland, Pennsylvania, Massachusetts (which uses a similar structure via SMART), Ohio, and Washington D.C. Illinois has the Adjustable Block Program (also called Illinois Shines) which functions similarly. If you're in one of these markets, factoring SREC income into your solar panel ROI calculation can meaningfully improve your projected returns."
  - q: "Do incentive programs run out of money?"
@@ -25,7 +25,7 @@ author_title: "Residential Solar"
 author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
-Most homeowners I talk to are shocked when they realize the federal tax credit is only part of the story. A homeowner in Massachusetts can stack so many incentives that a $28,000 solar system ends up costing closer to $10,000 out of pocket. Meanwhile, a neighbor in a state with weak net metering laws and no state rebate might wait 12 years just to break even on the same size system. The difference isn't the panels. It's the policy.
+Many homeowners are surprised to learn the federal tax credit is only part of the story. A homeowner in Massachusetts can stack so many incentives that a $28,000 solar system ends up costing closer to $10,000 out of pocket. Meanwhile, a neighbor in a state with weak net metering laws and no state rebate might wait 12 years just to break even on the same size system. The difference isn't the panels. It's the policy.
 
 State solar incentives vary wildly, and most installers won't walk you through all of them. Their job is to sell a system. Your job is to know what you're entitled to before you sign anything.
 
@@ -94,7 +94,7 @@ This table reflects general program status as of 2025. Always verify current rat
 
 ## How to Actually Find and Stack Your State's Incentives
 
-Here's a practical process I recommend to every client before they get their first installer quote.
+Here's a practical process to follow before you get your first installer quote.
 
 **Step 1: Start at the Database of State Incentives for Renewables and Efficiency (DSIRE) at dsireusa.org.** Enter your zip code and filter for solar. You'll see every state, utility, and local incentive available. Don't skip utility programs. Some of the best rebates come from utilities, not the state.
 

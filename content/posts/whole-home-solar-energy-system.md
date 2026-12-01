@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-24T12:00:00Z
 ---
 
-A homeowner I spoke with last year had a $340 electric bill in August. Not because she was wasteful. Just a 2,400-square-foot house in Phoenix, two teenagers, and a central AC unit running almost continuously. She'd been "looking into solar" for three years. The thing that finally got her to act wasn't the savings pitch. It was realizing she'd spent roughly $12,000 on electricity in those three years while she waited.
+Picture a 2,400-square-foot house in Phoenix with two teenagers and a central AC unit running almost continuously. In August, the electric bill could easily reach $340 without anyone being wasteful. Now say the owners spend three years "looking into solar" while paying bills like that. If the yearly average were $4,000 (an example figure), they would spend $12,000 on electricity while they waited. The savings pitch rarely moves people to act, but that waiting cost often does. Add up what your own bills cost per year, and you can see what each year of delay costs you.
 
 That's the opportunity cost nobody leads with.
 
@@ -57,7 +57,7 @@ A system genuinely designed to cover your whole home typically runs between 8 kW
 
 On panels: the premium tier right now is pretty clearly REC Alpha Pure or Panasonic EverVolt for efficiency and warranty terms. Both push 22%+ panel efficiency. If your roof space is limited, efficiency matters a lot. If you've got a big south-facing roof with no shading, you can use slightly less efficient panels and make it up in quantity. SunPower's Maxeon line is excellent but tends to come with a price premium that's hard to justify unless space is genuinely constrained.
 
-Battery storage is where I see the most confusion, and honestly the most overselling.
+Battery storage is where buyers run into the most confusion, and it is also where overselling is most common.
 
 You don't need a battery to go solar. That's a fact a lot of installers who make money on battery sales won't lead with. If you're on net metering and your utility has a reasonable policy, your grid connection functions as effective storage. You export excess power during the day and draw it back at night. Simple, cheap, no maintenance.
 

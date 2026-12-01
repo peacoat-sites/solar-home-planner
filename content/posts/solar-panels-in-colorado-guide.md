@@ -52,7 +52,7 @@ Here's a realistic cost-and-payback comparison for a Denver homeowner versus two
 | Colorado Springs, avg. bill $160/mo | 10 kW | $27,500 | ~$1,440 | Varies |
 | Fort Collins (PRPA), avg. bill $120/mo | 8 kW | $22,400 | ~$1,080 | Varies |
 
-The Xcel scenario is the one that stings a little. Xcel's move away from full retail net metering toward an "avoided cost" compensation rate (currently around $0.07-$0.09/kWh for excess generation, versus the retail rate of ~$0.14-$0.16/kWh) meaningfully extends payback periods compared to five years ago. I've talked to homeowners who went solar in 2019 under the old Solar*Rewards program and are genuinely happy. Homeowners who signed in 2024 or later under the new structure are looking at payback periods that run 13-16 years on average. That's not disqualifying, but it's not the "7-year payback" you'll still see on some installer websites.
+The Xcel scenario is the one that stings a little. Xcel's move away from full retail net metering toward an "avoided cost" compensation rate (currently around $0.07-$0.09/kWh for excess generation, versus the retail rate of ~$0.14-$0.16/kWh) meaningfully extends payback periods compared to five years ago. Homeowners who went solar under the old Solar*Rewards program got more favorable compensation than current customers do. Homeowners who sign in 2024 or later under the new structure are looking at payback periods that run 13-16 years on average. That's not disqualifying, but it's not the "7-year payback" you'll still see on some installer websites. Ask any installer which compensation rate their savings estimate assumes, and ask to see the payback calculation using the avoided cost rate.
 
 ## The Hail Problem
 
@@ -60,7 +60,7 @@ I'm going to spend more time on this than most guides do, because it's the most 
 
 Colorado sits in the heart of hail alley. In May 2017, a single storm in the Denver metro caused over $2.3 billion in damage. Fort Collins, Colorado Springs, and the Front Range corridor all see multiple significant hail events per year. Solar panels are rated for hail impact under IEC 61215, with Class C being the most impact-resistant standard (tested at 2-inch hailstones at 88 mph).
 
-Most Tier 1 panels (REC, Qcells, Jinko Tiger Neo, SunPower) meet Class C. Some budget panels on the market do not. When I review installer proposals with clients, the first thing I check after panel efficiency is the hail rating. If the spec sheet doesn't explicitly state IEC 61215 Class C, I ask. If the installer can't answer, that's a red flag.
+Most Tier 1 panels (REC, Qcells, Jinko Tiger Neo, SunPower) meet Class C. Some budget panels on the market do not. When you review installer proposals, check the hail rating right after panel efficiency. If the spec sheet doesn't explicitly state IEC 61215 Class C, ask the installer to confirm it in writing. If the installer can't answer, that's a red flag.
 
 Your homeowner's insurance is the other half of this equation. Some Colorado insurers have started excluding rooftop solar from standard HO-3 policies or applying separate deductibles. Before you finalize a contract, call your insurance agent and ask two specific questions: "Will my panels be covered under my current policy at replacement cost?" and "Does adding solar change my premium or deductible structure?" Get the answer in writing, since coverage gaps and unexpected deductibles can become costly after installation.
 
@@ -82,7 +82,7 @@ Colorado has a healthy installer market. The Solar Energy Industries Association
 
 The credential that matters is NABCEP PV Installation Professional certification. It's the industry's rigorous standard and it's verifiable at nabcep.org. Ask any installer whether their lead technician holds it. Large national installers (SunRun, Sunpower/Complete Solaria, Tesla Energy) operate in Colorado but often subcontract installation to local crews, which adds a layer of variability. Local companies like Namaste Solar (Colorado-based, worker-owned co-op, been around since 2005) or Golden Solar have good track records and are responsive to warranty issues because they actually still exist in your market five years later. National installers have higher churn.
 
-One thing experienced installers know that first-timers don't: the interconnection queue with Xcel can run 90-180 days for a residential system. You'll have panels on your roof that you can't legally turn on while you wait. I thought this was an installer-specific problem the first few times I saw it. It's not. It's systemic. Plan accordingly, and make sure your contract specifies who manages the interconnection application.
+One thing experienced installers know that first-timers don't: the interconnection queue with Xcel can run 90-180 days for a residential system. You'll have panels on your roof that you can't legally turn on while you wait. This delay is not specific to one installer. It's systemic, so a long wait alone doesn't mean your installer is at fault. Plan accordingly, and make sure your contract specifies who manages the interconnection application.
 
 A realistic project timeline for a Colorado homeowner:
 
@@ -92,7 +92,7 @@ A realistic project timeline for a Colorado homeowner:
 **Inspection and utility interconnection approval:** 60-180 days
 **System turned on:** 3-7 months after contract
 
-That range is real. Someone emailed me last fall after their system sat on their roof for five months waiting for Xcel approval. Totally normal. Frustrating, but normal.
+That range is real. A system can sit on the roof for five months waiting for Xcel approval and still be on a normal schedule. Frustrating, but normal. If you're at the long end of the range, ask your installer for the interconnection application date and status so you can confirm the application is actually in the queue.
 
 ## Sources
 

@@ -25,7 +25,7 @@ author_title: "DIY Solar"
 author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
-Most homeowners walk into solar quotes with zero leverage. They hand the salesperson a utility bill, nod along while someone explains "peak sun hours," and end up with a system somebody else sized for them. I've watched this happen dozens of times. The salesperson isn't necessarily lying, but they have every incentive to round up. A bigger system means a bigger commission. What I want to show you is that sizing a solar system yourself isn't that complicated, and doing it before you ever talk to a contractor changes the entire conversation.
+Most homeowners walk into solar quotes with zero leverage. They hand the salesperson a utility bill, nod along while someone explains "peak sun hours," and end up with a system somebody else sized for them. That is a common pattern. The salesperson isn't necessarily lying, but they have every incentive to round up. A bigger system means a bigger commission. Sizing a solar system yourself isn't that complicated, and doing it before you ever talk to a contractor changes the entire conversation.
 
 <div class="value-module">
   <div class="vm-head">System Sizing Worked Example</div>
@@ -44,7 +44,7 @@ You're looking for your annual kilowatt-hour (kWh) consumption. Most utilities p
 
 Let's say you used 12,000 kWh over the past year. That's pretty typical for a 2,000 square foot home in a moderate climate. Now, before you size a system to replace all of that, ask yourself two questions. Are you about to add load? An electric vehicle, a heat pump, an electric dryer replacing a gas one? Are you about to remove load? Better insulation, new LED lighting throughout the house, a more efficient refrigerator?
 
-I've seen clients size their system against a utility bill that reflected a winter they were traveling, or a summer when their pool pump was broken. One couple sized their system during a period when their college-age kid was living at home with a gaming PC running six hours a day. Once he moved out, they were generating way more power than they needed.
+A utility bill can mislead you if the year behind it wasn't typical. Say your bills reflect a winter spent traveling, or a summer when a pool pump was broken. Or say a college-age family member lived at home and ran a gaming PC six hours a day, then moved out. Sizing against any of those months gives you a system that is too small or too large for how the house actually runs. Check each month for an unusual absence, a broken appliance, or a household change, and adjust the total before you use it.
 
 Get the 12-month number, then adjust it intentionally. If you're planning an EV charge at home, add roughly 3,000 to 4,000 kWh annually for an average 12,000-mile-a-year driver. If you're switching from gas to electric heat, that number can jump significantly depending on your climate and home size.
 
@@ -83,7 +83,7 @@ If more than 20 percent of your usable roof area is subject to shading for more 
 
 ## Inverter and Battery Sizing: The Part People Undersize
 
-Most DIY solar conversations focus on panels. The inverter and battery decisions are where I see the biggest mistakes.
+Most DIY solar conversations focus on panels. The inverter and battery decisions are where sizing mistakes most often show up.
 
 **Inverter sizing** is relatively simple. Your inverter's AC output rating should match or slightly exceed your system's DC capacity. A 9 kW array needs at least a 7.6 kW to 10 kW inverter. Most grid-tied systems are sized so the inverter handles the full array output. String inverters from SMA, Fronius, or SolarEdge are reliable workhorses. Enphase microinverters add per-panel optimization at a higher cost per watt but lower installation complexity on complex roofs.
 
@@ -91,11 +91,11 @@ Most DIY solar conversations focus on panels. The inverter and battery decisions
 
 For basic backup: figure out your critical loads. Refrigerator, lights, a few outlets, maybe a well pump. That's typically 5 to 10 kWh for an overnight backup. A single Tesla Powerwall 3 at 13.5 kWh usable covers that. If you want whole-home backup or multi-day autonomy, you're looking at two or more batteries and costs that can exceed $20,000 installed.
 
-A home energy monitor like the [Emporia Vue or Sense](https://www.amazon.com/s?k=home+energy+monitor&tag=contentportfo-20) *(affiliate link, the site may earn a commission)* is genuinely useful here. Installed on your main panel, it shows you real-time consumption by circuit over weeks, so you can identify actual critical loads versus everything else. I've recommended these to probably 50 homeowners, and almost every one of them was surprised by what they found.
+A home energy monitor like the [Emporia Vue or Sense](https://www.amazon.com/s?k=home+energy+monitor&tag=contentportfo-20) *(affiliate link, the site may earn a commission)* is genuinely useful here. Installed on your main panel, it shows you real-time consumption by circuit over weeks, so you can identify actual critical loads versus everything else. Review the circuit data for a few weeks before you settle on a backup size, because the loads running overnight are often not the ones you'd guess.
 
 ## Step-by-Step: Size Your Own System Before Calling a Contractor
 
-Here's the process I walk people through.
+Here's the process, step by step.
 
 **Step 1: Get your 12-month kWh total**
 Log into your utility account, download 12 months of usage data, and add it up. Adjust for anticipated load changes.

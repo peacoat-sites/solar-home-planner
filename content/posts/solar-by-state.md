@@ -22,6 +22,3 @@ Peak sun hours, the average daily hours when sunlight hits full strength, matter
 
 The savings figures use each state's average residential electricity price from the U.S. Energy Information Administration and assume every kilowatt-hour offsets power you would have bought, so treat them as an upper bound where net billing credits exports at less, as in California. Your actual return depends entirely on two things: what your utility charges you and whether they credit you for excess power (net metering rules vary state to state). Before you assume solar won't work in your climate, check your bill first.
 
-## Sources
-
-- with an [80% system performance ratio](/best-solar-panels-for-diy-installation/) baked in (accounting for real-world losses

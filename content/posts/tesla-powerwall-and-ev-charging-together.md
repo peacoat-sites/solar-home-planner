@@ -26,9 +26,9 @@ faqs:
     a: "Sometimes, yes. A handful of utilities have been revising their interconnection agreements to treat battery storage differently than straight solar. In some cases, adding a Powerwall triggers a new application and a different rate structure. Before you sign a contract, call your utility's interconnection department directly and ask: 'Does adding battery storage require a new NEM application or change my current agreement?' Don't rely on your installer to do this for you. They're not always current on each utility's specific rules."
 ---
 
-Most people who email me about this setup are sitting on two big purchases at once: a Powerwall they just had installed (or are about to), and an EV either in the driveway or on order. They want to know if these two things play nicely together, or if they've accidentally created a situation where the car drains the battery before the sun comes back up. That's a real concern, and honestly, the answer is more nuanced than Tesla's marketing materials let on.
+Most people considering this setup are sitting on two big purchases at once: a Powerwall they just had installed (or are about to), and an EV either in the driveway or on order. The question is whether these two play nicely together, or whether the car will drain the battery before the sun comes back up. That's a real concern, and the answer is more nuanced than Tesla's marketing materials let on.
 
-Here's what I tell people: the combination absolutely works, and it can be genuinely powerful, but only if you configure it correctly and understand the tradeoffs going in. The default settings are not optimized for EV charging. You have to do some work.
+The short version: the combination works, and it can be genuinely powerful, but only if you configure it correctly and understand the tradeoffs going in. The default settings are not optimized for EV charging. You have to do some work.
 
 The good news is that Tesla designed the Powerwall and its Wall Connector to talk to each other through the Tesla app, and as of August 2026, that integration has gotten meaningfully better with the Powerwall 3 rollout. The less good news is that "works together" doesn't mean "automatically does what you'd want."
 
@@ -38,7 +38,7 @@ The good news is that Tesla designed the Powerwall and its Wall Connector to tal
 
 Let's put real numbers on the table. A Powerwall 2 holds 13.5 kWh of usable capacity. A Tesla Model 3 Long Range has an 82 kWh battery. A Model Y Performance sits at 81 kWh. Even charging from 20% to 80% on the Model Y takes roughly 48.6 kWh. One Powerwall doesn't touch that on its own.
 
-Where I see people go wrong is assuming the Powerwall exists to charge the car. It doesn't, not primarily. Its job is home backup and solar storage. The car charges best from [solar production](/solar-production-vs-consumption-tracking/) during the day, or from the grid on a time-of-use rate overnight, with the Powerwall stepping in for home loads when the grid's expensive or unavailable. Once you reframe it that way, the system makes a lot more sense.
+The most common mistake is assuming the Powerwall exists to charge the car. It doesn't, not primarily. Its job is home backup and solar storage. The car charges best from [solar production](/solar-production-vs-consumption-tracking/) during the day, or from the grid on a time-of-use rate overnight, with the Powerwall stepping in for home loads when the grid's expensive or unavailable. Once you reframe it that way, the system makes a lot more sense.
 
 The scenario that actually works well: 8–10 kW solar array, two Powerwalls, a Wall Connector set to charge between 11 PM and 6 AM on a TOU rate. On a good production day, the batteries absorb excess solar, power the house through the evening peak, and the car charges cheap overnight from the grid. In the Southwest especially, that math works out to $0.04–0.08 per mile for fuel, depending on your utility rate.
 
@@ -50,7 +50,7 @@ If you've got a Powerwall 2 installed pre-2024, your system uses a separate sola
 
 Powerwall 3 changes the architecture. It integrates the solar inverter directly into the unit, handles up to 20A of solar input across six independent MPPT channels, and supports up to 4 units stacked. More relevantly for EV owners, the Powerwall 3's higher continuous power output (11.5 kW vs. 5 kW for Powerwall 2) means it can actually sustain Level 2 charging on its own during an outage, something the Powerwall 2 struggles with unless you limit the Wall Connector to around 24A or less.
 
-I tested this during a planned outage on a job site last fall: the homeowner had a single Powerwall 2 and wanted to verify she could charge her Model 3 if the grid went down for a day. We set the Wall Connector to 24A (which draws about 5.76 kW) and the Powerwall kept up fine. Bumped it to 40A and it tripped the system into backup reserve mode within 40 minutes. Lesson: if off-grid EV charging matters to you, either get a Powerwall 3 or set your Wall Connector's amperage limit conservatively.
+Outage charging comes down to amperage. A Wall Connector set to 24A draws about 5.76 kW, which a single Powerwall 2 can sustain. Set it to 40A and the draw is far higher than the Powerwall 2's 5 kW continuous output, so expect the system to struggle and drop into backup reserve mode. If off-grid EV charging matters to you, either get a Powerwall 3 or set your Wall Connector's amperage limit conservatively. Before an outage happens, lower the limit in the app and confirm the car still charges at that rate.
 
 ## Configuring the Tesla App for Both Systems
 
@@ -58,7 +58,7 @@ This is where most installs fall short, and it's not the installer's fault. Ther
 
 **Powerwall mode:** Most households with solar should be on "Time-Based Control" or "Self-Powered," not the default "Backup Only." Backup Only keeps the battery full for outages but does nothing for daily energy cost savings.
 
-**Reserve percentage:** This is the percentage of Powerwall capacity held back strictly for outages. I'd set this at 20% minimum if you're in a grid-reliable area, higher if you're in storm country. If you drain it to zero for EV charging and lose grid power overnight, you have no backup. A reader in Tampa, Maria, emailed me last year after Hurricane Idalia knocked out her power for two days. She'd left her reserve at 5% because she was trying to maximize EV charging, and her backup ran out in about three hours. Set your reserve based on your actual risk, not your charging ambitions.
+**Reserve percentage:** This is the percentage of Powerwall capacity held back strictly for outages. Set it at 20% minimum if you're in a grid-reliable area, higher if you're in storm country. If you drain it to zero for EV charging and lose grid power overnight, you have no backup. Say you leave the reserve at 5% to maximize EV charging and a hurricane knocks out power: only about 0.7 kWh of a 13.5 kWh Powerwall 2 is held back, which a typical home would burn through in a few hours. Set your reserve based on your actual risk, not your charging ambitions.
 
 **Wall Connector schedule:** In the Tesla app, under your vehicle's charging settings, set a departure time and let the car charge in the "off-peak" window your utility defines. This keeps EV charging from competing with the Powerwall during peak evening hours when the battery should be covering home loads.
 
@@ -79,7 +79,7 @@ Costs here reflect pre-credit pricing, using EnergySage's current market data fo
 
 **Portland homeowner, 1 Powerwall 3 + 7 kW solar + Model 3** → Set Self-Powered mode, 20% reserve, departure time 7 AM daily → Covers about 65% of home load from solar on average, but winter production (November through February) drops to 30–40%, the Powerwall runs out most evenings by 9 PM during those months. She supplements with a TOU rate overnight.
 
-**Florida coastal home, 2 Powerwall 2 + 8 kW solar + Wall Connector (no EV yet)** → Set 50% reserve year-round, Time-Based Control → During a 14-hour outage last hurricane season, ran the refrigerator, lights, router, and a window AC unit for about 9 hours before hitting reserve floor. No EV to compete for storage. This is the setup that makes me recommend higher reserves for anyone in coastal areas.
+**Florida coastal home, 2 Powerwall 2 + 8 kW solar + Wall Connector (no EV yet)** → Example setup: 50% reserve year-round, Time-Based Control → With 27 kWh of total storage and half held in reserve, a home like this can keep the refrigerator, lights, router, and a window AC unit running through a long outage, and with no EV competing for storage, the reserve stays intact. That is why higher reserves make sense for anyone in coastal areas.
 
 ## What the Federal Incentives Actually Cover
 

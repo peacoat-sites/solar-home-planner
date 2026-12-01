@@ -73,7 +73,7 @@ Even states with good net metering rates have been allowing utilities to add fix
 
 Georgia Power charges solar customers a fixed monthly fee. APS in Arizona has had various forms of a demand charge for solar customers. In some cases these fees run $10-$20/month, which sounds small but represents $120-$240/year shaved off your system's annual savings. Over 25 years that's $3,000-$6,000 in eroded returns.
 
-When you're evaluating a quote, the installer's production estimate and the bill savings projection need to account for these fees. Most don't, at least not clearly. I've reviewed proposals from major national installers that listed net bill savings without mentioning a $15/month grid fee anywhere in the assumptions. That's not accidental. Always ask: "Does your savings estimate include any fixed utility fees that will apply to my account post-install?"
+When you're evaluating a quote, the installer's production estimate and the bill savings projection need to account for these fees. Many don't, at least not clearly. A proposal can list net bill savings without mentioning a fixed monthly grid fee anywhere in its assumptions, and that makes the savings look larger than they will be. Check the assumptions page for a line item covering utility fixed charges. If you don't see one, ask: "Does your savings estimate include any fixed utility fees that will apply to my account post-install?" Then get the answer in writing. For example, a hypothetical $15/month fee is $180/year, so a projection that ignores it overstates savings by $4,500 over 25 years.
 
 ## How to Look Up What Your State (and Utility) Actually Pays
 

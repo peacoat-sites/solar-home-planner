@@ -10,7 +10,7 @@ slug: "transferring-solar-lease-when-selling-home"
 affiliate_disclosure: true
 faqs:
  - q: "Will my solar lease automatically transfer when I sell my house?"
-   a: "No, and this is one of the most common misconceptions I run into. The lease does not transfer automatically. You have to initiate the process with the leasing company, and the buyer has to be approved. Nothing happens on its own just because a property changes hands."
+   a: "No, and this is one of the most common misconceptions among sellers. The lease does not transfer automatically. You have to initiate the process with the leasing company, and the buyer has to be approved. Nothing happens on its own just because a property changes hands, so contact the company as soon as you decide to list and ask for its transfer requirements in writing."
  - q: "Can a buyer back out of a deal because of a solar lease?"
    a: "Yes. If the lease wasn't disclosed upfront and the buyer discovers it during due diligence, they may have grounds to walk, depending on the contract language and local disclosure laws. This is why early, transparent disclosure is so important. Make it part of your listing, not a closing day conversation."
  - q: "What if my solar lease has a power purchase agreement instead?"

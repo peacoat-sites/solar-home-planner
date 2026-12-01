@@ -56,7 +56,7 @@ One thing worth knowing: you can't "roll over" the ITC across multiple years as 
 
 ## The Home Sale Problem Nobody Talks About Until They're Selling
 
-I've heard from several homeowners who discovered the lease transfer issue when they were already under contract on a home sale. It's a real headache.
+Many homeowners only discover the lease transfer issue once they are already under contract on a home sale, when there is little time to fix it. Check your agreement before you list the house: find the transfer clause, ask the provider what buyer credit requirements apply, and request a written buyout quote. Doing this early leaves time to line up a qualified buyer or arrange a payoff.
 
 If you have a PPA or lease and you sell your house, the agreement has to either be transferred to the buyer or paid off (bought out). Transfer sounds easy. In practice, the buyer needs to qualify for the agreement and agree to take it on. Many buyers won't, especially in a competitive market where they have options. Buyout costs are real: leases often have early termination fees that can run $2,000 to $5,000 in the first several years. Some contracts calculate buyout as net present value of remaining payments, which can be brutal.
 

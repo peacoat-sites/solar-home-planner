@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-24T12:00:00Z
 ---
 
-LG Chem makes a genuinely good battery. That's not a popular opener for a review, but after years of watching homeowners get burned by overhyped storage systems that couldn't deliver in a real grid outage, I'll take a reliable workhorse over a flashy underperformer every time.
+LG Chem makes a genuinely good battery. That's not a popular opener for a review, but homeowners are often burned by overhyped storage systems that can't deliver in a real grid outage, so a reliable workhorse beats a flashy underperformer every time.
 
 The RESU (Residential Energy Storage Unit) line has been around long enough that we have real-world performance data now, not just manufacturer spec sheets. And that's where things get interesting.
 
@@ -58,7 +58,7 @@ Here's where I'll be direct: the RESU's Achilles heel is [whole-home backup](/wh
 
 The RESU10H delivers 5 kW continuous power output. That sounds fine until you start adding up what's actually running in your house during an outage. A central air conditioner alone pulls 3-5 kW depending on tonnage. Add a refrigerator (150-400W), a few lights, phone chargers, and maybe a medical device, and you're right at the edge of what a single RESU10H can deliver. The startup (surge) demand is even higher. LG Chem rates the peak power at 7 kW for 3 seconds, which handles most motor startups, but just barely.
 
-I've seen this play out badly. A homeowner in Sacramento installed a single RESU10H expecting whole-home backup. During a 4-hour PG&E PSPS event last year, she couldn't run her 3-ton AC and her refrigerator simultaneously without tripping the battery's protection. Her installer hadn't been upfront about the power limits, only the capacity. Scenario: 9.3 kWh battery, 5 kW continuous limit, 3.5-ton central AC → the AC alone exceeded the continuous output ceiling → battery shut down to protect itself.
+Here is how this goes wrong in practice. Say a homeowner installs a single RESU10H expecting whole-home backup, and the installer quoted the capacity but never mentioned the power limit. During a multi-hour utility outage, the 3.5-ton central AC and the refrigerator run together. Example numbers: 9.3 kWh battery, 5 kW continuous limit, and an AC that can pull 3-5 kW on its own, with a compressor startup surge on top. Add the refrigerator and the demand can exceed the continuous output ceiling, and the battery shuts down to protect itself. Before you sign, ask your installer for the continuous kW rating in writing and a list of the loads that will run during backup, then add up their running and startup draws.
 
 The fix is either (a) a load management setup that sheds non-critical loads during backup mode, or (b) stacking two RESU units. The RESU10H and 16H Prime both support stacking up to two units. Two RESU10H units give you 18.6 kWh usable and 10 kW continuous. That's a meaningfully different product for backup purposes.
 
@@ -72,7 +72,7 @@ The high-voltage RESU units require a compatible hybrid inverter. This isn't opt
 
 If you already have a grid-tied solar system with a non-compatible inverter, adding a RESU often means replacing the inverter. That's a $1,500-$3,000 add-on that doesn't show up in the battery sticker price. An $8,500 battery quote can easily reach $11,000 installed once you factor in the inverter swap, permit revision, and utility interconnection amendment.
 
-For a permit perspective: most jurisdictions require a separate permit for battery storage even if you have an existing solar permit. The RESU's documentation is solid, with a UL9540 listing and UL1973 certification, which makes the permit process smoother than some competing products. I've personally pulled permits for RESU installations in Sacramento County and Placer County in California, and the plan check reviewers were familiar with the product. That familiarity matters for turnaround time.
+For a permit perspective: most jurisdictions require a separate permit for battery storage even if you have an existing solar permit. The RESU's documentation is solid, with a UL9540 listing and UL1973 certification, which makes the permit process smoother than some competing products. Plan check reviewers who already know a product tend to move faster, so ask your installer how many RESU permits they have filed with your local building department and whether reviewers there have raised any issues. That familiarity matters for turnaround time.
 
 LG Chem requires the RESU to be installed in a location between -10°C and 45°C (14°F to 113°F). In hotter climates, that rules out an unshaded south-facing garage wall. Inspectors may flag installations on thermal grounds, causing permit holds. Shade the unit or put it on a north-facing interior wall.
 

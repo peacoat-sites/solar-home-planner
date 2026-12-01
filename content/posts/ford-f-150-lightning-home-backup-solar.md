@@ -23,7 +23,7 @@ faqs:
   - q: "Do I need a new electrical panel to make this work?"
     a: "Possibly. If your panel is older than 20 years, is already near capacity, or is a brand flagged for issues (older Federal Pacific and Zinsco panels come up frequently in these conversations), your electrician is probably going to recommend an upgrade. Budget $2,500-$4,500 for a panel upgrade if it's needed. Don't fight them on this one."
   - q: "Will my homeowner's insurance rates change if I add solar and a V2H system?"
-    a: "Most insurers don't automatically reprice for solar, but you should notify your insurer and confirm the new equipment value is covered. Some carriers offer specific riders for home energy systems. A few will raise your premium slightly; I've heard of one reader getting a small discount for the backup power capability reducing fire risk from candles during outages. Your mileage will vary."
+    a: "Most insurers don't automatically reprice for solar, but you should notify your insurer and confirm the new equipment value is covered. Some carriers offer specific riders for home energy systems. A few will raise your premium slightly, while others may offer a small discount, so ask for a quote both ways and compare it against your current policy. Your mileage will vary."
 ---
 
 The Ford F-150 Lightning can power your house for up to 10 days on a single charge during an outage. That's the number Ford put out when they launched the Intelligent Backup Power system, and while real-world results vary (more on that in a minute), it fundamentally changed the conversation about what a vehicle parked in your driveway is actually worth. While Ford's Intelligent Backup Power system initially drew skepticism as a marketing feature, the technology has proven practical in real-world applications.
@@ -50,7 +50,7 @@ Getting this right requires a solar inverter that supports "grid-forming" or "is
 
 ## System Sizing: The Numbers That Actually Matter
 
-This is where I see the most mistakes. People size their solar for normal daily production and assume it'll keep the truck topped up during an outage. It won't, not reliably, unless you account for winter sun hours and your actual daily load.
+Undersizing is the most common mistake in backup planning. Many people size their solar for normal daily production and assume it will keep the truck topped up during an outage. It won't, not reliably, unless you account for winter sun hours and your actual daily load. Ask your installer to run the numbers using the lowest-production month in your area, not the annual average.
 
 The National Renewable Energy Laboratory (NREL) publishes solar irradiance data by ZIP code, and you should use it. A 10 kW system in Phoenix produces roughly 44 kWh per day on average. That same 10 kW system in Seattle produces closer to 27 kWh. If your household uses 35 kWh/day and you want to also recharge the truck, you need to account for charging efficiency losses too. The Lightning charges at roughly 80-85% efficiency, meaning for every 10 kWh you push into it, you recover about 8.5 kWh of usable power.
 
@@ -67,7 +67,7 @@ The 10 kW threshold is roughly where this setup starts to make sense for year-ro
 
 ## Permits, Interconnection, and the Parts Nobody Warns You About
 
-You will need a permit. Multiple, actually. A building permit for the solar installation, an electrical permit for the panel work and IBP hardware, and potentially a utility interconnection agreement if you want to net-meter any surplus solar. The interconnection paperwork alone took 11 weeks for one of my readers in suburban Atlanta, who emailed me last spring after her installer hadn't told her it could take that long. She was expecting to be fully operational in six weeks.
+You will need a permit. Multiple, actually. A building permit for the solar installation, an electrical permit for the panel work and IBP hardware, and potentially a utility interconnection agreement if you want to net-meter any surplus solar. Interconnection is often the slowest step, and timelines vary widely by utility. Say your installer quotes six weeks to full operation, but the utility takes 11 weeks just to approve the interconnection paperwork (an example, not a guarantee). That gap is easy to avoid by asking the installer up front how long your utility's interconnection approval typically takes and getting that estimate in writing.
 
 What the permit inspector will look at, and what you want done right before they show up: proper labeling on the transfer switch, conduit routing that meets your local electrical code, and a visible rapid shutdown mechanism for the solar array. The NEC 2020 code (which most jurisdictions have now adopted) requires module-level rapid shutdown on all rooftop systems. If your installer is trying to skip that with an older inverter, that's a red flag.
 

@@ -52,7 +52,7 @@ The wrinkle: that 8–25% range is wide because it depends entirely on your spec
 
 ## Optimizer vs. Microinverter vs. String: Side by Side
 
-People ask me this constantly. Here's the honest comparison, current as of August 2026.
+Buyers often ask which option is worth paying for. Here's a side-by-side comparison, current as of August 2026.
 
 | Feature | String Inverter Only | String + Optimizers (SolarEdge) | Microinverters (Enphase IQ8) |
 |---|---|---|---|
@@ -83,7 +83,7 @@ Three scenarios where optimizers don't pencil:
 
 One angle installers don't lean into enough: panel-level monitoring has real diagnostic value regardless of shading. With a SolarEdge or Enphase system, you can log into your monitoring portal and see which panel is underperforming, which often means a loose connection, a failing diode, or early degradation. With a string inverter and no optimizers, you only see total system output. Finding a bad panel means dragging out a clamp meter.
 
-I've caught a failing bypass diode on a three-year-old panel through monitoring before the homeowner noticed any production drop. The panel showed 11% below expected output consistently for two weeks while everything around it was fine. That's genuinely useful. Whether it's worth $2,000 to you is a personal call, but don't dismiss it as just a marketing feature.
+Panel-level monitoring can catch a failing bypass diode before you notice any drop in your total output. Say one panel reports 11% below what its neighbors produce under the same sun, and stays that way for two weeks. On a whole-system graph that gap is nearly invisible, but in a panel-level portal it stands out. To use this, check the per-panel view every month or two, compare panels that share the same orientation and shade, and ask your installer to inspect any panel that lags its neighbors by a steady 10% or more. That's genuinely useful. Whether it's worth $2,000 to you is a personal call, but don't dismiss it as just a marketing feature.
 
 ## Sources
 

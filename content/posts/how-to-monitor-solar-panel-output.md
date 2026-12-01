@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Your electric bill drops in month one, and you feel great. Month two, still good. Then somewhere around month four or five, you start wondering: is this thing actually doing what it's supposed to do? You can't see the electricity. You can't hear it. You just have to trust it, and trusting something you spent $15,000 to $30,000 on without any way to verify it is genuinely uncomfortable.
 
-That's where most people are when they find me. And here's what I tell them: monitoring your solar output isn't optional. It's the single most important habit you can build as a solar homeowner.
+That's where most new solar owners end up, and the answer is the same for nearly all of them: monitoring your solar output isn't optional. It's the single most important habit you can build as a solar homeowner.
 
 Systems can run at 60% capacity for months without obvious red flags. Common culprits include a loose MC4 connector on one string, shading from nearby vegetation, or a failed microinverter silently taking panels offline. Homeowners may not notice the gradual loss, attributing the rise in electric bills to normal seasonal variation.
 
@@ -84,7 +84,7 @@ The two I recommend most often are the Emporia Vue 2 and the Sense Home Energy M
 
 The [Emporia Vue 2](https://www.amazon.com/s?k=Emporia+Vue+2+energy+monitor) runs around $150-$170 and gives you whole-home consumption data plus individual circuit monitoring if you buy the expansion sensors. For a solar home, you want to monitor your solar production feed, your main consumption, and a few high-draw circuits like your HVAC, water heater, and EV charger if you have one. The app is genuinely good and lets you overlay production versus consumption in real time. *As an Amazon Associate this site earns from qualifying purchases.*
 
-Sense costs around $299 and uses machine learning to identify individual devices by their electrical signatures. It's impressive when it works. It's also maddening when it misidentifies your dishwasher as your dryer for three months. I use it, I like it for the novelty factor, but for serious production monitoring, the Emporia Vue gives you harder data faster.
+Sense costs around $299 and uses machine learning to identify individual devices by their electrical signatures. It's impressive when it works. It can also be frustrating, because device identification takes time to learn and can mislabel appliances, such as tagging a dishwasher as a dryer, for weeks or months. Treat it as a good choice if you like seeing device-level detail. For serious production monitoring, the Emporia Vue gives you harder data faster.
 
 What a whole-home monitor adds is the ability to see your self-consumption rate: what percentage of your solar production you're actually using in real time versus exporting to the grid. This matters enormously if you're on a time-of-use rate plan where what you export at noon is worth 4 cents and what you import at 7 PM costs 28 cents. Shifting your dishwasher, laundry, and EV charging to midday solar hours can be worth $400 to $600 a year depending on your utility and usage. You can't optimize what you can't see.
 
@@ -92,7 +92,7 @@ What a whole-home monitor adds is the ability to see your self-consumption rate:
 
 ## Reading the Data Like Someone Who Actually Knows What to Look For
 
-Numbers without context are just numbers. Here's the framework I use.
+Numbers without context are just numbers. Here's a framework that turns them into something you can act on.
 
 **The peak hours check.** Solar panels should hit their maximum output between roughly 10 AM and 2 PM on clear days. If your production curve peaks early and drops sharply before noon, look at shading from the west side of your roof or a structure casting shadows mid-morning. If it flatlines earlier than expected, same investigation. The shape of your production curve is diagnostic data.
 

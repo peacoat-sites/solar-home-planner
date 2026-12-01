@@ -64,7 +64,7 @@ Here's the practical part most guides skip.
 
 If you have a large, unshaded south-facing roof, you don't need the most efficient panels on the market. You have space. A 400W panel rated at 20% efficiency and a 420W panel rated at 22% efficiency will give you roughly the same system output if you just add one more of the less efficient panels. The cost difference can be $1,500 to $3,000 on a typical 8-10 kW system, and you often don't get that back in additional production within any reasonable payback window.
 
-I made this exact case to a homeowner in Sacramento last spring. She'd been quoted a system using Maxeon 7s, which are genuinely excellent panels, but her south-facing roof had plenty of room and zero shading issues. We ran the numbers together. Swapping to a comparable Qcells Q.PEAK DUO BLK ML-G10+ system at 20.6% efficiency, and adding two panels to match the system output, saved her about $2,800 on a $22,000 quote. Same production target. Longer payback on a premium she didn't need.
+Here is what that looks like in a hypothetical case. Say a homeowner with a large, unshaded south-facing roof is quoted a system built on premium Maxeon panels, which are genuinely excellent. Because the roof has plenty of room and no shading, a comparable system using a 20.6% efficient panel such as the Qcells Q.PEAK DUO BLK ML-G10+ can hit the same production target by adding a couple of extra panels. In this example, the swap might cut a $22,000 quote by about $2,800. Same output, shorter payback, and no premium paid for efficiency the roof never needed. To test this on your own quote, ask the installer to price the same system size with a mid-tier panel and compare the cost per watt and the panel count.
 
 Now flip that. You've got a small roof, a portion of it shaded by a chimney or a neighbor's tree, and you need to hit a 9 kW system size to offset your bills. Efficiency matters a lot. Every square foot is working harder. Going from 19% to 22% efficiency might mean the difference between hitting your production target and falling short, or between fitting the system on your main roof versus adding a ground mount you didn't want.
 
@@ -96,7 +96,7 @@ Spec sheets have a reputation for being dense, and they earn it. But you really 
 
 **Power Degradation Guarantee:** This tells you how much output the manufacturer guarantees over time. A good spec is no more than 0.5% annual degradation, with a 25-year guarantee of at least 86% original output. Some premium lines (SunPower, REC) guarantee 92% at 25 years.
 
-The degradation guarantee is one I'd ask every installer to specifically address. I've reviewed quotes where the installer was pushing a panel with a better headline efficiency but a weaker degradation curve. Over 25 years, the "worse" panel won on total lifetime production.
+The degradation guarantee is one to ask every installer to address specifically. A panel with a better headline efficiency but a weaker degradation curve can lose the lifetime comparison. Over 25 years, the panel that looks worse on the front page of the spec sheet can win on total production. Ask for the guaranteed output at year 25 for each panel in the quote, and compare those figures alongside efficiency before you decide.
 
 ## The Relationship Between Efficiency and Price
 

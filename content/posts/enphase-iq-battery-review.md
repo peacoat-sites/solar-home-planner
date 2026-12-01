@@ -26,9 +26,9 @@ faqs:
     a: "A straightforward add-on to an existing Enphase solar system typically takes one to two days. New solar-plus-storage installs run two to four days depending on panel count, electrical panel work needed, and permit inspection scheduling. Permit approval timelines vary wildly by jurisdiction and can stretch the overall project to two to six weeks."
 ---
 
-Three years ago, I wired a 10 kWh Enphase IQ Battery 10 into a client's new construction home in the East Bay and thought: this is either the cleanest residential storage install I've ever done, or Enphase has just made it impossibly easy to miss something important. Turns out it was mostly the former.
+The Enphase IQ Battery 10 is a 10 kWh unit that installs cleanly on new construction, and that ease is both a strength and a risk. Plug-in modular hardware makes it simple to miss something important, such as backup load panel sizing, system controller placement, or permit requirements. Before you sign, ask your installer for a written scope that lists each of these items.
 
-The Enphase IQ Battery line gets a lot of breathless coverage from solar marketers and not enough from people who've actually pulled wire on these systems. So here's what I know from hands-on installs, homeowner check-ins, and two years of watching how these batteries actually perform in the field.
+The Enphase IQ Battery line gets a lot of breathless coverage from solar marketers and not enough scrutiny of how it works in practice. Here is a plain look at the specs, costs, architecture, monitoring, and warranty, so you can judge the system against your own loads and budget.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The IQ Battery 10T costs roughly $10,000–$12,000 installed; the smaller 5P runs $5,500–$7,500.</li><li style="margin:5px 0">Enphase uses microinverter-based architecture, which means AC coupling, simpler to retrofit, slightly less efficient than DC-coupled competitors.</li><li style="margin:5px 0">Whole-home backup requires a battery system large enough to cover your loads; the 5P alone won't cut it for most homes.</li><li style="margin:5px 0">Enphase's Enlighten monitoring app is the best in the residential space, full stop.</li><li style="margin:5px 0">The 10-year warranty covers 70% capacity retention, in line with the industry but not exceptional.</li></ul></div>
 
@@ -53,7 +53,7 @@ Here's the table I wish every salesperson handed over before the pitch:
 | 2x IQ Battery 10T | $11,000–$14,000 | $18,000–$22,000 | Robust whole-home backup, larger homes |
 | 3x IQ Battery 10T | $16,500–$21,000 | $26,000–$32,000 | Heavy users, EV charging during outage |
 
-Prices current as of July 2026, and yes, they vary significantly by region and installer markup. California installs run high. Texas runs lower. EnergySage's market data shows average [battery storage](/diy-solar-with-battery-storage/) quotes in California hovering around $1,200–$1,400 per kWh installed for LFP systems, which tracks with what I'm seeing from installer bids in my network.
+Prices current as of July 2026, and yes, they vary significantly by region and installer markup. California installs run high. Texas runs lower. EnergySage's market data shows average [battery storage](/diy-solar-with-battery-storage/) quotes in California hovering around $1,200–$1,400 per kWh installed for LFP systems. Use that as a benchmark: divide any bid by the battery's usable kWh, and ask the installer to explain a figure far above the range.
 
 The federal investment tax credit (ITC) no longer applies to homeowner-owned standalone storage installed after December 31, 2025. Some states layer additional incentives on top. California's SGIP program, when funded, can knock off another $1,000–$2,000+.
 
@@ -69,7 +69,7 @@ The IQ System Controller 3 handles whole-home backup isolation. When grid goes d
 
 The Enlighten app is the honest best consumer-facing energy monitoring platform in residential solar storage right now. You get panel-level production data (because microinverters report individually), battery state of charge, grid import/export, and home consumption, all in real time. NREL's work on solar system performance visibility highlights how panel-level monitoring can cut fault detection time dramatically. A bad microinverter shows up immediately rather than hiding in aggregated string data.
 
-I had a client in Sacramento text me six months after her install because her app showed one microinverter producing 40% less than its neighbors. We replaced it under warranty in two weeks. On a string system, that underperformance would've been invisible until the annual yield report.
+Panel-level monitoring pays off in a case like this. Say your app shows one microinverter producing 40% less than its neighbors. That is a clear sign to call your installer and open a warranty claim. On a string system, that underperformance would be invisible until the annual yield report. Check the app's per-panel view every few weeks and compare each unit against the others in similar sun conditions.
 
 The Storm Guard feature, where the system automatically charges to 100% when a storm warning is detected in your area, is one of those things that seems gimmicky until you live through a grid outage that started the night before a storm warning. Then it seems obvious.
 
@@ -83,7 +83,7 @@ The Storm Guard feature, where the system automatically charges to 100% when a s
 
 ## Warranty and Longevity
 
-Ten years, 70% capacity retention. Every major manufacturer offers essentially this benchmark now. What Enphase does differently is that the modular design means a failed battery unit can theoretically be replaced without swapping the whole system. In practice, I haven't seen enough field failures yet to know how smoothly that plays out. The LFP chemistry should handle 3,000–6,000 cycles before hitting that 70% threshold, which at one cycle per day is 8–16 years of useful life. The warranty is the conservative floor.
+Ten years, 70% capacity retention. Every major manufacturer offers essentially this benchmark now. What Enphase does differently is that the modular design means a failed battery unit can theoretically be replaced without swapping the whole system. How smoothly that works in practice is still unproven, so ask your installer how a single-unit replacement would be handled and who pays for labor. The LFP chemistry should handle 3,000–6,000 cycles before hitting that 70% threshold, which at one cycle per day is 8–16 years of useful life. The warranty is the conservative floor.
 
 ## Sources
 

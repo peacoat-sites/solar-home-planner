@@ -30,7 +30,7 @@ Most "best solar panels" articles are written by people who've never been on a r
 
 What matters for a DIY install is different: panel weight, frame dimensions, junction box placement, whether the connectors are pre-attached, how forgiving the module is when your mounting rails aren't perfectly level. Efficiency is almost irrelevant if the panel is a bear to handle solo on a 6:12 pitch.
 
-I've done enough installs (and made enough mistakes on my own roof first) to have opinions here. This is what I'd actually buy.
+Picking a panel for a DIY install comes down to handling, not spec-sheet bragging rights. The picks below are chosen on the criteria above: weight, frame depth, connector lead length, and how easy the module is to get on the roof without damage.
 
 ---
 
@@ -64,9 +64,9 @@ As of July 2026, the 400-430W monocrystalline PERC format has basically won the 
 
 **Rec Alpha Pure-R series.** My top pick for someone who wants premium and can afford it. These run around $280-320 per panel through authorized distributors. The frameless back-contact design sounds scary for DIY, but REC sells them with a dedicated mounting system that's actually easier to handle than traditional framed panels once you understand it. High efficiency (22.3%), and the 30-year product warranty is real, not marketing.
 
-**Q CELLS Q.PEAK DUO BLK ML-G10+.** This is a solid choice for homeowners not pursuing premium panels. Street price around $210-240 per panel. Weighs 46 lbs. The all-black aesthetic doesn't hurt with HOA types. Q CELLS' anti-LID (light-induced degradation) treatment is legitimately better than most at this price, and their degradation warranty is one of the tighter ones I've seen: 0.54% per year max, 86% retained at year 25.
+**Q CELLS Q.PEAK DUO BLK ML-G10+.** This is a solid choice for homeowners not pursuing premium panels. Street price around $210-240 per panel. Weighs 46 lbs. The all-black aesthetic doesn't hurt with HOA types. Q CELLS' anti-LID (light-induced degradation) treatment is legitimately better than most at this price, and the degradation warranty is on the tighter end: 0.54% per year max, 86% retained at year 25. Confirm those figures against the warranty document for the exact model you buy.
 
-**Silfab SIL-410 BK.** North American manufactured (Ontario, then Washington state cells), which matters for Buy American provisions if you're applying for certain utility rebates. Around $200-220 per panel. The frames are 35mm exactly, which plays nicely with all major rail hardware. I've handled these on three different jobs and they're consistently well-packaged, which matters more than people admit. Damaged panels mid-install are a special kind of frustrating.
+**Silfab SIL-410 BK.** North American manufactured (Ontario, then Washington state cells), which matters for Buy American provisions if you're applying for certain utility rebates. Around $200-220 per panel. The frames are 35mm exactly, which plays nicely with all major rail hardware. Packaging matters more than people admit, because a damaged panel mid-install is a special kind of frustrating. Inspect every pallet and panel for cracked glass, bent frames, and damaged connectors before the delivery driver leaves, and note any damage on the receipt so you can file a claim.
 
 **Aptos Solar DNA-120-BF27-410W.** The bifacial sleeper pick. If you have a standing seam metal roof or a flat/low-slope surface where you can get a few inches of clearance, bifacial panels will outperform monofacial by 5-15% in real-world production. Aptos is underrated, probably because they don't advertise much. Around $190-215 per panel. The catch: bifacial installs need specific mounting considerations (no solid surfaces blocking the rear), and they're a little trickier to ground properly.
 
@@ -82,7 +82,7 @@ Most jurisdictions allow homeowners to pull their own permits for solar. But "al
 
 Some counties are genuinely helpful. Others will require plan check revisions on technicalities that seem designed to frustrate you into hiring a contractor. I don't have a clean answer for navigating the difficult ones other than: call before you apply, ask specifically what's required for homeowner-permitted solar, and get the name of whoever you talked to.
 
-Worked example: A reader in Maricopa County, AZ contacted me last spring. He had a 6kW system sized and ready to buy. He'd assumed the permit would be straightforward. His jurisdiction required a wet-stamped structural engineering letter ($450), a fire setback diagram showing the correct 3-foot perimeter clearance, and a specific AHJ-approved single-line template. Total delay: six weeks. Total extra cost: $520. He got it done, but not in the weekend he'd planned.
+Worked example: Say a homeowner in Maricopa County, AZ has a 6kW system sized and ready to buy, and assumes the permit will be straightforward. Then the jurisdiction requires a wet-stamped structural engineering letter ($450), a fire setback diagram showing the correct 3-foot perimeter clearance, and a specific AHJ-approved single-line template. That could easily mean six weeks of delay and about $520 in extra cost, and the project would not fit into the weekend originally planned. The fix is to get the full submittal checklist from your AHJ before you buy equipment.
 
 The Solar Energy Industries Association (SEIA) maintains a state-by-state permitting resource that's worth checking before you commit to a layout or submit anything.
 

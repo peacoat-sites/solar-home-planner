@@ -28,9 +28,9 @@ faqs:
 
 Most homeowners who call a solar company get quoted $3,000 to $6,000 in labor alone for a ground mount system, though ground mounts can be installed for under $800 in hardware with a long weekend of work.
 
-I'll be honest: I came to ground mounts skeptical. My background is rooftop work, and for years I assumed ground mounts were the "easy mode" that anyone could figure out. Then I actually tried to spec one out myself for a client in rural Montana who had a terrible south-facing roof, and I realized how much could go wrong if you didn't know what you were doing, from undersized pier footings to conduit that fails inspection. There's a real learning curve here. But it's a learnable one.
+Ground mounts look like the easy version of a rooftop job, and that assumption is where people get caught. Plenty can go wrong if you skip the details, from undersized pier footings to conduit that fails inspection. There is a real learning curve here, but it is a learnable one. Before you buy anything, read your local frost depth requirement, your racking manufacturer's footing specs, and your utility's interconnection rules.
 
-What surprised me was how much the permitting and structural side trips people up relative to the actual wiring. The electrical is, in many ways, the simpler part if you have any background there. The civil side, footings, setbacks, soil conditions, that's where most DIYers get humbled.
+The permitting and structural side trips people up more than the wiring does. The electrical is, in many ways, the simpler part if you have any background there. The civil side (footings, setbacks, soil conditions) is where most DIYers get humbled, so spend your planning time there first.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">DIY ground mount labor savings often run $2,500–$5,000 compared to full contractor installs.</li><li style="margin:5px 0">Most jurisdictions require permits for ground mounts over 10 sq ft; always pull one before digging.</li><li style="margin:5px 0">Post depth depends on frost line: in Minnesota, you may need footings 54 inches deep.</li><li style="margin:5px 0">Galvanized steel racking from IronRidge or Unirac typically runs $0.15–$0.25 per watt for hardware.</li><li style="margin:5px 0">A 6kW DIY ground mount (12 x 500W panels) realistically takes 3–5 days for one experienced person.</li></ul></div>
 
@@ -38,13 +38,13 @@ What surprised me was how much the permitting and structural side trips people u
 
 A ground mount is three systems stacked on top of each other: a foundation (usually driven posts or poured concrete piers), a racking structure (aluminum or galvanized steel), and then the standard solar array on top. The electrical portion from the combiner box back to your main panel is essentially identical to any other PV system.
 
-The foundation is the part that changes most by location. In Florida, you might drive galvanized Schedule 80 steel pipes two feet into sandy soil and be done. In Chicago, you're pouring concrete to 54 inches because that's the frost line, and you'll wait 72 hours minimum before you can set racking on fresh piers. I've watched impatient DIYers skip the cure time and end up with racking that shifted over winter. Don't do it.
+The foundation is the part that changes most by location. In Florida, you might drive galvanized Schedule 80 steel pipes two feet into sandy soil and be done. In Chicago, you're pouring concrete to 54 inches because that's the frost line, and you'll wait 72 hours minimum before you can set racking on fresh piers. Skipping the cure time is a common shortcut, and the risk is racking that shifts over winter as the footings settle or heave under load. Don't do it.
 
 For racking, IronRidge and Unirac are the two brands you'll see most on residential projects, and both have free engineering tools online (IronRidge's XR100 rail calculator is genuinely good). As of July 2026, galvanized steel post sets for a 6kW system are running roughly $400–$650 depending on array size and post count.
 
 ## Permits and Setbacks: The Part That Bites People
 
-I don't know a single inspector who's going to wave through a ground mount without documentation. The Solar Energy Industries Association [notes that local permitting is one of the top cost drivers](https://www.seia.org/) for residential solar, and
+Expect any inspector to ask for documentation before approving a ground mount. The Solar Energy Industries Association [notes that local permitting is one of the top cost drivers](https://www.seia.org/) for residential solar, so budget time and money for it, and gather your paperwork before you apply.
 
 Here's what you'll typically need:
 
@@ -59,7 +59,7 @@ HOA members: get written approval before you spend a dime on materials. Verbal a
 
 ## Sizing the System and Picking Your Posts
 
-The first mistake I made when helping spec that Montana job was treating it like a rooftop system and forgetting that ground mounts don't have to compromise on tilt angle. On a roof, you're locked into the roof pitch. On the ground, you can set your panels at whatever angle maximizes your annual production for your latitude. For most of the continental US, that's between 30 and 40 degrees. At 45 degrees north latitude (roughly Minneapolis), a 35-degree fixed tilt gets you within about 1–2% of optimal annual output.
+A common mistake is treating a ground mount like a rooftop system and forgetting that it doesn't have to compromise on tilt angle. On a roof, you're locked into the roof pitch. On the ground, you can set your panels at whatever angle maximizes your annual production for your latitude. For most of the continental US, that's between 30 and 40 degrees. At 45 degrees north latitude (roughly Minneapolis), a 35-degree fixed tilt gets you within about 1–2% of optimal annual output.
 
 Here's a realistic cost comparison for a 6kW DIY ground mount vs. a contractor-installed system in the Midwest as of 2026:
 

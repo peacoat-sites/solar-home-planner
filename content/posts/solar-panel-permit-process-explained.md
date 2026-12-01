@@ -45,7 +45,7 @@ A solar permit application isn't just an online form. The complete package typic
 - **Equipment spec sheets**: Cut sheets for panels, inverter, and racking showing UL listings and technical specs.
 - **Utility interconnection application**: Submitted separately to your utility, this includes system specs, a single-line diagram, and sometimes a protection relay study for larger systems.
 
-If your installer hands you an application missing the single-line diagram or uses a generic structural letter that doesn't reference your actual roof, that's a red flag. I've covered more of these warning signs in detail at red flags when hiring a solar installer.
+If your installer hands you an application missing the single-line diagram or uses a generic structural letter that doesn't reference your actual roof, that's a red flag. Ask for a revised package that shows your address, your roof's rafter size and spacing, and the exact equipment being installed. An installer who cuts corners on the paperwork often cuts them on the install too, so treat missing documents as a reason to slow down before you sign or pay the next milestone.
 
 ## The Step-by-Step Permit Timeline
 

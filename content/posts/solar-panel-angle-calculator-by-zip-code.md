@@ -78,7 +78,7 @@ The table below compares production impact by deviation from optimal tilt for a 
 | Minneapolis, MN | 42° | 90.6% | 90.2% | ~9.8% |
 | Seattle, WA | 39° | 89.3% | 88.9% | ~11.1% |
 
-The Chicago and Minneapolis numbers are what finally convinced me to stop dismissing tilt mounts as overkill. A 4:12 roof pitch (18°) in Minneapolis leaves roughly 10% production on the table annually. On a 6kW system with net metering at $0.14/kWh, that's around $120/year. Tilt mounting racking adds maybe $400-600 to a typical install. You're looking at a 4-5 year payback on the racking alone, within a 25-year panel warranty window.
+The Chicago and Minneapolis numbers are the strongest case for taking tilt mounts seriously instead of dismissing them as overkill. A 4:12 roof pitch (18°) in Minneapolis leaves roughly 10% production on the table annually. On a 6kW system with net metering at $0.14/kWh, that's around $120/year. Tilt mounting racking adds maybe $400-600 to a typical install. You're looking at a 4-5 year payback on the racking alone, within a 25-year panel warranty window.
 
 Three worked examples illustrating the range of outcomes:
 
@@ -94,7 +94,7 @@ Tilt gets all the attention. Azimuth (compass direction the panels face) is equa
 
 True south (180° azimuth) is optimal in the Northern Hemisphere, always. But a 15° deviation east or west typically costs only 1-2% annually, which is why east-west roof faces are often viable. What kills production is southeast or southwest rooflines combined with a sub-optimal tilt: the two penalties stack.
 
-When I pull zip-code data from PVWatts for a client, I always run south, southeast (160°), and southwest (200°) scenarios side by side. Most installers don't do this unless you push them. Ask for it specifically.
+When you pull zip-code data from PVWatts, run south, southeast (160°), and southwest (200°) scenarios side by side. Most installers don't do this unless you push them. Ask for it specifically, and compare the annual kWh from each run so you can see how much your roof's actual direction costs you.
 
 A [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=emporia+vue+energy+monitor&tag=contentportfo-20) (site may earn a commission) can help you validate actual vs. projected production after install, which is how you'd catch an azimuth error before the warranty window closes.
 

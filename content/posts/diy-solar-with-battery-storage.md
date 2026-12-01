@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most people who ask me about DIY solar want to know one thing: how fast will it pay off? I get it. But I'll be honest, that's almost always the wrong first question. The better question is whether a battery-backed DIY system actually does what you think it's going to do, because what surprised me most when I went deep on this was how often homeowners end up with exactly the wrong setup for their actual situation.
+Most people who start researching DIY solar want to know one thing: how fast will it pay off? That is a fair question, but it is almost always the wrong first one. The better question is whether a battery-backed DIY system actually does what you think it will do. Homeowners often end up with a setup that does not fit their real situation, such as a whole-home battery when only a few critical circuits need backup, or a grid-tied system that shuts down during an outage. Before you price anything, write down what you want the system to do: cut your bill, keep specific circuits running in an outage, or both.
 
 Let me back up.
 
@@ -82,7 +82,7 @@ Wiring, conduit, breakers, disconnects: don't cheap out. Use the right wire gaug
 The general sequence for a roof-mounted grid-tied hybrid system goes like this:
 
 1. Pull permits and get utility interconnection application submitted first. Start here, before you buy anything, because the timeline can be 4 to 12 weeks.
-2. Install roof racking (IronRidge and Unirac are both solid and code-compliant). Flash every penetration correctly. Roof leaks from bad solar installs are one of the most common complaints I hear.
+2. Install roof racking (IronRidge and Unirac are both solid and code-compliant). Flash every penetration correctly. Leaks at poorly flashed roof penetrations are one of the most common problems with bad solar installs, so check each one before moving on.
 3. Mount panels. Torque to spec. Ground the frames.
 4. Run DC conduit from the array to the inverter location. Keep this run as short as reasonably possible.
 5. Install the inverter, battery system, and any required disconnects. Your hybrid inverter will typically connect to both the battery, the solar array input, and the grid (through your main panel or a sub-panel, depending on system design).

@@ -17,7 +17,7 @@ faqs:
   - q: "Does my solar warranty transfer if I sell my house?"
     a: "Most panel and inverter manufacturer warranties transfer automatically to new owners, though some require written notification within 30-90 days of sale. Workmanship warranties from installers vary: national companies like Sunrun and SunPower typically allow transfer, while smaller local installers often write non-transferability into their contracts. Check yours before listing the home."
   - q: "What voids a solar panel warranty?"
-    a: "Physical damage from improper cleaning, modifications to the system not authorized by the manufacturer, installation outside the manufacturer's specified guidelines, and using incompatible components can all void a panel warranty. Using abrasive cleaners is the most common homeowner-caused void I've seen. A soft-bristle solar panel cleaning kit (the site may earn a commission) designed for PV panels costs around $40 and prevents that problem entirely."
+    a: "Physical damage from improper cleaning, modifications to the system not authorized by the manufacturer, installation outside the manufacturer's specified guidelines, and using incompatible components can all void a panel warranty. Abrasive cleaners and stiff brushes are a common homeowner-caused problem because they can scratch the glass coating, so check the manufacturer's cleaning instructions before you wash anything. A soft-bristle solar panel cleaning kit (the site may earn a commission) designed for PV panels costs around $40 and avoids that risk."
   - q: "What happens to my warranty if my installer goes out of business?"
     a: "Equipment warranties from manufacturers remain valid as long as you registered the products and can provide purchase documentation. The workmanship warranty is generally gone unless the installer carried a surety bond or the warranty was underwritten by a third-party insurer. This is why asking about bond backing before you sign matters."
   - q: "How do I actually file a warranty claim?"
@@ -86,7 +86,7 @@ Battery storage warranties work differently from all of these. Tesla Powerwall 3
 
 ## Before You Sign: What to Actually Verify
 
-The single most valuable thing I tell homeowners before they hire an installer is this: get the workmanship warranty in writing, and then Google the contractor's state license number and verify they carry a surety bond.
+The single most valuable step before hiring an installer is this: get the workmanship warranty in writing, then look up the contractor's state license number with the licensing board and verify they carry a surety bond.
 
 A few states require contractors to carry performance bonds that can be claimed against even after the company closes. California, for example, requires a $25,000 contractor's bond through the CSLB. It's not enough to rebuild a failed system, but it's something. Most states don't require this for solar specifically.
 

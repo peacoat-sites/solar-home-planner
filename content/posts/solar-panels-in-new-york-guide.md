@@ -74,7 +74,7 @@ One thing I always recommend: get a home energy monitor installed before or alon
 
 For monitoring the solar system itself, most modern inverters (Enphase, SolarEdge) come with their own apps, but standalone monitoring devices like the [Emporia Solar Monitor](https://www.amazon.com/s?k=solar+energy+monitor) can give you a cross-check that doesn't depend on your installer's platform.
 
-## The Cases Where I'd Actually Tell You to Wait
+## The Cases Where Waiting Is Actually the Better Call
 
 I want to be honest here, because a lot of solar content is essentially sales material wearing an educational hat.
 

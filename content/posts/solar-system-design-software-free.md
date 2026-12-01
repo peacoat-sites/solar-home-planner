@@ -26,7 +26,7 @@ faqs:
     a: "SAM and Aurora Solar's paid tier both model annual degradation (typically 0.5% per year for monocrystalline panels). PVWatts does not model degradation by default. For a 25-year financial model, degradation matters: a system producing 10,000 kWh in year one produces roughly 8,800 kWh by year 25, and any payback calculator that ignores this is flattering the numbers."
 ---
 
-Most homeowners who contact me about solar have already spent three or four hours on a manufacturer's website, plugging numbers into some locked-down "estimate tool" that spits out a monthly savings figure and a phone number. That's not solar design. That's a sales funnel dressed up in a calculator costume.
+Most homeowners who look into solar have already spent three or four hours on a manufacturer's website, plugging numbers into some locked-down "estimate tool" that spits out a monthly savings figure and a phone number. That's not solar design. That's a sales funnel dressed up in a calculator costume.
 
 Real [solar system design](/solar-system-design-considerations-list/) software does something different: it models your roof geometry against actual historical irradiance data, accounts for shading from that oak tree on the southwest corner, calculates string sizing and inverter clipping losses, and produces a production estimate you can hold a contractor accountable to. The good news is that several tools will let you do most or all of this for free, right now, today.
 
@@ -36,7 +36,7 @@ According to EnergySage's market data, homeowners who get three or more independ
 
 ## PVWatts: Start Here, Every Time
 
-I tell everyone the same thing when they ask where to begin: go to pvwatts.nrel.gov and spend 20 minutes. It's run by the National Renewable Energy Laboratory, it's completely free, and it uses the same TMY (Typical Meteorological Year) weather data that professional engineers use. This is not a toy.
+If you wonder where to begin, go to pvwatts.nrel.gov and spend 20 minutes. It's run by the National Renewable Energy Laboratory, it's completely free, and it uses the same TMY (Typical Meteorological Year) weather data that professional engineers use. This is not a toy.
 
 The interface asks for your location, system capacity (in kilowatts DC), module type, array type (fixed, one-axis tracking, etc.), system losses, and tilt and azimuth. For a south-facing roof at 25 degrees pitch in Sacramento, a 7 kW system in PVWatts will show you roughly 11,500 to 12,000 kWh per year. When a contractor shows up and promises 13,500 kWh from the same setup, you now have a reason to ask why, and if they can't answer it, that's your red flag.
 
@@ -46,7 +46,7 @@ One thing PVWatts doesn't do well is granular shading analysis. It has a shading
 
 SAM is where things get serious. It's free to download (sam.nrel.gov), runs on Windows and Mac, and is honestly the most powerful solar modeling tool available at any price for a residential user who's willing to learn it. NREL has pumped significant federal research money into this thing.
 
-I'll be honest about the learning curve: the first time I opened SAM, I closed it after six minutes. The interface looks like it was designed for energy engineers, because it was. But after watching two of NREL's own tutorial videos and spending a Saturday afternoon with it, I produced a model of my own 9.6 kW system that came within 4.3% of actual first-year production. That's not bad. That's actually better than the estimate my installer gave me.
+Expect a learning curve. The first time you open SAM, the interface may feel overwhelming, because it was designed for energy engineers. Plan on watching two or three of NREL's own tutorial videos and setting aside an afternoon to build your first model. Once you enter your equipment, losses, and shading correctly, you can check the result against a contractor's estimate. A careful model should land within the 5-10% range of actual production described above, and it will often be more transparent than the single number a quote provides.
 
 SAM handles detailed shading, time-of-use rate analysis, battery storage modeling, and financial projections including the federal Investment Tax Credit. Note that the 30% Residential Clean Energy Credit (Section 25D) is no longer available for homeowner-owned systems with installation completed after December 31, 2025. If you want to know whether adding a Powerwall 3 to your system actually pencils out financially in your specific utility territory, SAM will do that calculation.
 
@@ -79,17 +79,17 @@ SolarEdge Designer is free and underrated. If you're considering a SolarEdge inv
 | Helioscope | $199/mo | Professional contractor use | Excellent | Limited |
 | Aurora Solar (paid) | $249/mo | Professional contractor use | Excellent | Yes |
 
-## What I Got Wrong (And What It Cost Me)
+## What Commonly Goes Wrong (And What It Costs)
 
-For the first two years I was doing solar consulting, I trusted PVWatts shading inputs too much. A reader who hired me to review a quote for a home in Portland, Oregon, had a Douglas fir about 40 feet tall and 30 feet from the array. I modeled a 12% annual shading dearate in PVWatts. First-year actual production came in 18% below the model.
+The most common mistake with PVWatts is trusting its shading input too much. Say you are reviewing a quote for a home in Portland, Oregon, with a Douglas fir about 40 feet tall and 30 feet from the array. You enter a 12% annual shading derate in PVWatts and treat it as settled. If first-year production then comes in 18% below the model, the error came from that single guessed percentage, which cannot capture how a tall tree shades an array at different hours and seasons. This is a hypothetical example.
 
-The correct approach, which I learned from running the same roof through SAM with an actual horizon profile, would have predicted that shortfall accurately. The lesson: for any roof with significant obstructions, PVWatts shading input is a rough guess. Use SAM or Aurora Solar's LiDAR shading analysis instead.
+The better approach is to run the same roof through SAM with an actual horizon profile, which models shading by time of day and season and would be far more likely to predict a shortfall like that. The lesson: for any roof with significant obstructions, PVWatts shading input is a rough guess. Use SAM or Aurora Solar's LiDAR shading analysis instead.
 
-The homeowner's system never performed to the installer's projection, and the installer had used PVWatts the same lazy way I had. They went back to the installer with the SAM output and got a partial refund negotiated into a monitoring contract. Not ideal, but it was something.
+If a system underperforms the installer's projection and the installer built that projection with a single PVWatts shading guess, you have something to work with. Rerun the roof in SAM or Aurora, then bring that output back to the installer. A documented gap between the projection and a better model gives you grounds to ask for a partial refund, a corrected production guarantee, or a monitoring contract at no cost.
 
 ## A Workflow That Actually Works
 
-If you're starting from zero, here's the sequence I walk people through:
+If you're starting from zero, here's a sequence that works:
 
 Start with PVWatts to get a baseline production estimate. This takes 20 minutes and gives you a number to sanity-check everything else against.
 

@@ -42,13 +42,13 @@ Your asphalt shingle roof almost certainly won't.
 
 Standard 3-tab shingles last 15 to 20 years. Architectural (dimensional) shingles last 20 to 30 years depending on climate, attic ventilation, and installation quality. Metal roofs go 40 to 70 years. If your roof was installed in 2012, it's got maybe 8 to 15 years left at best, which means somewhere in year 10 or 12 of your solar system's life, you're going to face that removal-reinstall bill.
 
-I've walked through this math with dozens of homeowners who were frustrated that I was slowing down their solar enthusiasm. But here's the actual question to ask: does your roof have at least 12 years of reliable life left? If yes, install solar. If no, replace the roof first or at the same time.
+Homeowners excited about solar often resist this math, but the deciding question is simple: does your roof have at least 12 years of reliable life left? If yes, install solar. If no, replace the roof first or at the same time.
 
 The breakeven point shifts a little based on system size. A 6 kW system with 16 panels is a much easier partial removal than a 12 kW system with 30+ panels. But the math rarely changes the underlying advice.
 
 ## What a Simultaneous Project Actually Costs
 
-The biggest objection I hear is cost. Bundling a roof replacement with a solar installation feels like a lot of money hitting at once, and it is. But the alternative isn't "avoid the roof cost." It's "pay the roof cost later, plus extra."
+The most common objection to bundling is cost. Bundling a roof replacement with a solar installation feels like a lot of money hitting at once, and it is. But the alternative isn't "avoid the roof cost." It's "pay the roof cost later, plus extra."
 
 Here's a realistic comparison for a 2,000-square-foot home in a mid-cost market:
 
@@ -73,13 +73,13 @@ The things that actually matter for the decision:
 
 **Age and shingle type.** If you don't know, check your home inspection report or the permit records at your county assessor's office. Most jurisdictions have this online now.
 
-**Decking condition.** Soft spots, visible sagging, or dark staining on the attic ceiling indicate deck rot. Installing panels on deteriorating decking is the single worst timing mistake I see. A roofer prying off a lag bolt from rotten OSB two years after installation is a painful conversation.
+**Decking condition.** Soft spots, visible sagging, or dark staining on the attic ceiling indicate deck rot. Installing panels on deteriorating decking is the single worst timing mistake to make. Rotten OSB can't hold a lag bolt, so if the decking fails two years after installation, the array has to come off before anyone can repair it. Ask the roofer to check the decking specifically and put the finding in writing before you sign a solar contract.
 
 **Flashing integrity.** Solar installations add penetrations to your roof. If your existing flashing around chimneys or vents is already cracked or lifted, those points will leak faster once the roof gets more foot traffic during panel installation.
 
 **Ventilation.** This is the one most homeowners skip. Panels slightly raise roof temperatures on the sections they cover (they block some convective cooling). If your attic is already borderline on ventilation, that accelerated heat can reduce shingle life by a few years. Not a dealbreaker, but worth knowing.
 
-I once had a homeowner in Phoenix email me after her solar installer gave her roof a clean bill of health during their site visit. She went ahead with the install. Eighteen months later, a roofer told her the decking under the panels was so degraded it shouldn't have passed any inspection. The solar company's "roof check" was a two-minute visual from the ground. Get an actual roofer up there.
+Consider a hypothetical example: a homeowner in a hot climate like Phoenix has a solar installer give her roof a clean bill of health during the site visit. She goes ahead with the install. Eighteen months later, a roofer finds the decking under the panels is badly degraded. If the installer's roof check was only a quick visual from the ground, it can't catch that. Ask what the check actually involved, and get a licensed roofer up on the roof to inspect it.
 
 ## The Scenarios, Ranked
 

@@ -86,7 +86,7 @@ HOA approval is separate and often glossed over. If you have an HOA, check your 
 
 Check the interconnection timeline too. In some utility territories, especially rural co-ops, getting permission to operate (PTO) after installation can take 6-16 weeks. Your system sits installed but dark. That's not always the installer's fault, but a good proposal acknowledges it.
 
-## Red Flags I've Seen in Real Proposals
+## Red Flags to Watch for in Proposals
 
 Not hypotheticals, actual proposals:
 

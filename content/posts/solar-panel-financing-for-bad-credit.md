@@ -40,7 +40,7 @@ Most solar loans require a credit score of 640 or above. The sweet spot for the 
 
 That's the reality. But here's what a lot of people don't realize: solar financing isn't one product. It's a category with at least five or six distinct structures, and they have wildly different credit thresholds.
 
-The mistake I see constantly is homeowners calling one installer, getting quoted a solar loan they don't qualify for, and concluding that solar is off the table. That's like getting rejected for a platinum credit card and concluding you can't get a credit card at all.
+A common mistake is calling one installer, getting quoted a solar loan you don't qualify for, and concluding that solar is off the table. That's like getting rejected for a platinum credit card and concluding you can't get a credit card at all. One lender's decline only tells you about that lender's financing partners. Ask the installer what other products it offers, and look at PACE, credit unions, home equity, and leases or PPAs before you give up.
 
 ---
 
@@ -80,13 +80,13 @@ PACE loans carry real risks. Interest rates run 7-12% or higher, and if you sell
 
 ## What to Do Before You Apply for Anything
 
-Pull your credit reports first. Not just your score. Your actual reports from all three bureaus, which you can get free at AnnualCreditReport.com. I made this mistake myself years ago when I was helping my brother-in-law explore solar: we focused on his score (628) when the real issue was an erroneous collections account that shouldn't have been there. Getting that removed took eight weeks but bumped him to 661, which opened two more lenders.
+Pull your credit reports first. Not just your score. Your actual reports from all three bureaus, which you can get free at AnnualCreditReport.com. A score only tells you where you stand, not why. Say your score is 628 and the real drag is a collections account that doesn't belong to you. Disputing that error with the bureau could lift the score enough to qualify with more lenders, and that only shows up if you read the full report. Dispute investigations can take weeks, so start before you apply anywhere.
 
 Errors on credit reports are more common than people think. The FTC estimated years ago that roughly one in five consumers has a material error. That stat may be stale, but I haven't seen anything credible suggesting it's gotten dramatically better.
 
 Once you know your actual credit profile, get quotes from at least three installers and tell each one upfront that you're financing with credit challenges. A good installer should tell you what their financing partners' floors are before you submit a hard inquiry. Hard inquiries cost you points, and stacking a bunch of them for solar loans you won't qualify for is counterproductive.
 
-If you're monitoring your home energy usage more carefully while you go through this process, an energy monitor like the [Emporia Vue smart home energy monitor](https://www.amazon.com/s?k=emporia+vue+energy+monitor&tag=contentportfo-20) (note: this site may earn a small commission from purchases) can give you real baseline data for sizing your system right. I find that people who track their usage before going solar tend to end up with more accurately sized systems, which matters a lot when you're financing under tighter constraints.
+If you want to track your home energy usage more closely while you go through this process, an energy monitor like the [Emporia Vue smart home energy monitor](https://www.amazon.com/s?k=emporia+vue+energy+monitor&tag=contentportfo-20) (note: this site may earn a small commission from purchases) can give you real baseline data for sizing your system right. Sizing a system from actual usage, rather than a rough estimate, helps you avoid paying for panels you don't need. That matters a lot when you're financing under tighter constraints. Your utility bills from the past 12 months are a free starting point too.
 
 ---
 

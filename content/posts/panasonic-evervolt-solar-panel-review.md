@@ -36,7 +36,7 @@ Panasonic's EverVolt line is frequently discussed among installers and homeowner
 
 The EverVolt is Panasonic's flagship residential solar panel line. As of July 2026, the current lineup includes the EverVolt H Series (heterojunction HIT technology, or HJT) and the EverVolt Black, which is the all-black aesthetic version. Power output ranges roughly from 380W to 410W depending on the specific model and configuration. Efficiency sits between 21.2% and 22.2% on the higher-end H models, which puts them in direct competition with SunPower's Maxeon line and REC's Alpha series.
 
-One thing you need to know upfront: Panasonic no longer manufactures solar cells themselves. They exited solar cell production in 2023 and now source cells from other manufacturers while handling module assembly and quality control. I'll be honest, when that news broke, I was skeptical. HIT (Heterojunction with Intrinsic Thin layer) technology was Panasonic's proprietary innovation, and the idea of them outsourcing that felt like a significant shift. But the panels coming out since that transition have largely maintained their efficiency ratings and the company has leaned hard into third-party quality certification to compensate for the perception hit.
+One thing you need to know upfront: Panasonic no longer manufactures solar cells themselves. They exited solar cell production in 2023 and now source cells from other manufacturers while handling module assembly and quality control. That is a real shift, because HIT (Heterojunction with Intrinsic Thin layer) technology was Panasonic's proprietary innovation, and outsourcing it raises fair questions. The panels coming out since that transition have largely maintained their efficiency ratings, and the company has leaned hard into third-party quality certification to compensate for the perception hit. If this matters to you, ask your installer which factory made the specific modules on your quote and check the datasheet for the current ratings.
 
 You're probably wondering: does it matter? For the warranty and long-term performance, it might. Keep reading.
 
@@ -53,11 +53,11 @@ You're probably wondering: does it matter? For the warranty and long-term perfor
 | Performance Warranty | 25 years | 12-25 years | Extended guarantee |
 | Module-Level Premium | - | +$0.85-$1.10/W | Varies |
 
-Here's what I tell people who are drowning in spec sheets: the three numbers that really affect your payback period are efficiency, temperature coefficient, and the degradation guarantee.
+If you are drowning in spec sheets, focus on three numbers, because they most directly affect your payback period: efficiency, temperature coefficient, and the degradation guarantee.
 
 **Efficiency (21.2% to 22.2%)** means more power per square foot of roof. For most suburban homes with decent roof space, this won't dramatically change your panel count. Where it matters is if you have a small or partially shaded roof. A typical 2,000 sq ft home in Phoenix or Sacramento with a well-oriented south-facing roof section? You can often fit a full 8-10 kW system in fewer panels with EverVolts compared to budget 19% efficient panels. Fewer penetrations, cleaner look.
 
-**Temperature coefficient (-0.26%/°C)** is genuinely impressive. Most conventional silicon panels degrade output by about -0.35% to -0.38% for every degree Celsius above 25°C. That difference sounds tiny, but in Phoenix in July (where roof temps can hit 70°C or more), you're talking about a meaningful daily output gap. On a hot afternoon when your AC is working hardest, EverVolts are producing more than a comparable conventional panel. I ran a rough comparison for a client in Scottsdale last year: same 9 kW system size, EverVolt H versus a mid-tier Tier 1 panel. Estimated annual production difference based on local climate data was roughly 4-6%, which at Arizona utility rates translated to about $90 to $140 per year. Over 25 years, that compounds.
+**Temperature coefficient (-0.26%/°C)** is genuinely impressive. Most conventional silicon panels lose about -0.35% to -0.38% of output for every degree Celsius above 25°C. That difference sounds tiny, but in Phoenix in July (where roof temps can hit 70°C or more), you're talking about a meaningful daily output gap. On a hot afternoon when your AC is working hardest, EverVolts are producing more than a comparable conventional panel. For example, say a 9 kW system in the Scottsdale area compares EverVolt H against a mid-tier Tier 1 panel. If local climate modeling put the annual production difference at 4-6%, that could be worth roughly $90 to $140 per year at Arizona utility rates. These figures are illustrative, so ask your installer to run the same comparison with your own roof and rate data. Over 25 years, that compounds.
 
 **Degradation: the 0.25%/year claim** is what Panasonic advertises for the EverVolt H Series, versus the industry standard of around 0.5%/year. What that means practically: after 25 years, they're guaranteeing at least 92% of original power output. Most warranties guarantee 80-82%. That's a real difference in year-20 and year-25 output.
 
@@ -74,7 +74,7 @@ That's not nothing. That's essentially a free year of power.
 
 The EverVolt H Series carries a 25-year product warranty and a 25-year performance warranty. That's class-leading alongside SunPower and REC Alpha. Most Tier 1 panels carry 12-year product warranties.
 
-But here's where I want you to slow down. A warranty is only as good as the company standing behind it. Panasonic is a massive multinational corporation, so corporate stability isn't my concern. What I'd flag is this: Panasonic exited direct solar module sales in North America at various points and has restructured its solar business more than once. The current EverVolt products are sold through a dealer network, and warranty service goes through that channel. Before you sign anything, ask your installer directly: how are warranty claims handled, and has their Panasonic rep explained the claims process? This is a question I now ask every time someone shows me a proposal with premium panels, because the gap between "25-year warranty" and "25-year warranty you can actually use" is real.
+But here's where you should slow down. A warranty is only as good as the company standing behind it. Panasonic is a massive multinational corporation, so corporate stability is not the main concern. The concern is this: Panasonic exited direct solar module sales in North America at various points and has restructured its solar business more than once. The current EverVolt products are sold through a dealer network, and warranty service goes through that channel. Before you sign anything, ask your installer directly: how are warranty claims handled, and has their Panasonic rep explained the claims process? Ask for the claims process in writing on any proposal with premium panels, because the gap between "25-year warranty" and "25-year warranty you can actually use" is real.
 
 ---
 
@@ -105,13 +105,13 @@ The lesson: your utility rate structure matters as much as the panel brand. Nobo
 
 ---
 
-## What I'd Actually Put on My Roof
+## What's Actually Worth Putting on Your Roof
 
-I've thought about this a lot, because I'm in the process of adding capacity to my own system right now (I put in a 7.2 kW system back in 2021 and I'm adding storage and another 3 kW of panels this fall).
+Whether EverVolt makes sense comes down to your situation, and expanding an existing system is a case worth thinking through separately. Say you installed a 7.2 kW system a few years ago and now want to add storage and another 3 kW of panels. That is a different decision from starting from scratch.
 
 Honestly? If I were starting from scratch on a house I planned to stay in for 20+ years, in a warm climate, with a utility that offers decent net metering, I'd seriously consider EverVolt H panels. The temperature coefficient and degradation warranty are genuinely differentiated, not just marketing copy. According to the Solar Energy Industries Association (SEIA), the average U.S. homeowner stays in a home about 13 years, which does weaken the long-term warranty argument for many buyers. But if you know you're in it for the long haul, premium specs have real compounding value.
 
-For the expansion I'm doing now, I'm actually going with a different panel because I need to match output characteristics with my existing system. That's a compatibility consideration that rarely comes up in reviews but matters a lot when you're adding onto an existing array. Worth mentioning.
+If you are expanding an existing array, the new panels may need to match the output characteristics of the old ones, which can mean choosing a different panel than you would on a new build. Check the voltage and current specs of the existing panels against the new ones, and ask your installer whether mixing models will work with your inverter or require a separate string or microinverters. That compatibility question rarely comes up in reviews but matters a lot when you're adding onto an existing array.
 
 ---
 

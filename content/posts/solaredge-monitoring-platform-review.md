@@ -14,7 +14,7 @@ slug: "solaredge-monitoring-platform-review"
 affiliate_disclosure: true
 faqs:
   - q: "Does SolarEdge monitoring work without internet?"
-    a: "The inverter continues to operate and produce power without internet, but monitoring data won't sync to the app or portal. SolarEdge stores some data locally in the inverter's memory and can upload it retroactively when connectivity is restored, but in my experience the gap-filling is inconsistent for outages longer than a few hours."
+    a: "The inverter continues to operate and produce power without internet, but monitoring data won't sync to the app or portal. SolarEdge stores some data locally in the inverter's memory and can upload it retroactively when connectivity is restored, but the gap-filling is inconsistent for outages longer than a few hours. If the portal shows a flat line, check your router and the inverter's connection status first. For a long outage, compare your utility meter or the inverter's own display against the portal total so the missing period does not look like lost production."
   - q: "Can I see individual panel performance in real time?"
     a: "Yes, and this is one of SolarEdge's strongest features. The monitoring portal and app both show per-panel output data. The catch: 'real time' means approximately 15 minutes delayed. For day-to-day monitoring purposes this is fine; for watching instantaneous changes it's frustrating."
   - q: "Is SolarEdge monitoring free?"
@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-My first SolarEdge installation was a 7.2 kW system on a split-level in suburban Columbus, and I'll be honest: I oversold the monitoring platform to the homeowner. I told her it was "like having a window into every panel." That's technically true. What I didn't tell her was that window occasionally fogs up, sometimes shows the wrong view, and every so often just refuses to open.
+SolarEdge's monitoring platform is often pitched as being like having a window into every panel. That's technically true, but the window occasionally fogs up, sometimes shows the wrong view, and every so often just refuses to open. Before you sign, treat the monitoring as a useful tool with limits, and ask your installer how it handles communication dropouts, data delays, and gaps in the record.
 
 SolarEdge's monitoring platform has evolved significantly. This review examines whether it's genuinely useful for homeowners or mostly a checkbox that sounds impressive in a sales presentation.
 
@@ -36,9 +36,9 @@ SolarEdge's monitoring platform has evolved significantly. This review examines 
 
 SolarEdge's monitoring lives in two places: the mySolarEdge app (mobile) and the monitoring portal at monitoring.solaredge.com (browser). Both pull data from the inverter, which communicates via Ethernet, Wi-Fi, or cellular, depending on how your installer set it up. The core feature is per-panel power production data, which SolarEdge can offer because their architecture uses power optimizers on each module. That's the fundamental differentiator from, say, a standard string inverter setup where you only see total system output.
 
-What surprised me was how much information is surfaced at the panel level, and how rarely most homeowners actually use it. The layout shows each panel as a colored tile. Green means producing well, yellow means something's off, red means something's wrong. It's genuinely intuitive. Within about ten minutes, a non-technical homeowner can identify whether a specific panel is underperforming.
+The amount of information surfaced at the panel level is impressive, and most homeowners rarely use it. The layout shows each panel as a colored tile. Green means producing well, yellow means something's off, red means something's wrong. It's genuinely intuitive. Within about ten minutes, a non-technical homeowner can identify whether a specific panel is underperforming. A good habit is to open the panel view on a clear midday and look for any tile that sits well below its neighbors.
 
-Where it gets more interesting is the energy flow diagram, which shows production, consumption, battery storage (if you have a StorEdge setup), and grid interaction in real time. This is the view I find most useful for identifying load shifting opportunities. If you're trying to figure out whether to run your dishwasher at noon or 7pm, this screen answers that question directly.
+Where it gets more interesting is the energy flow diagram, which shows production, consumption, battery storage (if you have a StorEdge setup), and grid interaction in real time. This is the most useful view for identifying load shifting opportunities. If you're trying to figure out whether to run your dishwasher at noon or 7pm, this screen answers that question directly: if the diagram shows you pulling from the grid at 7pm but exporting at noon, the midday run uses your own production.
 
 ---
 
@@ -66,7 +66,7 @@ Communication dropouts are a common complaint with this system. The monitoring r
 
 The app also has a lag problem. Real-time data is actually about 15 minutes delayed, which SolarEdge doesn't advertise prominently. That's fine for most purposes, but if you're trying to watch your system respond to a passing cloud or time a high-draw appliance against peak production, that delay matters.
 
-The research here is genuinely mixed on how accurate the production numbers are. I've compared SolarEdge reported production against revenue-grade meters on the same systems and seen discrepancies of 2-4%. Not catastrophic, but not nothing if you're net metering and reconciling against your utility. The [Solar Energy Industries Association (SEIA)](https://www.seia.org/) has noted metering accuracy as an ongoing issue in residential solar broadly, not just SolarEdge, but I'd still flag it.
+The research is genuinely mixed on how accurate the production numbers are. Inverter-reported production can differ from a revenue-grade meter by a few percent. Say your portal reports 10,000 kWh for the year and a revenue-grade meter shows 10,300 kWh. That is a 3% gap, which is not catastrophic, but it is not nothing if you're net metering and reconciling against your utility. The [Solar Energy Industries Association (SEIA)](https://www.seia.org/) has noted metering accuracy as an ongoing issue in residential solar broadly, not just SolarEdge, but it is still worth flagging. Compare the portal total against your utility's export and import figures for the same period, and ask questions if the gap is larger than a few percent.
 
 Storage integration (if you're adding a battery) isn't fully unified in the dashboard. StorEdge and the newer SolarEdge Home Battery show up in the app, but the battery analytics are notably thinner than the solar production data. If battery optimization is your primary reason for a storage install, don't assume the monitoring will give you the granular charge/discharge data you might want.
 

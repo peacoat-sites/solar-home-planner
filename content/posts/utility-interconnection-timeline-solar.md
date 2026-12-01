@@ -21,14 +21,14 @@ faqs:
   - q: "Does adding a battery storage system slow down the interconnection process?"
     a: "Almost always, yes. Batteries add complexity to the utility's grid impact review because they can export power in ways that a simple solar-only system cannot. Expect 2-6 additional weeks in most territories, and potentially 2-3 additional months with rural co-ops or smaller municipal utilities that haven't built battery interconnection workflows yet."
   - q: "What happens if my utility misses their interconnection review deadline?"
-    a: "It depends on your state. In states with enforceable interconnection timelines (California, New Jersey, and a handful of others), you can file a complaint with the state PUC and the utility is required to respond. In states without mandatory timelines, your options are limited to calling, escalating through your installer, or contacting your state legislator's office, which sounds dramatic but has actually worked for frustrated homeowners I've spoken to."
+    a: "It depends on your state. In states with enforceable interconnection timelines (California, New Jersey, and a handful of others), you can file a complaint with the state PUC and the utility is required to respond. In states without mandatory timelines, your options are limited to calling, escalating through your installer, or contacting your state legislator's office. That route can feel dramatic, but constituent offices often have a staff contact at the utility and can ask for a status update on a stalled application. Keep your application number, submission date, and a log of every contact ready so the request is easy to act on."
   - q: "Who submits the interconnection application, me or my installer?"
     a: "In almost all residential installations, your installer submits it on your behalf. You should confirm this explicitly in your contract and ask for a copy of the submitted application and the utility tracking number. If your installer can't produce a tracking number within a week of your physical installation completing, that's worth a direct conversation."
 ---
 
 Six months. That's how long a homeowner in a mid-Atlantic suburb waited between the day her panels were physically installed and the day her utility finally flipped the permission-to-operate switch. The system sat on her roof, fully wired, doing absolutely nothing for 183 days. She's not an outlier. She's closer to the median than most solar salespeople will ever admit.
 
-I'll be honest: when I started digging into interconnection timelines, I expected to find a story about paperwork delays. What I found instead was something more structural, and more frustrating. According to Lawrence Berkeley National Laboratory's 2025 "Tracking the Sun" report, soft costs (permitting, inspection, interconnection) account for roughly 35% of the total installed cost of a residential solar system in the U.S. A meaningful chunk of that is just waiting. Waiting on utilities. Waiting on reviewers. Waiting on queues that utilities are not legally required to move quickly through.
+Interconnection delays look like a paperwork problem, but the cause is more structural, and more frustrating. According to Lawrence Berkeley National Laboratory's 2025 "Tracking the Sun" report, soft costs (permitting, inspection, interconnection) account for roughly 35% of the total installed cost of a residential solar system in the U.S. A meaningful chunk of that is just waiting. Waiting on utilities. Waiting on reviewers. Waiting on queues that utilities are not legally required to move quickly through.
 
 EnergySage's market data shows median interconnection timelines ranging from under 30 days in installer-friendly markets to well over 150 days in congested utility territories. That variance is enormous, and it's the single biggest scheduling risk that almost no one talks about during the sales process. You sign a contract, you expect panels on your roof in 6-8 weeks. The part nobody mentions is what happens after the physical installation.
 
@@ -52,17 +52,17 @@ The total end-to-end timeline from permit submission to PTO typically ranges fro
 
 ## Why Some Utilities Are So Much Slower
 
-What surprised me was how much utility interconnection speed correlates with regulatory pressure rather than utility size. Some of the largest utilities in the country process residential applications in under 3 weeks. Some small rural co-ops take 6 months. The difference is almost never staffing alone.
+Utility interconnection speed correlates more with regulatory pressure than with utility size. Some of the largest utilities in the country process residential applications in under 3 weeks. Some small rural co-ops take 6 months. The difference is almost never staffing alone, so check whether your state sets a mandatory review deadline before you assume a big utility will be slow or a small one will be quick.
 
 States with strong interconnection rules, like California under CPUC jurisdiction or New Jersey under its Board of Public Utilities requirements, enforce specific timelines with consequences for utilities that miss them. California's Rule 21 interconnection standard mandates that utilities complete a simple residential fast-track application in 30 business days. In PG&E or SCE territory, the clock is real and utilities largely honor it. Compare that to certain states where interconnection rules are aspirational at best, and you get the 150+ day horror stories.
 
 The Solar Energy Industries Association has been tracking this in its annual grid connection reports, and the pattern is clear: mandatory timelines with enforcement teeth produce faster outcomes. States without them see median wait times two to three times longer.
 
-There's also a technical wrinkle that catches people off guard. If your neighborhood has a lot of solar already, the utility may flag your application for a "supplemental review" or a full "distribution study" to assess grid impact. That study alone can add 60-120 days. I've seen it happen to homeowners installing modest 7 kW systems because five neighbors installed before them and the transformer was already running near capacity. Nothing wrong with their application. They just got unlucky with timing.
+There's also a technical wrinkle that catches people off guard. If your neighborhood has a lot of solar already, the utility may flag your application for a "supplemental review" or a full "distribution study" to assess grid impact. That study alone can add 60-120 days. For example, say five neighbors on the same transformer installed solar before you, and the transformer is already running near capacity. Your modest 7 kW system could trigger a study even though nothing is wrong with your application. You just got unlucky with timing. Ask your installer whether the utility publishes a hosting capacity map for your feeder, and check it before you sign.
 
 ## How Timelines Vary by Utility Territory
 
-Here's what the data actually looks like across some representative utility territories, based on SEIA reporting, installer feedback compiled by EnergySage, and my own project experience. These are 2025-2026 figures and reflect median residential interconnection time (Phase 4 only, not full project timeline):
+Here's what the data looks like across some representative utility territories, based on SEIA reporting and installer feedback compiled by EnergySage. These are 2025-2026 figures and reflect median residential interconnection time (Phase 4 only, not full project timeline):
 
 | Utility Territory | Median Interconnection Time | Notable Rule / Factor |
 |---|---|---|
@@ -81,7 +81,7 @@ These are medians. Individual projects can run longer. Adding [battery storage](
 
 ## The Application Errors That Add Months
 
-This is the thing I wish someone had told me earlier. Interconnection application rejections for missing or incorrect information are common, and each rejection restarts the review clock. I don't have clean national statistics on rejection rates (I don't think anyone collects them consistently), but anecdotally from contractor forums and installer groups, first-submission approval rates in complex utility territories run somewhere around 60-70%. That means 30-40% of applications go back for corrections.
+Interconnection application rejections for missing or incorrect information are common, and each rejection restarts the review clock. No one publishes consistent national statistics on rejection rates, so ask your installer directly what share of their first submissions to your utility are approved without revisions, and build at least one correction cycle into your timeline.
 
 Common errors that trigger rejections: wrong equipment specification sheets (the utility wants the specific inverter model's spec sheet, not a generic brand sheet), incorrect single-line diagrams, missing anti-islanding verification documentation, wrong service address format matching their internal system. These sound trivial. They add 2-6 weeks per round trip.
 
@@ -89,13 +89,13 @@ The fix is straightforward, if tedious: use the utility's own checklist and call
 
 **Real example:** A reader in Virginia, Marco, submitted his interconnection application in August 2025 with an inverter spec sheet that listed the model family rather than the specific model number. Dominion kicked it back 18 days later. He resubmitted with the correct sheet. Approved in 22 more days. Total delay from that one error: 40 days, nearly six weeks of his system sitting idle.
 
-**Another example:** A contractor I know in rural Georgia installed a 9.6 kW system with a 10 kWh battery in spring 2025. The local co-op had never processed a battery-plus-solar interconnection application before. They sent it to their engineering department. Engineering took 11 weeks to complete an impact study. Total Phase 4 time: 94 days. The contractor now calls the co-op's engineering contact before signing any battery contracts in that territory.
+**Another example:** Say a contractor installs a 9.6 kW system with a 10 kWh battery in a rural co-op territory. The co-op has never processed a battery-plus-solar interconnection application before, so it sends the file to its engineering department. Engineering takes 11 weeks to complete an impact study, which is 77 days. Add a few weeks of intake and revisions, and total Phase 4 time reaches 94 days. The lesson: before signing a battery contract in a co-op or small utility territory, have your installer call the utility's engineering contact and ask whether they have handled storage applications and how long the study stage takes.
 
 ## What You Can Actually Do to Speed This Up
 
 You have less control than you'd like. But not zero.
 
-Hire an installer who has existing relationships in your utility territory. This sounds like soft advice, but it's concrete: installers who submit dozens of applications per year to the same utility often have a direct line to the interconnection team. They know exactly what documentation that utility wants, in what format, and who to call when something stalls. When I interviewed for a project in New England, I specifically asked the shortlisted contractors how many interconnection applications they'd filed with my local utility in the past 12 months. One said three. One said forty-seven. Guess which one I went with.
+Hire an installer who has existing relationships in your utility territory. This sounds like soft advice, but it's concrete: installers who submit dozens of applications per year to the same utility often have a direct line to the interconnection team. They know exactly what documentation that utility wants, in what format, and who to call when something stalls. When you interview contractors, ask each one how many interconnection applications they have filed with your local utility in the past 12 months. An installer who answers three and one who answers forty-seven are offering very different levels of experience, so weigh that answer heavily.
 
 Ask your installer for the interconnection application tracking number and check the utility portal yourself. Most utilities have an online status portal now. Catching a rejection notice the day it arrives lets you call immediately rather than waiting for the installer to notice it.
 

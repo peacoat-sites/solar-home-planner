@@ -80,7 +80,7 @@ If there's any chance you'll add battery storage in the next five years, it's wo
 
 If you're doing your own monitoring and want visibility into your whole system, a [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=home+energy+monitor&tag=contentportfo-20) (affiliate link, site may earn a commission) works well alongside most of these inverter platforms to give you circuit-level detail that even the best inverter apps don't provide.
 
-## Brands I'd Avoid (Or Approach Very Carefully)
+## Brands to Avoid (Or Approach Very Carefully)
 
 I'm not going to name every no-name brand, but there are a few situations to watch for. Any inverter with a warranty backed by a company you can't independently verify has a U.S. presence deserves scrutiny. What most people don't realize is that a "25-year warranty" from a brand with no domestic distributor is worth roughly nothing when they exit the market.
 

@@ -29,7 +29,7 @@ Most people wait too long to clean their solar panels. Then they finally do it w
 
 You're probably here because your electric bill crept back up, or you noticed the panels look grimy, or someone told you cleaning them would bump up production. Maybe you're just being thorough. All solid reasons. Dirty panels aren't just ugly, they're a real performance drain. Depending on where you live, soiling losses can hit anywhere from 1.5% to over 25% of annual production, [according to the National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/). In dusty parts of California or the Southwest, that's not rounding error. That's actual money sitting on your roof.
 
-Here's what I tell people: it's genuinely simple, but you need to know a few specific things first. Skip them, and you risk cracking a panel, getting shocked, or getting into a warranty dispute you really don't want.
+Cleaning is genuinely simple, but you need to know a few specific things first. Skip them, and you risk cracking a panel, getting shocked, or getting into a warranty dispute you really don't want.
 
 ---
 
@@ -46,7 +46,7 @@ Here's what I tell people: it's genuinely simple, but you need to know a few spe
 
 The single most important thing isn't which soap to use. It's when you get up there and how.
 
-Never clean panels in the middle of a hot day. Glass sitting in direct sun for hours can run 90°F hotter than the air around it. Cold water on hot glass creates thermal stress, the kind that cracks things. I've never personally seen a panel split, but I've talked to installers who have, and panel makers specifically warn against it. Early morning wins: panels are cool, dew's already loosening dirt for you, and you're not fighting sun glare. Late afternoon after the sun drops works too.
+Never clean panels in the middle of a hot day. Glass sitting in direct sun for hours can run 90°F hotter than the air around it. Cold water on hot glass creates thermal stress, the kind that cracks things, and panel makers specifically warn against it. Check your manufacturer's cleaning instructions for their temperature guidance. Early morning wins: panels are cool, dew's already loosening dirt for you, and you're not fighting sun glare. Late afternoon after the sun drops works too.
 
 Turn off your solar system before you start. Non-negotiable. Most modern inverters have a DC isolator or solar supply main switch right at the inverter box. Some systems need a shutdown procedure. Check your manual. You're protecting yourself from electrical current on the roof, but also preventing a ground fault if water seeps into any cracked conduit or junction box. Enphase microinverter systems? Use the Rapid Shutdown switch if you've got one.
 
@@ -64,7 +64,7 @@ This actually works:
 
 A soft brush or squeegee with a long handle, warm water, and a few drops of mild dish soap (Dawn, for instance). That's your foundation. Step it up and get a [solar panel cleaning kit](https://www.amazon.com/s?k=solar+panel+cleaning+kit&tag=contentportfo-20) with a microfiber head on an extendable pole, lets you reach panels from the roof edge or ground without walking on the glass. *(As an Amazon Associate this site earns from qualifying purchases.)*
 
-What not to use: abrasive scrubbers, steel wool, ammonia (Windex), pressure washers, or anything with fragrance or wax. Pressure washers crack glass, damage frame seals, and shove water into places it shouldn't go. I watched a homeowner pressure-wash his panels and leave happy. Six months later his inverter was throwing ground fault errors because water had forced its way into a conduit. Don't be that person.
+What not to use: abrasive scrubbers, steel wool, ammonia (Windex), pressure washers, or anything with fragrance or wax. Pressure washers crack glass, damage frame seals, and shove water into places it shouldn't go. Forced water can reach a conduit or junction box, and the first sign may be ground fault errors on the inverter weeks or months later. A panel that looks clean after a pressure wash can still have a hidden problem. Stick to a hose on a gentle setting and a soft brush.
 
 Hard water is sneaky. If your tap water's mineral-heavy, air-drying it on the panels leaves deposits harder to remove than the original dirt. Either squeegee the panels dry immediately, use an inline filter on your hose (a simple carbon block filter helps), or grab a gallon or two of deionized water from an auto parts store for the final rinse. About $1.50 a gallon at AutoZone. Makes a real difference.
 

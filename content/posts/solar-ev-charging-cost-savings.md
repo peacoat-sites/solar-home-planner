@@ -27,7 +27,7 @@ lastmod: 2026-11-24T12:00:00Z
 ---
 Charging a vehicle at home sounds like pure savings until you realize you've basically installed a small appliance that runs for hours every night. For most people, that's an extra $80 to $150 a month on the utility bill, sometimes way more if you're in California or Massachusetts where rates can hit $0.25/kWh. Pairing your home EV charger with rooftop solar can let you drive on sunlight you generated yourself, at a cost that can drop below $0.03 per mile.
 
-Here's what the actual math looks like, which hardware decisions matter, and how to skip the mistakes I see every single time.
+Here's what the actual math looks like, which hardware decisions matter, and how to skip the most common mistakes: sizing solar for the house but not the car, charging at night when panels aren't producing, and buying storage before checking whether your rates justify it.
 
 ---
 

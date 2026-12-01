@@ -26,7 +26,7 @@ faqs:
     a: "Budget an additional $6,000 to $20,000 in pre-work for a typical 1950s or 1960s home, depending on electrical, roofing, and structural conditions. The solar system cost itself is roughly the same regardless of home age. That pre-work typically doesn't qualify for the federal tax credit, which ended for installations completed after December 31, 2025, so total out-of-pocket costs for a mid-century home should be evaluated without assuming a federal credit offset."
 ---
 
-My first solar site visit on a 1952 ranch house in Pasadena ended with me standing in the attic, flashlight in hand, staring at knob-and-tube wiring running between joists like it was still 1952. Which, electrically speaking, it kind of was. The homeowner had already gotten a quote from a solar company. The company hadn't mentioned the wiring. They were ready to put panels on the roof and collect a check, and this guy would've had a serious problem on his hands within a year.
+Picture a site visit on a 1952 ranch house: someone climbs into the attic with a flashlight and finds knob-and-tube wiring running between the joists, as if it were still 1952. Say the homeowner already has a quote from a solar company, and the quote never mentions the wiring. The crew is ready to put panels on the roof, and the homeowner is headed for a serious problem within a year. Before you accept any quote on a mid-century house, ask the installer whether anyone will go into the attic to check the wiring, and get the answer in writing.
 
 Older homes, meaning anything built in the 1950s or 1960s, can absolutely support solar. But there are real complications that most solar salespeople either don't know about or don't volunteer, and working through them before you sign anything will save you thousands of dollars and a lot of headache.
 
@@ -42,15 +42,15 @@ One more thing while we're in the panel: fused load centers. If your home still 
 
 ## The roof situation in a 1950s or 1960s house
 
-Here's something I used to get wrong: I assumed that a roof that looked solid from the ground was solid enough for panels. The first time I got a drone inspection report back on a 1961 bungalow in Phoenix, the decking was a mix of 1x6 skip sheathing and later plywood patches, with some rafter tail rot that wasn't visible from outside. That roof needed $4,200 in carpentry before anyone put a single rack foot through it.
+A roof that looks solid from the ground is not necessarily solid enough for panels. Take a hypothetical 1961 bungalow: a drone or attic inspection could show decking that is a mix of 1x6 skip sheathing and later plywood patches, with rafter tail rot that is invisible from outside. Repairing that could easily mean thousands of dollars in carpentry before anyone puts a rack foot through the roof. Ask for an inspection that covers the decking and rafter tails, not just the shingles, and get any repair cost in writing before you sign.
 
 Typical roof decking in these homes is 1x6 or 1x8 board sheathing, not the plywood or OSB you'll find in newer construction. It can support panels just fine, but solar racking manufacturers design their lag bolt specs for plywood. When you're going into board sheathing, your installer needs to locate and hit the rafters precisely, because the boards themselves don't provide the same pullout strength. Ask your installer specifically how they handle board sheathing. If they look at you blankly, find someone else.
 
-Roof age matters too. If the asphalt shingles are original or have one re-roof layered over the original, you're probably looking at replacement before or during the solar project. A typical 25-30 year solar panel warranty doesn't pair well with a roof that has 4 years of life left. I always tell homeowners: if your roof is within 7 years of needing replacement, do it concurrently with the solar installation. Some roofers will work directly with solar companies to sequence this in one mobilization, which saves you the cost of removing and reinstalling panels later. That removal and reinstall typically runs $1,500 to $3,500 depending on system size.
+Roof age matters too. If the asphalt shingles are original or have one re-roof layered over the original, you're probably looking at replacement before or during the solar project. A typical 25-30 year solar panel warranty doesn't pair well with a roof that has 4 years of life left. A good rule: if your roof is within 7 years of needing replacement, do it concurrently with the solar installation. Some roofers will work directly with solar companies to sequence this in one mobilization, which saves you the cost of removing and reinstalling panels later. That removal and reinstall typically runs $1,500 to $3,500 depending on system size.
 
 ## Real cost picture for vintage homes
 
-The numbers below are estimates based on my direct experience with projects in California, Texas, and the Southeast, current as of July 2026. Your market will vary, but the ratios are consistent.
+The numbers below are general estimates for projects in markets like California, Texas, and the Southeast, current as of July 2026. Your market will vary, so get local quotes and treat these as a way to compare the relative size of each upgrade.
 
 | Upgrade Item | Typical Cost Range | Notes |
 |---|---|---|
@@ -90,7 +90,7 @@ Red flags I'd walk away from immediately: an installer who doesn't want to go in
 
 One more worked example worth knowing:
 
-Reader in Savannah contacted me in early 2026, 1963 split-level in a local historic district → Company #1 quoted $18,400, never mentioned the historic district → Company #2 flagged the district issue, helped her apply for a Certificate of Appropriateness, proposed rear-yard ground mount at $22,100 → She got approval in 11 weeks, system installed, now generating 88% of her annual usage. Company #1 would've had her pulling an unpermittable permit on a protected structure.
+Consider a hypothetical example: a homeowner has a 1963 split-level in a local historic district. Company #1 quotes $18,400 and never mentions the district. Company #2 flags the district issue, helps her apply for a Certificate of Appropriateness, and proposes a rear-yard ground mount at $22,100. Say approval takes 11 weeks and the system is installed. The cheaper quote would have sent her toward a permit on a protected structure that could not be approved. The lesson: ask every installer whether the property is in a local historic district and who handles the Certificate of Appropriateness, and treat a lower quote that skips the question as incomplete.
 
 ## Sources
 

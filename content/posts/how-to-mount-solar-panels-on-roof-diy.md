@@ -28,7 +28,7 @@ faqs:
 
 Forty-three percent of DIY solar installations fail their first inspection. Not because the panels are wired wrong, but because the roof mounting was done incorrectly.
 
-I learned this the hard way watching a homeowner in Tucson redo three days of work because he used the wrong lag bolt length into rafters that turned out to be 2x6 instead of the 2x8 he assumed. The inspector caught it. The roofer caught it after that. It cost him an extra $600 and a week of lost time. The electrical side was perfect. The mounting side was the problem.
+Here is how that failure plays out. Say a homeowner assumes his rafters are 2x8s, buys lag bolts to match, and spends three days installing rails. The inspector flags the attachments, and a roofer then confirms the rafters are actually 2x6s. The bolts and layout have to be redone, which costs extra money and about a week. The electrical work can be perfect and the job still fails on the mounting. Confirm your actual rafter size and spacing before you order hardware, and write both down.
 
 If you're planning a DIY solar install, this is where I'd focus your energy first. The racking and mounting system is the backbone of everything, and it's also where most first-timers underestimate the complexity. Let me walk you through what actually matters.
 
@@ -72,7 +72,7 @@ This is the part where I'll be specific, because vague advice on roof penetratio
 
 **Step 3: Install flashing before L-feet, not after.** This is the one that gets skipped. The correct sequence is: remove the shingle above your penetration point, slide the flashing (a StealthMount or a standard DeckMount flashing) up under the shingle, then install your L-foot bolt through the flashing into the rafter. The shingle lays back down over the top of the flashing. No exposed hole, no sealant as your only waterproofing. Relying on sealant alone as the only waterproofing will eventually fail.
 
-**Step 4: Lag bolts into rafters.** Minimum 5/16" diameter structural lag screw, minimum 1.5" embedment into the rafter itself (not the sheathing). I use 3" lags, which gives me about 2" of embedment after passing through sheathing, which is comfortable. Pre-drill with a 3/16" bit to avoid splitting. Torque to 16–18 ft-lbs. Don't eyeball this, use a torque wrench.
+**Step 4: Lag bolts into rafters.** Minimum 5/16" diameter structural lag screw, minimum 1.5" embedment into the rafter itself (not the sheathing). A 3" lag is a common choice because it leaves about 2" of embedment after passing through the flashing and sheathing, which gives you margin above the minimum. Check your own roof's layers and add them up before you pick a length. Pre-drill with a 3/16" bit to avoid splitting. Torque to 16–18 ft-lbs. Don't eyeball this, use a torque wrench.
 
 **Step 5: Rail installation.** Rails attach to L-feet with T-bolts. Set them, level them across the array, then snug the bolts. Don't fully tighten until all rails are laid out, small adjustments matter. A 1" error in rail height at one end becomes a 1" shim problem for every panel.
 
@@ -88,9 +88,9 @@ Most jurisdictions in the U.S. require a building permit for roof-mounted solar,
 
 What you'll typically need: a site plan showing panel layout, a single-line electrical diagram, manufacturer spec sheets for panels and inverter, and either an engineer's letter or a completed structural checklist. That structural letter typically costs $150–$400 from a licensed structural engineer. Services like Solar Design Services or local structural engineers who specialize in residential solar can turn these around in 3–5 business days.
 
-The permit fee itself varies wildly. I've seen $75 in rural Texas and $450 in parts of Massachusetts. Call your building department before you buy anything.
+The permit fee itself varies wildly. For example, a rural county might charge around $75 while a dense, high-cost jurisdiction could charge $450 or more. Call your building department before you buy anything so you know the real number.
 
-One thing I didn't know my first time through this: most building departments will tell you over the phone exactly what documents they need if you ask specifically. The question that works is: "I'm doing a residential rooftop solar install, can you tell me exactly what your submittal package needs to include?" They'll read you the checklist. Takes five minutes and saves you a rejected permit application.
+Most building departments will tell you over the phone exactly what documents they need if you ask specifically. The question that works is: "I'm doing a residential rooftop solar install, can you tell me exactly what your submittal package needs to include?" They'll usually read you the checklist. The call takes about five minutes and can save you a rejected permit application.
 
 ## What Can Actually Go Wrong
 

@@ -34,17 +34,17 @@ The truth is that tile roof solar is its own skill set, and a lot of installers 
 
 On a shingle roof, a standard L-foot mount goes through the shingle, into the rafter, gets flashed, done. The whole process is relatively forgiving. Tile is different for two reasons: the material itself (whether clay, concrete, or slate) is brittle and often irreplaceable, and the installation geometry is completely different because tile creates an air gap between the tile surface and the roof deck.
 
-That air gap is the thing most homeowners don't realize is even there. When I pull up tile for the first time on a new job, the gap is usually between 1.5 and 3 inches, depending on the tile profile. That matters because the mounting hardware has to bridge that gap to reach the deck and the rafter below it, which means you can't just use standard shingle hardware.
+That air gap is the thing most homeowners don't realize is even there. Depending on the tile profile, the gap between the tile surface and the roof deck is usually between 1.5 and 3 inches. That matters because the mounting hardware has to bridge that gap to reach the deck and the rafter below it, which means you can't just use standard shingle hardware.
 
-What surprised me was how few installers explain this to customers. You'll often get a quote that just says "tile roof" as a line item with a $500-$1,500 adder, no explanation. That's a red flag. If your installer can't tell you exactly which mounting system they're using and why it works for your specific tile profile, ask until they can.
+Few installers explain this to customers. You'll often get a quote that just says "tile roof" as a line item with a $500-$1,500 adder, no explanation. That's a red flag. If your installer can't tell you exactly which mounting system they're using and why it works for your specific tile profile, ask until they can.
 
 ## Mounting Systems: What's Actually Being Used
 
 There are three real approaches to tile roof solar mounting in 2026, and they differ significantly in labor, cost, and long-term roof integrity.
 
-**Tile replacement mounts** (also called comp-out or tile-replacement mounts) remove the tile entirely at each attachment point and replace it with a purpose-built composite flashing that integrates flush with the surrounding tiles. This is the gold standard for clay barrel tile. The IronRidge TileMount and the SnapNrack TR-System are the two I've worked with most. They're clean, they don't require drilling through valuable tile, and they give a proper flashing seal around the penetration. The SnapNrack system in particular has a satisfying click when the standoff seats correctly.
+**Tile replacement mounts** (also called comp-out or tile-replacement mounts) remove the tile entirely at each attachment point and replace it with a purpose-built composite flashing that integrates flush with the surrounding tiles. This is the gold standard for clay barrel tile. The IronRidge TileMount and the SnapNrack TR-System are two well-known examples. They don't require drilling through valuable tile, and they give a proper flashing seal around the penetration. Whichever system is quoted, ask the installer to confirm the standoff is fully seated and sealed at every attachment point before the panels go on.
 
-**Tile hook or tile hook-and-slide systems** thread a metal hook underneath the tile above the attachment point, anchoring to the batten or deck without removing the tile at all. SolarFASTEN by QuickBOLT does this reasonably well on flat concrete tile profiles. The limitation: it doesn't work on high-profile barrel tile, and you're trusting the hook's load distribution across the tile edge rather than a proper through-fastener into framing. I've seen these used on jobs where they were fine, and I've seen them used on jobs where a few tiles cracked under wind load two years later.
+**Tile hook or tile hook-and-slide systems** thread a metal hook underneath the tile above the attachment point, anchoring to the batten or deck without removing the tile at all. SolarFASTEN by QuickBOLT does this reasonably well on flat concrete tile profiles. The limitation: it doesn't work on high-profile barrel tile, and you're trusting the hook's load distribution across the tile edge rather than a proper through-fastener into framing. Done well, these installs can hold up fine, but poor fit or uneven load can crack tiles under wind load over time. Ask how the hooks are sized to your tile profile, and check the roof for cracked tiles after the first windy season.
 
 **Comp-out patch approach** removes a section of tile, lays composite shingle material, and mounts standard flashing hardware. Cheaper to install, but visually obvious from the street, and you've now got a multi-material roof that will age differently in the same spots your panels are attached. I'd push back if a contractor proposes this on a high-quality clay tile roof. It's a cost-cutting move dressed up as a solution.
 
@@ -63,7 +63,7 @@ Here's a scenario that plays out more than it should: a homeowner in Phoenix wit
 
 Tile is heavy. A concrete tile roof runs 9-12 lbs per square foot. Clay can be 5.5-10 lbs/sq ft depending on profile. You're adding panel weight (typically 2.5-4 lbs/sq ft depending on the module), mounting hardware, and wiring. In most jurisdictions, any structural adder to a roof triggers a review of the existing dead load versus the rafters' rated capacity. A good installer orders a structural engineering letter before permit submission. If your quote doesn't mention structural review and your house is pre-2000, ask.
 
-I worked with a homeowner in Scottsdale last year, David, who had three competing bids. Only one of the three mentioned a structural letter. That wasn't a coincidence: the other two were counting on the inspector either missing it or approving it without scrutiny. The honest installer's bid was about $600 higher because of the engineering review. It was worth it.
+Say you collect three competing bids and only one mentions a structural letter. Don't assume the other two just forgot. They may be counting on the inspector either missing it or approving it without scrutiny. The bid that includes the engineering review will often cost more, for example about $600 more, but that is money spent on confirming your rafters can carry the added load. Ask every bidder in writing whether a structural letter is included.
 
 As of July 2026, most California jurisdictions and several Florida counties have tightened their inspection protocols specifically around tile roof solar following some high-profile leak complaints. If you're in either state, expect more scrutiny than you would have seen even two years ago.
 
@@ -71,7 +71,7 @@ As of July 2026, most California jurisdictions and several Florida counties have
 
 EnergySage's market data puts the national average solar install at roughly $2.85-$3.15 per watt before incentives in mid-2026. Tile roof jobs typically add $0.20-$0.50 per watt to the final price, depending on tile type, pitch, and roof complexity.
 
-Three real-ish scenarios from my experience:
+Here are three hypothetical scenarios to show how costs and problems can play out:
 
 Homeowner in Tucson with a 2,400 sq ft home, concrete S-tile, 8kW system, 28 attachment points using QuickBOLT hooks → $28,400 installed. System has been producing for 14 months, no issues.
 

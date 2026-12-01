@@ -69,7 +69,7 @@ That scheme, attaching high-interest solar loans to your house through PACE fina
 Red flags:
 
 - Any company calling their product a "government grant" or "federal solar program" without naming the specific program and the agency running it. The federal government does not give grants to individual homeowners for residential solar. That program does not exist.
-- Door-to-door reps pushing you to sign the same day. Legitimate installers quote you and let you think about it. I've walked off job sites early because a company was rushing customers into signatures before they could read the contract.
+- Door-to-door reps pushing you to sign the same day. Legitimate installers quote you and let you think about it. A rush to sign before you can read the contract is a reason to walk away. Ask for a copy of the full contract to take home, and if the rep won't leave one, end the conversation.
 - Contractors who can't produce a license number, proof of insurance, and references immediately. Most states require an electrical contractor's license for solar work. Ask for it.
 - Anyone guaranteeing the panels will completely eliminate your electricity bill. System sizing doesn't work that way. Weather, shade, roof angle, and your actual consumption all matter. Any honest installer will tell you this.
 - Zero-interest loans where a "dealer fee" gets baked into the panel price, inflating total cost by 15 to 30 percent. $15,000 systems may be quoted at $22,000 through certain solar lenders like Goodleap or Mosaic when an installer controls the terms.

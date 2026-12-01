@@ -22,7 +22,7 @@ faqs:
  - q: "Should the warranty length affect which company I choose?"
    a: "Focus less on the headline number and more on who's backing it. A 25-year workmanship warranty from a company founded in 2022 with no track record is worth less than a 10-year warranty from a company that's been servicing systems since 2008. Ask for customer references from installs that are at least five years old."
  - q: "What's the single most important thing to check before signing with any solar company?"
-   a: "Pull their license number from your state contractor licensing board and verify it's current, in good standing, and covers electrical work. Takes five minutes. I'm always surprised how many people skip this step on a five-figure purchase."
+   a: "Pull their license number from your state contractor licensing board and verify it's current, in good standing, and covers electrical work. It takes about five minutes. Also check for any complaints or disciplinary actions on the record, and ask for proof of liability insurance and workers' compensation coverage. Many buyers skip this step on a five-figure purchase, and it is one of the cheapest ways to screen out a bad installer."
 lastmod: 2026-11-24T12:00:00Z
 ---
 

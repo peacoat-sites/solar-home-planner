@@ -83,11 +83,11 @@ Three scenarios worth walking through, because the numbers mean different things
 
 ## How to actually find and apply for grants
 
-The honest answer is that there's no single front door. Here's the sequence I walk clients through.
+The honest answer is that there's no single front door. Work through the steps below in order, since each one catches programs the previous one tends to miss.
 
 Start at dsireusa.org and filter for your state. Ignore the federal tax credit listings for a moment and focus on "state grants," "utility grants," and "rebates." Those are the closest to actual free money. Then cross-check with your utility's website, because utility-level rebates often aren't in DSIRE until someone submits them.
 
-If you're income-qualified (generally at or below 80% of Area Median Income), call your state energy office directly. I've found that state energy offices often have small discretionary programs that don't make it onto DSIRE. One reader in rural Vermont found a $3,000 weatherization grant with a solar component that existed in exactly zero public databases.
+If you're income-qualified (generally at or below 80% of Area Median Income), call your state energy office directly. State energy offices can run small discretionary or pilot programs that never make it onto DSIRE, so a phone call may turn up options a database search won't. Ask specifically about weatherization or efficiency grants that include a solar component, and ask whether any funds are set aside for income-qualified households. Write down the program name, the contact person, and the application deadline before you hang up.
 
 Get at least three installer quotes and specifically ask each one: "What grants or rebates do you handle the application for, and are you familiar with the IRA low-income adders?" The answers will vary dramatically. An installer who can't answer that question clearly probably isn't set up to maximize your incentive stack.
 

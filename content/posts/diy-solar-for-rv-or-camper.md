@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-A friend texted me a photo last spring: a brand-new 200-watt panel zip-tied to his camper roof, wires hanging loose, no fuse anywhere in sight. "I watched three YouTube videos," he said. "Should be fine, right?" It was not fine. He melted a wire harness two days into a desert trip and spent an afternoon in Flagstaff waiting for an auto parts store to open.
+Picture a common setup: a brand-new 200-watt panel zip-tied to a camper roof, wires hanging loose, no fuse anywhere in the circuit. The owner watched a few online videos and assumes it should be fine. It is not. With no fuse, a short or an overloaded wire has nothing to stop it, and a wire harness can overheat and melt miles from the nearest parts store. A fuse, properly sized wire, and secured cable runs are the minimum before the first trip.
 
 That's the starting point for most RV solar projects. Good intentions, incomplete information, and a system that almost works until it really doesn't. The good news is that RV solar is genuinely one of the more accessible DIY electrical projects out there. The wiring runs are short, the voltages are lower than a grid-tied residential system, and the components are modular. You can build a solid 400-watt system for under $600 if you shop carefully. But you have to understand what you're doing before you start crimping connectors.
 
@@ -63,7 +63,7 @@ A 400W panel array, a 40A MPPT charge controller, and 200Ah of lithium (LiFePO4)
 
 ## The Wiring, Done Right
 
-Short runs are forgiving. Longer runs are not. Undersized wire is the number one fire risk in DIY RV systems, and the number one thing I see installers get wrong.
+Short runs are forgiving. Longer runs are not. Undersized wire is one of the biggest fire risks in DIY RV systems, and it is also one of the easiest mistakes to make. Check the wire gauge against both the run length and the maximum current the circuit can carry, and step up a size if you are unsure.
 
 Use a wire sizing calculator (the Blue Sea Systems amp capacity calculator is free and accurate) and always size for the maximum current your [charge controller can output](/diy-solar-panel-system-sizing/), not just what you expect to pull. Use marine-grade tinned copper wire. It costs a little more than standard automotive wire and it's worth it in a high-vibration environment.
 

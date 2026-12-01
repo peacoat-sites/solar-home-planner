@@ -25,7 +25,7 @@ author_title: "DIY Solar"
 author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
-You finally went solar, or you're seriously thinking about it, and now someone mentioned "battery backup" and suddenly you're down a rabbit hole at 11pm trying to figure out if a Powerwall is worth $15,000 or whether some competing brand just made it obsolete. Sound familiar? The home battery market in 2025 moving into 2026 is genuinely exciting, but it's also full of marketing noise that can make even smart homeowners feel lost. I've sat across from hundreds of people in exactly this spot, and the question I hear most isn't "which battery is best?" It's actually: "Do I even need one, and if I do, how do I choose without getting taken?"
+You finally went solar, or you're seriously thinking about it, and now someone mentioned "battery backup" and suddenly you're down a rabbit hole at 11pm trying to figure out if a Powerwall is worth $15,000 or whether some competing brand just made it obsolete. Sound familiar? The home battery market in 2025 moving into 2026 is genuinely exciting, but it's also full of marketing noise that can make even smart homeowners feel lost. The question most buyers start with is "which battery is best?" The better question is: "Do I even need one, and if I do, how do I choose without getting taken?"
 
 Let me walk you through exactly that.
 
@@ -33,7 +33,7 @@ Let me walk you through exactly that.
 
 The numbers tell a clear story. According to [EnergySage's market data](https://news.energysage.com/), the percentage of solar quotes that include battery storage has climbed steadily, with storage add-ons now appearing in a majority of new residential solar proposals in states like California, Texas, and Florida. That's not a coincidence. Utilities in those states have been reducing net metering credits, meaning the old strategy of sending excess solar power to the grid and getting paid fairly for it is becoming less attractive. A battery lets you store that power yourself and use it at night, which is where the real savings are.
 
-Then there's the resilience factor. Grid outages are getting longer and more frequent. The U.S. Energy Information Administration reported that average outage duration per customer has increased over the past decade, partly due to extreme weather events. For a lot of homeowners I talk to, the math isn't purely financial. Peace of mind has real value.
+Then there's the resilience factor. Grid outages are getting longer and more frequent. The U.S. Energy Information Administration reported that average outage duration per customer has increased over the past decade, partly due to extreme weather events. For many homeowners, the math isn't purely financial. Peace of mind has real value, so ask yourself how often your power goes out, how long outages last, and what you would lose during one, such as refrigerated food or medical equipment.
 
 But here's what matters: a battery isn't a magic box. It's an investment that makes sense in specific situations and doesn't in others. If your utility still offers strong net metering, your electricity rates are low, and you don't live in an outage-prone area, the payback period on a battery can stretch past 15 years. That's important to understand before we even get to brand comparisons.
 
@@ -64,7 +64,7 @@ Here's an honest look at the leading options. I'm not recommending one as the un
 
 **Tesla Powerwall 3**
 
-The Powerwall 3 is genuinely impressive hardware. At 13.5 kWh of usable storage and a continuous output of 11.5 kW (with 185A solar input built in), it's one of the most powerful single units on the market. It integrates tightly with Tesla solar panels but works with other solar systems too. The catch: Tesla sells primarily through its own channels, availability has been inconsistent in some regions, and customer service is a pain point I hear about frequently. Price installed typically runs $12,000 to $16,000 depending on your location.
+The Powerwall 3 is genuinely impressive hardware. At 13.5 kWh of usable storage and a continuous output of 11.5 kW (with 185A solar input built in), it's one of the most powerful single units on the market. It integrates tightly with Tesla solar panels but works with other solar systems too. The catch: Tesla sells primarily through its own channels, availability has been inconsistent in some regions, and customer service is a common complaint among buyers, so ask about support and response times before you sign. Price installed typically runs $12,000 to $16,000 depending on your location.
 
 **Enphase IQ Battery 5P**
 
@@ -96,7 +96,7 @@ Generac brings generator-brand credibility to this space. Their modular system i
 
 ## How to Actually Buy a Home Battery Without Getting Burned
 
-I tell people this all the time: the battery brand matters less than the installer and the incentives you capture. Here's how to approach the purchase intelligently.
+The battery brand matters less than the installer and the incentives you capture. Here's how to approach the purchase intelligently.
 
 **Check the federal tax credit first.** The Residential Clean Energy Credit covered 30% of the cost of a battery system installed with solar, and standalone batteries meeting capacity requirements could also qualify. However, the credit is no longer available for installations completed after December 31, 2025. If your installation was completed by that date, verify current IRS guidance or ask a tax professional about claiming or amending your return.
 

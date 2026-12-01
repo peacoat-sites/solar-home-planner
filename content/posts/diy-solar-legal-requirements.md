@@ -26,7 +26,7 @@ faqs:
     a: "The buyer's home inspection or the title search will likely surface the unpermitted work. You'll typically face three options: pull a retroactive permit (if your jurisdiction allows it, and many do, at a premium), disclose the unpermitted system and negotiate a price reduction, or remove the system. None of these options are cheap or fun. The permit is worth it."
 ---
 
-Forty-one states require a permit for residential solar installations. Not "most states." Not "many jurisdictions." Forty-one, and the other nine still have local municipal codes that often do the same job. I say this because the number one thing I hear from homeowners who got burned on a DIY install isn't "I wired it wrong" or "my panels underperform." It's "I didn't know I needed a permit."
+Forty-one states require a permit for residential solar installations. Not "most states." Not "many jurisdictions." Forty-one, and the other nine still have local municipal codes that often do the same job. This matters because the most common regret among DIY installers isn't "I wired it wrong" or "my panels underperform." It's "I didn't know I needed a permit."
 
 You might be wondering how hard the legal side actually is, or whether it's even worth figuring out before you start pricing panels. Here's what I tell people: the [permit process](/solar-panel-permit-process-explained/) is genuinely not that bad once you understand what's in front of you, but it has a specific sequence, and skipping steps doesn't save you time, it just moves the pain to a worse moment, usually right before you sell the house.
 
@@ -36,7 +36,7 @@ The good news is that the requirements, while varied, follow a pretty predictabl
 
 ## The Permit Layer Cake
 
-Here's a thing I got wrong for years before I started doing solar consulting full-time: I assumed permits were a single thing you applied for. One form, one fee, done.
+A common mistake is assuming a permit is a single thing you apply for. One form, one fee, done. It isn't.
 
 There are usually three separate regulatory layers, and you have to deal with them in order.
 
@@ -67,7 +67,7 @@ The structural letter often catches people off guard. Not every jurisdiction req
 
 For the electrical single-line diagram, you don't need to be an electrician to draw one, but it needs to be accurate. There are free templates online through the [U.S. Department of Energy's homeowner solar resource](https://www.energy.gov/eere/solar/homeowners-guide-going-solar), and Enphase's IQ series inverters actually include pre-drawn single-line diagrams in their installation documentation, which is one reason I recommend them for confident DIY installers.
 
-One worked example from my own consulting work: A homeowner in Austin, Texas submitted a permit application with a single-line diagram drawn in PowerPoint. Building department rejected it not because the diagram was wrong, but because it lacked the required NEC reference callouts (specifically NEC Article 690 for solar PV systems). Revised diagram, resubmitted, approved in four days. The lesson isn't "hire someone to draw it." The lesson is "look up what NEC 690 requires and label your diagram accordingly."
+Here's a hypothetical example of how a small omission causes a delay. Say a homeowner in Austin, Texas submits a permit application with a single-line diagram drawn in PowerPoint. The building department rejects it, not because the wiring is wrong, but because the diagram lacks the required NEC reference callouts (specifically NEC Article 690 for solar PV systems). The homeowner revises the diagram, resubmits, and waits for approval again. The lesson isn't "hire someone to draw it." The lesson is "look up what NEC 690 requires and label your diagram accordingly" before you submit. Ask the building department whether it publishes a sample diagram, and compare yours against it line by line.
 
 ## The HOA Problem (And Federal Law That Helps You)
 

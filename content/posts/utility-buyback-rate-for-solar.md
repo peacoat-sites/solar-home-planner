@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Nobody warns you about this part. You go through the whole process, get the solar panels installed, watch your production numbers climb on the SolarEdge app, and then your first utility bill arrives. You realize you're getting paid *way* less per kilowatt-hour than you expected. Sometimes embarrassingly less.
 
-I've talked to dozens of homeowners who discovered their [net metering credit](/net-metering-explained-simply/) was $0.04/kWh when they were paying $0.14/kWh to buy electricity. That's not a rounding error. That's a structural feature of how utilities treat solar exports, and it catches people off guard more than almost anything else in the residential solar calculus.
+Say you pay $0.14/kWh to buy electricity, then find your [net metering credit](/net-metering-explained-simply/) is only $0.04/kWh. That gap is a common surprise for new solar owners. It's not a rounding error. It's a structural feature of how utilities treat solar exports, and it catches people off guard more than almost anything else in the residential solar calculus. Before you sign, ask for the export rate in writing and compare it to what you pay per kWh today.
 
 So let's actually get into how buyback rates work, why they vary so wildly, and how to figure out what yours will be before you sign a contract.
 

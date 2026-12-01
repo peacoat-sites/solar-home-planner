@@ -64,7 +64,7 @@ I'm not going to give you a list of ten chargers with vague pros and cons. Here 
 
 **Wallbox Quasar 2 (for bidirectional charging).** If you drive a compatible vehicle, the Ford F-150 Lightning, certain Hyundai and Kia models, the Quasar 2 supports V2H (vehicle to home) discharge. You can fill your truck with solar during the day and run your house off it at night. This is niche but genuinely powerful for solar homeowners who don't have a dedicated battery like a Powerwall. It's also expensive, plan on $1,500 to $2,000 before installation.
 
-**Emporia Smart EV Charger (for budget-conscious solar owners).** At roughly $250 to $300, it's one of the most affordable solar-aware chargers on the market. It works with the Emporia energy monitor to charge from solar excess. The app is functional, the hardware is solid. I've recommended this to clients who have Enphase systems or other non-integrated inverters and it does the job well. You can find it [on Amazon](https://www.amazon.com/s?k=emporia+smart+ev+charger&tag=contentportfo-20) alongside their monitoring ecosystem. *(Disclosure: this site may earn a commission on purchases.)*
+**Emporia Smart EV Charger (for budget-conscious solar owners).** At roughly $250 to $300, it's one of the most affordable solar-aware chargers on the market. It works with the Emporia energy monitor to charge from solar excess. The app is functional, the hardware is solid. Because the monitor reads your whole-home flow at the panel, it suits homes with Enphase systems or other non-integrated inverters, where a native inverter-linked charger isn't an option. You can find it [on Amazon](https://www.amazon.com/s?k=emporia+smart+ev+charger&tag=contentportfo-20) alongside their monitoring ecosystem. *(Disclosure: this site may earn a commission on purchases.)*
 
 **ChargePoint Home Flex.** The ChargePoint is not deeply solar-aware out of the box, but it offers flexible amperage (16 to 50 amps), excellent build quality, and integrates reasonably well with third-party platforms. For homeowners who want scheduling flexibility and a trusted brand with good customer support, it's solid middle ground.
 
@@ -84,7 +84,7 @@ Pricing reflects hardware only. Installation adds $200 to $800 depending on your
 
 ## What You Need Before Installation
 
-You might be wondering why I'm bringing up installation logistics in a charger article. Because I've watched people buy the perfect charger and then find out they need $1,200 in electrical work they didn't budget for. Sort out these things first.
+You might be wondering why installation logistics belong in a charger article. Because a perfect charger can still come with a surprise bill. Say you buy a charger, then learn your full panel needs a subpanel and new wiring, which could easily add $1,200 in electrical work (an example figure) that you never budgeted for. Sort out these things first.
 
 **Dedicated circuit.** Every Level 2 charger needs its own dedicated 240V circuit. Most chargers running at full output need a 60-amp breaker and 6 AWG wire minimum. If your panel is already full, you're looking at either a breaker replacement, a subpanel, or a load management device. Get your panel inspected before you order anything.
 

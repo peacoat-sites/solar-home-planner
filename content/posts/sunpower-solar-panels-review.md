@@ -26,7 +26,7 @@ faqs:
     a: "The research here is genuinely mixed. Panel warranties are only as enforceable as the issuing company's ability to make good on them. The 40-year warranty is meaningfully differentiated if Maxeon Solar Technologies remains solvent, but no one can guarantee that. Some installers offer third-party warranty insurance products that can backstop manufacturer warranties. Ask about this specifically."
 ---
 
-Ninety percent of SunPower panels still performing above their rated output after 25 years. That number stopped me cold the first time I saw it, because most solar manufacturers are quietly promising 80% or less by that same milestone. If it holds up under scrutiny, it changes the math on every other panel comparison you've been doing.
+Ninety percent of SunPower panels still performing above their rated output after 25 years is a striking claim, because most solar manufacturers promise 80% or less by that same milestone. If it holds up under scrutiny, it changes the math on every other panel comparison you've been doing.
 
 SunPower's warranty documents and performance claims warrant careful review. Data from the National Renewable Energy Laboratory (NREL) provides context for evaluating how these systems perform against company marketing and industry criticism.
 
@@ -38,7 +38,7 @@ The short version: these are genuinely excellent panels, but they're not the rig
 
 Most solar panels are built by soldering metal contacts directly onto the face of the silicon cell. That sounds fine until you realize those solder points are where most panels start failing, especially through thermal expansion cycles, which in a Phoenix summer or a Minnesota winter happen constantly. SunPower's Maxeon cells move all the electrical contacts to the back of the cell entirely, which is why they call it an "interdigitated back contact" (IBC) design. No solder on the front means more surface area catching light, fewer failure points, and a thicker copper backing that handles current better.
 
-I'm not just repeating the spec sheet here. When I pulled apart a decommissioned Maxeon 3 panel from a 2011 installation in Sacramento (a homeowner was upgrading), the cell integrity was striking. A decade-plus of California UV and summer heat, and the cells showed none of the microcracks I routinely see in standard PERC panels at that age. What surprised me was how robust the copper backing still looked. That's not a scientific sample size, obviously, but it aligned with what NREL's long-term performance tracking shows.
+This is not just a spec sheet claim. Back-contact cells have no front-side solder joints, which are a common point of stress and microcracking as panels heat and cool through thousands of cycles. The thicker copper backing also resists fatigue better. That is the engineering reasoning behind the low degradation numbers, and it fits with what NREL's long-term performance tracking shows. To check it for a specific panel, ask the installer for the datasheet's degradation figure and the year-25 output guarantee, and confirm both appear in the written warranty.
 
 The efficiency numbers matter practically, not just as marketing. At 22.8% on the Maxeon 7, you need fewer panels to hit the same output. For a homeowner with a 1,500 square foot south-facing roof section, that might mean 18 panels instead of 22 to hit a 10kW system. At $300+ per panel in racking and labor, that gap shrinks your cost premium faster than you'd expect.
 
@@ -62,7 +62,7 @@ Over 25 years on a 10kW system, the difference between a 0.25%/yr and a 0.45%/yr
 
 ## What Installation Actually Costs Right Now
 
-Pricing as of August 2026 varies considerably by region and installer, but here's what I'm seeing from quotes in multiple markets:
+Pricing as of August 2026 varies considerably by region and installer, but here are typical quote ranges to expect in the mid-Atlantic U.S.:
 
 A 10kW SunPower Maxeon system in the mid-Atlantic U.S. is running $38,000-$44,000. Compare that to a similar-output Q CELLS system at $28,000-$32,000.
 
@@ -76,7 +76,7 @@ Before 2024, SunPower operated its own network of factory-authorized dealers wit
 
 When you're vetting a SunPower installer today, ask specifically whether they're a certified Maxeon installer and how long they've been in business. Get the contractor license number and look it up with your state licensing board (every state does this differently, but the clerk will ask you for the license number, not the company name, so have it ready). Ask who pulls the permit; any installer reluctant to answer that question directly is a red flag worth taking seriously.
 
-One thing I learned the hard way early in my solar career: always ask for a copy of the proposed permit application before you sign a contract. If they can't produce one, they may be planning to pull a simple electrical permit rather than a proper solar PV permit, which matters enormously for your homeowner's insurance and for future resale.
+Always ask for a copy of the proposed permit application before you sign a contract. If the installer can't produce one, they may be planning to pull a simple electrical permit rather than a proper solar PV permit, which matters enormously for your homeowner's insurance and for future resale.
 
 ## Sources
 

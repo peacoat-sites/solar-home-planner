@@ -15,7 +15,7 @@ slug: "florida-solar-is-booming-while-the-rest-of-the-us-slumps"
 affiliate_disclosure: true
 ---
 
-A homeowner I know in Sarasota called me last spring, frustrated. He'd been waiting eleven weeks for a solar permit. His neighbor in Tampa got the same permit in four days. Same state, same year, completely different experience. That gap is exactly what Florida's legislature decided to fix, and the timing couldn't be more interesting, because while the rest of the country is watching residential solar contracts dry up, Florida just became the fastest-growing home solar market in the nation.
+Say a homeowner in Sarasota waits eleven weeks for a solar permit while a neighbor in Tampa gets the same permit in four days. That is a hypothetical example, but the gap between jurisdictions is real, and it is exactly what Florida's legislature decided to fix. The timing is interesting, because while the rest of the country is watching residential solar contracts dry up, Florida just became the fastest-growing home solar market in the nation.
 
 Here's the short version of a complicated moment: the federal Section 25D residential solar tax credit, the one that knocked 30% off your system cost, expired on December 31, 2025. Gone. BloombergNEF and SEIA both projected the national residential market would shrink 21% in 2026 as a result, and that's exactly what's happening. The SEIA Q2 2026 Market Insight report didn't pull punches, citing the expiration of the tax credit, the bankruptcy of the second-largest national solar installer, and a squeeze in tax equity availability as a trifecta of headwinds battering the broader market. Florida, somehow, is heading the other direction.
 

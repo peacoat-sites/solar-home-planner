@@ -51,13 +51,13 @@ Go to pvwatts.nrel.gov. You'll see a map and an address bar. Type in your exact 
 **Step 2: System info.** This is where most people get it wrong.
 
 - *DC System Size (kW):* This is your panel array's total rated output in kilowatts under standard test conditions (STC). If you're getting quotes for a 10 kW system, enter 10. Don't confuse this with AC output.
-- *Module Type:* Choose Standard (monocrystalline or polycrystalline silicon), Premium (high-efficiency mono like Panasonic HIT or REC Alpha), or Thin Film. Most residential installs in 2026 use Standard or Premium. I default to Premium for anything using Maxeon or REC panels.
+- *Module Type:* Choose Standard (monocrystalline or polycrystalline silicon), Premium (high-efficiency mono like Panasonic HIT or REC Alpha), or Thin Film. Most residential installs in 2026 use Standard or Premium. Choose Premium if your quote lists high-efficiency panels such as Maxeon or REC, and check the module spec sheet if you are unsure which category applies.
 - *Array Type:* Fixed (roof-mounted), 1-axis tracking, 2-axis tracking. Residential is almost always Fixed.
 - *System Losses (%):* Default is 14.08%. This is the composite of wiring, connections, light-induced degradation, nameplate errors, age, availability, and shading. More on this in a minute.
 - *Tilt (degrees):* Your roof pitch. A 5/12 pitch is 22.6 degrees. A 6/12 is 26.6. A 7/12 is 30.3. If you don't know yours, measure it or look at your home inspection report.
 - *Azimuth (degrees):* Compass direction the array faces. True south is 180°. East is 90°, west is 270°.
 
-**Step 3: Adjust system losses honestly.** The default 14.08% is reasonably accurate for a new, unshaded system. If you have partial shading from a chimney or dormers and you don't have microinverters or power optimizers, bump this up. Light shading adds roughly 3-5% loss; moderate shading (nearby tree, covers 15-20% of array for a couple hours) can add 8-12%. I routinely use 18-20% for systems with string inverters in partially shaded installs.
+**Step 3: Adjust system losses honestly.** The default 14.08% is reasonably accurate for a new, unshaded system. If you have partial shading from a chimney or dormers and you don't have microinverters or power optimizers, bump this up. Light shading adds roughly 3-5% loss; moderate shading (nearby tree, covers 15-20% of array for a couple hours) can add 8-12%. For a string inverter system with partial shading, a total in the 18-20% range is a sensible conservative input, since one shaded panel can drag down the whole string. Run PVWatts at the default and at your adjusted figure to see the range.
 
 **Step 4: Read the output.** PVWatts returns annual kWh production plus a month-by-month table. Cross this against your actual 12-month electricity usage (available on your utility bill or account portal). If the solar estimate covers 90%+ of your annual usage, you're probably right-sized. Under 80%, ask your installer why.
 

@@ -26,7 +26,7 @@ faqs:
     a: "This varies by your commute and lifestyle, but most V2H system controllers let you set a minimum state-of-charge floor. A common setup: keep 40% reserved for driving, use the top 40% (from 40% to 80%) for solar storage and home discharge, and leave the top 20% for intentional longer-trip charging. That gives you roughly 50 kWh in a Lightning extended-range battery as usable home storage, which is about 3.7 Powerwalls worth of capacity. That's not a small number."
 ---
 
-Most people come to this topic from one of two directions. Either they just bought an EV (or are about to), they already have solar panels on their roof, and they've heard something about "using your car as a battery." Or they've been down a YouTube rabbit hole at 11pm and now they're not sure what's real and what's a car manufacturer's marketing department talking. Either way, you're probably wondering if this is actually practical, what it costs, and whether it'll work with the system you already have. Here's what I tell people when they sit across from me with that exact look on their face: bidirectional EV charging is real, it works, but the details matter enormously and most installers won't walk you through them.
+Most people come to this topic from one of two directions. Either they just bought an EV (or are about to), they already have solar panels on their roof, and they've heard something about "using your car as a battery." Or they've been down a YouTube rabbit hole at 11pm and now they're not sure what's real and what's a car manufacturer's marketing department talking. Either way, you're probably wondering if this is actually practical, what it costs, and whether it'll work with the system you already have. The short answer: bidirectional EV charging is real and it works, but the details matter enormously and many installers won't walk you through them. This guide does.
 
 Let me do that here.
 
@@ -62,7 +62,7 @@ Add solar to the picture and the logic changes completely.
 
 Your panels produce excess power during the day. Instead of exporting that at a low net metering rate (sometimes as low as $0.04/kWh in states that have moved to avoided-cost compensation), you store it in your EV battery. Then in the evening peak window, when grid electricity might cost $0.35/kWh or more in a time-of-use rate structure, you pull from the car. The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) has documented this kind of solar self-consumption strategy as one of the higher-return approaches for homeowners in states with unfavorable export rates.
 
-The worked example from a real project I consulted on last spring in San Diego:
+Here is a worked example. The numbers are a hypothetical illustration for a San Diego home, not a measured project:
 
 Single-family home, 9.6 kW solar array, SDG&E TOU-DR1 rate plan. Net metering export rate was $0.05/kWh. On-peak buy rate was $0.58/kWh in summer. Ford F-150 Lightning with Ford Charge Station Pro. Daily solar overage of approximately 18-22 kWh in June. Routing that overage into the Lightning instead of exporting it, then using V2H power from 4-9pm, saved roughly $8.50 to $11 per day during peak summer months. Over a 90-day summer: approximately $855 in avoided grid purchases at premium rates, versus about $27 they would have received exporting that same energy. The system paid for itself in about 4 years on the V2H equipment alone. That's a real number, not a brochure estimate.
 

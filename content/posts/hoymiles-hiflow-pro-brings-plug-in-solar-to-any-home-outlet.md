@@ -37,7 +37,7 @@ Eight states have signed plug-in solar legislation into law as of this month: Ut
 
 If you're in one of these states, your path is cleaner than it's ever been. If you're not, you're not necessarily blocked, but you may encounter more friction with your utility or building management. The legislation is moving fast, though. Three of those eight state laws passed in 2026.
 
-What the laws don't do, and this is where I see people get confused, is guarantee permit exemptions everywhere. Some jurisdictions still want a notification or a simple form filed. Check your local AHJ (authority having jurisdiction) before you assume "no permit required" applies to your specific address. The state law sets a floor; local rules can still vary.
+What the laws don't do, and this is where people often get confused, is guarantee permit exemptions everywhere. Some jurisdictions still want a notification or a simple form filed. Check your local AHJ (authority having jurisdiction) before you assume "no permit required" applies to your specific address. A quick call or a look at the building department's website usually answers it. Ask whether plug-in systems need a notification, and whether your utility wants to be told before you connect. The state law sets a floor; local rules can still vary.
 
 ## The Competition: HiFlow Pro vs. APsystems EZ1-LV
 

@@ -72,7 +72,7 @@ Most interconnection applications for residential systems under 25 kW take two t
 
 Permission to Operate is the document you're actually waiting for. You cannot legally energize your solar system before it arrives. Homeowners who flip the breaker early are voiding their interconnection agreement and potentially creating insurance and warranty complications. Don't do it, no matter how impatient you get.
 
-One real-world pattern I've noticed: applications get kicked back because the installer submitted the wrong equipment specs or an outdated form the utility updated six months ago. Ask your installer specifically how many interconnection applications they've submitted in the last year with your utility. A contractor doing two or three jobs a month in your territory will know the current form versions. Someone who does most of their work two counties over might not.
+A common reason applications get kicked back is that the installer submitted the wrong equipment specs or an outdated form the utility updated months earlier. Before you sign, ask your installer how many interconnection applications they have submitted in the last year with your specific utility, and ask which version of the form they plan to use. Also ask them to confirm the equipment models on the application match the final design. A contractor doing two or three jobs a month in your territory will know the current form versions. Someone who does most of their work two counties over might not.
 
 ---
 

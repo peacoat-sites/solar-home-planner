@@ -28,7 +28,7 @@ faqs:
 
 Most solar articles tell you to "check reviews" and "get three quotes." That's not wrong, it's just uselessly vague. The homeowner who gets burned by a bad installer isn't the one who skipped the reviews. It's the one who didn't know what to look for *after* the reviews.
 
-Here's what I wish someone had told me before I saw my first nightmare installation: the solar industry has almost no meaningful barrier to entry. In most states, a general electrical contractor's license is technically sufficient to pull a solar permit. That's a problem, because pulling wire in a panel and designing a grid-tied 10 kW system with optimizers and a battery backup are not the same skill set.
+Here's what many homeowners learn too late: the solar industry has almost no meaningful barrier to entry. In most states, a general electrical contractor's license is technically sufficient to pull a solar permit. That's a problem, because pulling wire in a panel and designing a grid-tied 10 kW system with optimizers and a battery backup are not the same skill set. Ask any bidder how many solar systems of your type they have installed, and request addresses or permit numbers you can check.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">NABCEP PV Installation Professional certification is the single most reliable credential to require from your installer.</li><li style="margin:5px 0">A solar contractor should carry at least $1,000,000 in general liability and $1,000,000 in workers' comp, verify directly with their insurer, not just their word.</li><li style="margin:5px 0">Pulling a permit history for a contractor takes about 10 minutes at your county building department and is one of the highest-signal checks you can do.</li><li style="margin:5px 0">Salespeople and installers are often different companies; get the full legal name of the entity that will physically install and the entity that will warranty the work.</li><li style="margin:5px 0">Complaints filed with your state contractor's licensing board are public record and rarely show up in Google reviews.</li></ul></div>
 
@@ -46,13 +46,13 @@ This step takes maybe 20 minutes total and most homeowners skip it entirely. Don
 
 Every licensed contractor in your state has a license number. Your state's contractor licensing board has a public lookup (search "[your state] contractor license lookup"). Enter their license number, not just their name. What you're looking for: license status (active, suspended, expired), issue date, any disciplinary actions, and whether the license type actually covers solar electrical work.
 
-The permit history check is separate and, honestly, more informative. Call or visit your county building department. Give them the contractor's business name. Ask how many [solar permits](/solar-permits-by-state-requirements/) they've pulled in the past two years, and how many passed final inspection on the first attempt. Most building departments will tell you. A contractor who fails final inspection repeatedly is either cutting corners or doesn't know the code. I've called building departments where the clerk volunteered "oh, we know that company, they have a lot of re-inspections" without me even asking.
+The permit history check is separate and, honestly, more informative. Call or visit your county building department. Give them the contractor's business name. Ask how many [solar permits](/solar-permits-by-state-requirements/) they've pulled in the past two years, and how many passed final inspection on the first attempt. Most building departments will tell you. A contractor who fails final inspection repeatedly is either cutting corners or doesn't know the code. Pay attention to tone as well as numbers: if the clerk hesitates, mentions frequent re-inspections, or says they know the company well for the wrong reasons, treat that as a warning sign and ask for specifics.
 
 One more check: the Better Business Bureau is mostly noise, but your state attorney general's office and your state contractor licensing board both maintain complaint databases that are not reflected in Google reviews. A contractor can have 200 five-star Google reviews and a suspended license. Both things can be true.
 
 ## Insurance: Don't Trust the Certificate, Verify It
 
-Every legitimate contractor will hand you a Certificate of Insurance (COI). Here's what I got wrong for years: I thought receiving a COI was sufficient. It isn't. COIs can be outdated, forged, or list coverage that has since been cancelled.
+Every legitimate contractor will hand you a Certificate of Insurance (COI). Many homeowners make the mistake of treating that paper as sufficient. It isn't. COIs can be outdated, forged, or list coverage that has since been cancelled.
 
 The correct move is to ask the contractor to have their insurer send the COI directly to your email, with you listed as the certificate holder. This is a standard request and a legitimate contractor will do it without hesitation. One who pushes back or claims the insurer won't do that is not someone you should be writing a check to.
 
@@ -66,7 +66,7 @@ What minimums to require, as of August 2026:
 | Auto/Commercial Vehicle | $500,000 | Equipment vans, trailers, mounting racks on public roads |
 | Completed Operations | Check it's included | Covers defects discovered after installation is "done" |
 
-A homeowner in Sacramento contacted me last year after a crew member fell from her roof during installation. The installer's workers' comp had lapsed two months earlier. Her homeowner's insurance ultimately covered the medical bills, but her premium jumped $340 a year for five years. That's a $1,700 lesson in not verifying the active status of a COI.
+Here's why it matters. Say a crew member falls from your roof during installation, and the installer's workers' comp lapsed two months earlier. You could end up filing the medical bills with your homeowner's insurance, and your premium could rise afterward. For example, if it rose $340 a year for five years, that would cost $1,700 (5 x $340). Verifying that a COI is active, directly with the insurer, takes a single email and avoids that risk.
 
 ## The Company Structure Problem
 

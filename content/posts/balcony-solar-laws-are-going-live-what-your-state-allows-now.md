@@ -47,7 +47,7 @@ New York hasn't quite crossed the finish line yet. The legislature passed the SU
 
 ## The Safety Standard That Makes This All More Credible
 
-One thing that slowed legislative momentum in earlier years was a legitimate concern: plug-in solar panels feeding power backward through a standard household outlet, with no installer review and no permit, sounds like a fire risk. I've heard that objection from utility representatives and building inspectors, and it wasn't entirely wrong as a concern.
+One thing that slowed legislative momentum in earlier years was a legitimate concern: plug-in solar panels feeding power backward through a standard household outlet, with no installer review and no permit, sounds like a fire risk. Utilities and building inspectors raised that objection often, and it was not entirely wrong as a concern.
 
 UL Solutions addressed this directly in early 2026 by launching UL 3700, the first recognized safety certification standard specifically for plug-in solar systems. This matters more than most people realize. When states are writing legislation and utilities are pushing back, "UL certified" is a phrase that moves the conversation. It gives inspectors, landlords, and insurance companies a concrete benchmark to point to. Expect to see UL 3700 compliance showing up as a requirement in new state laws and as a condition in some lease language going forward. If you're buying a system right now, look for that certification.
 
