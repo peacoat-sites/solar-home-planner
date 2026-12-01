@@ -16,7 +16,7 @@
     </thead>
     <tbody>
       {{ range $d.states }}
-      {{ $s := .sun_hours }}{{ $color := "#d97706" }}{{ if ge $s 5.0 }}{{ $color = "#16a34a" }}{{ else if lt $s 4.0 }}{{ $color = "#dc2626" }}{{ end }}
+      {{ $s := .sun_hours }}{{ $color := "#b45309" }}{{ if ge $s 5.0 }}{{ $color = "#15803d" }}{{ else if lt $s 4.0 }}{{ $color = "#b91c1c" }}{{ end }}
       <tr style="border-top:1px solid var(--border,#e7e5e4)">
         <td style="padding:11px 18px;font-weight:600">{{ .state }}</td>
         <td style="padding:11px 12px;text-align:center"><span style="display:inline-block;min-width:44px;padding:3px 8px;border-radius:20px;background:{{ $color }}1a;color:{{ $color }};font-weight:700">{{ .sun_hours }}</span></td>
