@@ -1,6 +1,6 @@
 {
  "title": "Solar Payback by State: Electricity Prices and Sun",
- "as_of": "EIA prices year to date through September 2026; NASA POWER long-term solar climatology; retrieved 2026-11-30",
+ "as_of": "EIA prices year to date through September 2026; NASA POWER long-term solar climatology; retrieved 2026-12-01",
  "source": "U.S. Energy Information Administration and NASA POWER",
  "source_url": "https://www.eia.gov/electricity/monthly/",
  "findings": [
