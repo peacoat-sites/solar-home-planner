@@ -35,6 +35,7 @@
   {
     "label": "Solar Payback by State",
     "url": "/solar-payback-by-state/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "payback",
