@@ -4,7 +4,7 @@ slug: "solar-payback-by-state"
 date: 2026-11-30
 author: "Rachel Kim"
 author_slug: "rachel-kim"
-author_title: "Solar Finance"
+author_title: "Energy Efficiency"
 description: "Years for home solar to pay for itself in every state with no federal tax credit, calculated from current EIA electricity prices and NASA solar data, at three installed prices."
 categories: ["Solar Cost & Savings"]
 featured_depth: true
