@@ -3,7 +3,7 @@
   "system": "6 kW residential rooftop (80% performance ratio)",
   "rate_period": "year to date through September 2026",
   "us_cents": 18.19,
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-03",
   "source": "NASA POWER (power.larc.nasa.gov) and U.S. EIA Electric Power Monthly",
   "states": [
     {
