@@ -52,7 +52,7 @@ Bird droppings sit at number one. A single dropping covering one cell is enough 
 
 Second is partial shading, usually from a new tree branch, a neighbor's addition, or a rooftop AC unit that wasn't there when the system was designed. If you've had a roof addition or significant tree growth since install, this is worth investigating before anything else.
 
-Third is [cell cracking from physical stress](/solar-panel-cracked-what-to-do/). Installers walking across panels during other roof work is a common culprit nobody talks about. Micro-cracks don't always show up immediately; they can develop into hot spots over one or two thermal cycles.
+Third is cell cracking from physical stress. Installers walking across panels during other roof work is a common culprit nobody talks about. Micro-cracks don't always show up immediately; they can develop into hot spots over one or two thermal cycles.
 
 Fourth is manufacturing defects. Less common with established brands, but not rare. If a brand-new panel develops a hot spot within 12-18 months, that's a warranty call, not a maintenance call.
 

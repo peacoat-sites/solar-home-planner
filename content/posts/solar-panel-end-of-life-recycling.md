@@ -64,7 +64,7 @@ Those per-panel recycling figures are ballpark industry-reported ranges and they
 
 A panel doesn't die when it drops under its warranty threshold. Most manufacturers warrant roughly 80-90% of rated output after 25 years, and degradation is typically around 0.5% per year, so a 15-year-old panel is often still a perfectly useful power source for a shed, cabin, or off-grid setup. If you're upgrading to higher-wattage panels on a limited roof, the old ones may have real resale value on secondary markets.
 
-Test before you sell. Measure open-circuit voltage (Voc) and short-circuit current (Isc) with a multimeter on a sunny day and compare to the nameplate. [Panels with cracked](/solar-panel-cracked-what-to-do/) glass, delamination, browning, or burn marks aren't candidates for reuse, and some buyers will want an IV-curve test or photos. Safety note: a panel in daylight is live, and a string of them can carry enough DC voltage to cause serious injury. Cover them or work on a cloudy day, wear insulated gloves, and don't disconnect connectors under load.
+Test before you sell. Measure open-circuit voltage (Voc) and short-circuit current (Isc) with a multimeter on a sunny day and compare to the nameplate. Panels with cracked glass, delamination, browning, or burn marks aren't candidates for reuse, and some buyers will want an IV-curve test or photos. Safety note: a panel in daylight is live, and a string of them can carry enough DC voltage to cause serious injury. Cover them or work on a cloudy day, wear insulated gloves, and don't disconnect connectors under load.
 
 ## How the recycling process works
 
