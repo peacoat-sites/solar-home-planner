@@ -73,6 +73,7 @@ The real surprise is how much temperature matters. High-efficiency panels like t
 
 Here's a side-by-side look at how different installation choices affect estimated annual output for the same 10 kW system in Atlanta, GA (solar resource: approximately 5.1 kWh/m²/day):
 
+{{< ib "ranges" >}}
 | Scenario | Tilt | Azimuth | System Losses | Est. Annual Output |
 |---|---|---|---|---|
 | Optimal south-facing | 33° (latitude) | 180° (true south) | 14% | ~14,200 kWh |
@@ -80,6 +81,7 @@ Here's a side-by-side look at how different installation choices affect estimate
 | East-facing, flat pitch | 15° | 90° | 14% | ~11,400 kWh |
 | South-facing, heavy shade | 33° | 180° | 25% | ~11,100 kWh |
 | West-facing, no shade | 22° | 270° | 14% | ~12,300 kWh |
+{{< /ib >}}
 
 That spread between best-case and worst-case is 3,100 kWh per year. At $0.14/kWh (close to the U.S. average), that's $434 annually, and over a 25-year system life, it's $10,000+ in foregone savings before accounting for rate increases. Contractors who don't discuss this spread aren't doing their job.
 
@@ -102,6 +104,8 @@ Phoenix homeowner scenario: 9.6 kW, 20° tilt, 185° azimuth, Premium module typ
 Boston scenario: 7 kW system, 30° tilt, 195° azimuth (slightly SW-facing), Standard modules, 16% losses (modest shading from dormer) → PVWatts returns 7,640 kWh/year. Monthly breakdown shows December and January each below 300 kWh, which the installer hadn't disclosed when projecting year-round bill offsets.
 
 If you want to go deeper on the installation side of things, NREL's own [PVWatts documentation](https://pvwatts.nrel.gov/pvwatts.php) has the full technical methodology, and it's actually readable. A good solar DIY guide can walk you through translating those outputs into a full system design.
+
+{{< ib "decide" />}}
 
 ## Sources
 

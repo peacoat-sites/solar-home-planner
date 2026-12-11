@@ -1,0 +1,54 @@
+{
+ "ranges": {
+  "title": "Shade, tilt and direction lower annual output from the best case",
+  "cols": [
+   4
+  ]
+ },
+ "decide": {
+  "title": "Is your contractor's estimate believable?",
+  "intro": "Run PVWatts with the contractor's exact inputs, then compare the two annual figures.",
+  "start": "gap",
+  "nodes": {
+   "gap": {
+    "q": "How does the contractor's estimate compare to PVWatts?",
+    "hint": "Use the same address, system size, panel type, tilt and azimuth.",
+    "options": [
+     {
+      "label": "Within 5-8% of PVWatts",
+      "next": "good"
+     },
+     {
+      "label": "Lower than PVWatts",
+      "next": "low"
+     },
+     {
+      "label": "More than 10% higher",
+      "next": "high"
+     }
+    ]
+   },
+   "good": {
+    "tone": "ok",
+    "tag": "Well configured",
+    "title": "The quote looks reasonable",
+    "text": "A well-configured quote should be within 5-8% of PVWatts.",
+    "cost": ""
+   },
+   "low": {
+    "tone": "warn",
+    "tag": "Minor red flag",
+    "title": "The contractor may be sandbagging",
+    "text": "Under-estimates suggest the contractor is setting low expectations so they look good. This is a minor red flag for system sizing integrity.",
+    "cost": ""
+   },
+   "high": {
+    "tone": "stop",
+    "tag": "Ask directly",
+    "title": "Ask about the system losses",
+    "text": "Over-estimates above 10% deserve a direct question. Ask what they are inputting for system losses, and why it differs from NREL's default.",
+    "cost": ""
+   }
+  }
+ }
+}

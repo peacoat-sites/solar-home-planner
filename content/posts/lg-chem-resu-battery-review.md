@@ -34,6 +34,7 @@ The RESU (Residential Energy Storage Unit) line has been around long enough that
 
 ## What You're Actually Getting With the RESU
 
+{{< ib "ranges" >}}
 | Model | Usable Capacity | Continuous Power | Peak Power | Weight | Best For |
 | --- | --- | --- | --- | --- | --- |
 | RESU10H | 9.3 kWh | 5 kW | 7 kW (3s) | 75 kg (165 lbs) | Single-unit self-consumption; backup with load management |
@@ -41,6 +42,7 @@ The RESU (Residential Energy Storage Unit) line has been around long enough that
 | Dual RESU10H (stacked) | 18.6 kWh | 10 kW | 14 kW (estimated) | 150 kg (330 lbs) | Whole-home backup with AC and critical loads |
 | RESU6.5 (low-voltage) | 6.5 kWh | Not specified | Not specified | Not specified | String inverter compatibility; smaller systems |
 | RESU13 (low-voltage) | 13 kWh | Not specified | Not specified | Not specified | String inverter compatibility; medium systems |
+{{< /ib >}}
 
 LG Chem offers the RESU in several configurations, but the two most common residential options are the RESU10H (9.3 kWh usable) and the RESU16H Prime (16 kWh usable). The "H" designates high-voltage compatibility, meaning these units pair with hybrid inverters from brands like SolarEdge and Solaredge-compatible systems. There's also a low-voltage RESU6.5 and RESU13 that work with standard string inverter setups, but honestly, most installers are steering homeowners toward the high-voltage units now because the efficiency numbers are better.
 
@@ -65,6 +67,8 @@ The fix is either (a) a load management setup that sheds non-critical loads duri
 The RESU16H Prime, released more recently, is a notable upgrade. 16 kWh usable, 7 kW continuous, 11 kW peak. If your installer is still pitching the RESU10H as a primary backup battery for a medium-sized home in 2026 without discussing load management, ask why they're not recommending the Prime.
 
 ---
+
+{{< ib "decide" />}}
 
 ## Compatibility and Installation: The Part Nobody Talks About Upfront
 

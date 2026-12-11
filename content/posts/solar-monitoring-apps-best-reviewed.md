@@ -59,6 +59,8 @@ One real limitation: Enlighten's alert system requires you to dig into notificat
 
 **Tesla Powerwall app** (technically the Tesla app) deserves mention because so many residential battery systems now include a Powerwall. The app does energy flow visualization exceptionally well, and the time-of-use optimization controls are clear even for non-technical users. What it doesn't do well is detailed inverter diagnostics. It's a home energy management interface more than a solar monitoring tool, which is appropriate for its purpose but worth knowing.
 
+{{< ib "decide" />}}
+
 ## Third-Party Monitoring: When to Add a Layer
 
 Here's where most coverage drops the ball entirely. Your inverter manufacturer's app is great for warranty support and inverter-specific diagnostics. But for whole-home energy visibility, tracking utility net metering accuracy, or monitoring a system with mixed equipment, a third-party energy monitor adds real value.

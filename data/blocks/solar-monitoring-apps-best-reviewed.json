@@ -1,0 +1,91 @@
+{
+ "decide": {
+  "title": "Which monitoring app fits your system?",
+  "intro": "Answer two quick questions about your hardware to see which app the article points to.",
+  "start": "hardware",
+  "nodes": {
+   "hardware": {
+    "q": "What is feeding your monitoring app?",
+    "hint": "The app is just the window. Your hardware sets what you can see.",
+    "options": [
+     {
+      "label": "Microinverters (Enphase)",
+      "next": "enphase"
+     },
+     {
+      "label": "Optimizers with a gateway (SolarEdge)",
+      "next": "solaredge"
+     },
+     {
+      "label": "Standard string inverter",
+      "next": "string"
+     },
+     {
+      "label": "A Powerwall battery system",
+      "next": "tesla"
+     }
+    ]
+   },
+   "string": {
+    "q": "Which string inverter do you have, and what do you want from the app?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Fronius, and I want raw data",
+      "next": "fronius"
+     },
+     {
+      "label": "Growatt or budget build, basic tracking",
+      "next": "growatt"
+     },
+     {
+      "label": "Whole-home use versus export",
+      "next": "thirdparty"
+     }
+    ]
+   },
+   "enphase": {
+    "tone": "ok",
+    "tag": "Enlighten",
+    "title": "Use Enphase Enlighten",
+    "text": "It gives per-panel data every 15 minutes and a performance ratio. Fix the alert settings right after installation, or you may miss a microinverter failure for weeks. If the ratio drops below about 75%, start asking questions.",
+    "cost": ""
+   },
+   "solaredge": {
+    "tone": "ok",
+    "tag": "SolarEdge portal",
+    "title": "Use SolarEdge Monitoring",
+    "text": "It gives panel-level data and fast, specific alert emails. Its production graphs are harder to read, and energy flow can bog down on older phones.",
+    "cost": ""
+   },
+   "fronius": {
+    "tone": "ok",
+    "tag": "Solar.web",
+    "title": "Use Fronius Solar.web",
+    "text": "It is one of the most technically detailed portals. It supports third-party meters and data export, and the Smart Meter pairing gives real consumption monitoring. It rewards users who want raw data.",
+    "cost": ""
+   },
+   "growatt": {
+    "tone": "warn",
+    "tag": "Basic only",
+    "title": "Growatt ShinePhone is fine for basics",
+    "text": "It works for confirming the system makes kilowatt-hours and for monthly trends. It has cloud latency and falls short for anything diagnostic.",
+    "cost": ""
+   },
+   "tesla": {
+    "tone": "warn",
+    "tag": "Energy management",
+    "title": "Tesla app suits battery control",
+    "text": "It does energy flow visualization well and has clear time-of-use controls. It is not a detailed inverter diagnostics tool.",
+    "cost": ""
+   },
+   "thirdparty": {
+    "tone": "ok",
+    "tag": "Add a monitor",
+    "title": "Add a third-party energy monitor",
+    "text": "The Emporia Vue Gen 2 reports circuit-level consumption and shows self-consumption ratios. The Sense monitor does more device detection, but its reliability is mixed and the premium is hard to justify for most households.",
+    "cost": "Emporia about $120-150; Sense about $299"
+   }
+  }
+ }
+}

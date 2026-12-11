@@ -1,0 +1,64 @@
+{
+ "ranges": {
+  "title": "Usable capacity grows from the small low-voltage units to the stacked pair",
+  "cols": [
+   1
+  ]
+ },
+ "decide": {
+  "title": "Which RESU setup fits your backup needs?",
+  "intro": "Answer two quick questions based on what the article says about power limits.",
+  "start": "backup",
+  "nodes": {
+   "backup": {
+    "q": "Do you want whole-home backup, including central AC?",
+    "hint": "A central AC alone pulls 3-5 kW.",
+    "options": [
+     {
+      "label": "Yes, whole-home with AC",
+      "next": "size"
+     },
+     {
+      "label": "No, mostly self-consumption or a few critical loads",
+      "next": "single_ok"
+     }
+    ]
+   },
+   "size": {
+    "q": "Is your home medium-sized or larger?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, medium or larger",
+      "next": "prime"
+     },
+     {
+      "label": "Smaller, and I can shed some loads",
+      "next": "load_mgmt"
+     }
+    ]
+   },
+   "single_ok": {
+    "tone": "ok",
+    "tag": "Single unit fits",
+    "title": "A single RESU10H can work",
+    "text": "The RESU10H suits single-unit self-consumption, and backup works with load management. Still ask for the continuous kW rating in writing.",
+    "cost": "$7,000-$9,500 installed"
+   },
+   "prime": {
+    "tone": "warn",
+    "tag": "Consider the Prime",
+    "title": "Look at the RESU16H Prime or stacking",
+    "text": "The RESU16H Prime gives 16 kWh, 7 kW continuous and 11 kW peak. Stacking two RESU10H units gives 18.6 kWh and 10 kW continuous. Ask why an installer is not recommending the Prime.",
+    "cost": "$11,000-$14,000 installed (Prime)"
+   },
+   "load_mgmt": {
+    "tone": "warn",
+    "tag": "Add load management",
+    "title": "Use load management on a RESU10H",
+    "text": "A setup that sheds non-critical loads during backup keeps demand under the 5 kW continuous limit. List the backup loads and add up their running and startup draws before you sign.",
+    "cost": ""
+   }
+  }
+ }
+}
