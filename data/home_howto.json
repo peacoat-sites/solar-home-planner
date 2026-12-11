@@ -1,0 +1,31 @@
+{
+ "title": "How to clean your solar panels safely",
+ "steps": [
+  {
+   "icon": "clock",
+   "title": "Pick a cool time",
+   "text": "Clean in the early morning or after the sun drops, since cold water on hot glass can cause thermal stress and cracks."
+  },
+  {
+   "icon": "power",
+   "title": "Shut off the system",
+   "text": "Turn off the DC isolator or solar supply main switch at the inverter, and check your manual for any shutdown procedure."
+  },
+  {
+   "icon": "droplets",
+   "title": "Rinse with gentle water",
+   "text": "Use a garden hose on a gentle shower setting to clear loose dust, bird droppings and pollen before you scrub."
+  },
+  {
+   "icon": "brush",
+   "title": "Scrub with soft tools",
+   "text": "Use a soft brush, warm water and mild dish soap in straight lines, and soak bird droppings rather than scraping them."
+  },
+  {
+   "icon": "sparkles",
+   "title": "Rinse and dry",
+   "text": "Rinse off all soap, then squeegee or wipe with microfiber so hard water does not leave mineral deposits."
+  }
+ ],
+ "url": "/how-to-clean-solar-panels-safely/"
+}
