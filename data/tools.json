@@ -1,15 +1,15 @@
 [
   {
-    "label": "Battery Calc",
+    "label": "Battery Calculator",
     "url": "/solar-battery-calculator/",
-    "icon": "☀️",
+    "icon": "🔋",
     "match": [
       "battery"
     ],
     "desc": "Size the battery bank you need to keep power flowing after dark."
   },
   {
-    "label": "Savings Calc",
+    "label": "Savings Calculator",
     "url": "/solar-savings-calculator/",
     "icon": "☀️",
     "match": [
