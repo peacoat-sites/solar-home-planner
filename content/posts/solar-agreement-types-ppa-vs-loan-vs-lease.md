@@ -90,6 +90,4 @@ A [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=emporia+
 
 The decision isn't which structure is universally best. It's which structure fits your tax situation, your time horizon in the house, your tolerance for contract complexity, and your honest assessment of the company you're signing with for the next two decades. Get three quotes. Read the escalator clause. Ask for the cash price. That's most of the battle right there.
 
-## Sources
-
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

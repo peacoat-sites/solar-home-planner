@@ -111,6 +111,4 @@ One timing note: some states require a final electrical inspection before the sy
 
 Building new with solar is one of the most financially sound energy decisions you can make, but only if you plan it deliberately. The window where walls are open and trades are on site is brief. Use it. Every decision you make now, from conduit runs to roof orientation to panel choice, gets locked in concrete, literally and figuratively, once construction closes. Treating solar as part of the home's design, rather than as an accessory bolted on after the fact, typically produces better outcomes.
 
-## Sources
-
 *Photo: [Gustavo Fring](https://www.pexels.com/@gustavo-fring) via Pexels*

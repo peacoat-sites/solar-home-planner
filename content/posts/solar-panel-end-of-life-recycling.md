@@ -95,7 +95,6 @@ Leased or PPA systems are a separate case: the owner, not you, is responsible fo
 - [U.S. Department of Energy, Solar Energy Technologies Office](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Homeowner guidance and recycling research programs.
 - [SEIA (Solar Energy Industries Association)](https://seia.org/initiatives/solar-recycling): Industry recycling program and a directory of recyclers.
 - [Washington State Department of Ecology](https://ecology.wa.gov/): Information on the state's solar panel stewardship program.
-- Your state environmental agency: Current rules on universal waste and disposal in your jurisdiction.
 
 
 *Photo: [Willians Huerta](https://www.pexels.com/@willians-huerta-2157111846) via Pexels*
