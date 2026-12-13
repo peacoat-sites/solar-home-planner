@@ -5,7 +5,7 @@ image: "/img/heroes/10308492.jpg"
 draft: false
 description: "DIY solar for shed or outbuilding: Learn how to install affordable solar panels on your shed or outbuilding. Complete guide with tips and best practices."
 categories: ["DIY Solar"]
-tags: ["solar", "shed", "outbuilding"]
+tags: ["diy installation", "off-grid"]
 slug: "diy-solar-for-shed-or-outbuilding"
 affiliate_disclosure: true
 faqs:

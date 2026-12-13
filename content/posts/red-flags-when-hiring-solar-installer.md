@@ -6,7 +6,7 @@ draft: true
 description: "Avoid costly mistakes with your solar investment. Discover the top red flags when hiring a solar installer to protect your home and ensure a quality installatio"
 image: "/img/heroes/7654405.jpg"
 categories: ["Solar Contractor Selection"]
-tags: ["flags", "when", "hiring", "solar", "installer"]
+tags: ["installer selection", "contracts"]
 slug: "red-flags-when-hiring-solar-installer"
 affiliate_disclosure: true
 faqs:

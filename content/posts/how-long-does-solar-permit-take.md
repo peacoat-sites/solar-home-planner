@@ -5,7 +5,7 @@ draft: false
 description: "Learn how long solar permits typically take and what affects approval timelines. Get realistic expectations for your residential installation."
 image: "/img/heroes/9875405.jpg"
 categories: ["Solar Permits & HOA"]
-tags: ["long", "does", "solar", "permit", "take"]
+tags: ["permits", "state policies"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

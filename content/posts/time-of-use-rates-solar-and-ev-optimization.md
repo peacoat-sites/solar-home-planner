@@ -5,7 +5,7 @@ draft: false
 description: "Learn how time of use rates work with solar panels and EVs to slash your electricity bill by charging and exporting power at the right hours."
 image: "/img/heroes/9800026.jpg"
 categories: ["Solar and EV Charging"]
-tags: ["time", "rates", "solar", "optimization"]
+tags: ["utility policy", "ev charging"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

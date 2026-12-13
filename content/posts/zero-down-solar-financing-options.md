@@ -5,7 +5,7 @@ draft: false
 description: "Discover zero down solar financing options that make going solar affordable with no upfront costs. Compare loans, leases, and PPAs to find your best fit today."
 image: "/img/heroes/6961091.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["zero", "down", "solar", "financing", "options"]
+tags: ["financing", "solar costs"]
 slug: "zero-down-solar-financing-options"
 affiliate_disclosure: true
 faqs:

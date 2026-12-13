@@ -5,7 +5,7 @@ draft: false
 description: "California solar incentives in 2026, now that the federal credit has ended: net billing under NEM 3.0, battery rebates, property tax treatment and financing."
 image: "/img/heroes/9229396.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["solar", "incentives", "California", "2026"]
+tags: ["state policies", "incentives", "utility policy", "tax credits"]
 slug: "solar-incentives-california"
 affiliate_disclosure: true
 faqs:

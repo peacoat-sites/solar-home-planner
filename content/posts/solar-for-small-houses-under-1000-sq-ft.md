@@ -6,7 +6,7 @@ draft: false
 description: "Learn how solar panels work for small houses, including system sizing, costs, and whether solar makes sense for your compact home."
 image: "/img/heroes/6628274.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "small", "houses", "under", "1000"]
+tags: ["alternative homes", "system sizing"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

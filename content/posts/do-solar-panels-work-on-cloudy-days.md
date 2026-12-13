@@ -5,7 +5,7 @@ draft: false
 description: "Yes, solar panels still generate electricity on cloudy days, though at reduced efficiency. Learn how weather affects solar output and whether they're worth it y"
 image: "/img/heroes/15922991.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["solar", "panels", "work", "cloudy", "days"]
+tags: ["weather performance", "production estimates"]
 slug: "do-solar-panels-work-on-cloudy-days"
 affiliate_disclosure: true
 faqs:

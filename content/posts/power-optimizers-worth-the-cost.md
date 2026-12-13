@@ -6,7 +6,7 @@ draft: false
 description: "Determine if power optimizers justify their $1,500-$3,200 cost. Compare efficiency gains and long-term savings for your solar system."
 image: "/img/heroes/33379360.jpg"
 categories: ["Solar Equipment Deep Dives"]
-tags: ["power", "optimizers", "worth", "cost"]
+tags: ["inverters", "solar costs"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

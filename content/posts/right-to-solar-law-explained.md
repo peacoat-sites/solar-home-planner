@@ -5,7 +5,7 @@ image: "/img/heroes/32266781.jpg"
 draft: false
 description: "Right to solar law explained: Learn about renewable energy rights, property laws, and how these regulations protect your ability to install solar panels."
 categories: ["Solar Permits & HOA"]
-tags: ["right", "solar", "explained"]
+tags: ["solar rights", "state policies"]
 slug: "right-to-solar-law-explained"
 affiliate_disclosure: true
 faqs:

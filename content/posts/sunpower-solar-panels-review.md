@@ -6,7 +6,7 @@ draft: false
 description: "SunPower solar panels deliver industry-leading efficiency and durability. Compare performance specs, warranty coverage, and real-world costs."
 image: "/img/heroes/9875416.jpg"
 categories: ["Solar Equipment Deep Dives"]
-tags: ["sunpower", "solar", "panels", "review"]
+tags: ["panel types", "warranty", "solar costs"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

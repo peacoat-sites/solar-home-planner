@@ -5,7 +5,7 @@ draft: false
 description: "Discover how a whole home solar backup system keeps your power on during outages, saves money on energy bills, and provides clean, reliable electricity year-rou"
 image: "/img/heroes/9799767.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["whole", "home", "solar", "backup", "system"]
+tags: ["home backup", "battery storage"]
 slug: "whole-home-solar-backup-system"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: false
 description: "Discover permit requirements, inspection rules, and regulations for installing solar panels yourself. Know the legal steps before you start."
 image: "/img/heroes/38041368.jpg"
 categories: ["DIY Solar"]
-tags: ["solar", "legal", "requirements"]
+tags: ["permits", "diy installation"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

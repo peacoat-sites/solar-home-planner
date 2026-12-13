@@ -5,7 +5,7 @@ draft: false
 description: "Discover which states offer the best solar energy savings through top incentives, net metering policies, and abundant sunshine to maximize your investment."
 image: "/img/heroes/15751120.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["best", "states", "solar", "energy", "savings"]
+tags: ["state policies", "incentives"]
 slug: "best-states-for-solar-energy-savings"
 affiliate_disclosure: true
 faqs:

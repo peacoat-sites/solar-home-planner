@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best EV charger for your solar home. Compare top-rated options, key features, and compatibility tips to maximize clean energy savings for your elec"
 image: "/img/heroes/27355827.jpg"
 categories: ["Solar and EV Charging"]
-tags: ["best", "charger", "solar", "home"]
+tags: ["ev charging", "solar costs"]
 slug: "best-ev-charger-for-solar-home"
 affiliate_disclosure: true
 faqs:

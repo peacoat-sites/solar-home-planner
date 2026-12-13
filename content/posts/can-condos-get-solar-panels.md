@@ -5,7 +5,7 @@ draft: false
 description: "Discover if your condo can go solar. Learn about HOA rules, shared solar programs, rooftop options, and how condo owners can save on energy bills with solar pow"
 image: "/img/heroes/7108469.jpg"
 categories: ["Solar for Home Types"]
-tags: ["condos", "solar", "panels"]
+tags: ["renters and condos", "solar rights"]
 slug: "can-condos-get-solar-panels"
 affiliate_disclosure: true
 faqs:

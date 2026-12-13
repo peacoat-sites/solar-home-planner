@@ -5,7 +5,7 @@ draft: false
 description: "Protect your solar panels from birds and critters with professional proofing solutions. Learn about mesh guards, clips, and installation options."
 image: "/img/heroes/10954905.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["solar", "bird", "proofing", "critter", "guard"]
+tags: ["maintenance", "panel damage"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

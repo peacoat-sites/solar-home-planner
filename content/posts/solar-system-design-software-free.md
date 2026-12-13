@@ -6,7 +6,7 @@ draft: false
 description: "Discover free solar design tools that eliminate expensive software costs. Compare features, ease of use, and accuracy for your residential or commercial project"
 image: "/img/heroes/38021376.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["solar", "system", "design", "software", "free"]
+tags: ["system sizing", "solar costs"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

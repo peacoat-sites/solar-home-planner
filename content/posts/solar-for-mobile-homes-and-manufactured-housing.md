@@ -5,7 +5,7 @@ draft: false
 description: "Discover how solar panels can work for mobile and manufactured homes. Learn about installation options, costs, incentives, and energy savings for your property."
 image: "/img/heroes/7693244.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "mobile", "homes", "manufactured", "housing"]
+tags: ["alternative homes", "incentives"]
 slug: "solar-for-mobile-homes-and-manufactured-housing"
 affiliate_disclosure: true
 faqs:

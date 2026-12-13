@@ -5,7 +5,7 @@ draft: false
 description: "Learn what an interconnection agreement with a utility means, how it works, and why it matters for connecting solar or other energy systems to the grid."
 image: "/img/heroes/12174436.jpg"
 categories: ["Solar Permits & HOA"]
-tags: ["interconnection", "agreement", "utility", "what", "means"]
+tags: ["utility policy", "permits"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

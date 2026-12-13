@@ -6,7 +6,7 @@ draft: true
 description: "Discover the top reasons your solar panels are producing less energy today, from cloud cover and shading to dirty panels and seasonal changes, plus easy fixes."
 image: "/img/heroes/9799762.jpg"
 categories: ["Solar Monitoring & Apps"]
-tags: ["solar", "production", "today"]
+tags: ["weather performance", "shade and orientation"]
 slug: "why-is-my-solar-production-low-today"
 affiliate_disclosure: true
 faqs:

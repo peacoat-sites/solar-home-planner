@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to install solar panels in Colorado, including costs, incentives, best practices, and what to expect from Colorado's climate and energy market."
 image: "/img/heroes/38021376.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["solar", "panels", "colorado", "guide"]
+tags: ["state policies", "incentives"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

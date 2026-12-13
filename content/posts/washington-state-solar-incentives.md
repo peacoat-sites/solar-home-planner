@@ -5,7 +5,7 @@ draft: false
 description: "Explore current solar incentives, tax credits, and rebate programs available to Washington homeowners and businesses installing solar energy systems."
 image: "/img/heroes/28374678.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["washington", "state", "solar", "incentives"]
+tags: ["incentives", "tax credits", "state policies"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

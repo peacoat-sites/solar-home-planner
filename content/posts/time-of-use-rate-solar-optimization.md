@@ -6,7 +6,7 @@ draft: false
 description: "Optimize your solar system for time of use electricity rates. Learn how to maximize savings during peak pricing hours."
 image: "/img/heroes/20433881.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["time", "rate", "solar", "optimization"]
+tags: ["utility policy", "battery storage"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

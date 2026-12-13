@@ -5,7 +5,7 @@ draft: false
 description: "Discover how to set up a solar powered EV charging station at home. Save money, reduce emissions, and charge your electric vehicle with clean, renewable energy."
 image: "/img/heroes/34800670.jpg"
 categories: ["Solar and EV Charging"]
-tags: ["solar", "powered", "charging", "station", "home"]
+tags: ["ev charging", "system sizing"]
 slug: "solar-powered-ev-charging-station-home"
 affiliate_disclosure: true
 faqs:

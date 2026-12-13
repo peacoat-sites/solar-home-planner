@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to read a solar proposal with confidence. Understand system size, costs, savings estimates, and key terms before signing any solar energy agreement."
 image: "/img/heroes/7054517.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["read", "solar", "proposal"]
+tags: ["contracts", "solar costs"]
 slug: "how-to-read-a-solar-proposal"
 affiliate_disclosure: true
 author: "Stephanie Walsh"

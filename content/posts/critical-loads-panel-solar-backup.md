@@ -5,7 +5,7 @@ draft: false
 description: "Learn how a critical loads panel works with solar backup systems to keep essential home circuits powered during outages and reduce energy costs."
 image: "/img/heroes/8853509.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["critical", "loads", "panel", "solar", "backup"]
+tags: ["home backup", "battery storage"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

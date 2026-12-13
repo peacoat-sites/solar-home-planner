@@ -6,7 +6,7 @@ draft: true
 description: "Discover how much battery storage your off grid home needs. Learn key factors like energy usage, backup days, and system size to choose the right battery bank."
 image: "/img/heroes/37177070.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["much", "battery", "storage", "grid", "home"]
+tags: ["battery storage", "off-grid"]
 slug: "how-much-battery-storage-for-off-grid-home"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Discover the average solar panel installation costs for shingle roofs, what affects pricing, and how to save money with tax credits and incentives."
 image: "/img/heroes/27863809.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "shingle", "roof", "cost"]
+tags: ["roof types", "solar costs"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

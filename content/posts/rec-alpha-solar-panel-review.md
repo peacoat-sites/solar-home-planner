@@ -6,7 +6,7 @@ draft: false
 description: "REC Alpha solar panel review covering 430W output, efficiency ratings, and 2026 performance projections for residential installations."
 image: "/img/heroes/9800003.jpg"
 categories: ["Solar Equipment Deep Dives"]
-tags: ["alpha", "solar", "panel", "review"]
+tags: ["panel types", "production estimates"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

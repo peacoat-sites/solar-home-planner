@@ -6,7 +6,7 @@ draft: true
 description: "Install solar panels yourself with our comprehensive DIY guide. Learn step-by-step instructions, safety tips, tools needed, and cost savings. Start today!"
 image: "/img/heroes/14384695.jpg"
 categories: ["DIY Solar"]
-tags: ["solar", "panel", "installation", "guide"]
+tags: ["diy installation", "solar costs"]
 slug: "diy-solar-panel-installation-guide"
 affiliate_disclosure: true
 faqs:

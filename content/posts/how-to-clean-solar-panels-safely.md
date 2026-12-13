@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to clean solar panels safely with simple tools and steps. Keep your panels efficient and avoid damage with our easy-to-follow cleaning guide."
 image: "/img/heroes/29206499.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["clean", "solar", "panels", "safely"]
+tags: ["maintenance", "panel damage"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

@@ -5,7 +5,7 @@ image: "/img/heroes/12923395.jpg"
 draft: false
 description: "Off-grid solar DIY setup guide: Learn how to design, install, and maintain your own solar power system for complete energy independence and savings."
 categories: ["DIY Solar"]
-tags: ["grid", "solar", "setup"]
+tags: ["off-grid", "diy installation", "maintenance"]
 slug: "off-grid-solar-diy-setup"
 affiliate_disclosure: true
 faqs:

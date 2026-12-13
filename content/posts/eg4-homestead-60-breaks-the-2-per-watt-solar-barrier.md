@@ -5,7 +5,7 @@ draft: false
 description: "EG4 Homestead 60 solar system achieves breakthrough pricing under $2 per watt. Learn how this affordable solar solution is revolutionizing home energy independe"
 image: "/img/heroes/11645013.jpg"
 categories: ["trending"]
-tags: ["homestead", "breaks", "$2-per-watt", "solar", "barrier"]
+tags: ["solar costs", "off-grid"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

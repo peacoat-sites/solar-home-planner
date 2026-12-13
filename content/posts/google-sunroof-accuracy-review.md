@@ -5,7 +5,7 @@ draft: false
 description: "We tested Google Project Sunroof against real solar quotes and satellite data to see how accurate its roof solar estimates really are in 2024."
 image: "/img/heroes/9875447.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["google", "sunroof", "accuracy", "review"]
+tags: ["production estimates", "shade and orientation"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

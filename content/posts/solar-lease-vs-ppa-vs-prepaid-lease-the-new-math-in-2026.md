@@ -7,7 +7,7 @@ draft: true
 description: "Explore the differences between solar leases, PPAs, and prepaid leases in 2026. Compare costs, benefits, and savings to find the best solar financing option for"
 image: "/img/heroes/12284244.jpg"
 categories: ["trending"]
-tags: ["solar", "lease", "prepaid", "lease:", "math"]
+tags: ["financing", "contracts", "solar costs"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

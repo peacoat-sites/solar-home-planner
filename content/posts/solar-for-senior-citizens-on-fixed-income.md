@@ -6,7 +6,7 @@ draft: false
 description: "Explore affordable solar options for senior citizens on fixed incomes, including financing programs, tax credits, and installation assistance."
 image: "/img/heroes/8791184.jpg"
 categories: ["Solar Access & Community"]
-tags: ["solar", "senior", "citizens", "fixed", "income"]
+tags: ["low-income assistance", "financing"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

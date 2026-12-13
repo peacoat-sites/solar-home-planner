@@ -6,7 +6,7 @@ draft: false
 description: "Discover how homeowners can access solar grants and state incentives worth thousands. Learn eligibility requirements and application deadlines."
 image: "/img/heroes/9875683.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["solar", "grants", "homeowners"]
+tags: ["incentives", "state policies"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

@@ -6,7 +6,7 @@ draft: true
 description: "Compare microinverters vs string inverters on cost, efficiency, shading performance, and reliability to find the best solar inverter for your home or business."
 image: "/img/heroes/37860727.jpg"
 categories: ["Solar Equipment Deep Dives"]
-tags: ["microinverter", "string", "inverter", "comparison"]
+tags: ["inverters", "shade and orientation"]
 slug: "microinverter-vs-string-inverter-comparison"
 affiliate_disclosure: true
 faqs:

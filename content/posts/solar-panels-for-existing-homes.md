@@ -5,7 +5,7 @@ draft: false
 description: "Discover how to add solar panels to your existing home. Learn about costs, installation options, savings on energy bills, and how to choose the right system for"
 image: "/img/heroes/7693721.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "panels", "existing", "homes"]
+tags: ["system sizing", "solar costs"]
 slug: "solar-panels-for-existing-homes"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Find out what size solar system you need for a 2000 sq ft home. Learn about average energy usage, panel requirements, and costs to power your house efficiently."
 image: "/img/heroes/6961088.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["what", "size", "solar", "system", "2000"]
+tags: ["system sizing", "solar costs"]
 slug: "what-size-solar-system-for-2000-sq-ft-house"
 affiliate_disclosure: true
 faqs:

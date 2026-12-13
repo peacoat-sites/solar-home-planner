@@ -5,7 +5,7 @@ draft: false
 description: "Compare off grid solar vs grid tied systems to find the best fit for your home. Explore costs, reliability, energy independence, and key pros and cons."
 image: "/img/heroes/10957000.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["grid", "solar", "grid", "tied", "comparison"]
+tags: ["off-grid", "solar costs"]
 slug: "off-grid-solar-vs-grid-tied-comparison"
 affiliate_disclosure: true
 faqs:

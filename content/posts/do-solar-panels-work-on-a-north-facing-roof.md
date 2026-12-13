@@ -6,7 +6,7 @@ draft: true
 description: "North facing solar panels can still generate usable electricity. Learn how much output to expect, when it makes sense, and how to maximise your return."
 image: "/img/heroes/9638475.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "panels", "work", "north", "facing"]
+tags: ["shade and orientation", "production estimates"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

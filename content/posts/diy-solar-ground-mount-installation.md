@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to install a solar ground mount yourself. Step-by-step instructions, tools needed, and expert tips for a secure foundation setup."
 image: "/img/heroes/6961122.jpg"
 categories: ["DIY Solar"]
-tags: ["solar", "ground", "mount", "installation"]
+tags: ["diy installation", "shade and orientation"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

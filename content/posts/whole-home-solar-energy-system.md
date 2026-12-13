@@ -5,7 +5,7 @@ draft: false
 description: "Discover how a whole home solar energy system works, cuts electricity bills, and powers every appliance with clean renewable energy year-round."
 image: "/img/heroes/16427010.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["whole", "home", "solar", "energy", "system"]
+tags: ["system sizing", "production estimates"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

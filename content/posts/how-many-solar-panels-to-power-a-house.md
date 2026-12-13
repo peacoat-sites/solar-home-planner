@@ -5,7 +5,7 @@ draft: false
 description: "Find out exactly how many solar panels your home needs. We break down average usage, panel wattage, and key factors to help you plan your solar installation."
 image: "/img/heroes/31980770.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["many", "solar", "panels", "power", "house"]
+tags: ["system sizing", "production estimates"]
 slug: "how-many-solar-panels-to-power-a-house"
 affiliate_disclosure: true
 faqs:

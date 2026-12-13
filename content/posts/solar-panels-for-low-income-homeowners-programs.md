@@ -6,7 +6,7 @@ draft: true
 description: "Discover solar panel programs designed for low income homeowners. Learn how to access grants, incentives, and subsidies to reduce energy costs and install solar"
 image: "/img/heroes/14614021.jpg"
 categories: ["Solar Access & Community"]
-tags: ["solar", "panels", "income", "homeowners", "programs"]
+tags: ["low-income assistance", "incentives"]
 slug: "solar-panels-for-low-income-homeowners-programs"
 affiliate_disclosure: true
 faqs:

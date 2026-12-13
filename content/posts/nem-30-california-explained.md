@@ -5,7 +5,7 @@ draft: false
 description: "Learn how NEM 3.0 changes solar billing in California, how it affects your savings, and what homeowners need to know before going solar under the new rules."
 image: "/img/heroes/11658940.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["California", "explained"]
+tags: ["state policies", "utility policy"]
 slug: "nem-30-california-explained"
 affiliate_disclosure: true
 faqs:

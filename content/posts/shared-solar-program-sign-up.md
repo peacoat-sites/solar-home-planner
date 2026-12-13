@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to join a shared solar program in your area, save on electricity bills, and start benefiting from community solar with no panels required."
 image: "/img/heroes/4254158.jpg"
 categories: ["Solar Access & Community"]
-tags: ["shared", "solar", "program", "sign"]
+tags: ["community solar", "renters and condos"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

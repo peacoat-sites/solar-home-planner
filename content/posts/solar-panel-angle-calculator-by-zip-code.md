@@ -6,7 +6,7 @@ draft: false
 description: "Calculate the best solar panel angle for your location using your zip code. Maximize energy production with precision angle recommendations."
 image: "/img/heroes/12224996.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["solar", "panel", "angle", "calculator", "code"]
+tags: ["shade and orientation", "system sizing"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

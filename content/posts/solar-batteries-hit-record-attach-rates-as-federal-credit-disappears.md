@@ -6,7 +6,7 @@ draft: true
 description: "Discover why solar battery attach rates are surging to record highs as the federal tax credit expires and homeowners rush to maximize savings before the deadlin"
 image: "/img/heroes/9875439.jpg"
 categories: ["trending"]
-tags: ["solar", "batteries", "record", "attach", "rates"]
+tags: ["battery storage", "tax credits"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

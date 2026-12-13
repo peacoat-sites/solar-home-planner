@@ -5,7 +5,7 @@ draft: false
 description: "Get a complete guide to the solar panel permit process. Learn requirements, timelines, and steps needed to install solar panels at your home or business."
 image: "/img/heroes/9229392.jpg"
 categories: ["Solar Permits & HOA"]
-tags: ["solar", "panel", "permit", "process", "explained"]
+tags: ["permits", "state policies"]
 slug: "solar-panel-permit-process-explained"
 affiliate_disclosure: true
 faqs:

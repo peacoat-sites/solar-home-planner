@@ -6,7 +6,7 @@ draft: false
 description: "Solar interconnection timelines can stretch 183 days. Learn what causes delays and how to speed up utility approval for your installation."
 image: "/img/heroes/9875415.jpg"
 categories: ["Solar Permits & HOA"]
-tags: ["utility", "interconnection", "timeline", "solar"]
+tags: ["permits", "utility policy"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

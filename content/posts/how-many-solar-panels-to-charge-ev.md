@@ -5,7 +5,7 @@ draft: false
 description: "Discover how many solar panels you need to charge your electric vehicle at home. We cover daily mileage, panel output, and setup tips to maximize savings."
 image: "/img/heroes/11331658.jpg"
 categories: ["Solar and EV Charging"]
-tags: ["many", "solar", "panels", "charge"]
+tags: ["ev charging", "system sizing"]
 slug: "how-many-solar-panels-to-charge-ev"
 affiliate_disclosure: true
 faqs:

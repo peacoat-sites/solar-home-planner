@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to mount solar panels on your roof as a DIY project. Step-by-step guide covering materials, tools, and installation techniques for homeowners."
 image: "/img/heroes/38041368.jpg"
 categories: ["DIY Solar"]
-tags: ["mount", "solar", "panels", "roof"]
+tags: ["diy installation", "roof types"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

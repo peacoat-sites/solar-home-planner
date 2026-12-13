@@ -6,7 +6,7 @@ draft: false
 description: "Learn what background checks solar installers need, why they matter for homeowners, and what to expect during the vetting process."
 image: "/img/heroes/33379360.jpg"
 categories: ["Solar Contractor Selection"]
-tags: ["solar", "installer", "background", "check", "tips"]
+tags: ["installer selection", "contracts"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

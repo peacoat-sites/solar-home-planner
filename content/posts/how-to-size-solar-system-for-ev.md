@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to properly size a solar system for your EV with our step-by-step guide covering energy needs, panel calculations, battery storage, and charging optio"
 image: "/img/heroes/4320475.jpg"
 categories: ["Solar and EV Charging"]
-tags: ["size", "solar", "system"]
+tags: ["system sizing", "ev charging"]
 slug: "how-to-size-solar-system-for-ev"
 affiliate_disclosure: true
 faqs:

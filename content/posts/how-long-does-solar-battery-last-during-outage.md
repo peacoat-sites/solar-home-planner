@@ -5,7 +5,7 @@ draft: false
 description: "Find out how long a solar battery lasts during a power outage based on battery capacity, home energy usage, and system size."
 image: "/img/heroes/2004164.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["long", "does", "solar", "battery", "last"]
+tags: ["battery storage", "home backup", "system sizing"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

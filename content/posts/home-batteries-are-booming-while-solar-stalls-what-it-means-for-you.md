@@ -6,7 +6,7 @@ draft: true
 description: "Home battery storage is growing fast while solar installations slow. Learn why this shift matters for your energy independence, costs, and renewable energy futu"
 image: "/img/heroes/38171120.jpg"
 categories: ["trending"]
-tags: ["home", "batteries", "booming", "while", "solar"]
+tags: ["battery storage", "solar costs"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to read a solar electricity bill, understand net metering credits, kilowatt-hour usage, and charges to maximize your solar savings."
 image: "/img/heroes/13963757.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["read", "solar", "electricity", "bill"]
+tags: ["utility policy", "production estimates"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

@@ -5,7 +5,7 @@ draft: false
 description: "Discover how to power your remote cabin with off grid solar energy. Learn system sizing, battery storage, and top components for reliable, sustainable electrici"
 image: "/img/heroes/35486171.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["grid", "solar", "remote", "cabin"]
+tags: ["off-grid", "system sizing", "battery storage"]
 slug: "off-grid-solar-for-remote-cabin"
 affiliate_disclosure: true
 faqs:

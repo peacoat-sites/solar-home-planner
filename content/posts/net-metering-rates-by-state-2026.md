@@ -5,7 +5,7 @@ draft: false
 description: "Discover net metering rates by state in 2026. Compare policies, compensation rates, and solar buyback programs to maximize your home solar energy savings."
 image: "/img/heroes/35790060.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["metering", "rates", "state", "2026"]
+tags: ["state policies", "utility policy", "incentives"]
 slug: "net-metering-rates-by-state"
 affiliate_disclosure: true
 faqs:

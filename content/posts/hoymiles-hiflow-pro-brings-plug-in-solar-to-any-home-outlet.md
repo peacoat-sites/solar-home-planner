@@ -6,7 +6,7 @@ draft: false
 description: "Hoymiles HiFlow Pro makes solar energy accessible with plug-in installation to standard home outlets. Learn how this innovative system works and its benefits."
 image: "/img/heroes/13963757.jpg"
 categories: ["trending"]
-tags: ["hoymiles", "hiflow", "brings", "plug-in", "solar"]
+tags: ["balcony solar", "inverters"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

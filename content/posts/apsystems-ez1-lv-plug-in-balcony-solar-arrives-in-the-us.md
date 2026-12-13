@@ -5,7 +5,7 @@ draft: false
 description: "APsystems EZ1-LV plug-in balcony solar panels now available in the US. Learn how this innovative microinverter system works and its benefits for renters."
 image: "/img/heroes/32652321.jpg"
 categories: ["trending"]
-tags: ["apsystems", "ez1-lv:", "plug-in", "balcony", "solar"]
+tags: ["balcony solar", "renters and condos", "inverters"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

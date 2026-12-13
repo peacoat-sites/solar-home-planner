@@ -6,7 +6,7 @@ draft: false
 description: "Understand what solar installer warranties actually cover. Learn protection limits, exclusions, and how to maximize your coverage for long-term savings."
 image: "/img/heroes/12243093.jpg"
 categories: ["Solar Contractor Selection"]
-tags: ["solar", "installer", "warranty", "what", "covered"]
+tags: ["warranty", "installer selection"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

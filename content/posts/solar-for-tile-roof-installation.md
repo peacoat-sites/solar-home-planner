@@ -6,7 +6,7 @@ draft: false
 description: "Learn how solar panels are installed on tile roofs, which mounting methods work best, and what homeowners should know before getting started."
 image: "/img/heroes/27863809.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "tile", "roof", "installation"]
+tags: ["roof types", "installer selection"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

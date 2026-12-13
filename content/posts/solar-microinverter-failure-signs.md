@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to spot a failing solar microinverter before it stops producing power. Common signs, what they mean, and when to call for repair."
 image: "/img/heroes/38171120.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["solar", "microinverter", "failure", "signs"]
+tags: ["inverters", "maintenance"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

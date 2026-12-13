@@ -5,7 +5,7 @@ draft: false
 description: "Discover how the SolarEdge monitoring platform tracks energy production, detects faults, and optimizes your solar system performance in this detailed review."
 image: "/img/heroes/25819964.jpg"
 categories: ["Solar Monitoring & Apps"]
-tags: ["solaredge", "monitoring", "platform", "review"]
+tags: ["monitoring", "inverters"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best batteries for off grid solar systems. Compare top lithium, AGM, and lead-acid options to find the perfect fit for your energy needs."
 image: "/img/heroes/4328296.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["best", "batteries", "grid", "solar"]
+tags: ["off-grid", "battery storage"]
 slug: "best-batteries-for-off-grid-solar"
 affiliate_disclosure: true
 faqs:

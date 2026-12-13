@@ -4,7 +4,7 @@ title: "Should You Go Solar This Year? Take the Readiness Quiz"
 description: "Wondering if this is the right year to add solar to your home? Take our 7-question readiness quiz to see how well the timing fits your roof, plans, and goals."
 slug: "should-you-go-solar-this-year"
 date: 2026-05-27T10:00:00+00:00
-tags: ["solar", "home solar", "solar readiness", "going solar", "solar quiz"]
+tags: ["solar costs", "incentives"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

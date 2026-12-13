@@ -5,7 +5,7 @@ draft: false
 description: "Discover if Panasonic EverVolt solar panels are worth it. We review efficiency, cost, warranty, and performance to help you decide for your home."
 image: "/img/heroes/16427010.jpg"
 categories: ["Solar Equipment Deep Dives"]
-tags: ["panasonic", "evervolt", "solar", "panel", "review"]
+tags: ["panel types", "warranty"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

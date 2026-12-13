@@ -6,7 +6,7 @@ draft: true
 description: "Learn the minimum components needed for an off grid solar system including panel size, battery capacity, inverter specs, and charge controller ratings."
 image: "/img/heroes/5322775.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["grid", "solar", "minimum", "system", "requirements"]
+tags: ["off-grid", "system sizing", "battery storage"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

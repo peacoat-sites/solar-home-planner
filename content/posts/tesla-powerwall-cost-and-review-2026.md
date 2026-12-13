@@ -5,7 +5,7 @@ draft: false
 description: "Discover the Tesla Powerwall cost in 2026, including installation fees, savings potential, and an honest review to help you decide if it's worth the investment."
 image: "/img/heroes/27243718.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["Tesla", "powerwall", "cost", "review", "2026"]
+tags: ["battery storage", "solar costs"]
 slug: "tesla-powerwall-cost-and-review"
 affiliate_disclosure: true
 faqs:

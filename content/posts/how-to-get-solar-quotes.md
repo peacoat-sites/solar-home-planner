@@ -6,7 +6,7 @@ draft: true
 description: "Get free solar quotes from trusted installers and compare prices, panel options, and savings. Learn how to find the best solar deal for your home today."
 image: "/img/heroes/7518958.jpg"
 categories: ["Solar Contractor Selection"]
-tags: ["solar", "quotes"]
+tags: ["solar costs", "installer selection"]
 slug: "how-to-get-solar-quotes"
 affiliate_disclosure: true
 faqs:

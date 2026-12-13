@@ -6,7 +6,7 @@ draft: false
 description: "Compare Enphase and SolarEdge inverters by cost, efficiency, and performance. See which solar inverter technology delivers better long-term returns."
 image: "/img/heroes/9875422.jpg"
 categories: ["Solar Equipment Deep Dives"]
-tags: ["enphase", "solaredge", "inverter"]
+tags: ["inverters", "solar costs"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

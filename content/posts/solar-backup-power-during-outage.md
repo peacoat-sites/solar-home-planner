@@ -6,7 +6,7 @@ draft: true
 description: "Stay powered during outages with solar backup systems. Learn how solar panels and battery storage keep your home running when the grid goes down. Get started to"
 image: "/img/heroes/3639037.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["solar", "backup", "power", "during", "outage"]
+tags: ["home backup", "battery storage"]
 slug: "solar-backup-power-during-outage"
 affiliate_disclosure: true
 faqs:

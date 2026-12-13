@@ -5,7 +5,7 @@ draft: false
 description: "HOA solar panel rules guide homeowners through regulations, approval processes, and legal requirements for installing solar panels in your community."
 image: "/img/heroes/18306342.jpg"
 categories: ["Solar Permits & HOA"]
-tags: ["solar", "panel", "rules"]
+tags: ["solar rights", "renters and condos"]
 slug: "hoa-solar-panel-rules"
 affiliate_disclosure: true
 faqs:

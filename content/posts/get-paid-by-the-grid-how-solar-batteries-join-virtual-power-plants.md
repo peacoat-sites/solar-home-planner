@@ -5,7 +5,7 @@ draft: false
 description: "Get Paid by the Grid: How Solar Batteries Join Virtual Power Plants Discover how solar battery owners earn money through virtual power plants. Learn energy tra"
 image: "/img/heroes/9875423.jpg"
 categories: ["trending"]
-tags: ["paid", "grid:", "solar", "batteries", "join"]
+tags: ["battery storage", "incentives"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

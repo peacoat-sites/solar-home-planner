@@ -7,7 +7,7 @@ draft: true
 description: "Solar panels do produce power in winter, but how much? Learn what affects output in cold months and how to keep your system running efficiently."
 image: "/img/heroes/5987512.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "panels", "work", "winter"]
+tags: ["weather performance", "production estimates"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

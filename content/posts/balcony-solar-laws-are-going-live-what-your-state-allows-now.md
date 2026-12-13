@@ -5,7 +5,7 @@ draft: false
 description: "Discover what balcony solar laws allow in your state right now. Learn the latest rules, restrictions, and opportunities for installing plug-in solar panels wher"
 image: "/img/heroes/34147750.jpg"
 categories: ["trending"]
-tags: ["balcony", "solar", "laws", "going", "live:"]
+tags: ["balcony solar", "state policies", "renters and condos"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

@@ -7,7 +7,7 @@ draft: true
 description: "Discover how the LIHEAP solar assistance program helps low-income households save on energy costs and why most eligible families aren't taking advantage."
 image: "/img/heroes/9875411.jpg"
 categories: ["Solar Access & Community"]
-tags: ["liheap", "solar", "assistance", "program"]
+tags: ["low-income assistance", "incentives"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

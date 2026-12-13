@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best solar monitoring apps reviewed for performance, ease of use, and real-time data tracking to help you maximize your solar energy system's effic"
 image: "/img/heroes/7873559.jpg"
 categories: ["Solar Monitoring & Apps"]
-tags: ["solar", "monitoring", "apps", "best", "reviewed"]
+tags: ["monitoring", "production estimates"]
 slug: "solar-monitoring-apps-best-reviewed"
 affiliate_disclosure: true
 faqs:

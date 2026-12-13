@@ -5,7 +5,7 @@ description: "Compare estimated annual solar production and electricity savings 
 slug: "solar-production-by-state"
 date: 2026-05-28T09:00:00+00:00
 categories: ["Solar Planning Tools"]
-tags: ["solar", "savings", "production", "by state"]
+tags: ["production estimates", "weather performance"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

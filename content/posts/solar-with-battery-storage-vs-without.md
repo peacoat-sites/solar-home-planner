@@ -5,7 +5,7 @@ draft: false
 description: "Discover the key differences between solar with battery storage and without. Compare costs, energy independence, and savings to find the best solar setup for yo"
 image: "/img/heroes/9799706.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["solar", "with", "battery", "storage", "without"]
+tags: ["battery storage", "home backup"]
 slug: "solar-with-battery-storage-vs-without"
 affiliate_disclosure: true
 faqs:

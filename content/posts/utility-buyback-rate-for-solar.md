@@ -5,7 +5,7 @@ draft: false
 description: "Discover how utility buyback rates for solar work, what affects your compensation, and how to maximize earnings when selling excess solar energy back to the gri"
 image: "/img/heroes/10885832.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["utility", "buyback", "rate", "solar"]
+tags: ["utility policy", "incentives"]
 slug: "utility-buyback-rate-for-solar"
 affiliate_disclosure: true
 faqs:

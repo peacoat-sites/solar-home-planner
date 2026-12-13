@@ -6,7 +6,7 @@ draft: true
 description: "Bifacial solar panels capture sunlight on both sides to boost energy output. Learn how they work, their benefits, and if they suit your home or business."
 image: "/img/heroes/11644973.jpg"
 categories: ["Solar Equipment Deep Dives"]
-tags: ["bifacial", "solar", "panels", "explained"]
+tags: ["panel types", "production estimates"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

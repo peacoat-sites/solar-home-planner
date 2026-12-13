@@ -5,7 +5,7 @@ draft: false
 description: "Discover how community solar works, letting renters and homeowners access clean, affordable solar energy without rooftop panels and save money on electricity bi"
 image: "/img/heroes/35425765.jpg"
 categories: ["Solar Access & Community"]
-tags: ["community", "solar", "works"]
+tags: ["community solar", "renters and condos"]
 slug: "community-solar-how-it-works"
 affiliate_disclosure: true
 faqs:

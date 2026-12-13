@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to monitor solar panel output with simple tools and techniques. Track energy production, spot issues early, and maximize your solar system's efficienc"
 image: "/img/heroes/8783541.jpg"
 categories: ["Solar Monitoring & Apps"]
-tags: ["monitor", "solar", "panel", "output"]
+tags: ["monitoring", "production estimates"]
 slug: "how-to-monitor-solar-panel-output"
 affiliate_disclosure: true
 faqs:

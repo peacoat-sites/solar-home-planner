@@ -6,7 +6,7 @@ draft: true
 description: "Diagnose and fix common solar inverter problems with our expert troubleshooting guide covering error codes, fault lights, connectivity issues, and performance d"
 image: "/img/heroes/8853536.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["solar", "inverter", "troubleshooting", "guide"]
+tags: ["inverters", "maintenance"]
 slug: "solar-inverter-troubleshooting-guide"
 affiliate_disclosure: true
 faqs:

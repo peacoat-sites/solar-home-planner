@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to safely remove snow from solar panels without causing damage. Practical techniques to maintain winter energy production."
 image: "/img/heroes/15922991.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["solar", "panel", "snow", "removal", "guide"]
+tags: ["maintenance", "weather performance"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

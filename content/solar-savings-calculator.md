@@ -8,7 +8,7 @@ slug: "solar-savings-calculator"
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 categories: ["Solar Cost & Savings"]
-tags: ["solar calculator", "solar savings", "payback period", "federal tax credit", "solar ROI"]
+tags: ["solar costs", "production estimates"]
 image: "https://images.pexels.com/photos/159397/solar-panel-array-power-sun-electricity-159397.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 ---
 

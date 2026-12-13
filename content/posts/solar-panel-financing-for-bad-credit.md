@@ -5,7 +5,7 @@ draft: false
 description: "Explore solar panel financing options for bad credit. Discover loans, leases, and programs that help you go solar regardless of your credit score."
 image: "/img/heroes/29206500.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["solar", "panel", "financing", "credit"]
+tags: ["financing", "solar costs"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

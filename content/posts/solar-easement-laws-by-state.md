@@ -6,7 +6,7 @@ draft: false
 description: "Learn how solar easement laws protect your right to sunlight across 38 states. Requirements, restrictions, and what homeowners need to know."
 image: "/img/heroes/27863809.jpg"
 categories: ["Solar Permits & HOA"]
-tags: ["solar", "easement", "laws", "state"]
+tags: ["solar rights", "state policies"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

@@ -6,7 +6,7 @@ draft: false
 description: "Comprehensive review of the Enphase IQ battery system, covering features, efficiency, installation, and real-world performance for home energy storage."
 image: "/img/heroes/27355839.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["enphase", "battery", "review"]
+tags: ["battery storage", "inverters"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

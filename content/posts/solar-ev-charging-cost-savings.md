@@ -5,7 +5,7 @@ draft: false
 description: "Save money charging your EV with solar power. Discover how combining solar panels with electric vehicle charging can slash energy bills and reduce your carbon f"
 image: "/img/heroes/35736772.jpg"
 categories: ["Solar and EV Charging"]
-tags: ["solar", "charging", "cost", "savings"]
+tags: ["ev charging", "solar costs"]
 slug: "solar-ev-charging-cost-savings"
 affiliate_disclosure: true
 faqs:

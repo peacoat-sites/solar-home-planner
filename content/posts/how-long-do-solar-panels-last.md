@@ -6,7 +6,7 @@ draft: true
 description: "Discover how long solar panels last, what affects their lifespan, and how to maximise performance so you get the most from your renewable energy investment."
 image: "/img/heroes/37372077.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["long", "solar", "panels", "last"]
+tags: ["maintenance", "warranty"]
 slug: "how-long-do-solar-panels-last"
 affiliate_disclosure: true
 faqs:

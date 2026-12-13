@@ -5,7 +5,7 @@ draft: false
 description: "Discover the top solar inverter brands with expert reviews, key features, efficiency ratings, and buying tips to power your home or business smarter."
 image: "/img/heroes/9875418.jpg"
 categories: ["Solar Equipment Deep Dives"]
-tags: ["best", "solar", "inverter", "brands", "reviewed"]
+tags: ["inverters", "solar costs"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

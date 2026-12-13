@@ -6,7 +6,7 @@ draft: true
 description: "Solar panels require minimal but essential maintenance. Learn what to clean, inspect, and monitor to keep your system running at peak efficiency."
 image: "/img/heroes/9875415.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["solar", "panels", "need", "maintenance"]
+tags: ["maintenance", "panel damage"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

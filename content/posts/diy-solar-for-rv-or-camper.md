@@ -5,7 +5,7 @@ draft: false
 description: "Install solar panels on your RV or camper with this step-by-step DIY guide. Save money and camp off-grid with reliable solar power anywhere."
 image: "/img/heroes/9875408.jpg"
 categories: ["DIY Solar"]
-tags: ["solar", "camper"]
+tags: ["diy installation", "off-grid"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

@@ -5,7 +5,7 @@ draft: false
 description: "Discover how the LG Chem RESU battery performs for home energy storage. We review capacity, efficiency, cost, and compatibility with solar systems."
 image: "/img/heroes/9875423.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["chem", "resu", "battery", "review"]
+tags: ["battery storage", "home backup"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

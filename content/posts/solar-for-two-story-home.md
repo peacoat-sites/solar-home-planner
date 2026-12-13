@@ -5,7 +5,7 @@ draft: false
 description: "Discover how solar panels work on two story homes, the benefits, costs, installation tips, and how to maximize energy savings for your multi-level property."
 image: "/img/heroes/7693686.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "for", "two", "story", "home"]
+tags: ["roof types", "solar costs"]
 slug: "solar-for-two-story-home"
 author: "David Torres"
 author_slug: "david-torres"

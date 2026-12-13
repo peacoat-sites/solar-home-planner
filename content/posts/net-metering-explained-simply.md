@@ -5,7 +5,7 @@ draft: false
 description: "Learn how net metering works, how it can lower your electricity bills, and why it matters for solar panel owners. A simple, clear guide for beginners."
 image: "/img/heroes/12274476.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["metering", "explained", "simply"]
+tags: ["utility policy", "incentives"]
 slug: "net-metering-explained-simply"
 affiliate_disclosure: true
 faqs:

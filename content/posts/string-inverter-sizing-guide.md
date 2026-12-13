@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to properly size a string inverter for your solar array with our step-by-step guide covering voltage, current, and efficiency calculations."
 image: "/img/heroes/38171111.jpg"
 categories: ["Solar Equipment Deep Dives"]
-tags: ["string", "inverter", "sizing", "guide"]
+tags: ["inverters", "system sizing"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

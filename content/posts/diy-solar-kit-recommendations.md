@@ -5,7 +5,7 @@ draft: false
 description: "DIY solar kit recommendations for off-grid living and home energy. Compare top-rated kits, installation tips, and cost savings for renewable power solutions."
 image: "/img/heroes/35673090.jpg"
 categories: ["DIY Solar"]
-tags: ["solar", "recommendations"]
+tags: ["diy installation", "off-grid"]
 slug: "diy-solar-kit-recommendations"
 affiliate_disclosure: true
 faqs:

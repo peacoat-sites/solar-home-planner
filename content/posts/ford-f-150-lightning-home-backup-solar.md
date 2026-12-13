@@ -6,7 +6,7 @@ draft: false
 description: "Discover how the Ford F-150 Lightning delivers backup power to your home during outages while integrating with solar energy systems."
 image: "/img/heroes/33083244.jpg"
 categories: ["Solar and EV Charging"]
-tags: ["ford", "f-150", "lightning", "home", "backup"]
+tags: ["home backup", "ev charging", "battery storage"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

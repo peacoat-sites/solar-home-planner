@@ -6,7 +6,7 @@ draft: true
 description: "Find the best solar company for your home with our expert tips. Learn what to look for, questions to ask, and red flags to avoid before signing any contract."
 image: "/img/heroes/7255382.jpg"
 categories: ["Solar Contractor Selection"]
-tags: ["choose", "solar", "company"]
+tags: ["installer selection", "contracts"]
 slug: "how-to-choose-a-solar-company"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "DIY solar for tiny homes: Learn how to install affordable solar panels, reduce energy costs, and achieve energy independence in your small space today."
 image: "/img/heroes/18306343.jpg"
 categories: ["DIY Solar"]
-tags: ["solar", "tiny", "home"]
+tags: ["alternative homes", "diy installation", "off-grid"]
 slug: "diy-solar-for-tiny-home"
 affiliate_disclosure: true
 faqs:

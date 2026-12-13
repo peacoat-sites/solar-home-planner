@@ -5,7 +5,7 @@ draft: false
 description: "Discover the true cost of solar plus battery storage systems. Compare prices, explore savings, and find out if this investment is right for your home."
 image: "/img/heroes/38040016.jpg"
 categories: ["Solar Equipment Deep Dives"]
-tags: ["solar", "plus", "battery", "storage", "cost"]
+tags: ["battery storage", "solar costs"]
 slug: "solar-plus-battery-storage-cost"
 affiliate_disclosure: true
 faqs:

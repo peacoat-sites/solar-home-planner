@@ -6,7 +6,7 @@ image: "/img/heroes/4320449.jpg"
 draft: true
 description: "Can HOA Deny Solar Panels? Learn about homeowner association restrictions, legal rights, and regulations governing residential solar panel installations."
 categories: ["Solar Permits & HOA"]
-tags: ["deny", "solar", "panels"]
+tags: ["solar rights", "renters and condos"]
 slug: "can-hoa-deny-solar-panels"
 affiliate_disclosure: true
 faqs:

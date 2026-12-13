@@ -6,7 +6,7 @@ draft: true
 description: "Discover how solar panels work on flat roof homes, the best mounting systems available, and how to maximize energy output with the ideal tilt angle for your set"
 image: "/img/heroes/7693200.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "flat", "roof", "homes"]
+tags: ["roof types", "shade and orientation"]
 slug: "solar-for-flat-roof-homes"
 affiliate_disclosure: true
 faqs:

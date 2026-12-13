@@ -6,7 +6,7 @@ draft: false
 description: "Learn how long solar panel installation actually takes, from permits to final inspection. Most residential systems are completed in 10-20 days."
 image: "/img/heroes/22032343.jpg"
 categories: ["Solar Contractor Selection"]
-tags: ["long", "does", "solar", "installation", "take"]
+tags: ["permits", "installer selection"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

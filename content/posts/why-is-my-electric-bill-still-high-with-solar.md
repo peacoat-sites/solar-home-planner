@@ -7,7 +7,7 @@ draft: true
 description: "Solar panels but still paying too much? Discover the most common reasons your electric bill stays high and what you can do to fix it fast."
 image: "/img/heroes/9875442.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["electric", "bill", "still", "high", "with"]
+tags: ["monitoring", "utility policy"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

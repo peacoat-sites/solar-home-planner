@@ -6,7 +6,7 @@ draft: true
 description: "Compare community solar vs rooftop solar to find the best option for your home. Learn about costs, savings, installation, and which fits your lifestyle."
 image: "/img/heroes/18012555.jpg"
 categories: ["Solar Access & Community"]
-tags: ["community", "solar", "rooftop", "solar"]
+tags: ["community solar", "solar costs"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to transfer a solar lease when selling your home. Understand your options, buyer requirements, and steps to ensure a smooth, successful property sale."
 image: "/img/heroes/32324897.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["transferring", "solar", "lease", "when", "selling"]
+tags: ["contracts", "financing"]
 slug: "transferring-solar-lease-when-selling-home"
 affiliate_disclosure: true
 faqs:

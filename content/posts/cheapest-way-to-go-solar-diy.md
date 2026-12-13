@@ -5,7 +5,7 @@ draft: false
 description: "Save money going solar with DIY installation tips. Discover the cheapest methods, best budget panels, and step-by-step guidance to cut energy costs and boost sa"
 image: "/img/heroes/14384697.jpg"
 categories: ["DIY Solar"]
-tags: ["cheapest", "solar"]
+tags: ["diy installation", "solar costs"]
 slug: "cheapest-way-to-go-solar-diy"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Best roof types for solar panels: asphalt shingles, metal, and flat roofs offer optimal installation. Learn which suits your home and maximizes energy efficienc"
 image: "/img/heroes/6814524.jpg"
 categories: ["Solar for Home Types"]
-tags: ["best", "roof", "type", "solar", "panels"]
+tags: ["roof types", "panel types"]
 slug: "best-roof-type-for-solar-panels"
 affiliate_disclosure: true
 faqs:

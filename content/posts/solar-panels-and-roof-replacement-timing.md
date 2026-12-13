@@ -6,7 +6,7 @@ draft: false
 description: "Learn when to replace your roof before installing solar panels. Avoid costly mistakes and maximize your energy investment with expert timing."
 image: "/img/heroes/9875679.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "panels", "roof", "replacement", "timing"]
+tags: ["roof types", "solar costs"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

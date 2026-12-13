@@ -5,7 +5,7 @@ draft: false
 description: "Discover the top solar panels for DIY installation in 2024. Compare efficiency, cost, and ease of setup to power your home with confidence and savings."
 image: "/img/heroes/12243093.jpg"
 categories: ["DIY Solar"]
-tags: ["best", "solar", "panels", "installation"]
+tags: ["diy installation", "panel types"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

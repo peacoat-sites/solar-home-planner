@@ -5,7 +5,7 @@ draft: false
 description: "Compare local vs national solar companies to find the best fit. Explore pricing, service, warranties, and support before signing any solar contract."
 image: "/img/heroes/4254159.jpg"
 categories: ["Solar Contractor Selection"]
-tags: ["local", "national", "solar", "company", "pros"]
+tags: ["installer selection", "warranty"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

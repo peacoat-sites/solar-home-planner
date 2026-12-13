@@ -6,7 +6,7 @@ draft: false
 description: "Learn how shade analysis tools optimize solar panel placement and efficiency. Discover real data on solar performance gains and installation costs."
 image: "/img/heroes/16427010.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["shade", "analysis", "tool", "solar"]
+tags: ["shade and orientation", "production estimates"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

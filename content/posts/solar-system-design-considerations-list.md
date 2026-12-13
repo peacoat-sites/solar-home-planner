@@ -6,7 +6,7 @@ draft: false
 description: "Plan your solar installation wisely. Learn the critical design factors that impact efficiency, cost, and long-term performance of residential solar systems."
 image: "/img/heroes/9875683.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["solar", "system", "design", "considerations", "list"]
+tags: ["system sizing", "shade and orientation"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

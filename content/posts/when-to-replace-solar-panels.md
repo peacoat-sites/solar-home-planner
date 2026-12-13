@@ -6,7 +6,7 @@ draft: false
 description: "Learn when solar panels need replacement, what causes degradation, and how to maximize your system's lifespan and energy production."
 image: "/img/heroes/29206500.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["when", "replace", "solar", "panels"]
+tags: ["maintenance", "panel damage"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

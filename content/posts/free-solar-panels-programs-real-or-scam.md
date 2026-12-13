@@ -5,7 +5,7 @@ draft: false
 description: "Wondering if free solar panel programs are legit or a scam? Discover the truth, how these offers work, and what to watch out for before signing up."
 image: "/img/heroes/31793873.jpg"
 categories: ["Solar Access & Community"]
-tags: ["free", "solar", "panels", "programs", "real"]
+tags: ["financing", "contracts"]
 slug: "free-solar-panels-programs-real-or-scam"
 affiliate_disclosure: true
 faqs:

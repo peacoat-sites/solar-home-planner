@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to file a solar panel warranty claim step by step. Discover what voids coverage, required documents, and how to get repairs or replacements fast."
 image: "/img/heroes/19895880.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["solar", "panel", "warranty", "claim", "process"]
+tags: ["warranty", "panel damage"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

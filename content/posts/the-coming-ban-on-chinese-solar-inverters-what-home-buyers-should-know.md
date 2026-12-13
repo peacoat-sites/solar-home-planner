@@ -5,7 +5,7 @@ draft: false
 description: "Discover how a potential ban on Chinese solar inverters could impact home buyers, property values, and solar investments before you purchase your next home."
 image: "/img/heroes/33751679.jpg"
 categories: ["trending"]
-tags: ["coming", "chinese", "solar", "inverters:", "what"]
+tags: ["inverters", "state policies", "solar costs"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

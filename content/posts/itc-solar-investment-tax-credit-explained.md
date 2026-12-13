@@ -6,7 +6,7 @@ draft: false
 description: "The 30% federal solar tax credit for homeowners ended for systems installed after 2025. Here's who can still claim it, how leases and PPAs fit in, and what's left."
 image: "/img/heroes/5816298.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["solar tax credit", "25D", "48E", "2026"]
+tags: ["tax credits", "incentives", "financing"]
 slug: "itc-solar-investment-tax-credit-explained"
 affiliate_disclosure: true
 faqs:

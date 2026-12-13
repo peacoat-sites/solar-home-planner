@@ -5,7 +5,7 @@ draft: false
 description: "Home Batteries at Walmart: What the Base Power Deal Means for You - Learn how Walmart's new battery partnership impacts home energy storage costs and availabili"
 image: "/img/heroes/32863135.jpg"
 categories: ["trending"]
-tags: ["home", "batteries", "walmart:", "what", "base"]
+tags: ["battery storage", "solar costs"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

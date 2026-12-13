@@ -5,7 +5,7 @@ draft: false
 description: "Learn why solar production estimates often miss the mark by 20-30% and how to get more accurate forecasts for your system."
 image: "/img/heroes/13199323.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["solar", "production", "estimate", "accurate"]
+tags: ["production estimates", "weather performance"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

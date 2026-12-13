@@ -5,7 +5,7 @@ draft: false
 description: "Discover what solar panel efficiency ratings mean, how they're measured, and why they matter when choosing the best panels for your home or business."
 image: "/img/heroes/6961122.jpg"
 categories: ["Solar Equipment Deep Dives"]
-tags: ["solar", "panel", "efficiency", "ratings", "explained"]
+tags: ["panel types", "production estimates"]
 slug: "solar-panel-efficiency-ratings-explained"
 affiliate_disclosure: true
 faqs:

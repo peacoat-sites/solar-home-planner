@@ -5,7 +5,7 @@ draft: false
 description: "Learn what to review in a solar contract before signing, including pricing, warranties, installation terms, and cancellation policies to protect your investment"
 image: "/img/heroes/7693199.jpg"
 categories: ["Solar Contractor Selection"]
-tags: ["solar", "contract", "what", "review", "before"]
+tags: ["contracts", "warranty"]
 slug: "solar-contract-what-to-review-before-signing"
 affiliate_disclosure: true
 faqs:

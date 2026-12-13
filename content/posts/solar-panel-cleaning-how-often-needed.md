@@ -6,7 +6,7 @@ draft: true
 description: "Learn how often solar panels need cleaning to maintain peak efficiency. Discover the best cleaning schedule based on location, weather, and panel type."
 image: "/img/heroes/8312917.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["solar", "panel", "cleaning", "often", "needed"]
+tags: ["maintenance", "weather performance"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

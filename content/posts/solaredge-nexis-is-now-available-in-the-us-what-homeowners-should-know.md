@@ -6,7 +6,7 @@ draft: false
 description: "SolarEdge Nexis hybrid inverter is now available in the US. Learn how this advanced technology can maximize your solar energy storage and home power independenc"
 image: "/img/heroes/4792512.jpg"
 categories: ["trending"]
-tags: ["solaredge", "nexis", "available", "what", "homeowners"]
+tags: ["inverters", "battery storage", "home backup"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

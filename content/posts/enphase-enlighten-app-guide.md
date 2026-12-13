@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to use the Enphase Enlighten app to track your solar system's performance, troubleshoot issues, and maximize energy production."
 image: "/img/heroes/4114778.jpg"
 categories: ["Solar Monitoring & Apps"]
-tags: ["enphase", "enlighten", "guide"]
+tags: ["monitoring", "inverters"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

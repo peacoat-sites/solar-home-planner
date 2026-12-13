@@ -5,7 +5,7 @@ draft: false
 description: "Discover everything you need to know about solar panels in Florida, including costs, incentives, top installers, and how much you can save on energy bills."
 image: "/img/heroes/33379364.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["solar", "panels", "Florida", "guide"]
+tags: ["state policies", "solar costs"]
 slug: "solar-panels-in-florida-guide"
 affiliate_disclosure: true
 faqs:

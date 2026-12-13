@@ -6,7 +6,7 @@ draft: false
 description: "Learn how bidirectional EV charging combined with solar panels lets you store energy, reduce grid dependency, and power your home during outages."
 image: "/img/heroes/27355835.jpg"
 categories: ["Solar and EV Charging"]
-tags: ["bidirectional", "charging", "with", "solar"]
+tags: ["ev charging", "home backup", "battery storage"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

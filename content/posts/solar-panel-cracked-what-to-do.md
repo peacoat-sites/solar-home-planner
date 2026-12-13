@@ -6,7 +6,7 @@ draft: true
 description: "Discovered a cracked solar panel? Learn what steps to take immediately, whether to repair or replace it, and how to stay safe and protect your investment."
 image: "/img/heroes/9229395.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["solar", "panel", "cracked", "what"]
+tags: ["panel damage", "warranty"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

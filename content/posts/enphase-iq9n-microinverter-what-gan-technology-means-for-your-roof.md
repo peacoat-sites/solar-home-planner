@@ -5,7 +5,7 @@ draft: false
 description: "Discover how Enphase IQ9N microinverter uses GaN technology to boost solar efficiency, reduce heat, and deliver more power from every panel on your roof."
 image: "/img/heroes/35454188.jpg"
 categories: ["trending"]
-tags: ["enphase", "iq9n", "microinverter:", "what", "technology"]
+tags: ["inverters", "panel types"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

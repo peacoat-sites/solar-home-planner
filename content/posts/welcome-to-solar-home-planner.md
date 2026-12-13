@@ -5,7 +5,7 @@ draft: false
 description: "Your complete guide to planning a home solar installation: from contractor selection to permits, EV charging, and off-grid systems."
 image: "/img/heroes/7693743.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["solar", "home solar", "solar planning", "solar guide"]
+tags: ["installer selection", "permits", "off-grid"]
 slug: "welcome-to-solar-home-planner"
 author: "Tom Bradley"
 author_slug: "tom-bradley"

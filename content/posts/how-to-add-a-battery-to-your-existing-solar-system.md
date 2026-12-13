@@ -5,7 +5,7 @@ draft: false
 description: "Discover how to add a battery to your existing solar system with our step-by-step guide. Store excess energy, reduce bills, and boost your energy independence t"
 image: "/img/heroes/19980221.jpg"
 categories: ["trending"]
-tags: ["battery", "your", "existing", "solar", "system"]
+tags: ["battery storage", "inverters"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

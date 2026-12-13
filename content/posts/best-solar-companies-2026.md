@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best solar companies of 2026. Compare top-rated installers by cost, efficiency, warranties, and customer reviews to find your perfect solar match."
 image: "/img/heroes/13199323.jpg"
 categories: ["Solar Contractor Selection"]
-tags: ["best", "solar", "companies", "2026"]
+tags: ["installer selection", "warranty"]
 slug: "best-solar-companies"
 affiliate_disclosure: true
 faqs:

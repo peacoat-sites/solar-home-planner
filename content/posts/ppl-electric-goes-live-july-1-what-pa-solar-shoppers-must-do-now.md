@@ -5,7 +5,7 @@ draft: false
 description: "Act fast before July 1: PPL Electric's new solar rules in Pennsylvania are changing net metering payouts. Learn what steps solar shoppers must take now to prote"
 image: "/img/heroes/137602.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["electric", "goes", "live", "july", "what"]
+tags: ["utility policy", "state policies"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to file a hail damage solar panel insurance claim, document evidence, work with adjusters, and maximize your payout for repairs or replacement."
 image: "/img/heroes/27873610.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["hail", "damage", "solar", "panels", "insurance"]
+tags: ["panel damage", "weather performance"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

@@ -5,7 +5,7 @@ draft: false
 description: "Check why your solar panels stopped working with our troubleshooting guide. Learn common causes, quick fixes, and when to call a professional for help."
 image: "/img/heroes/7644064.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["my", "solar", "panels", "stopped", "working"]
+tags: ["maintenance", "monitoring"]
 slug: "my-solar-panels-stopped-working-what-to-do"
 author: "Tom Bradley"
 author_slug: "tom-bradley"

@@ -6,7 +6,7 @@ draft: false
 description: "Compare top solar monitoring solutions designed for off-grid systems. Track battery health, power generation, and consumption in real time."
 image: "/img/heroes/8853509.jpg"
 categories: ["Solar Monitoring & Apps"]
-tags: ["best", "solar", "monitoring", "grid"]
+tags: ["monitoring", "off-grid"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

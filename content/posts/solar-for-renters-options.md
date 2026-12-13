@@ -5,7 +5,7 @@ draft: false
 description: "Discover practical solar energy options for renters, including community solar, portable panels, and lease agreements, to save money and reduce your carbon foot"
 image: "/img/heroes/8962342.jpg"
 categories: ["Solar Access & Community"]
-tags: ["solar", "renters", "options"]
+tags: ["renters and condos", "community solar"]
 slug: "solar-for-renters-options"
 affiliate_disclosure: true
 faqs:

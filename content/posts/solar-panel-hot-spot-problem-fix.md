@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to identify and fix solar panel hot spots to prevent damage, improve efficiency, and extend the lifespan of your solar energy system."
 image: "/img/heroes/4254161.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["solar", "panel", "spot", "problem"]
+tags: ["panel damage", "maintenance"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

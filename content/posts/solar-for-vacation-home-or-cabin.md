@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to power your cabin or vacation home with solar energy, from system sizing to installation costs and maintenance requirements."
 image: "/img/heroes/19030776.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "vacation", "home", "cabin"]
+tags: ["alternative homes", "off-grid"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to install solar panels on older homes from the 1950s and 1960s. Structural considerations, roof compatibility, and modern solutions for vintage house"
 image: "/img/heroes/6493442.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "panels", "homes", "1950s", "1960s"]
+tags: ["roof types", "permits"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

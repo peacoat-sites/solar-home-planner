@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to use Tesla Powerwall with EV charging, manage power demand, and maximize energy independence for your home and vehicle."
 image: "/img/heroes/12554289.jpg"
 categories: ["Solar and EV Charging"]
-tags: ["tesla", "powerwall", "charging", "together"]
+tags: ["battery storage", "ev charging", "home backup"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

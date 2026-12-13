@@ -5,7 +5,7 @@ draft: false
 description: "Discover the benefits of installing solar panels in new construction homes. Learn about costs, incentives, energy savings, and how to integrate solar from the s"
 image: "/img/heroes/7693740.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "panels", "construction", "homes"]
+tags: ["incentives", "solar costs"]
 slug: "solar-panels-for-new-construction-homes"
 affiliate_disclosure: true
 faqs:

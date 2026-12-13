@@ -5,7 +5,7 @@ draft: false
 description: "Find out what to do if your solar installer goes bankrupt, from protecting your warranty to completing unfinished installations and securing your investment."
 image: "/img/heroes/9875683.jpg"
 categories: ["trending"]
-tags: ["your", "solar", "installer", "went", "bankrupt:"]
+tags: ["warranty", "installer selection", "contracts"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

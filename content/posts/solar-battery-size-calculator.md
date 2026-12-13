@@ -6,7 +6,7 @@ draft: true
 description: "Calculate the right solar battery size for your home with our easy tool. Find out how many kWh you need based on usage, panels, and backup hours."
 image: "/img/heroes/9875422.jpg"
 categories: ["Off-Grid & Backup Power"]
-tags: ["solar", "battery", "size", "calculator"]
+tags: ["battery storage", "system sizing"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

@@ -6,7 +6,7 @@ draft: false
 description: "New solar tariffs take effect December 4. Learn how increased costs impact residential solar installation prices, incentives, and your savings potential."
 image: "/img/heroes/13199323.jpg"
 categories: ["trending"]
-tags: ["solar", "tariffs", "december", "what", "homeowners"]
+tags: ["solar costs", "incentives"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

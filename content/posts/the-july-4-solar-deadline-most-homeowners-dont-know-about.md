@@ -5,7 +5,7 @@ draft: false
 description: "Beat the July 4 solar deadline most homeowners miss. Learn how this cutoff affects your savings, incentives, and installation timeline before it's too late."
 image: "/img/heroes/29923348.jpg"
 categories: ["trending"]
-tags: ["july", "solar", "deadline", "most", "homeowners"]
+tags: ["tax credits", "incentives"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

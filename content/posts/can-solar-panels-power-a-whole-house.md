@@ -7,7 +7,7 @@ draft: true
 description: "Learn whether solar panels can power an entire home, what factors affect coverage, and how to determine your home's solar needs."
 image: "/img/heroes/20433881.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["solar", "panels", "power", "whole", "house"]
+tags: ["system sizing", "production estimates"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

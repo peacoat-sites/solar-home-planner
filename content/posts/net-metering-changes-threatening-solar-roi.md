@@ -5,7 +5,7 @@ draft: false
 description: "Discover how recent net metering policy changes are reducing solar panel returns and what homeowners can do to protect their solar investment."
 image: "/img/heroes/30440512.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["metering", "changes", "threatening", "solar"]
+tags: ["utility policy", "incentives"]
 author: "Rachel Kim"
 author_slug: "rachel-kim"
 author_title: "Energy Efficiency"

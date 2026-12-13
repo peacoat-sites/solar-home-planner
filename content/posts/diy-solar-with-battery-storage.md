@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to build a DIY solar system with battery storage, cut electricity bills, and gain energy independence with step-by-step setup advice."
 image: "/img/heroes/30440447.jpg"
 categories: ["DIY Solar"]
-tags: ["solar", "with", "battery", "storage"]
+tags: ["diy installation", "battery storage"]
 author: "Morgan Johnson"
 author_slug: "morgan-johnson"
 author_title: "Inverters and Wiring"

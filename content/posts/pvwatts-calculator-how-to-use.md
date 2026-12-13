@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to use PVWatts calculator to estimate your solar panel system's energy production and savings with real-world examples."
 image: "/img/heroes/11645008.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["pvwatts", "calculator"]
+tags: ["production estimates", "system sizing"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

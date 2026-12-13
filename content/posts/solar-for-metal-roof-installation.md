@@ -5,7 +5,7 @@ draft: false
 description: "Learn about solar installation on metal roofs, including costs, efficiency gains, and whether your metal roof is suitable for panels."
 image: "/img/heroes/38021376.jpg"
 categories: ["Solar for Home Types"]
-tags: ["solar", "metal", "roof", "installation"]
+tags: ["roof types", "solar costs"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

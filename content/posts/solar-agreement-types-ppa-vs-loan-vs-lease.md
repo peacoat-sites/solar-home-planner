@@ -5,7 +5,7 @@ draft: false
 description: "Compare solar agreement types including PPAs, loans, and leases to find the best option for your home or business. Learn costs, benefits, and ownership details."
 image: "/img/heroes/7821937.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["solar", "agreement", "types", "loan", "lease"]
+tags: ["financing", "contracts"]
 slug: "solar-agreement-types-ppa-vs-loan-vs-lease"
 affiliate_disclosure: true
 faqs:

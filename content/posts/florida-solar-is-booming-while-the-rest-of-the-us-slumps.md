@@ -6,7 +6,7 @@ draft: false
 description: "Florida's solar industry is thriving as installations surge statewide, while solar growth slows across the rest of the United States. Discover why."
 image: "/img/heroes/6961110.jpg"
 categories: ["trending"]
-tags: ["florida", "solar", "booming", "while", "rest"]
+tags: ["state policies", "solar costs"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

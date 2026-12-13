@@ -5,7 +5,7 @@ draft: false
 description: "Discover the key solar PPA pros and cons, including zero upfront costs and long-term savings, plus potential drawbacks to help you decide if it is right for you"
 image: "/img/heroes/19895914.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["solar", "pros", "cons"]
+tags: ["financing", "contracts"]
 slug: "solar-ppa-pros-and-cons"
 affiliate_disclosure: true
 faqs:

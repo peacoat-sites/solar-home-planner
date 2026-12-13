@@ -5,7 +5,7 @@ draft: false
 description: "Learn what every number and symbol on your solar inverter display means, from voltage and watts to error codes and grid status indicators."
 image: "/img/heroes/371900.jpg"
 categories: ["Solar Monitoring & Apps"]
-tags: ["solar", "inverter", "display", "readings", "explained"]
+tags: ["inverters", "monitoring"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

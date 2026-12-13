@@ -5,7 +5,7 @@ draft: false
 description: "Learn how solar panels are recycled at end of life, what materials are recovered, and why the process matters for sustainability."
 image: "/img/heroes/36397806.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
-tags: ["solar", "panel", "life", "recycling"]
+tags: ["maintenance", "panel types"]
 author: "David Torres"
 author_slug: "david-torres"
 author_title: "Residential Solar"

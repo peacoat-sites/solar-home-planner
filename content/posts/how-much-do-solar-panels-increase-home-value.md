@@ -5,7 +5,7 @@ draft: false
 description: "Discover how much solar panels can increase your home value, with research showing homes sell for up to 4% more, and what factors affect your property's solar p"
 image: "/img/heroes/6628274.jpg"
 categories: ["Solar Planning Tools"]
-tags: ["much", "solar", "panels", "increase", "home"]
+tags: ["solar costs", "financing"]
 slug: "how-much-do-solar-panels-increase-home-value"
 affiliate_disclosure: true
 faqs:

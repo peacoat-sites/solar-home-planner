@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to size a DIY solar panel system correctly. Calculate your energy needs, choose the right panels, batteries, and inverter for a reliable off-grid or g"
 image: "/img/heroes/35425767.jpg"
 categories: ["DIY Solar"]
-tags: ["solar", "panel", "system", "sizing"]
+tags: ["system sizing", "diy installation"]
 slug: "diy-solar-panel-system-sizing"
 affiliate_disclosure: true
 faqs:

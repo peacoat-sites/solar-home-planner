@@ -5,7 +5,7 @@ draft: false
 description: "Thinking about solar but worried about losing the 30% tax credit? Discover the real costs of going solar today and whether it still makes financial sense."
 image: "/img/heroes/6628274.jpg"
 categories: ["trending"]
-tags: ["going", "solar", "without", "credit:", "what"]
+tags: ["tax credits", "solar costs"]
 author: "Tom Bradley"
 author_slug: "tom-bradley"
 author_title: "DIY Solar"

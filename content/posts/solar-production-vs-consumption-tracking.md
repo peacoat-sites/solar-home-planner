@@ -6,7 +6,7 @@ draft: false
 description: "Monitor your solar energy generation and household consumption in real time. Learn how to track production vs usage for maximum efficiency."
 image: "/img/heroes/30879395.jpg"
 categories: ["Solar Monitoring & Apps"]
-tags: ["solar", "production", "consumption", "tracking"]
+tags: ["monitoring", "system sizing"]
 author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"

@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best solar incentives and rebates available in your state. Compare tax credits, grants, and programs to make going solar more affordable today."
 image: "/img/heroes/6592700.jpg"
 categories: ["Solar Policy & Utility Issues"]
-tags: ["state", "solar", "incentives", "state"]
+tags: ["state policies", "tax credits", "incentives"]
 slug: "state-solar-incentives-by-state"
 affiliate_disclosure: true
 faqs:
