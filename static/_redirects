@@ -357,3 +357,8 @@
 # 2026-12-12: old URLs still requested (GA4 404 report)
 /do-solar-panels-work-on-a-north-facing-roof/ /do-solar-panels-work-on-cloudy-days/ 301
 /do-solar-panels-work-on-a-north-facing-roof /do-solar-panels-work-on-cloudy-days/ 301
+# 2026-12-13: old URLs still requested (GA4 404 report)
+/do-solar-panels-need-maintenance/ /when-to-replace-solar-panels/ 301
+/do-solar-panels-need-maintenance /when-to-replace-solar-panels/ 301
+/solar-leases-and-ppas-are-now-the-default-what-homeowners-need-to-know/ /solar-agreement-types-ppa-vs-loan-vs-lease/ 301
+/solar-leases-and-ppas-are-now-the-default-what-homeowners-need-to-know /solar-agreement-types-ppa-vs-loan-vs-lease/ 301
