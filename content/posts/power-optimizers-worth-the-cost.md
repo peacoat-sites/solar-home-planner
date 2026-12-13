@@ -1,5 +1,5 @@
 ---
-title: "Power Optimizers Worth the Cost: $1,500-$3,200 Analysis"
+title: "Are Power Optimizers Worth the Cost? $1,500-$3,200 Analysis"
 date: 2026-08-08T22:56:10.027683+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false

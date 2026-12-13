@@ -1,5 +1,5 @@
 ---
-title: "Ford F-150 Lightning: 150-Mile Home Backup Power Game"
+title: "Ford F-150 Lightning as Home Backup Power: What to Know"
 date: 2026-07-23T23:27:20.742157+00:00
 lastmod: 2026-11-24T12:00:00Z
 draft: false

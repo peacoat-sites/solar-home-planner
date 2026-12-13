@@ -1,5 +1,5 @@
 ---
-title: "Your State's Solar Tax Credits And Rebates Explained"
+title: "Your State's Solar Tax Credits and Rebates Explained"
 date: 2026-05-29T04:30:44.531882+00:00
 draft: false
 description: "Discover the best solar incentives and rebates available in your state. Compare tax credits, grants, and programs to make going solar more affordable today."

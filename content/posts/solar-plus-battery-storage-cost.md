@@ -1,5 +1,5 @@
 ---
-title: "How Much Should You Budget For Solar Battery Storage"
+title: "How Much Should You Budget for Solar Battery Storage?"
 date: 2026-06-02T12:56:15.921790+00:00
 draft: false
 description: "Discover the true cost of solar plus battery storage systems. Compare prices, explore savings, and find out if this investment is right for your home."
