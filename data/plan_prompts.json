@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a step-by-step solar plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your home, your roof and your situation, laid out the way an experienced solar advisor would walk you through it.",
+  "note": "Anything that touches wiring, the inverter, the main panel or the roof is a job for a licensed electrician, a roofer or your installer.",
+  "plans": [
+    {
+      "key": "worth",
+      "label": "Decide if solar pays off for my home",
+      "fields": [
+        {
+          "k": "home",
+          "l": "Home type and roof",
+          "ph": "1990s single-story, asphalt shingle, south-facing"
+        },
+        {
+          "k": "where",
+          "l": "State and utility",
+          "ph": "Ohio, local electric co-op"
+        },
+        {
+          "k": "budget",
+          "l": "Budget and how you would pay",
+          "ph": "about 20,000 cash or a loan"
+        },
+        {
+          "k": "stay",
+          "l": "How long you plan to stay",
+          "ph": "10 or more years"
+        }
+      ],
+      "prompt": "Act as an independent residential solar energy advisor. Help me decide whether a home solar system is worth it for my situation.\n\nAbout my home:\n- Home type and roof: {home}\n- State and utility: {where}\n- Budget and payment: {budget}\n- How long I plan to stay: {stay}\n\nGive me:\n1. A roof suitability check: age, orientation, tilt, shading from trees or nearby buildings, roof condition, and usable area. Include what to measure or photograph before I call any installer.\n2. A payback walkthrough: the inputs I need (last 12 months of electric bills, my rate structure, a system quote, expected production) and the formula I should use to calculate payback, with a worked example using placeholders I fill in myself.\n3. A financing comparison for cash, a loan, a lease and a power purchase agreement, with the questions to ask about each and the trade-offs that matter for my stay length.\n4. A list of incentives and rules to look up: federal, state and utility incentives, net metering or export rules, and any tax credit eligibility, plus where to check each one currently.\n5. A short decision summary: whether to go ahead now, wait, or skip solar, with the three factors that most affect my answer.\n\nAsk me up to 3 questions first if something important is missing. Do not invent figures, prices, incentive amounts or rules; tell me where to check them instead."
+    },
+    {
+      "key": "installer",
+      "label": "Hire a solar installer I can trust",
+      "fields": [
+        {
+          "k": "quotes",
+          "l": "Quotes you have so far",
+          "ph": "2 quotes, one far cheaper than the other"
+        },
+        {
+          "k": "system",
+          "l": "System you are considering",
+          "ph": "7 kW on an asphalt shingle roof"
+        },
+        {
+          "k": "where",
+          "l": "Your area",
+          "ph": "Texas, choosing between a local firm and a national brand"
+        },
+        {
+          "k": "worry",
+          "l": "What worries you most",
+          "ph": "warranty terms, pushy sales tactics"
+        }
+      ],
+      "prompt": "Act as an experienced solar project manager who has reviewed many installer bids. Help me choose a solar installer safely and fairly.\n\nAbout my search:\n- Quotes so far: {quotes}\n- System I am considering: {system}\n- Area and company types: {where}\n- My biggest worry: {worry}\n\nGive me:\n1. A comparison sheet I can fill in for each company: license and registration, installer certifications such as NABCEP, insurance, years in business, local references, and what the warranty covers for panels, inverter and workmanship.\n2. A way to normalize the quotes so they can be compared: system size, equipment brands and models, labor, permits, monitoring, warranty terms, and total price per watt, with the line items I should ask each company to break out.\n3. The red flags I should watch for in the first call and in the written proposal, and the exact questions to ask to test each one.\n4. A contract review checklist: cancellation rights, price and payment schedule, financing terms, install timeline, production guarantees, who handles permits and utility interconnection, and what happens if the company stops responding.\n5. A plan for the next two weeks: how many bids to collect, how to schedule site visits, and what to do if a company goes silent or pressures me to sign the same day.\n\nAsk me up to 3 questions first if something important is missing. Do not invent company names, prices, certifications or consumer protection rules; tell me where to check each one, such as state licensing boards, the NABCEP directory and my state attorney general."
+    },
+    {
+      "key": "battery",
+      "label": "Choose a battery backup system",
+      "fields": [
+        {
+          "k": "outage",
+          "l": "How often power goes out",
+          "ph": "2 to 4 outages a year, usually under 6 hours"
+        },
+        {
+          "k": "loads",
+          "l": "What you need to keep running",
+          "ph": "fridge, freezer, router, well pump, one bedroom"
+        },
+        {
+          "k": "panels",
+          "l": "Existing solar, if any",
+          "ph": "none yet, or 6 kW already installed"
+        },
+        {
+          "k": "where",
+          "l": "Location and budget",
+          "ph": "California, around 15,000 for backup"
+        }
+      ],
+      "prompt": "Act as a solar energy system designer who sizes battery backup for homes. Help me plan a battery backup system that fits my needs.\n\nAbout my home:\n- How often power goes out and for how long: {outage}\n- Loads I need to keep running: {loads}\n- Existing solar: {panels}\n- Location and budget: {where}\n\nGive me:\n1. A load audit: how to list each essential appliance, find its wattage from the label or manual, estimate daily hours of use, and total the daily kWh I need during an outage.\n2. A battery sizing method: essential energy times backup hours, usable capacity after depth of discharge, and a reasonable buffer. Show the steps with placeholders I fill in, not fixed numbers.\n3. A system type comparison covering AC-coupled and DC-coupled designs, whole-home backup versus a critical-loads subpanel, and what the inverter must support to run during an outage.\n4. A breakdown of what drives cost (battery, inverter, installation, permits, utility interconnection, monitoring) and the line items to request from each installer.\n5. An installation site checklist and a list of permit and utility questions to ask, including clearance, ventilation, location rules and any local fire code limits on battery size.\n\nTell me when a step needs a licensed electrician or installer. Ask me up to 3 questions first if something important is missing. Do not invent battery capacities, prices, incentive amounts or code requirements; tell me where to check them, such as the local building department, the utility and the manufacturer's spec sheet."
+    },
+    {
+      "key": "maintain",
+      "label": "Find why my solar output dropped",
+      "fields": [
+        {
+          "k": "symptom",
+          "l": "What you are seeing",
+          "ph": "output down about 20 percent since last summer, inverter light blinking"
+        },
+        {
+          "k": "system",
+          "l": "Your system",
+          "ph": "12 panels, string inverter, installed 2016"
+        },
+        {
+          "k": "tools",
+          "l": "What you have to check with",
+          "ph": "monitoring app, a multimeter, no other tools"
+        },
+        {
+          "k": "history",
+          "l": "Recent events",
+          "ph": "hail storm last spring, new tree growth nearby"
+        }
+      ],
+      "prompt": "Act as a solar operations and maintenance technician who troubleshoots residential systems. Help me find why my system is producing less and what to do next.\n\nAbout my system:\n- What I am seeing: {symptom}\n- My system: {system}\n- What I can check with: {tools}\n- Recent events: {history}\n\nGive me:\n1. A ground-level inspection checklist and app checks: daily production versus expected output, shading from new growth, dirt or debris, visible hail damage such as cracked glass or dented frames, and any warning lights or error codes. I should not climb onto the roof.\n2. A diagnosis flow that separates panel or shading problems, inverter faults, and monitoring or utility issues, with the check that points to each one.\n3. Simple multimeter checks I am comfortable doing myself, such as reading open-circuit voltage at accessible points, with clear safety rules. For anything else, tell me to stop and call a qualified technician.\n4. How to find my inverter's error code list in the manual or on the manufacturer's site, what each common code usually means in general terms, and when a fault falls under warranty.\n5. A call script for my installer or a service company, with the information to have ready (system size, install date, serial numbers, monitoring data, error codes, photos), plus a simple maintenance calendar.\n\nBe clear about which steps are safe for a homeowner and which need a licensed pro. Ask me up to 3 questions first if something important is missing. Do not invent error code meanings, expected output figures or warranty terms; tell me where to check them, such as the inverter manual, the panel datasheet and my warranty documents."
+    }
+  ]
+}
