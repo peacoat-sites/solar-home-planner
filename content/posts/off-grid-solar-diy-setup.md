@@ -1,9 +1,9 @@
 ---
-title: "Build Your Own Off-Grid Solar System: The Complete Guide"
+title: "How to Build a DIY Solar Power System for Off-Grid Homes"
 date: 2026-05-23T14:18:48.560814+00:00
 image: "/img/heroes/12923395.jpg"
 draft: false
-description: "Off-grid solar DIY setup guide: Learn how to design, install, and maintain your own solar power system for complete energy independence and savings."
+description: "A DIY solar power system is doable for homeowners with electrical skills if sized from a load audit. Learn sizing, wiring, permits, and battery basics."
 categories: ["DIY Solar"]
 tags: ["off-grid", "diy installation", "maintenance"]
 slug: "off-grid-solar-diy-setup"
@@ -23,9 +23,11 @@ author: "Stephanie Walsh"
 author_slug: "stephanie-walsh"
 author_title: "Solar Finance"
 author_bio: "Stephanie Walsh is the byline used at Solar Home Planner for articles on solar financing, payback and incentives. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-You're sitting at a kitchen table in a cabin 40 miles from the nearest utility pole, watching your generator burn through $8 worth of fuel every hour just to power a few lights and a laptop. That scenario plays out for thousands of homeowners every year, and it's exactly why off-grid solar has gone from a fringe experiment to a legitimate, cost-effective power strategy. The equipment's gotten better, the prices have dropped sharply, and a motivated homeowner with solid electrical fundamentals can absolutely pull this off. But I want to be honest with you upfront: this is not a weekend project you wing from YouTube alone. Done right, it's deeply satisfying and genuinely liberating. Done wrong, it's a fire hazard with a very expensive battery bank attached.
+**Yes, a homeowner with solid electrical fundamentals can build a DIY solar power system, but it only works if the system is sized from a measured load audit.** A complete off-grid setup needs panels, an MPPT charge controller, a battery bank, an inverter, and proper fusing. For an example cabin using about 1,315 Wh per day, that means roughly 400 to 450 watts of panels, two 100Ah 48V LiFePO4 batteries, and a 3,000W inverter.
+
+The rest of this article walks through the load audit and sizing math, a seven-step build overview, and the permit and NEC Article 690 rules, which vary by county. It also covers battery temperature limits, generator backup, and heavy loads like well pumps and air conditioners.
 
 ## Understanding What an Off-Grid System Actually Does
 

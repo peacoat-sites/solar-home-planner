@@ -1,9 +1,9 @@
 ---
-title: "Enphase IQ Battery Review: Performance and Reliability"
+title: "Enphase Battery Costs, Specs, and Backup Capability"
 date: 2026-07-31T23:29:15.880977+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Comprehensive review of the Enphase IQ battery system, covering features, efficiency, installation, and real-world performance for home energy storage."
+description: "An Enphase battery is an AC-coupled LFP backup system in 5 kWh and 10 kWh sizes. See installed costs, backup limits, monitoring, and warranty details."
 image: "/img/heroes/27355839.jpg"
 categories: ["Off-Grid & Backup Power"]
 tags: ["battery storage", "inverters"]
@@ -26,9 +26,9 @@ faqs:
     a: "A straightforward add-on to an existing Enphase solar system typically takes one to two days. New solar-plus-storage installs run two to four days depending on panel count, electrical panel work needed, and permit inspection scheduling. Permit approval timelines vary wildly by jurisdiction and can stretch the overall project to two to six weeks."
 ---
 
-The Enphase IQ Battery 10 is a 10 kWh unit that installs cleanly on new construction, and that ease is both a strength and a risk. Plug-in modular hardware makes it simple to miss something important, such as backup load panel sizing, system controller placement, or permit requirements. Before you sign, ask your installer for a written scope that lists each of these items.
+An Enphase battery is an AC-coupled, lithium iron phosphate home storage unit sold as the **IQ Battery 5P (5 kWh) or IQ Battery 10T (10.08 kWh)**, and which one works depends on the loads a home needs to run. The 5P delivers 3.84 kW continuous and costs an estimated $5,500 to $7,500 installed. The 10T delivers 7.68 kW and runs about $10,000 to $12,500, with prices varying by region and installer.
 
-The Enphase IQ Battery line gets a lot of breathless coverage from solar marketers and not enough scrutiny of how it works in practice. Here is a plain look at the specs, costs, architecture, monitoring, and warranty, so you can judge the system against your own loads and budget.
+The rest of the article covers the current product line, installed costs and incentives, how the AC-coupled design works, the Enlighten monitoring app, real-world backup scenarios, and the 10-year warranty.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The IQ Battery 10T costs roughly $10,000–$12,000 installed; the smaller 5P runs $5,500–$7,500.</li><li style="margin:5px 0">Enphase uses microinverter-based architecture, which means AC coupling, simpler to retrofit, slightly less efficient than DC-coupled competitors.</li><li style="margin:5px 0">Whole-home backup requires a battery system large enough to cover your loads; the 5P alone won't cut it for most homes.</li><li style="margin:5px 0">Enphase's Enlighten monitoring app is the best in the residential space, full stop.</li><li style="margin:5px 0">The 10-year warranty covers 70% capacity retention, in line with the industry but not exceptional.</li></ul></div>
 
