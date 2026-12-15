@@ -1,0 +1,83 @@
+{
+ "steps": {
+  "title": "Measure open-circuit voltage",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "1": "Never unplug MC4 connectors while the circuit is carrying current.",
+   "3": "If it reads negative, you've swapped the leads. Nothing's wrong with the panel."
+  }
+ },
+ "decide": {
+  "title": "Diagnose a low Voc reading",
+  "intro": "Compare your reading with the temperature-adjusted expected Voc.",
+  "start": "voc_check",
+  "nodes": {
+   "voc_check": {
+    "q": "Is your reading within about 5% of the adjusted expected Voc?",
+    "hint": "Adjust the nameplate Voc for cell temperature first.",
+    "options": [
+     {
+      "label": "Yes, within about 5%",
+      "next": "healthy_voc"
+     },
+     {
+      "label": "No, it's clearly low",
+      "next": "how_low"
+     }
+    ]
+   },
+   "how_low": {
+    "q": "How far below the adjusted value is it?",
+    "hint": "",
+    "options": [
+     {
+      "label": "About 0 V",
+      "next": "reading_zero"
+     },
+     {
+      "label": "Roughly 1/3 to 2/3 low",
+      "next": "bypass_fault"
+     },
+     {
+      "label": "5 to 10% below",
+      "next": "slightly_low"
+     }
+    ]
+   },
+   "healthy_voc": {
+    "tone": "ok",
+    "tag": "Voc looks normal",
+    "title": "Voc is within range",
+    "text": "A normal Voc does not prove full power. Measure current under load to check output.",
+    "cost": ""
+   },
+   "reading_zero": {
+    "tone": "warn",
+    "tag": "Check for open circuit",
+    "title": "Reading near 0 V",
+    "text": "The cause may be an open circuit, a failed junction box, a broken connector, or total shade.",
+    "cost": ""
+   },
+   "bypass_fault": {
+    "tone": "warn",
+    "tag": "Bypass diode likely",
+    "title": "Reading about 1/3 to 2/3 low",
+    "text": "This is the classic sign of a failed bypass diode or a shorted section of cells. A reading close to 2/3 of nameplate is the usual pattern.",
+    "cost": ""
+   },
+   "slightly_low": {
+    "tone": "ok",
+    "tag": "Likely conditions",
+    "title": "Slightly low reading",
+    "text": "Low light, soiling, or hot cells can cause this. Hot panels often read low and are still fine.",
+    "cost": ""
+   }
+  }
+ }
+}
