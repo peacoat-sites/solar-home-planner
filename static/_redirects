@@ -367,3 +367,10 @@
 /tags/solar/page/3 / 301
 /tags/solar/page/4/ / 301
 /tags/solar/page/4 / 301
+# 2026-12-16: old URLs still requested (GA4 404 report)
+/can-i-install-solar-panels-myself/ /how-to-mount-solar-panels-on-roof-diy/ 301
+/can-i-install-solar-panels-myself /how-to-mount-solar-panels-on-roof-diy/ 301
+/tags/solar/page/5/ / 301
+/tags/solar/page/5 / 301
+/tags/solar/page/9/ / 301
+/tags/solar/page/9 / 301
