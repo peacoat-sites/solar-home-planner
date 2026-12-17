@@ -1,0 +1,73 @@
+{
+ "steps": {
+  "title": "Complete the approval sequence",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Run installer commissioning checks",
+   "Pass the AHJ final inspection",
+   "Keep the inspection sign-off",
+   "Get utility interconnection and PTO",
+   "Complete meter exchange, then operate"
+  ],
+  "watch": {
+   "1": "What goes wrong: failed inspections for missing labels, wrong breaker placement (the 120% busbar rule trips up a lot of retrofits), or a rapid shutdown device that doesn't initiate properly.",
+   "3": "A grid-tied system that backfeeds power without utility approval can violate your interconnection agreement."
+  }
+ },
+ "decide": {
+  "title": "Is your production on track?",
+  "intro": "Use this if your output runs below the estimate in your contract.",
+  "start": "output_gap",
+  "nodes": {
+   "output_gap": {
+    "q": "How far is output below the estimate?",
+    "hint": "Compare several comparable weeks against the contract estimate.",
+    "options": [
+     {
+      "label": "Less than 20 percent short, over several weeks",
+      "next": "watch_weather"
+     },
+     {
+      "label": "20 percent or more short, over several comparable weeks",
+      "next": "app_strings"
+     }
+    ]
+   },
+   "app_strings": {
+    "q": "Does the app show uneven output across strings?",
+    "hint": "Check each string or channel in your monitoring app, if it shows them.",
+    "options": [
+     {
+      "label": "Yes, one string lags the others",
+      "next": "check_string"
+     },
+     {
+      "label": "No, output is even across strings",
+      "next": "check_grime"
+     }
+    ]
+   },
+   "watch_weather": {
+    "tone": "ok",
+    "tag": "Keep monitoring",
+    "title": "Give it more time",
+    "text": "A gap under 20 percent is not alarming, since weather varies. Keep checking your production over several weeks.",
+    "cost": ""
+   },
+   "check_string": {
+    "tone": "warn",
+    "tag": "Check the string",
+    "title": "Look for a tripped string",
+    "text": "A shortfall of 20 percent or more over several comparable weeks is a reason to check for shading, a tripped string, or a firmware fault.",
+    "cost": ""
+   },
+   "check_grime": {
+    "tone": "ok",
+    "tag": "Consider cleaning",
+    "title": "Grime may be the cause",
+    "text": "If production dips and the monitoring app shows even output across strings, grime is a plausible cause. Clean the panels early morning or evening with soft brushes and water.",
+    "cost": ""
+   }
+  }
+ }
+}
