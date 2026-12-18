@@ -19,10 +19,10 @@ faqs:
    a: "A weekend cabin with modest loads (lights, phone charging, small refrigerator, no electric heat) can run on 1.5-2 kW of panels and an 8-10 kWh LiFePO4 battery bank. Equipment cost runs $6,000-$12,000. Add a small propane or DC refrigerator and you'll reduce the battery requirement significantly. This is a realistic DIY project for someone comfortable with basic electrical work."
  - q: "How does weather and location affect system cost?"
    a: "Dramatically. A home in Phoenix can size a significantly smaller array than the same home in Portland for identical energy output, because Phoenix gets roughly 40% more usable sun hours annually. Lower sun hours mean more panels, larger battery bank, and longer backup generator run time in winter. In northern latitudes, a three-day autonomy battery bank is a minimum, not a luxury. Off-grid solar is absolutely achievable and for many rural properties it's the only financially rational choice, especially when the utility wants $30,000-$80,000 to run a grid line to your property. But it rewards t"
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Most solar cost articles will tell you the average American home system runs $25,000-$35,000 and leave it there. That number is for a grid-tied system. If you're pricing an off-grid setup, you're shopping in a completely different store. Off-grid solar costs more, requires more components, and demands more planning precision. Get it wrong and you're not just overpaying, you're sitting in the dark in January. Here's the actual breakdown.

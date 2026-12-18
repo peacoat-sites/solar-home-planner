@@ -19,10 +19,10 @@ faqs:
    a: "Better than most people expect. Solar panels actually operate more efficiently in cold temperatures because semiconductor physics favor cooler conditions. The challenge is fewer peak sun hours, not cold itself. Germany, not known for its sunshine, generates a significant portion of its electricity from solar. In cloudy climates, focus on panels with strong low-irradiance performance, like the REC Alpha series, and size your system with slightly more panels to compensate for reduced daily sun hours."
  - q: "Should I add a battery in 2026?"
    a: "If your utility has reliable power and offers net metering, a battery adds cost without proportional financial return in most cases. The math changes if you have frequent outages, time-of-use rates that make self-consumption valuable, or you're in a market like California where export rates have been slashed. The Tesla Powerwall 3 and Franklin Electric aPower 2 are the current leading residential options. Expect to add $10,000-15,000 installed for a single battery unit. Batteries make the most financial sense when bundled with solar in a new install in a utility market with low export rates or steep time-of-use pricing, not as a default add-on everywhere. Before you buy, ask your installer to model your payback with and without the battery using your actual rate plan."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Most homeowners spend more time comparing refrigerators than solar panels. That's a problem, because a refrigerator costs $1,200 and lasts a decade. A solar system costs $20,000-plus and sits on your roof for 25 years. The panel you pick affects every kilowatt-hour you produce for the next quarter-century, and yet most installers will steer you toward whatever they have in stock. Here's what actually matters when choosing the best solar panels for your home in 2026.

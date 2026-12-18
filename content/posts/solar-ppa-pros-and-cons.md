@@ -19,10 +19,10 @@ faqs:
    a: "Typically you'll have a few options: renew the agreement for another term, purchase the system at fair market value, or have the company remove the equipment. The removal option sounds clean, but the company isn't always incentivized to move quickly, and you're left with patch work on your roof. Get the end-of-term provisions spelled out clearly before signing."
  - q: "Is the electricity from a PPA actually greener?"
    a: "The panels produce the same clean energy regardless of who owns them. Where it gets nuanced is with renewable energy certificates, or RECs. In some contracts, the PPA company retains the RECs associated with your system's production, which means technically they can claim the environmental attributes, not you. If the 'green' aspect matters to you, ask specifically whether the RECs are assigned to you or retained by the company."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 You got a knock on the door, or maybe an email, from a solar company offering to put panels on your roof for free. No upfront cost, no equipment to buy, just sign here and start saving. It sounds almost too good to be true, which is exactly why you're here researching it before you commit. Good instinct. A solar Power Purchase Agreement, or PPA, is one of the most misunderstood financial products in residential energy, and the people selling them aren't always going to walk you through the parts that could complicate your life five years from now.

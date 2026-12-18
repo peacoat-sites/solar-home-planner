@@ -19,10 +19,10 @@ faqs:
    a: "As a general rule, below 10 to 11 cents per kWh the math gets very tight and payback periods can stretch past 15 years, making the investment hard to justify. Above 14 to 15 cents, solar almost always makes solid financial sense with good sun exposure and net metering. Check your own rate on a recent bill before relying on either range."
  - q: "Do I need full sun exposure for solar to be worth it?"
    a: "Not perfect sun, no. A south-facing roof with no shading between 9 AM and 3 PM in a state with 4+ peak sun hours per day is enough to build a viable system. What kills ROI faster than clouds is shading from trees or nearby structures, or a poorly oriented roof (north-facing in the northern hemisphere generates almost nothing useful)."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 My favorite myth to bust: the sunniest state is automatically the best state for solar savings. Homeowners in Phoenix can actually get worse returns on their panels than homeowners in Massachusetts, a difference most installers gloss over during the sales pitch.

@@ -20,10 +20,10 @@ faqs:
    a: "In the northern hemisphere, north-facing panels produce roughly 30 to 45 percent less than south-facing panels. That's a significant hit, but not zero. If your north roof is completely shade-free and your south roof is heavily treed, a north-facing array with high-efficiency panels and optimizers may actually outperform a shaded south array. Model both scenarios before deciding."
  - q: "What questions should I ask installers about shade?"
    a: "Ask what shade analysis tool they used, what shading derate factor is built into the production estimate, whether the system uses optimizers or microinverters and why, and whether a ground mount was considered. If an installer can't answer those questions specifically, they haven't done the work your site requires. A broader list of technical questions to bring to every consultation is available in this guide to questions to ask solar companies."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've got a beautiful mature oak in the backyard, maybe a row of pines along the property line, and a south-facing roof that looks promising from the street. The solar salesperson who knocked on your door last Tuesday said shade "isn't really a problem anymore." That's half true, and the half they left out matters a lot. Shade is still the single biggest variable that separates a solar system that pays for itself in eight years from one that takes fourteen. Getting this right before you sign anything could be worth thousands of dollars.

@@ -19,10 +19,10 @@ faqs:
     a: "The short answer is: it depends on your utility and your lease. There's no federal prohibition, but utilities have their own interconnection rules, and some explicitly forbid feeding generation through a standard outlet without a formal interconnection agreement. Check with your utility's customer service or interconnection department before buying any equipment."
   - q: "Can a portable solar generator power an air conditioner?"
     a: "A window AC unit drawing 500 to 1,000 watts will drain a standard 500Wh portable station in under an hour, so it's not practical for regular use. High-capacity units like the EcoFlow Delta Pro (3,600Wh) can run a small window unit for a few hours, but that's a $3,000+ system. For AC loads, community solar offsetting your bill is a much better approach than trying to power the unit directly."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Most solar coverage assumes you own the roof. Full stop. The articles about tax credits, panel brands, and payback periods are written for homeowners, and if you're renting, you're supposed to feel vaguely left out and wait until you buy a house someday.

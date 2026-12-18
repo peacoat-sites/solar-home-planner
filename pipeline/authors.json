@@ -1,37 +1,9 @@
 [
   {
-    "slug": "david-torres",
-    "name": "David Torres",
-    "title": "Residential Solar",
-    "specialty": "Residential Solar",
-    "bio": "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "morgan-johnson",
-    "name": "Morgan Johnson",
-    "title": "Inverters and Wiring",
-    "specialty": "Inverters and Wiring",
-    "bio": "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "rachel-kim",
-    "name": "Rachel Kim",
-    "title": "Energy Efficiency",
-    "specialty": "Energy Efficiency",
-    "bio": "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "stephanie-walsh",
-    "name": "Stephanie Walsh",
-    "title": "Solar Finance",
-    "specialty": "Solar Finance",
-    "bio": "Stephanie Walsh is the byline used at Solar Home Planner for articles on solar financing, payback and incentives. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "tom-bradley",
-    "name": "Tom Bradley",
-    "title": "DIY Solar",
-    "specialty": "DIY Solar",
-    "bio": "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+    "slug": "editorial-team",
+    "name": "Solar Home Planner Editorial Team",
+    "title": "Editorial team",
+    "specialty": "Solar Home Planner",
+    "bio": "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
   }
 ]

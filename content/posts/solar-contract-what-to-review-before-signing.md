@@ -19,10 +19,10 @@ faqs:
    a: "Equipment warranties from the manufacturer should survive the installer's bankruptcy, assuming the manufacturer stays in business. Workmanship warranties backed only by the installer are effectively worthless if the company closes. This is a real risk in an industry that still sees consolidation. Ask your installer which portions of the warranty are backed by a third-party insurer or whether they participate in a warranty protection program. Some installers buy insurance products specifically to backstop their workmanship guarantee."
  - q: "Do I need a home energy monitor before or after going solar?"
    a: "You don't need one, but it's genuinely useful both before and after. Before installation, a home energy monitor can help you understand your actual consumption patterns, which feeds directly into sizing the system correctly (disclosure: this site may earn a commission on purchases). After installation, it lets you verify your solar production against your contract's estimates and catch underperformance early. Many inverter systems include monitoring apps, but a standalone monitor covers your whole home load, not just solar output, which gives you a more complete picture."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Picture a homeowner who signs a 25-year solar lease and only later discovers the contract includes an automatic annual escalator of 2.9% on the monthly payment. Nobody explained it during the sales pitch, so she believed she was getting a flat rate. The installer isn't breaking any laws, because every word is in the contract. For example, say the first-year payment is $100 a month. At 2.9% a year, the payment in year 25 would be about $200 a month, nearly double the starting amount, and the extra cost over the full term would add up to thousands of dollars compared with a flat rate. The fix is simple: before you sign, find the escalator line, write down the annual percentage, and run the 25-year math yourself.

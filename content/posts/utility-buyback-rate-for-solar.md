@@ -19,10 +19,10 @@ faqs:
    a: "Often it comes down to what export rate assumption is built into the modeling software. Two proposals for the same roof can show meaningfully different annual savings if one assumes retail-rate NEM and the other uses a degraded export rate. Always ask each contractor: 'What export credit rate per kWh are you using in this estimate, and can you show me where that number comes from?'"
  - q: "Is a higher buyback rate always better than battery storage?"
    a: "Not necessarily, but it simplifies the economics. With full retail NEM, you can essentially use the grid as a free battery, exporting surplus during the day and drawing it back at night at no penalty. When buyback rates drop significantly below retail, a physical battery becomes financially competitive even accounting for its upfront cost and cycle degradation over time."
-author: "Stephanie Walsh"
-author_slug: "stephanie-walsh"
-author_title: "Solar Finance"
-author_bio: "Stephanie Walsh is the byline used at Solar Home Planner for articles on solar financing, payback and incentives. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Nobody warns you about this part. You go through the whole process, get the solar panels installed, watch your production numbers climb on the SolarEdge app, and then your first utility bill arrives. You realize you're getting paid *way* less per kilowatt-hour than you expected. Sometimes embarrassingly less.

@@ -19,10 +19,10 @@ faqs:
    a: "Plan review backlogs are the most common culprit, especially in high-solar-adoption areas where building departments haven't scaled their review capacity to match application volume. Incomplete submittals that require a correction round add more time. Jurisdictions that require third-party structural engineering reviews add another step. And if your system is larger than 10 kW or involves battery storage, the review is almost always more involved. Ask your installer for specific status updates, not just 'it's in review.'"
  - q: "Do I need a separate permit for a battery storage system?"
    a: "Yes, almost universally. Battery storage systems like the Tesla Powerwall or Enphase IQ Battery require their own electrical and, in some cases, fire/life safety permits. This is because batteries introduce additional hazards: thermal runaway risk, gas venting requirements, and emergency disconnect requirements that differ from a standard solar-only installation. Some jurisdictions are still catching up on battery-specific code requirements, which can actually slow the process down as plan reviewers consult with fire marshals or refer to NFPA 855 for guidance."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most homeowners sign a contract, assume the solar company handles everything, and expect panels on the roof in six weeks. Then they get a call: the permit's delayed, the utility needs more documentation, or building department wants revised structural drawings. Suddenly it's four months. Understanding the permit process yourself, even if your installer's managing it, puts you in control and helps you catch problems before they spiral into expensive delays.

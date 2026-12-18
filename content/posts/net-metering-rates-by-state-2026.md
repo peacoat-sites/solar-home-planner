@@ -19,10 +19,10 @@ faqs:
     a: "In states like California, yes, meaningfully. Battery storage lets you consume your own solar production during peak evening hours instead of exporting cheap and buying expensive. In states with strong retail net metering, a battery adds resiliency but may not dramatically improve financial returns since you're already getting good export credit. The battery math changes state by state."
   - q: "How do I find out my utility's exact export rate?"
     a: "Go directly to your utility's website and search for 'solar rate,' 'net metering tariff,' or 'Schedule NEM.' Download the actual tariff document (not the marketing brochure). If you can't find it or it's unclear, call the utility's rate department, not their general customer service line. Ask specifically: 'What is the per-kWh credit rate for solar energy exports under my current residential rate class?'"
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-19
 ---
 Net metering was never as simple as "sell your excess solar back to the grid for full retail price." That was the rosy version. The reality in 2026 is messier, more state-dependent, and shifting faster than most solar shoppers realize.

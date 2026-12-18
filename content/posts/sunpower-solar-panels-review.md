@@ -7,10 +7,10 @@ description: "SunPower solar panels deliver industry-leading efficiency and dura
 image: "/img/heroes/9875416.jpg"
 categories: ["Solar Equipment Deep Dives"]
 tags: ["panel types", "warranty", "solar costs"]
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "sunpower-solar-panels-review"
 affiliate_disclosure: true
 faqs:

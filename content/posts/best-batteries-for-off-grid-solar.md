@@ -19,10 +19,10 @@ faqs:
    a: "For most full-time off-grid homes, yes. A generator is your backup for extended low-solar periods. The goal is to run it rarely, not constantly. A well-sized battery bank and solar array in a decent solar climate might mean running a generator only 5 to 10 times per year. I usually recommend sizing your battery bank for 3 days of autonomy and treating the generator as a fourth-day failsafe rather than a daily crutch."
  - q: "Do I need a permit to install an off-grid battery system?"
    a: "In most U.S. jurisdictions, yes. Even off-grid systems typically require an electrical permit, and many areas require the installation to meet NEC Article 706 (for energy storage) and Article 690 (for solar). Some rural counties have minimal enforcement, but skipping permits creates problems with homeowner's insurance and property resale. If you're DIYing the install, check with your local building department before you start. The honest truth about off-grid battery selection is that there's no perfect battery for every situation, only the right battery for your specific loads, climate, budget"
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Maybe you've already looked at the price of [grid-tied solar](/off-grid-solar-vs-grid-tied-comparison/) and walked away. Maybe you're 800 feet from the nearest utility pole building a cabin, or you've been through three multi-day outages this year and you're done. Whatever landed you here, you're asking the hardest question in residential solar: which battery actually works for me? The answer isn't straightforward, and anyone claiming it is has something to sell you.

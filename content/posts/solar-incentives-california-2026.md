@@ -19,10 +19,10 @@ faqs:
    a: "When you add solar to your California home, the assessed value of your property increases because you've added a permanent improvement. Normally, that higher assessed value would mean a higher property tax bill. California's active solar energy system property tax exclusion prevents the state from reassessing that added value through at least the end of the current legislative authorization period. You get the home value benefit without the annual tax increase. This is handled automatically, but if you see your assessment change after installation, contact your county assessor's office."
  - q: "Should I wait for better incentives or buy now?"
    a: "Waiting for 'better' incentives in California is usually a losing strategy. The 30% federal tax credit for homeowner-owned solar systems is no longer available for installations completed after December 31, 2025, NEM 3.0 is unlikely to get more generous, and electricity rates keep climbing. Every year you wait is another year of paying full retail rates. That said, if you're in financial circumstances where the timing of incentives matters, or if you're planning major home changes, coordinating those factors makes sense. For most California homeowners with a suitable roof and the ability to finance or purchase, 2026 is a reasonable time to move forward."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 California's electricity costs around 29 cents per kilowatt-hour as of early 2025. That's nearly double what most Americans pay. A solar system that takes 10 years to pay off in Ohio could be cash-positive in 6 or 7 years here in Sacramento or San Diego.

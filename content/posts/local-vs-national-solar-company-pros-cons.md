@@ -6,10 +6,10 @@ description: "Compare local vs national solar companies to find the best fit. Ex
 image: "/img/heroes/4254159.jpg"
 categories: ["Solar Contractor Selection"]
 tags: ["installer selection", "warranty"]
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "local-vs-national-solar-company-pros-cons"
 affiliate_disclosure: true
 faqs:

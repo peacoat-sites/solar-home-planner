@@ -20,10 +20,10 @@ faqs:
    a: "You keep producing electricity for free (roughly free, accounting for minimal maintenance and eventual inverter replacement around year 12-15). A central string inverter costs $1,000-$2,000 to replace. Panel cleaning in dusty climates is a small recurring cost. A solar panel cleaning kit runs $30-$80 and handles most residential systems easily. (This site may earn a commission on qualifying Amazon purchases.) After breakeven, the remaining 15-plus years of production represent pure financial return, often $30,000 to $60,000 worth of electricity depending on your system size and rate."
  - q: "Should I wait for panel prices to drop more before installing?"
    a: "This is the question I hear most. Prices have dropped dramatically over the past decade, but the cost curve has flattened. The 30% federal residential clean energy credit ended for systems whose installation was completed after December 31, 2025, so homeowners installing in 2026 or later receive no federal tax credit. Every year you wait is a year of utility bills you're paying at full price. If the numbers work today, the opportunity cost of waiting usually exceeds whatever marginal price improvement you might get in two or three years. The payback period isn't a magic number you read off a chart. It's a calculation you do yourself, with your actual utility data and your specific quotes, before you sign anything."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Most solar quotes you'll see online toss out "6 to 12 years" like it means something. It doesn't, not without knowing your utility rate, your roof's solar access, your state's net metering policy, and what you actually paid for the system. A homeowner in Massachusetts paying $0.29/kWh who got a $2,000 cash incentive from their utility might break even in 7 years. The same system on a house in Idaho at $0.10/kWh might take 14. Same panels, wildly different math.

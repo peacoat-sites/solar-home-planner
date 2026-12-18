@@ -19,10 +19,10 @@ faqs:
    a: "Yes. A 400W premium panel (22 percent efficiency) will produce more power per square foot than a 350W standard panel. If roof space is tight, higher-efficiency panels let you pack more production into a smaller area. The wattage is what matters for the math, not the brand name."
  - q: "Do I need a permit to add panels specifically for EV charging?"
    a: "Any addition to your solar system, whether it's extra panels, a battery, or a new EV charger circuit, almost always requires a permit. Permit requirements are set locally, but unpermitted solar additions can void your utility interconnection agreement and create problems if you ever sell the house. Don't skip it."
-author: "Rachel Kim"
-author_slug: "rachel-kim"
-author_title: "Energy Efficiency"
-author_bio: "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people ask their solar installer how many panels they need to run their house. Almost nobody asks how many panels they need to run their *car*. That's a mistake. Adding an EV to a fully sized solar system can result in unexpected grid power purchases and higher electric bills. The car wasn't in the plan. Adding an EV to your energy load isn't a footnote, it's often a 30 to 50 percent increase in your household electricity consumption. Get the math right before you sign anything.

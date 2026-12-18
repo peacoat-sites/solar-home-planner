@@ -19,10 +19,10 @@ faqs:
    a: "Not exactly. With a battery, your system architecture changes because you can store excess solar production and use it yourself later instead of exporting it. In states with low export rates (like NEM 3.0 California), this is actually financially smarter than exporting. Your meter still tracks grid exchanges for billing purposes, but you're exporting less and using more of your own power. Some utilities also have specific rate tariffs for battery-equipped systems."
  - q: "Is net metering available everywhere in the U.S.?"
    a: "The majority of U.S. states have some form of net metering policy, but not all, and the quality varies significantly. A few states have no statewide mandate, leaving it up to individual utilities, which means coverage can be inconsistent even within a state. Before you sign anything, look up your specific utility's current solar tariff, not just your state's general policy. Your state's public utilities commission website is usually the most reliable source for this."
-author: "Rachel Kim"
-author_slug: "rachel-kim"
-author_title: "Energy Efficiency"
-author_bio: "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many solar homeowners can name their panel brand and their system's wattage, but far fewer can explain how net metering shows up on their utility bill. That gap matters, because net metering is the single financial mechanism that determines whether your solar investment pays off in 7 years or 15. It's not a bonus feature. It's the math underneath everything.

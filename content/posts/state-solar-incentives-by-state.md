@@ -19,10 +19,10 @@ faqs:
    a: "Active SREC markets as of 2025 exist primarily in New Jersey, Maryland, Pennsylvania, Massachusetts (which uses a similar structure via SMART), Ohio, and Washington D.C. Illinois has the Adjustable Block Program (also called Illinois Shines) which functions similarly. If you're in one of these markets, factoring SREC income into your solar panel ROI calculation can meaningfully improve your projected returns."
  - q: "Do incentive programs run out of money?"
    a: "They do. NY-Sun has closed specific tranches when funding caps were hit. California's SGIP battery rebate regularly runs waitlists. The Massachusetts SMART program sets incentive rates by capacity block, and rates drop as blocks fill. Waiting six months to get a better quote could mean missing a current incentive block entirely. The federal 30% credit for homeowners ended for installations completed after December 31, 2025, but state programs can change with much less notice. The gap between the best and worst states"
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Many homeowners are surprised to learn the federal tax credit is only part of the story. A homeowner in Massachusetts can stack so many incentives that a $28,000 solar system ends up costing closer to $10,000 out of pocket. Meanwhile, a neighbor in a state with weak net metering laws and no state rebate might wait 12 years just to break even on the same size system. The difference isn't the panels. It's the policy.

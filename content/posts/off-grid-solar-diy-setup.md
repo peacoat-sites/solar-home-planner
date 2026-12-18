@@ -19,10 +19,10 @@ faqs:
     a: "It depends on your comfort with DC electrical work and local regulations. If your system is small (under 2kW) and purely for low-voltage DC loads like 12V lighting and a laptop, many experienced DIYers handle it confidently. Once you're running an inverter with 120V AC output into a panel or subpanel, you're in territory where a licensed electrician should at minimum review your work. I'd always recommend having someone qualified inspect your battery bank connections and any AC wiring before you live with it full time."
   - q: "What happens to my solar panels in a major storm or hail?"
     a: "Quality panels carry IEC 61215 certification, which includes a hail impact test using 1-inch ice balls at 51 mph. Most panels from reputable manufacturers handle typical hail without damage. The bigger risk in storms is wind uplift on your mounting hardware. Use properly rated racking systems and follow manufacturer torque specifications. Ground mounts in hurricane-prone areas should be engineered for local wind loads. Document your installation with photos for insurance purposes."
-author: "Stephanie Walsh"
-author_slug: "stephanie-walsh"
-author_title: "Solar Finance"
-author_bio: "Stephanie Walsh is the byline used at Solar Home Planner for articles on solar financing, payback and incentives. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Yes, a homeowner with solid electrical fundamentals can build a DIY solar power system, but it only works if the system is sized from a measured load audit.** A complete off-grid setup needs panels, an MPPT charge controller, a battery bank, an inverter, and proper fusing. For an example cabin using about 1,315 Wh per day, that means roughly 400 to 450 watts of panels, two 100Ah 48V LiFePO4 batteries, and a 3,000W inverter.

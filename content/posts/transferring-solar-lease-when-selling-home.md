@@ -19,10 +19,10 @@ faqs:
    a: "It can. Many solar companies file a UCC-1 financing statement against the property to protect their interest in the equipment. This can appear in a title search and occasionally spooks buyers or title companies who aren't familiar with it. Your title company needs to know about the lease early so they can handle it correctly and not confuse it with a lien."
  - q: "How long does a solar lease transfer take from start to finish?"
    a: "Budget 3 to 5 weeks minimum. Some companies complete it faster, and some take longer, especially if the buyer's credit application requires review or if there are issues with the transfer documentation. Start the process the moment you decide to sell, not after you accept an offer."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're three weeks from closing on your house sale, the buyers are excited, and then your real estate agent drops a bomb: the solar panels on your roof aren't yours. You've been paying a monthly lease to a solar company for the past six years, and now that lease has to go somewhere. The buyers didn't budget for it, they don't fully understand it, and your closing date is suddenly in jeopardy. This situation can derail home sales, but it's almost always preventable if you know what's coming.

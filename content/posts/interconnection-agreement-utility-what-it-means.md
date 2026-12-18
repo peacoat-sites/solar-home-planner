@@ -6,10 +6,10 @@ description: "Learn what an interconnection agreement with a utility means, how 
 image: "/img/heroes/12174436.jpg"
 categories: ["Solar Permits & HOA"]
 tags: ["utility policy", "permits"]
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "interconnection-agreement-utility-what-it-means"
 affiliate_disclosure: true
 faqs:

@@ -20,10 +20,10 @@ faqs:
    a: "Community solar is really the best option for renters, and some state programs specifically reserve a portion of community solar capacity for income-qualified renters. You won't own panels, but you can still get a bill credit. If you're in New York, Illinois, Minnesota, or Colorado, there are active programs worth looking into right now."
  - q: "What documents do I typically need to apply?"
    a: "Most programs require proof of income (recent tax return or pay stubs), proof of homeownership (deed or mortgage statement), a recent utility bill, and a government-issued ID. Some also ask for Social Security numbers for all household members. Getting these organized before you apply will speed up a process that can otherwise take weeks just on paperwork."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 The federal solar tax credit gets all the headlines, but it's completely useless if you don't owe enough in federal taxes to claim it. Low-income homeowners are sometimes pitched a 30% "discount" that they may never actually claim, because their tax situation wasn't assessed first. That single detail, the difference between a refundable and non-refundable credit, disqualifies a huge slice of the people who need solar savings the most.

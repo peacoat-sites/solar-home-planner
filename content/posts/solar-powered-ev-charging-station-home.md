@@ -19,10 +19,10 @@ faqs:
     a: "It depends heavily on your electricity rate, driving miles, solar resource, and whether you qualify for any available tax credits or incentives. A rough estimate for a combined solar-plus-EV-charging system in a high-rate state like California or Massachusetts: 6 to 9 years. In a low-rate state like Louisiana or Idaho, closer to 10 to 14 years."
   - q: "Is a dedicated circuit required for an EV charger?"
     a: "Yes. A Level 2 EVSE must be on a dedicated 240V circuit, sized to 125% of the charger's continuous load per NEC 625. A 32A charger needs a 40A dedicated circuit. A 48A charger needs a 60A circuit. Sharing a circuit with other loads isn't permitted and creates a genuine fire risk, not a theoretical one."
-author: "Rachel Kim"
-author_slug: "rachel-kim"
-author_title: "Energy Efficiency"
-author_bio: "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 You bought an EV and a solar array in the same year, feeling pretty clever about the whole thing. Then your installer hands you a commissioning report showing your panels produce most of their power between 10 a.m. and 3 p.m., and your car sits in the garage charging overnight. You're buying grid electricity at peak rates to move electrons into a vehicle you bought specifically to stop paying for fuel. That's the gap most solar-plus-EV articles skip right past, and it's the gap this piece closes.

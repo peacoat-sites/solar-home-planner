@@ -5,8 +5,8 @@ date: 2026-06-10
 draft: false
 description: "Use our free solar savings calculator to estimate annual savings, payback period, and 25-year returns for your home solar system."
 slug: "solar-savings-calculator"
-author: "Rachel Kim"
-author_slug: "rachel-kim"
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
 categories: ["Solar Cost & Savings"]
 tags: ["solar costs", "production estimates"]
 image: "https://images.pexels.com/photos/159397/solar-panel-array-power-sun-electricity-159397.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"

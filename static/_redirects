@@ -377,3 +377,14 @@
 # auto 2026-12-18: old URLs still requested (GA4 404 report)
 /best-roof-type-for-solar-panels/ /solar-for-metal-roof-installation/ 301
 /best-roof-type-for-solar-panels /solar-for-metal-roof-installation/ 301
+# byline consolidation 2026-12-18
+/david-torres/ /editorial-team/ 301
+/david-torres /editorial-team/ 301
+/morgan-johnson/ /editorial-team/ 301
+/morgan-johnson /editorial-team/ 301
+/rachel-kim/ /editorial-team/ 301
+/rachel-kim /editorial-team/ 301
+/stephanie-walsh/ /editorial-team/ 301
+/stephanie-walsh /editorial-team/ 301
+/tom-bradley/ /editorial-team/ 301
+/tom-bradley /editorial-team/ 301

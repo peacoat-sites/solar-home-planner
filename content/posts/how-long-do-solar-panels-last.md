@@ -20,10 +20,10 @@ faqs:
    a: "It can, but most panels are tested to withstand 1-inch hail at 50 mph (IEC 61646 standard). Larger, faster hail, like the golf-ball-sized stones that hit parts of Texas in spring 2023, can and does crack panels. If you're in a high-hail region, look specifically for Class 4 impact-rated panels and check your homeowner's insurance policy for solar-specific coverage language before you're surprised."
  - q: "Is it worth cleaning solar panels?"
    a: "In most of the US, rain does an adequate job and cleaning provides marginal gains. In dry, dusty regions (California's Central Valley, Arizona, New Mexico) or if you have significant bird traffic overhead, regular cleaning can recover a meaningful 5-15% in lost output. Twice a year is usually enough, and a soft brush with deionized water is all you need."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Most people think solar panels degrade like a car battery: slow fade, then sudden collapse. They're wrong. And that misconception quietly kills a lot of purchasing decisions.

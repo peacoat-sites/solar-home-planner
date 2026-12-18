@@ -19,10 +19,10 @@ faqs:
     a: "For a cash purchase, 6 to 9 years is a realistic range for most New York homeowners, with some Con Edison customers seeing 5 to 7 years due to high rates. After payback, the panels continue producing for another 20-plus years, which is where the real financial benefit accumulates."
   - q: "Can I add a battery to my solar system in New York?"
     a: "Yes, and New York has a specific incentive for it: the NYSERDA Battery Storage Incentive provides upfront rebates ranging from roughly $150 to $250 per kWh of storage capacity. A Tesla Powerwall 3 (13.5 kWh) could qualify for $2,000 to $3,375 in state incentives. Given how often the grid gets stressed during New York summer heat events, this is becoming a much more common add-on."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Forty-three dollars. That's what a homeowner in Westchester was paying per day on electricity last August during the heat wave. Not per month. Per day. She wasn't curious about solar in an abstract way. She was angry, and she wanted to know why nobody had told her sooner that there was a better option.

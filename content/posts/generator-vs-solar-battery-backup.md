@@ -20,10 +20,10 @@ faqs:
    a: "Almost certainly yes, for both. Battery systems typically require an electrical permit and often a utility interconnection application. Standby generators require permits for both the electrical and gas work. Portable generators used with a transfer switch need an electrical permit for the switch installation. Don't skip this. Unpermitted work can void your homeowner's insurance, create liability issues, and cause problems when you sell your home."
  - q: "What's the lifespan of a solar battery versus a generator?"
    a: "A quality lithium iron phosphate or NMC battery like a Powerwall carries a 10-year warranty and is designed to retain at least 70% capacity over that period. Real-world lifespan is likely 15 years or more with normal use. A well-maintained natural gas standby generator can last 15 to 20 years. A portable gasoline generator, if maintained properly, realistically gives you 10 to 15 years but with significantly higher maintenance demands throughout."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 The power goes out at 11 PM on a Wednesday. Your sump pump stops. The food in your freezer starts its slow decline. Your kid's CPAP machine goes quiet. You've told yourself for two years that you'd get backup power sorted out before something like this happened, and here you are. If that scenario feels familiar, you're probably already weighing two options: a generator or a [solar battery backup system](/whole-home-solar-backup-system/). Here's what matters most when facing that choice in the dark: understanding how each option works for your specific situation.

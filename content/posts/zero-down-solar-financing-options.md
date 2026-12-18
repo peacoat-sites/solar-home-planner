@@ -19,10 +19,10 @@ faqs:
    a: "Most solar-specific lenders want a FICO score of at least 650, with the best rates reserved for scores above 720 or 740. Some lenders will go down to 600 with higher rates or a co-signer. If your credit is below 650, PACE financing (where available) or a solar lease may be your practical options, though I'd strongly encourage working on your credit first if you can afford to wait 6 to 12 months."
  - q: "What happens at the end of a solar lease or PPA?"
    a: "This varies by contract, but most agreements offer three options at the 20 or 25-year mark: renew the contract for another term, have the company remove the equipment at no cost to you, or purchase the system at fair market value. Fair market value on a 20-year-old solar system is typically quite low, sometimes just a few thousand dollars. Get the end-of-term terms in writing before you sign, not during the closing conversation."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Most people assume solar is out of reach because they can't write a $20,000 check. What if that assumption is costing them $200, $300, even $400 a month? Many homeowners delay solar while waiting to save up, but utility bills typically keep climbing during that period. The math never works in their favor.

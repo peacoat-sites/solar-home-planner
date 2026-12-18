@@ -19,10 +19,10 @@ faqs:
     a: "Honestly, rarely. The financial case is weak without solar unless you're on an aggressive TOU rate or in an outage-prone area where backup power has real value to you. The emotional value of backup power is real and legitimate, but don't expect a financial payback without the solar pairing."
   - q: "How do I find a legitimate Tesla-certified Powerwall installer?"
     a: "Go directly to tesla.com/energy and use their installer finder. Certified installers have gone through Tesla's training and have access to factory support. Getting a quote through a third-party aggregator like EnergySage also surfaces certified installers and lets you compare pricing without handing your contact info to six companies simultaneously."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 The Tesla Powerwall 3 starts at $9,200 before installation. That number gets quoted constantly. What rarely gets mentioned is that by the time a licensed electrician pulls the permit, runs conduit, installs a new load center or gateway, and the utility signs off on interconnection, you're realistically looking at $12,000 to $16,000 for a single unit in most U.S. markets. Sometimes more. Installation costs can reach $18,500 in high-cost markets like California for a single Powerwall 3 with a modest panel system attached, even when the installer is pricing fairly.

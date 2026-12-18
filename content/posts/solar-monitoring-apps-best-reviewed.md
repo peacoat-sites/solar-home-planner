@@ -19,10 +19,10 @@ faqs:
    a: "Indirectly, yes. If you see a production dip that can't be explained by weather and your system is a few years old in a dusty or pollen-heavy area, dirty panels are a reasonable suspect. There's no sensor that directly detects soiling, but consistent underperformance relative to expected output is the flag. A panel cleaning kit with soft brushes and a hose-end attachment runs about $30-50 and is worth having on hand."
  - q: "Do solar monitoring apps work with battery storage?"
    a: "It depends on the battery manufacturer. Tesla Powerwall integrates with the Tesla app natively. Enphase batteries (IQ series) are visible in Enlighten. SolarEdge batteries show in the SolarEdge portal. If you have a third-party battery added to a different-brand inverter system, integration varies and sometimes requires a separate app or a third-party platform like Home Assistant to tie everything together."
-author: "Stephanie Walsh"
-author_slug: "stephanie-walsh"
-author_title: "Solar Finance"
-author_bio: "Stephanie Walsh is the byline used at Solar Home Planner for articles on solar financing, payback and incentives. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most solar monitoring app reviews are glorified spec sheets written by people who've never actually watched their system underperform on a cloudy February morning and tried to figure out why. They compare logos and screenshot counts. That's not useful.

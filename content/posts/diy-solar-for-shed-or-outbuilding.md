@@ -19,10 +19,10 @@ faqs:
    a: "A quality LiFePO4 battery is rated for 2,000 to 4,000 charge cycles, which translates to roughly 10 to 15 years of daily use. AGM batteries in a similar application typically last 3 to 5 years. Store the battery indoors (which a shed counts as), keep it off concrete floors, and avoid running it below 20% state of charge regularly."
  - q: "Is DIY shed solar safe?"
    a: "Yes, if you follow proper wiring practices, use appropriately rated wire and fuses, and don't skip the fusing on battery connections. The biggest safety risks are undersized wiring causing heat, missing fuses, and improper battery storage. Keep batteries in a ventilated area (especially if using AGM or flooded lead-acid, which off-gas during charging), and use a quality charge controller to prevent overcharging."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Picture this: you've got a workshop shed at the back of your property, and every time you want to run your table saw or charge your cordless tools, you're dragging a 100-foot extension cord across the yard, tripping over it in the dark, and wondering why you haven't fixed this already. Running a dedicated circuit from your main panel costs between $1,500 and $4,000 depending on distance and local labor rates. A small solar setup on that shed roof might solve the problem for less money. No trenching required.

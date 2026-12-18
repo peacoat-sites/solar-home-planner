@@ -20,10 +20,10 @@ faqs:
     a: "Expect to pay roughly 10 to 20 percent more per watt for a quality flat roof installation compared to a straightforward pitched roof job in the same area. The premium reflects the added engineering work, the racking system cost (ballasted systems use more hardware than standard rail systems), and the greater care required for waterproofing. Don't accept significantly higher quotes than that range without a detailed explanation of what's driving the cost."
   - q: "Can I add EV charging to a solar system on a flat roof home?"
     a: "Absolutely, and it's one of the best combinations in residential energy. A 7 to 10 kW solar system on a flat roof with 6 to 10 panels dedicated to EV charging can cover most of a typical EV driver's annual mileage needs. You'll want a Level 2 EV charger (240V, 48 amps is the current standard for home charging) tied into the same electrical panel your solar feeds. Level 2 EV charging equipment ranges from about $200 to $700 for the unit itself, plus installation. (Disclosure: this site may earn a commission on qualifying purchases.)"
-author: "Rachel Kim"
-author_slug: "rachel-kim"
-author_title: "Energy Efficiency"
-author_bio: "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've got a flat roof and you're thinking about solar. Maybe a contractor already told you it's "complicated" or quoted you a price that felt suspiciously high. Flat roofs are actually one of the better candidates for solar installation when it's done right. Unlike a steep pitched roof where panel angle is locked in by the structure, a flat roof gives you control. You can orient panels for maximum production, point them true south, dial in the tilt angle for your latitude, and space them to avoid self-shading. The "complication" most installers mention is real, but it's manageable, and understanding it puts you in a much stronger negotiating position.

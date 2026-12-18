@@ -19,10 +19,10 @@ faqs:
    a: "The real payback period for most U.S. homeowners ranges from 6 to 12 years, depending on local electricity rates, system cost, available incentives, and how much of the production you self-consume versus export. High-rate states like California, Hawaii, and Massachusetts see shorter payback periods. Low-rate states like Louisiana or Wyoming see longer ones. The 25-year production warranty on modern panels means most systems have 13 to 19 years of net positive cash flow after payback."
  - q: "Do I need battery storage to benefit from solar?"
    a: "No. The majority of grid-tied solar installations in the U.S. operate without batteries, and they still deliver real bill savings. Battery storage makes the most sense in areas with frequent grid outages, utilities that charge high time-of-use rates in the evenings, or states that have moved away from favorable net metering (like California's NEM 3.0). If you're in a state with a solid net metering policy, batteries add cost and complexity that may not pencil out yet."
-author: "Stephanie Walsh"
-author_slug: "stephanie-walsh"
-author_title: "Solar Finance"
-author_bio: "Stephanie Walsh is the byline used at Solar Home Planner for articles on solar financing, payback and incentives. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Your electric bill arrives in July, and it's $340. Central AC running, a couple teenagers, maybe a home office humming all day. You glance at the neighbors' roof, see those panels gleaming, and think: *could I actually do that?* The answer's yes. But there's a canyon between "thinking about solar" and "having a system that actually saves you money," and most installers won't walk you through it honestly. Let's fix that.

@@ -19,10 +19,10 @@ faqs:
    a: "Every state has a contractor license lookup tool through the state licensing board, usually the Department of Consumer Affairs or the equivalent. Search '[your state] contractor license lookup' and you'll find it. In California that's the CSLB, in Florida it's the DBPR. Enter the company name or license number and verify it's active and has no serious complaints."
  - q: "What's the difference between a solar lease and a PPA?"
    a: "With a lease, you pay a fixed monthly fee to rent the panels, regardless of how much electricity they produce. With a PPA, you pay for the actual electricity generated, at a set per-kilowatt-hour rate. PPAs can be a better deal in high-production months and worse in low-production months. Both leave the company owning the equipment and potentially claiming any applicable federal tax credit, subject to current eligibility rules and deadlines."
-author: "Rachel Kim"
-author_slug: "rachel-kim"
-author_title: "Energy Efficiency"
-author_bio: "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 You've seen the ads. "Get solar panels installed on your home for FREE." Maybe it was a Facebook post, a mailer with a suspiciously professional logo, or a neighbor who swears she's getting solar at zero cost. And now you're sitting here wondering if you missed something, or if the whole thing is a trap.

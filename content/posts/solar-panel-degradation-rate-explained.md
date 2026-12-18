@@ -6,10 +6,10 @@ description: "Learn how solar panel degradation rate affects long-term energy ou
 image: "/img/heroes/9799764.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
 tags: ["production estimates", "maintenance"]
-author: "Stephanie Walsh"
-author_slug: "stephanie-walsh"
-author_title: "Solar Finance"
-author_bio: "Stephanie Walsh is the byline used at Solar Home Planner for articles on solar financing, payback and incentives. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "solar-panel-degradation-rate-explained"
 affiliate_disclosure: true
 faqs:

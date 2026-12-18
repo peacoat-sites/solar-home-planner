@@ -20,10 +20,10 @@ faqs:
    a: "They'll produce power, but significantly less than a south-facing roof, typically 20 to 30% less depending on your latitude. In some cases a ground mount or a different roof section is a better option. A reputable installer will model the production difference for you using actual shading and orientation data."
  - q: "Will solar panels affect my roof warranty?"
    a: "This depends on the roofing manufacturer. Some manufacturers include language in their warranties that covers solar mounting when installed by a certified contractor using approved hardware. Others may require notification. Check your roofing warranty documentation directly, and ask your solar contractor to provide written confirmation that their mounting system and process are compatible with your roof material's warranty terms."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most homeowners spend weeks researching solar panels without ever thinking seriously about what's underneath them. Then a contractor shows up, takes one look at the roof, and says something vague like "that might be tricky." Suddenly you're facing unexpected costs, structural questions, or a flat-out "we can't do this job." The roof type you have right now is one of the biggest factors determining how easy, how expensive, and how long-lasting your solar installation will be. Let's get into the specifics.

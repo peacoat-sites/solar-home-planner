@@ -20,10 +20,10 @@ faqs:
    a: "A practical starting point: identify every load you actually need during an outage, estimate the wattage, and calculate how many hours per day you'd run each one. Add 20% for inefficiency and unexpected loads. Compare that to the usable capacity of the battery you're considering. For most households prioritizing refrigerator, lights, device charging, and one room AC unit, a single 10-15 kWh battery is a reasonable starting point. Two batteries gives you meaningful comfort."
  - q: "Does the 30% federal tax credit apply to adding a battery to existing solar?"
    a: "No, standalone battery storage no longer qualifies for the 30% federal residential tax credit for homeowners. The Residential Clean Energy Credit (Section 25D) ended for expenditures on installations completed after December 31, 2025. A battery storage system installed in 2026 or later gets no federal tax credit for homeowners, regardless of capacity or whether it is retrofitted to an existing solar system. Consult a tax professional for your specific situation."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Picture this: it's July, a heat wave is rolling through, and a transformer two blocks over just blew. Your neighbor with solar panels is watching TV and running their AC while you're sweating in the dark wondering why your solar-powered house is also completely dead. This happens every single summer, and the confusion it causes is completely understandable. Most homeowners assume solar equals backup power. It almost never does, at least not without a specific additional component that most installers don't emphasize nearly enough during the sales process.

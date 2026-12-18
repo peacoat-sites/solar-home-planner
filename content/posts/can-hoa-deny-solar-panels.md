@@ -20,10 +20,10 @@ faqs:
    a: "Many states have laws requiring HOA architectural committees to respond within a set number of days, typically 30 to 60. California, for example, requires a response within 45 days. If your HOA doesn't respond in time, some state laws consider that an automatic approval. Check your state statute and your CC&Rs for the specific timeline."
  - q: "What if my HOA approves solar but with conditions that reduce my system's output?"
    a: "This is a legitimate legal argument in states like California and Arizona. If the HOA's required placement reduces your system's annual output by a significant amount compared to your proposed design, that restriction may be unenforceable. Get a shading analysis from your installer that quantifies the output difference between your proposed placement and the HOA's required placement. That data is your evidence."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your HOA just sent you a letter denying your solar panel application. Maybe they cited "aesthetic guidelines" or said panels aren't allowed on street-facing roof sections. You're frustrated. And you might be thinking the HOA has the final word here.

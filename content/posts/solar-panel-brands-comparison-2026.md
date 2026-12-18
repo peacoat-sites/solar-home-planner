@@ -20,10 +20,10 @@ faqs:
     a: "SunPower filed for bankruptcy in 2024 and restructured. The Maxeon cell technology was spun into a separate company (Maxeon Solar). Existing SunPower panels continue to operate normally, but warranty and monitoring service continuity became uncertain for some customers. I'd approach any new SunPower-branded product carefully until the restructured entity demonstrates a stable long-term service record."
   - q: "How do I compare solar panel quotes from different brands fairly?"
     a: "Ask each installer to provide the system's projected Year 1 production in kWh (not just wattage), the temperature coefficient, the degradation rate, and the specific warranty terms. Then calculate cost per kWh of projected lifetime production, not cost per watt. That's the number that actually tells you which quote is the better deal."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people shopping for solar panels in 2026 spend way too much time comparing efficiency ratings and nowhere near enough time asking who's actually going to be around to honor that 25-year warranty. That's the thing nobody puts in the comparison chart.

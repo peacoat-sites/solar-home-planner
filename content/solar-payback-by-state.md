@@ -2,9 +2,9 @@
 title: "Solar Payback by State: How Long Panels Take to Pay Off"
 slug: "solar-payback-by-state"
 date: 2026-11-30
-author: "Rachel Kim"
-author_slug: "rachel-kim"
-author_title: "Energy Efficiency"
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "Years for home solar to pay for itself in every state with no federal tax credit, calculated from current EIA electricity prices and NASA solar data, at three installed prices."
 categories: ["Solar Cost & Savings"]
 featured_depth: true

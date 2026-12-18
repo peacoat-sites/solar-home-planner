@@ -19,10 +19,10 @@ faqs:
    a: "Yes. In virtually every U.S. municipality, installing a 240V circuit requires a permit and electrical inspection. Some homeowners skip this and face problems when selling their home or making an insurance claim after an electrical incident. The permit process isn't onerous. A licensed electrician pulls it, schedules the inspection, and it's done. If a contractor quotes you work 'without permits to save time,' walk away."
  - q: "How do I know if my solar system produces enough to justify a solar-aware charger?"
    a: "Pull 90 days of production data from your inverter app. Look at your typical midday surplus, the production that exceeds your home's regular load. If you're consistently seeing 2 kW or more of surplus for four or more hours per day, a solar-aware charger will make a meaningful difference. If your surplus is minimal, focus first on system sizing before optimizing the charger. Getting your solar system and your EV charger to actually work together is a specific, solvable problem. It's not magic and it's not marketing. It's matching the right hardware to your inverter, your panel capacity, and yo"
-author: "Rachel Kim"
-author_slug: "rachel-kim"
-author_title: "Energy Efficiency"
-author_bio: "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You've got solar panels on the roof, a new EV in the driveway, and you're realizing these two things don't automatically talk to each other the way you hoped. Maybe your installer mentioned something about "solar-aware charging" and you nodded along. Maybe you've just been plugging into a regular outlet and watching your electricity bill stay stubbornly high despite all that sunshine. Either way, you're not imagining the problem. Matching your EV charger to your solar system is one of the most consequential decisions you'll make for your home energy setup, and most people get almost zero useful guidance on it.

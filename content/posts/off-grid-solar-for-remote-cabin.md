@@ -19,10 +19,10 @@ faqs:
     a: "You don't strictly need one, but having a small generator as a backup is smart insurance, especially if you have extended stretches of cloudy weather or your loads vary a lot between visits. A Honda EU2200i is the gold standard for quiet, reliable cabin backup. That said, if you've sized your battery bank for 3 days of autonomy, most weather patterns won't push you to the edge."
   - q: "How long does an off-grid cabin solar system last?"
     a: "Quality monocrystalline panels are warrantied to produce at least 80% of rated output after 25 years and often keep going well beyond that. LiFePO4 batteries are typically rated for 2,000 to 3,500 charge cycles, which at daily cycling translates to 8 to 10 years or more. Your charge controller and inverter are consumables by comparison; plan to replace those within 10 to 15 years."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you've ever stood inside a dark cabin at dusk, watching the propane lanterns hiss while your phone battery dies and the nearest hardware store is forty-five minutes of dirt road away, you already understand the problem better than any spec sheet can explain it.

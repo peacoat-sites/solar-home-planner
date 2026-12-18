@@ -19,10 +19,10 @@ faqs:
     a: "Yes, temporarily. The edge-of-cloud effect, where the border of a cloud concentrates diffuse light, can create brief spikes in irradiance that push output above what you'd get on a perfectly clear day. This is real but short-lived. It won't meaningfully change your annual production estimate, but it's a genuinely interesting quirk and a good rebuttal to anyone who claims clouds are nothing but a problem."
   - q: "Will adding a battery help my solar system perform better on cloudy days?"
     a: "A battery doesn't make your panels produce more, but it changes how you use what they do produce. On cloudy days, your panels may still generate a meaningful amount of power during daylight hours, and a battery lets you shift that energy to evening use rather than exporting it at a low net metering rate. In climates with frequent cloud cover, this can make battery payback more attractive than it would be somewhere with reliable daily solar peaks."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people assume solar panels basically shut down on cloudy days. That assumption is wrong, and it's been costing homeowners real money in the form of undersized systems and misplaced skepticism about solar viability in places like Seattle, Portland, or pretty much anywhere north of the Mason-Dixon line.

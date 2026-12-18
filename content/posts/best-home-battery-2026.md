@@ -19,10 +19,10 @@ faqs:
    a: "Very little, which is one of the genuine appeals. Most modern lithium home batteries are essentially maintenance-free. The main thing is keeping the area around the unit ventilated and within its operating temperature range. Firmware updates happen automatically on most platforms. You'll want an annual check-in with your installer to review performance data, but there's nothing like an oil change involved."
  - q: "Is the 30% federal tax credit still available in 2026?"
    a: "The 30% Residential Clean Energy Credit under the Inflation Reduction Act has ended for installations completed after December 31, 2025. Tax law can change, and purchasing decisions should not be made assuming a tax credit will definitely be there. Check IRS.gov or consult a tax professional for current guidance, especially given the legislative environment around clean energy incentives."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 You finally went solar, or you're seriously thinking about it, and now someone mentioned "battery backup" and suddenly you're down a rabbit hole at 11pm trying to figure out if a Powerwall is worth $15,000 or whether some competing brand just made it obsolete. Sound familiar? The home battery market in 2025 moving into 2026 is genuinely exciting, but it's also full of marketing noise that can make even smart homeowners feel lost. The question most buyers start with is "which battery is best?" The better question is: "Do I even need one, and if I do, how do I choose without getting taken?"

@@ -19,10 +19,10 @@ faqs:
    a: "Most Florida homes need between 8 kW and 14 kW due to high air conditioning loads. A more accurate way to size it: take your average monthly kWh usage from your electric bill, divide by roughly 130 (average monthly kWh production per installed kW in Florida), and that gives you the system size in kW. Don't let an installer upsell you past your actual consumption."
  - q: "Does Florida have a state solar tax credit?"
    a: "No. Florida has no state income tax, so there's no state tax credit. The available financial incentives are the state sales tax exemption on solar equipment, and the property tax exemption that prevents your home's assessed value from rising due to a solar installation."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Florida gets about 237 sunny days a year. You'd think that makes it the best place in the country to go solar. The truth is more complicated, and the thing that trips up most Florida homeowners has nothing to do with sunshine.

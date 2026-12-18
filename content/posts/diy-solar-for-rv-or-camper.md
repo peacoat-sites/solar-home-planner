@@ -6,10 +6,10 @@ description: "Install solar panels on your RV or camper with this step-by-step D
 image: "/img/heroes/9875408.jpg"
 categories: ["DIY Solar"]
 tags: ["diy installation", "off-grid"]
-author: "Rachel Kim"
-author_slug: "rachel-kim"
-author_title: "Energy Efficiency"
-author_bio: "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "diy-solar-for-rv-or-camper"
 affiliate_disclosure: true
 faqs:

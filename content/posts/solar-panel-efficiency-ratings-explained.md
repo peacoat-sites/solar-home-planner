@@ -19,10 +19,10 @@ faqs:
     a: "Yes, slowly. Silicon solar panels lose output gradually each year, typically 0.5% to 0.7% annually for standard panels. Premium panels from manufacturers like SunPower and Panasonic have published degradation rates closer to 0.25% to 0.3% annually, which is a meaningful difference over 25 to 30 years. Your panel's power warranty will spell out the guaranteed minimum performance curve."
   - q: "Should I clean my panels to maintain their efficiency?"
     a: "Dirt, dust, and pollen can reduce output by 5% to 25% depending on your location and how long since the last rain. In most climates, rain handles most of it. If you're in a dry, dusty area like the Southwest, cleaning once or twice a year makes sense. A soft brush kit rated for solar panels (something like the DocaPole Solar Panel Cleaning Kit, affiliate link) lets you do it safely from the ground or a ladder without scratching the glass."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A common misconception is that higher efficiency always equals better panels. Full stop. That logic makes sense with most appliances. A more efficient refrigerator uses less electricity. A more efficient furnace wastes less gas. A 22% efficient panel isn't automatically better than a 19% one. This misconception causes real problems when you're spending $15,000 to $30,000 on a system, since it can lead to paying thousands extra for efficiency that doesn't match your actual needs.

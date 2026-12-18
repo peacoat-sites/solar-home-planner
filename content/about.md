@@ -11,15 +11,9 @@ layout: "about-page"
 
 Solar Home Planner follows a residential solar project from first quote to a working system: sizing, equipment, batteries, permits and payback.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[David Torres](/david-torres/)**: planning a residential solar installation
-- **[Morgan Johnson](/morgan-johnson/)**: inverters, batteries and grid-tie connections
-- **[Rachel Kim](/rachel-kim/)**: home energy efficiency and getting a house ready for solar
-- **[Stephanie Walsh](/stephanie-walsh/)**: solar financing, payback and incentives
-- **[Tom Bradley](/tom-bradley/)**: DIY solar: sizing, wiring and permits for owner-installed systems
+Every article is published under one byline, the Solar Home Planner Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

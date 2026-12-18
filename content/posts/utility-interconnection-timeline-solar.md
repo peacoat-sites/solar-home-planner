@@ -7,10 +7,10 @@ description: "Solar interconnection timelines can stretch 183 days. Learn what c
 image: "/img/heroes/9875415.jpg"
 categories: ["Solar Permits & HOA"]
 tags: ["permits", "utility policy"]
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "utility-interconnection-timeline-solar"
 affiliate_disclosure: true
 faqs:

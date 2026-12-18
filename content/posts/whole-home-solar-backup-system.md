@@ -19,10 +19,10 @@ faqs:
    a: "A critical loads panel is a subpanel wired to a limited set of circuits: typically the refrigerator, a few lights, and maybe one or two outlets. It's powered by your battery during outages while the rest of your house stays dark. Whole home backup keeps everything running. Critical loads panels cost less and require less battery capacity, but they're not the same thing as whole home backup, even if they're sometimes marketed similarly."
  - q: "How long will the batteries last before needing replacement?"
    a: "Most quality LFP batteries are warrantied for 10 years at 70% of original capacity. In practice, LFP chemistry degrades slowly, and real-world installations regularly exceed warranty performance. NMC batteries degrade faster under frequent deep cycling. If your system is designed to cycle deeply every day, chemistry and cycle rating matter more than nameplate capacity alone."
-author: "Rachel Kim"
-author_slug: "rachel-kim"
-author_title: "Energy Efficiency"
-author_bio: "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Your neighbor's lights are on. Yours aren't. You've got a solar array on your roof, the sun came up six hours ago, and you're still sitting in the dark during a grid outage. This is the part the sales brochure skips: standard grid-tied solar shuts off automatically when the utility grid goes down. It's a safety requirement, not a bug, and it catches homeowners completely off guard. A whole home solar backup system is the fix, but it's not just "add a battery." The components, sizing, and integration decisions matter enormously, and getting them wrong is expensive.

@@ -19,10 +19,10 @@ faqs:
    a: "Your inverter manufacturer (SolarEdge, Enphase, SMA) will provide a monitoring portal as standard. Enphase's microinverter platform is particularly good for panel-level visibility. For whole-home energy tracking, a clamp-based energy monitor like the Sense Home Energy Monitor (this site may earn a commission) pairs well with solar to show you generation versus consumption in real time. Panel-level monitoring isn't just a nice-to-have: it lets you identify a failing microinverter or shaded panel that might otherwise quietly cost you 10-15% of your annual output."
  - q: "What happens to my solar system if the installer goes out of business?"
    a: "This is more common than people expect. The solar industry has seen significant consolidation and company failures. Your panel manufacturer's warranty is separate from your installer's workmanship warranty, so panel coverage typically survives an installer's closure. Workmanship warranties backed by a third-party insurer also survive. Always ask: 'Is your workmanship warranty backed by an insurance policy, or is it backed solely by your company?' The former survives bankruptcy; the latter does not."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Most homeowners spend more time picking a Netflix show than vetting their solar installer. That's a problem, because a bad panel choice fades in a few years, but a bad installer can cost you $5,000 in warranty disputes, roof damage claims, or a system that underperforms for two decades. The solar industry installed over 25 gigawatts of residential capacity in recent years according to the [Solar Energy Industries Association (SEIA)](https://www.seia.org/), and the market is crowded with companies ranging from excellent to predatory. Knowing which names actually deserve your business in 2026 takes more than reading a sponsored "best of" list.

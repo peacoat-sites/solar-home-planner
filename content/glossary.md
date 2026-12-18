@@ -3,8 +3,8 @@ title: "Home Solar Glossary: 38 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every home solar term you keep running into, defined in plain English. 38 definitions, alphabetical, written for beginners."
-author: "David Torres"
-author_slug: "david-torres"
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

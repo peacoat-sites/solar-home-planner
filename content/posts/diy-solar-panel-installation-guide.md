@@ -20,10 +20,10 @@ faqs:
    a: "Yes, but it adds complexity. If you want a system that keeps your lights on during grid outages, you need either a hybrid inverter designed for battery storage or a separate battery inverter. Enphase IQ Batteries pair with IQ microinverters. The Tesla Powerwall and Franklin Electric batteries work with compatible inverters. Size your battery based on your critical load needs, not your whole-home consumption. Most people do fine with 10 to 20 kWh of storage for essential circuits."
  - q: "What happens if my panels stop working after a DIY install?"
    a: "You diagnose and fix it, same as a contractor-installed system. Panel-level monitoring (microinverters or optimizers) makes troubleshooting dramatically easier because you can pinpoint exactly which panel has dropped off. String inverter systems require more detective work. Our troubleshooting guide covers the most common failure scenarios if you run into this situation: my solar panels stopped working, what to do."
-author: "Stephanie Walsh"
-author_slug: "stephanie-walsh"
-author_title: "Solar Finance"
-author_bio: "Stephanie Walsh is the byline used at Solar Home Planner for articles on solar financing, payback and incentives. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Let me be straight with you: Licensed electricians will tell you that pulling a permit for a solar job is "just paperwork," but skipping it is "a lawsuit waiting to happen." He wasn't wrong. Every year, homeowners lose insurance coverage, face forced system removal, or get slapped with fines because they installed solar without permits, without inspections, or without understanding what they were actually doing to their electrical system. DIY solar is absolutely possible. Homeowners who go this route can save $10,000 to $20,000 in labor costs and end up with a system they fully understand. But "DIY" doesn't mean "shortcuts." It means you're the one responsible for doing it right.

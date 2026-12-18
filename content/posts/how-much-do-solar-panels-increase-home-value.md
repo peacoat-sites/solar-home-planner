@@ -19,10 +19,10 @@ faqs:
    a: "Not always. Appraiser familiarity with solar valuation varies widely, and in markets without many recent solar comp sales, appraisers sometimes assign little or no value to a system. Working with an agent experienced in solar home sales and requesting a PV-knowledgeable appraiser can help close that gap."
  - q: "Does a solar system need to be paid off to add resale value?"
    a: "If you took out a solar loan and it's still outstanding, the lien on the system can complicate the title transfer at sale. It doesn't eliminate the value, but you'll generally need to pay off the loan at closing, similar to any other secured debt. Factor this into your equity calculations before listing."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 The average American home gains about $15,000 in resale value after a solar installation. That number gets quoted constantly by solar salespeople, and while it is not wrong, it is also not the whole story. That figure comes from a 2019 Zillow analysis, and when you actually look at what's behind it, the picture gets both more interesting and more complicated than any installer is going to tell you sitting at your kitchen table.

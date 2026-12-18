@@ -20,10 +20,10 @@ faqs:
     a: "Yes, for most common fault conditions. The standard procedure is: turn off the AC disconnect, wait 60 seconds, turn off the DC disconnect on the inverter, wait 5 minutes (to let capacitors discharge), then reverse the sequence to restart. This clears most transient faults. Do not keep repeatedly resetting an inverter that trips again immediately, that's a sign of a real underlying fault that needs diagnosis."
   - q: "Does a solar inverter error code mean I'll lose production data?"
     a: "Not usually. Monitoring platforms like Fronius Solar.web and SolarEdge store historical production data in the cloud, independent of what the inverter is currently doing. Your data is safe even if the inverter is offline. The gap in production during the outage will simply show as zero or missing, which is actually useful information when you're building a timeline of what happened."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most solar inverter problems aren't actually inverter problems. That's the thing nobody tells you upfront, and I learned it the hard way after spending three hours on a roof in July convinced I had a failed SMA Sunny Boy, only to trace the fault back to a loose MC4 connector that cost about forty cents to fix.

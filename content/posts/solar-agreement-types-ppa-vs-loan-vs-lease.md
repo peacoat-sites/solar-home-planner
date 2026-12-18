@@ -19,10 +19,10 @@ faqs:
     a: "Yes, though the threshold varies by provider. Most require a minimum credit score around 650 to 680 for lease/PPA approval. Solar loans through unsecured lenders typically want 680 to 700 minimum; HELOC-based financing uses your home equity and standard mortgage-style underwriting. Don't let a salesperson tell you your score 'probably won't matter.'"
   - q: "Can I add battery storage to a leased system?"
     a: "Sometimes, but it's complicated. If the battery is added by the same leasing company, they'll typically own it under a separate or amended agreement. Adding your own battery to a third-party-owned solar system isn't usually permitted without written consent. With an owned system (loan or cash), you can add a Powerwall or Enphase IQ battery whenever you want, but the 30% federal tax credit for battery storage on homeowner-owned systems is no longer available for installations completed after December 31, 2025."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 The financing decision you make before a single panel goes on your roof will shape your relationship with solar for the next 10 to 25 years. Most coverage on this topic either oversimplifies ("leases are bad, loans are good!") or buries you in theoretical math without telling you what actually matters in practice. Let me fix both problems.

@@ -20,10 +20,10 @@ faqs:
    a: "A quote is typically a preliminary price estimate, sometimes built from satellite data alone. A proposal is a full engineered system design with production modeling, financial analysis, and equipment specifications. You want a proposal before you sign anything. If a contractor calls their satellite-image printout a 'proposal,' ask when the site visit and formal engineering design happen."
  - q: "Do I need to get solar quotes before talking to my HOA?"
    a: "Yes, ideally. Many HOAs have restrictions on panel placement, visibility from the street, and racking aesthetics. If you get proposals first, you'll know exactly what you're asking the HOA to approve. Vague requests get vague (and often negative) responses. Most states have solar access laws that limit HOA authority to block installations outright, but the HOA can often dictate specific conditions. Know your state's rules before you assume approval is automatic."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Most homeowners spend more time researching a $600 dishwasher than a $25,000 solar system. A common mistake is signing a contract after a single sales pitch, then discovering months later that the electricity bill barely moved. Getting solar quotes isn't just about finding the lowest price. It's about gathering enough structured information to make a comparison that actually means something.

@@ -19,10 +19,10 @@ faqs:
    a: "No, standalone battery storage systems no longer qualify for the 30% federal Residential Clean Energy Credit for homeowners. The credit ended for expenditures on installations completed after December 31, 2025. The battery must have a capacity of at least 3 kWh. This credit is nonrefundable, meaning it reduces your tax liability dollar-for-dollar but won't generate a refund if you don't owe that much. Talk to a tax advisor if your tax situation is complicated."
  - q: "What size battery do I actually need to get through the night?"
    a: "The average U.S. home uses about 30 kWh per day, but evening and nighttime consumption from about 5pm to 7am is typically 10 to 15 kWh. A single Powerwall 3 (13.5 kWh) covers most homes through a normal night at moderate consumption. If you have electric heating, a hot tub, or an EV you charge overnight, you'll want to model your actual evening load more carefully before sizing. An installer can pull this data from your utility account."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 You finally get your first electric bill after going solar. You were expecting something close to zero. Instead, it's $94. You call your installer confused, and they explain that yes, your panels are producing power, but you're still drawing from the grid every evening when the sun goes down. You didn't add a battery. And now, six months in, you're wondering if you made the right call.

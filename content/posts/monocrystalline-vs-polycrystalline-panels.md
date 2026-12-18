@@ -20,10 +20,10 @@ faqs:
    a: "The panel model number on your contractor's proposal will get you to a spec sheet in about thirty seconds via a Google search. Look for 'cell type' on the spec sheet: it'll say 'monocrystalline,' 'monocrystalline PERC,' or 'polycrystalline.' PERC (Passivated Emitter and Rear Cell) is a monocrystalline variant that's been the dominant technology for several years now and is a reasonable default expectation for any new residential quote."
  - q: "Do monocrystalline panels perform better in low light or cloudy conditions?"
    a: "Marginally, yes. Monocrystalline panels tend to have slightly better low-light performance, which is reflected in their spectral response curves. In practical terms for a homeowner, the difference on an overcast January day in Seattle is real but not dramatic. If you're in a persistently cloudy climate, your bigger lever is system sizing and getting good south or southwest orientation, not panel type."
-author: "Stephanie Walsh"
-author_slug: "stephanie-walsh"
-author_title: "Solar Finance"
-author_bio: "Stephanie Walsh is the byline used at Solar Home Planner for articles on solar financing, payback and incentives. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you've spent more than twenty minutes researching solar panels, you've already encountered this argument. Monocrystalline or polycrystalline? Black or blue? Many people think it doesn't matter, that this is one of those distinctions that sounds technical but makes zero practical difference.

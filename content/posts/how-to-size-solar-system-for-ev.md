@@ -20,10 +20,10 @@ faqs:
     a: "Only if you have battery storage and the right inverter configuration. Standard grid-tied solar systems shut down during outages for safety reasons, a requirement called anti-islanding. A hybrid inverter with battery storage can maintain power to designated circuits, including an EV charger if you configure it that way. Confirm this capability explicitly with your installer before assuming it."
   - q: "What's the payback period for solar when you include EV charging?"
     a: "This varies widely by location, electricity rates, and incentives. The 30% federal Residential Clean Energy Credit (Section 25D) is no longer available for solar installations completed after December 31, 2025, so homeowners installing systems in 2026 or later receive no federal tax credit. In high-rate states like California, Hawaii, or Massachusetts, combined solar-plus-EV payback periods vary based on local incentives, utility rates, and system costs. In lower-rate states, payback periods stretch longer. The EV piece generally strengthens the case for solar because it increases the amount of expensive grid electricity you're displacing."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 A common mistake in solar-plus-EV planning is starting the conversation backwards. They buy the car first, get the charging equipment installed, then call a solar installer and say something like "I want to offset my electricity bill." The installer quotes them a system based on their current usage, and six months later they're wondering why their net metering credit disappeared and their bill is climbing again. The EV wasn't in the equation. That one oversight can mean undersizing your system by 30 to 50 percent.

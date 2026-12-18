@@ -20,10 +20,10 @@ faqs:
    a: "The unused part carries forward to later tax years. You report the carryforward on Form 5695."
  - q: "Did the battery storage credit end too?"
    a: "Yes, for homeowners. Battery storage of at least 3 kWh qualified under the same Section 25D credit, so it ended on the same schedule. Batteries owned by a third party may still qualify for that company's business credit."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 ---
 
 The 30% federal solar tax credit for homeowners is gone for new installations. The 2025 budget law (Public Law 119-21, often called the One Big Beautiful Bill Act) ended the Residential Clean Energy Credit, Section 25D, for expenditures made after December 31, 2025. If you buy a solar system with cash or a loan and it's installed in 2026 or later, there is no federal tax credit for it.

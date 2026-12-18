@@ -7,10 +7,10 @@ description: "Learn the minimum components needed for an off grid solar system i
 image: "/img/heroes/5322775.jpg"
 categories: ["Off-Grid & Backup Power"]
 tags: ["off-grid", "system sizing", "battery storage"]
-author: "Rachel Kim"
-author_slug: "rachel-kim"
-author_title: "Energy Efficiency"
-author_bio: "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "off-grid-solar-minimum-system-requirements"
 affiliate_disclosure: true
 faqs:

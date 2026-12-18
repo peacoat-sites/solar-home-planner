@@ -19,10 +19,10 @@ faqs:
    a: "This is almost always a consumption issue, not a production issue. Your solar system might be performing exactly as designed, but if your household electricity use has increased (new appliances, electric vehicle, a teenager who discovered gaming rigs), you can produce more and still pay similar bills. A whole-home energy monitor will show you exactly where the power is going."
  - q: "How do I know if a microinverter has failed?"
    a: "In Enphase Enlighten, a failed or offline microinverter shows up as a grayed-out or red panel in the system map. You'll also see a corresponding drop in production from that panel compared to its neighbors. If one panel shows zero output on a sunny day while everything else is producing normally, that microinverter is almost certainly the issue and needs to be replaced under warranty."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your electric bill drops in month one, and you feel great. Month two, still good. Then somewhere around month four or five, you start wondering: is this thing actually doing what it's supposed to do? You can't see the electricity. You can't hear it. You just have to trust it, and trusting something you spent $15,000 to $30,000 on without any way to verify it is genuinely uncomfortable.

@@ -20,10 +20,10 @@ faqs:
    a: "LiFePO4 batteries typically last 10 to 15 years at daily cycling, with many manufacturers warranting 3,000 to 6,000 cycles to 80% capacity. Quality flooded lead-acid batteries, properly maintained and not over-discharged, can last 5 to 8 years. AGM lead-acid tends to fall in the 4 to 6 year range with regular use. The chemistry choice significantly affects your long-term cost per kWh delivered."
  - q: "Do I need a generator with an off-grid solar battery system?"
    a: "Technically no, but practically speaking, most off-grid homeowners should plan for one. A propane or dual-fuel generator as a backup for extended cloudy periods is far more cost-effective than sizing your battery bank for worst-case seasonal scenarios. Think of it as insurance. Size your battery for typical winter autonomy, and let the generator handle the outliers."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people who ask me about off-grid battery sizing start with the wrong question. They want to know how many panels they need. But panels are almost irrelevant if you haven't figured out storage first. Your battery bank is the backbone of an off-grid system, and getting it wrong doesn't just mean higher costs. It means waking up at 2 a.m. to a dead system in January because you undersized by 20%.

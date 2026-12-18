@@ -20,10 +20,10 @@ faqs:
     a: "Some degradation over time is normal. Quality panels from manufacturers like LG, SunPower, or Panasonic typically degrade around 0.3 to 0.5 percent per year. A slow consistent decline over 12 to 24 months that's greater than 1 to 2 percent annually warrants investigation: start with cleaning, then look at whether any equipment faults are developing. A sudden drop is more likely a fault; a gradual one could be soiling accumulation or early-stage equipment wear."
   - q: "Should I call my installer or try to troubleshoot myself first?"
     a: "Troubleshoot first. Check your monitoring app for fault codes, look at your panels for visible soiling or shading changes, and verify the weather data for the days in question. Most legitimate problems are diagnosable in 20 minutes with information you already have access to. If you call your installer without that groundwork, you'll often just be scheduling a truck roll for something you could have identified yourself, and depending on your warranty terms, that visit might not be free."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You checked your monitoring app this morning and your system produced 4.2 kWh yesterday when it normally does 28. Now you're second-guessing every decision you made signing those installation contracts. I've been there, and I've gotten this panicked message from readers more times than I can count. The good news: low production is almost never the disaster it feels like in the moment. The bad news: finding the root cause requires actually looking at a few different things, not just refreshing the app and hoping the number changes.

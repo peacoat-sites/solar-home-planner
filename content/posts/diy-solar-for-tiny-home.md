@@ -19,10 +19,10 @@ faqs:
    a: "For THOWs, a well-documented, clean solar install absolutely adds value. Buyers shopping for off-grid-capable tiny homes will pay a premium for a working, properly sized system with quality components. Keep your wiring documentation, component specs, and any receipts. For foundation-mounted tiny homes, the value calculation is similar to conventional residential solar, though the market is thinner. Aim for clean installation quality. Nothing kills resale interest faster than a rat's nest of unlabeled wiring."
  - q: "Can I expand my system later if I start small?"
    a: "Yes, and honestly, starting smaller and expanding is often smarter than trying to anticipate everything upfront. Buy a charge controller with capacity headroom (a 60A controller when you're initially running 30A of panels), and size your battery bank enclosure for future cells. Keep your wiring labeled and documented. Adding a second string of panels 18 months later is straightforward if you planned for it. Adding panels when your charge controller is already maxed out means buying a new controller, which is wasted money."
-author: "Rachel Kim"
-author_slug: "rachel-kim"
-author_title: "Energy Efficiency"
-author_bio: "Rachel Kim is the byline used at Solar Home Planner for articles on home energy efficiency and getting a house ready for solar. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 For example, a 200-square-foot tiny home on rural Tennessee land might face a power company quote of $18,000 to run a line to the property. A generator would burn through $200 a month in fuel alone. That's when solar stops being optional and becomes the only math that works. Many tiny home owners end up in exactly that spot. Those who go solar commonly recoup their install costs in under three years and never look back. If you're building or already living in a tiny home, DIY solar isn't just a fun weekend project. It might be the smartest financial decision you make about your entire build.

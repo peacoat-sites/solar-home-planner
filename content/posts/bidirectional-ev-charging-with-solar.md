@@ -7,10 +7,10 @@ description: "Learn how bidirectional EV charging combined with solar panels let
 image: "/img/heroes/27355835.jpg"
 categories: ["Solar and EV Charging"]
 tags: ["ev charging", "home backup", "battery storage"]
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "bidirectional-ev-charging-with-solar"
 affiliate_disclosure: true
 faqs:

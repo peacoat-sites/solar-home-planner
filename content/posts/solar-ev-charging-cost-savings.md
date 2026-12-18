@@ -19,10 +19,10 @@ faqs:
    a: "It does, significantly. With full retail net metering, any excess solar you push to the grid earns you credits at your retail electricity rate. This means even if you can't charge your car during the day (because you're at work), your solar overproduction during the day can offset the grid power you pull in the evening for charging. Many utilities are moving toward reduced net metering rates, though, so don't plan your system around generous net metering that might not last."
  - q: "Is it worth adding more solar panels if I already have a system but just got an EV?"
    a: "Almost always, yes. Adding panels to an existing system is often cheaper per watt than the original installation if your inverter has spare capacity or if you're switching to microinverters. The EV creates a large new load that changes your system's economics entirely. Get at least two quotes from installers who will do a real production analysis, not just a satellite estimate, before deciding."
-author: "Stephanie Walsh"
-author_slug: "stephanie-walsh"
-author_title: "Solar Finance"
-author_bio: "Stephanie Walsh is the byline used at Solar Home Planner for articles on solar financing, payback and incentives. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Charging a vehicle at home sounds like pure savings until you realize you've basically installed a small appliance that runs for hours every night. For most people, that's an extra $80 to $150 a month on the utility bill, sometimes way more if you're in California or Massachusetts where rates can hit $0.25/kWh. Pairing your home EV charger with rooftop solar can let you drive on sunlight you generated yourself, at a cost that can drop below $0.03 per mile.

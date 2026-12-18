@@ -19,10 +19,10 @@ faqs:
    a: "The research here is genuinely mixed. A widely cited Lawrence Berkeley National Laboratory study found solar panels increase home value by roughly $15,000 on average. But batteries are newer and the data is thinner. Some appraisers treat battery storage similarly to solar panels; others don't account for it at all. In areas with frequent outages or high electricity rates (think California, Hawaii, the Northeast), anecdotal evidence from real estate agents suggests storage meaningfully improves buyer interest. In areas with reliable grids and low rates, it's less clear."
  - q: "Can I add solar plus battery storage to a house with an older electrical panel?"
    a: "You can, but you'll probably need to upgrade the panel first. Most homes built before the 1990s have 100-amp service panels, and a solar-plus-storage installation, especially with an EV charger, typically requires 200-amp service. Panel upgrades run $1,500 to $4,000 depending on your location and the complexity of the work. This cost is often the surprise item that wasn't mentioned in early quotes. Ask your installer explicitly whether your current panel is compatible before you get too far into the process."
-author: "Tom Bradley"
-author_slug: "tom-bradley"
-author_title: "DIY Solar"
-author_bio: "Tom Bradley is the byline used at Solar Home Planner for articles on DIY solar: sizing, wiring and permits for owner-installed systems. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 Most homeowners assume adding a battery will roughly double the cost of a solar quote. This misconception often derails projects. The reality is more complex: upfront costs may be higher than expected, but the actual value can exceed simple math. Battery payback depends heavily on local rates and usage patterns.

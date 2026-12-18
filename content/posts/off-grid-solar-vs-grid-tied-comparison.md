@@ -19,10 +19,10 @@ faqs:
    a: "Your system still generates power and offsets your consumption in real time. You lose the financial benefit of exporting excess power, which can significantly affect your payback period and the value of a battery-less system. This is exactly why utilities in some states shifting away from full retail net metering is making hybrid systems more attractive. You can store excess production instead of selling it back at a bad rate."
  - q: "Is off-grid solar right for a primary residence?"
    a: "It can be, but you need to go in clear-eyed. Most off-grid primary residences are either rural properties with no practical grid access or homeowners with a strong DIY commitment and the willingness to actively manage their system. It's not set-it-and-forget-it the way a well-installed grid-tied system can be. You'll be watching your state of charge, adjusting behavior during poor weather, and eventually replacing your batteries. For a suburban primary residence with grid access, a hybrid system will almost certainly serve you better."
-author: "Morgan Johnson"
-author_slug: "morgan-johnson"
-author_title: "Inverters and Wiring"
-author_bio: "Morgan Johnson is the byline used at Solar Home Planner for articles on inverters, batteries and grid-tie connections. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 When comparing quotes for solar installation, you'll often hear two conflicting pitches: one company promises a grid-tied system with a shiny app and a $0 electric bill, while another pushes off-grid independence without discussing real tradeoffs. Choosing between off-grid and grid-tied solar isn't just a technical decision. It's a lifestyle decision, a budget decision, and depending on where you live, sometimes a legal one.

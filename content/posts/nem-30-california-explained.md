@@ -19,10 +19,10 @@ faqs:
    a: "Generally yes, and in most cases adding a battery to an existing NEM 2.0 system does not trigger a switch to NEM 3.0, as long as you're not also adding solar capacity. The CPUC has provided guidance supporting battery additions without tariff changes. Confirm this with your utility before proceeding and get any assurances in writing."
  - q: "How do I find out my specific export rates under NEM 3.0?"
    a: "Contact your utility directly and ask for your applicable Avoided Cost Calculator export rate schedule. PG&E, SCE, and SDG&E each publish these, and they're updated annually. You can also ask your installer to provide the rate table they used to build your savings estimate, and then cross-reference it with the current published rates from your utility's website. If those numbers don't match, find out why before you sign."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
 You got your solar quote in early 2023, felt pretty good about the numbers, and then your installer mentioned something about "NEM 3.0" in passing, like it was a footnote. Six months later you're reading your neighbor's utility bill and wondering why their solar system seems to be performing so differently from yours, even though you bought similar setups. That's NEM 3.0 doing its thing, and if nobody has sat down and explained it to you plainly, that's a real problem, because it changes the math on residential solar in California more than anything in the last decade.

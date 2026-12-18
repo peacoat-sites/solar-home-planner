@@ -19,10 +19,10 @@ faqs:
    a: "The most reliable approach is to search your state legislature's official website for statutes containing the phrase 'solar energy system' or 'solar easement.' The National Conference of State Legislatures also maintains a regularly updated database of solar policy laws by state. The U.S. Department of Energy's residential solar resource page cross-references many of these as well."
  - q: "Does right to solar law affect how I should choose a solar contractor?"
    a: "Indirectly, yes. A good local installer will know your state's solar rights framework and your utility's interconnection rules cold. If a salesperson can't explain your HOA rights under state law or has never heard of your utility's net metering cap, that's a signal. Before signing any contract, look through what a solid solar contract review should cover, because what's in writing protects you regardless of what the sales rep promised verbally."
-author: "David Torres"
-author_slug: "david-torres"
-author_title: "Residential Solar"
-author_bio: "David Torres is the byline used at Solar Home Planner for articles on planning a residential solar installation. It is a pen name, not a solar installer; how articles are researched and checked is explained in our editorial standards."
+author: "Solar Home Planner Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your neighbor just sent you a letter threatening to fine you $500 if you don't remove the solar panels from your roof. You installed them legally, pulled the permits, passed inspection, and your utility is already crediting your net metering. But your HOA's architectural guidelines say nothing visible from the street is allowed, and apparently that includes your brand new $22,000 solar array. Sound like a nightmare? For thousands of homeowners, this scenario is exactly what happened before "right to solar" laws stepped in. These statutes exist in the majority of U.S. states specifically to prevent neighbors, HOAs, and local governments from blocking your access to solar energy on your own property. Understanding how they work could save you a serious legal headache, or a lot of money.
