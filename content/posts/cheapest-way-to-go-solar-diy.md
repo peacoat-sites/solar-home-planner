@@ -67,7 +67,7 @@ Also think about your actual goal. Zero out the bill? Offset 50%? Just power you
 
 ## The Real Cost Breakdown: Equipment, Permits, and Incentives
 
-Here's where the math lives. A realistic DIY 6kW grid-tied system in 2024 might run:
+Here's where the math lives. A realistic DIY 6kW grid-tied system in 2024 might have run:
 
 | Component | Estimated Cost |
 |---|---|

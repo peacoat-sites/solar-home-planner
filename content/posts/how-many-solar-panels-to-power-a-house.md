@@ -56,7 +56,7 @@ Once you have your annual kWh, here's the basic calculation:
 
 **Number of panels = Annual kWh usage / (panel wattage x peak sun hours x 365)**
 
-Let me use real numbers. Say your home uses 10,500 kWh per year. You're considering 400-watt panels, which is standard now in 2024 (Qcells Q.PEAK DUO BLK ML-G10 and REC Alpha Pure-Black both sit around that range). Your location gets about 4.5 peak sun hours per day, which is roughly average for somewhere like Nashville or Charlotte.
+Let me use real numbers. Say your home uses 10,500 kWh per year. You're considering 400-watt panels, which was standard in 2024 (Qcells Q.PEAK DUO BLK ML-G10 and REC Alpha Pure-Black both sat around that range). Your location gets about 4.5 peak sun hours per day, which is roughly average for somewhere like Nashville or Charlotte.
 
 400W x 4.5 hours x 365 days = 657 kWh per panel per year (in theory)
 
@@ -98,7 +98,7 @@ Roof orientation matters too. South-facing is optimal in the Northern Hemisphere
 
 ## What Does This Actually Cost?
 
-A 20-panel, 8 kW system in 2024 runs somewhere between $20,000 and $28,000 before incentives, based on current EnergySage marketplace data. Some states stack additional incentives on top.
+A 20-panel, 8 kW system in 2024 ran somewhere between $20,000 and $28,000 before incentives, based on EnergySage marketplace data from that time. Some states stack additional incentives on top.
 
 Payback periods nationally run between 7 and 12 years right now, depending on your local electricity rates, incentives, and net metering policy. The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) has a solid breakdown of what incentives are available and how to stack them. Read it before you talk to any installer.
 

@@ -33,7 +33,7 @@ A standard residential solar system without storage runs between $15,000 and $30
 
 Then you add a battery. A Tesla Powerwall 3 stores 13.5 kWh and costs about $9,200 to $11,500 for the hardware, plus $1,500 to $3,000 in installation labor. The LG RESU Prime 16H lands in roughly the same ballpark. Want whole-home backup that can actually last through a multi-day outage? Most installers recommend two batteries. That's $20,000+ just for storage hardware before labor even enters the picture.
 
-Here's what realistic budgets look like in 2024: an 8 kW solar array paired with one 13.5 kWh battery costs about $35,000 to $50,000 before incentives. After the 30% federal tax credit, you're looking at $25,000 to $35,000. That's the honest number most installers dance around.
+Here's what realistic budgets looked like in 2024: an 8 kW solar array paired with one 13.5 kWh battery cost about $35,000 to $50,000 before incentives. After the 30% federal tax credit, you're looking at $25,000 to $35,000. That's the honest number most installers dance around.
 
 ## Running the Numbers Without the Federal Credit
 

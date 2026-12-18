@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
-You finally went solar, or you're seriously thinking about it, and now someone mentioned "battery backup" and suddenly you're down a rabbit hole at 11pm trying to figure out if a Powerwall is worth $15,000 or whether some competing brand just made it obsolete. Sound familiar? The home battery market in 2025 moving into 2026 is genuinely exciting, but it's also full of marketing noise that can make even smart homeowners feel lost. The question most buyers start with is "which battery is best?" The better question is: "Do I even need one, and if I do, how do I choose without getting taken?"
+You finally went solar, or you're seriously thinking about it, and now someone mentioned "battery backup" and suddenly you're down a rabbit hole at 11pm trying to figure out if a Powerwall is worth $15,000 or whether some competing brand just made it obsolete. Sound familiar? The home battery market in 2025 moving into 2026 was genuinely exciting, but it was also full of marketing noise that could make even smart homeowners feel lost. The question most buyers start with is "which battery is best?" The better question is: "Do I even need one, and if I do, how do I choose without getting taken?"
 
 Let me walk you through exactly that.
 
@@ -72,7 +72,7 @@ Enphase built its reputation on microinverters, and the IQ Battery 5P reflects t
 
 **Franklin WH5000 (Franklin Electric)**
 
-A newer player worth serious attention. The Franklin WH5000 uses LFP chemistry, offers 10 kWh of usable storage, and has impressed a lot of installers with its clean installation specs and competitive pricing. It's not as widely known yet, but it's been gaining traction in 2024-2025 and is worth getting a quote on alongside the bigger names.
+A newer player worth serious attention. The Franklin WH5000 uses LFP chemistry, offers 10 kWh of usable storage, and has impressed a lot of installers with its clean installation specs and competitive pricing. It's not as widely known, but it gained traction in 2024-2025 and is worth getting a quote on alongside the bigger names.
 
 **SolarEdge Home Battery**
 

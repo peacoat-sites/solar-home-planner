@@ -65,7 +65,7 @@ Nevada famously gutted its net metering program in 2015, triggered a mass solar 
 
 Arizona, Utah, and Arkansas have all shifted away from full retail credit in the last few years. Arizona moved to a "resource comparison proxy" rate that's essentially avoided wholesale cost. Utah follows a similar structure. The U.S. Department of Energy has documented this national trend toward avoided-cost compensation, framing it as an equity policy debate, though the effect on individual homeowners is straightforwardly financial: lower returns.
 
-Florida, interestingly, still has a strong statewide retail-rate net metering law. The legislature tried to pass major rollbacks in 2022 and the governor vetoed it. There was another push in 2023 that partially succeeded, but grandfathering provisions are strong and new installs as of mid-2025 still earn reasonable compensation. Watch this space.
+Florida, interestingly, still has a strong statewide retail-rate net metering law. The legislature tried to pass major rollbacks in 2022 and the governor vetoed it. There was another push in 2023 that partially succeeded, but grandfathering provisions are strong and new installs as of mid-2025 earned reasonable compensation at that time, so check current terms. Watch this space.
 
 ## The "Grid Access" Fee Problem Nobody Talks About
 

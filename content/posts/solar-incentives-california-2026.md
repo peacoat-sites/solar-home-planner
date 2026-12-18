@@ -27,7 +27,7 @@ lastmod: 2026-11-24T12:00:00Z
 ---
 California's electricity costs around 29 cents per kilowatt-hour as of early 2025. That's nearly double what most Americans pay. A solar system that takes 10 years to pay off in Ohio could be cash-positive in 6 or 7 years here in Sacramento or San Diego.
 
-But here's what most installers gloss over: the incentive game shifted hard in 2023, and those changes still control what you're actually working with heading into 2026. If you're going solar this year, you need to know what's still available, what died, and where the real money is hiding.
+But here's what most installers gloss over: the incentive game shifted hard in 2023, and those changes still shaped what you were actually working with heading into 2026. If you're going solar this year, you need to know what's still available, what died, and where the real money is hiding.
 
 ## What Changed After NEM 3.0 (And Why It Still Matters in 2026)
 
