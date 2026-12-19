@@ -1,5 +1,5 @@
 ---
-title: "How Community Solar Projects Generate Power For Your Home"
+title: "How Community Solar Projects Generate Power for Your Home"
 date: 2026-06-13T00:01:39.760677+00:00
 draft: false
 description: "Discover how community solar works, letting renters and homeowners access clean, affordable solar energy without rooftop panels and save money on electricity bi"

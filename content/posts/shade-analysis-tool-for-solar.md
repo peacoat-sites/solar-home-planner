@@ -1,5 +1,5 @@
 ---
-title: "50% More Solar Power: How Shade Analysis Maximizes Your Panels"
+title: "Solar Shade Analysis: How to Check Shading Before You Install"
 date: 2026-07-18T23:26:58.112333+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
