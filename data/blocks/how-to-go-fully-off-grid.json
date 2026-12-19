@@ -1,0 +1,86 @@
+{
+ "steps": {
+  "title": "Off-grid build order",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "4": "Which edition of the NEC your jurisdiction has adopted determines the details, so ask the inspector rather than assuming.",
+   "5": "Cheap unlisted packs may be a problem at inspection and with insurers."
+  }
+ },
+ "ranges": {
+  "title": "Battery bank is the biggest swing in cost",
+  "cols": [
+   1
+  ]
+ },
+ "decide": {
+  "title": "Grid-tied or off grid?",
+  "intro": "Choose a path based on what the utility would charge to connect your lot.",
+  "start": "grid_option",
+  "nodes": {
+   "grid_option": {
+    "q": "Can the utility run a line to your lot cheaply?",
+    "hint": "Some utilities quote tens of thousands of dollars for a line extension.",
+    "options": [
+     {
+      "label": "Yes, for a few thousand dollars",
+      "next": "grid_tied"
+     },
+     {
+      "label": "No, it would cost tens of thousands",
+      "next": "off_grid_fit"
+     },
+     {
+      "label": "I have not asked yet",
+      "next": "get_quote"
+     }
+    ]
+   },
+   "off_grid_fit": {
+    "q": "Will independence from the grid be a goal you pay for?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, I am willing to pay for it",
+      "next": "off_grid_ok"
+     },
+     {
+      "label": "No, I mainly want lower cost",
+      "next": "grid_tied"
+     }
+    ]
+   },
+   "grid_tied": {
+    "tone": "ok",
+    "tag": "Grid-tied with battery",
+    "title": "Choose grid-tied with a battery",
+    "text": "A grid-tied system with a battery gives most of the resilience at a fraction of the cost. You can still add capacity later.",
+    "cost": ""
+   },
+   "off_grid_ok": {
+    "tone": "warn",
+    "tag": "Off grid can make sense",
+    "title": "Off grid is a reasonable choice",
+    "text": "Off grid makes the most sense when the line extension is prohibitively expensive, or when independence is a goal you're willing to pay for. Expect roughly two to four times the cost of a grid-tied system of the same panel size.",
+    "cost": ""
+   },
+   "get_quote": {
+    "tone": "warn",
+    "tag": "Get the quote first",
+    "title": "Get the line quote in writing",
+    "text": "Compare the utility's line extension quote with a grid-tied system before deciding. Off grid is for when that line is prohibitively expensive.",
+    "cost": ""
+   }
+  }
+ }
+}
