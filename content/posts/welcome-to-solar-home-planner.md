@@ -1,7 +1,7 @@
 ---
 title: "Solar Home Planner: Plan Your Installation in Minutes"
 date: 2026-05-28T02:01:18.273375+00:00
-draft: false
+draft: true
 description: "Your complete guide to planning a home solar installation: from contractor selection to permits, EV charging, and off-grid systems."
 image: "/img/heroes/7693743.jpg"
 categories: ["Solar Planning Tools"]
