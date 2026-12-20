@@ -43,7 +43,7 @@ Before you spend one minute reading reviews or comparing panel brands, verify th
 Every installer should carry:
 
 - **A valid electrical contractor's license** for your state. Solar is an electrical system. In most states, either the installer or a licensed electrician on staff must pull the electrical permit. Ask directly: "Who on your team holds the electrical license, and can I see the license number?" Then verify it on your state's contractor license lookup.
-- **General liability insurance**, minimum $1 million. Get the certificate of insurance, not just their word for it. Make sure it covers both property damage and workmanship.
+- **General liability insurance:** Minimum $1 million. Get the certificate of insurance, not just their word for it. Make sure it covers both property damage and workmanship.
 - **Workers' compensation insurance**. If a worker gets hurt on your roof without it, you could be liable.
 
 Beyond the legal baseline, look for **NABCEP (North American Board of Certified Energy Practitioners) certification**. A NABCEP-certified PV Installation Professional has passed a rigorous exam and met real experience requirements. It doesn't guarantee a perfect install, but it filters out a lot of the fly-by-night operators. You can search the NABCEP directory at nabcep.org and verify credentials yourself.
