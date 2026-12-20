@@ -92,7 +92,7 @@ If you want to track your home energy usage more closely while you go through th
 
 ## The Honest Downside Assessment
 
-I'll be honest about what the research shows: borrowers with lower credit scores who access solar through higher-rate products (PACE, high-APR personal loans) do sometimes end up in situations where the monthly payment exceeds the utility savings, at least in the early years. The U.S. Department of Energy's consumer guidance on going solar specifically flags the importance of comparing total financing costs against projected savings, not just the monthly payment, and that advice is worth taking seriously.
+Research shows that borrowers with lower credit scores who access solar through higher-rate products (PACE, high-APR personal loans) do sometimes end up in situations where the monthly payment exceeds the utility savings, at least in the early years. The U.S. Department of Energy's consumer guidance on going solar specifically flags the importance of comparing total financing costs against projected savings, not just the monthly payment, and that advice is worth taking seriously.
 
 The other thing worth saying plainly: solar isn't right for everyone, even if you can find financing. If your roof needs replacement in the next five years, or if you're planning to sell and move in three years, stretching to finance solar with high-rate products may not make financial sense. The 30% federal tax credit for homeowner-owned systems is no longer available for installations completed after December 31, 2025. People with lower incomes who pay little federal tax often can't capture the full benefit.
 

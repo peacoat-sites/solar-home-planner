@@ -29,7 +29,7 @@ You've seen the ads. "Get solar panels installed on your home for FREE." Maybe i
 
 The answer is genuinely both. Some "free solar" programs are completely legitimate. Others are borderline predatory. The difference comes down to understanding what "free" actually means in each case, because the word is doing a lot of work in that headline.
 
-Let me walk you through what's real, what's misleading, and how to tell the difference before you sign anything.
+This section covers what's real, what's misleading, and how to tell the difference before signing anything.
 
 <div class="value-module">
  <div class="vm-head">Solar Program Comparison: True Costs Over 20 Years</div>

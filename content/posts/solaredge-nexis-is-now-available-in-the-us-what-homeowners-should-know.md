@@ -23,7 +23,7 @@ The headline feature is the "Simple-Click" battery architecture. No wiring betwe
 
 The capacity range runs from 5 kWh on the low end up to 80 kWh, which is genuinely wide. The inverter handles up to 13 kW grid-tied and 14.5 kW off-grid, supporting solar arrays from 3.8 kW to 13 kW. That covers the vast majority of residential systems. The Lego analogy the company uses is a little cutesy, but it's accurate. You start small and add modules later as your needs or budget change.
 
-What surprised me was how cleanly this maps onto real homeowner upgrade patterns. People don't buy 80 kWh of storage on day one. They buy 10 kWh, live with it for two years, then want more when utility rates spike again.
+This maps cleanly onto real homeowner upgrade patterns. People don't buy 80 kWh of storage on day one. They buy 10 kWh, live with it for two years, then want more when utility rates spike again.
 
 ## The Tax Credit Angle You Need to Understand Right Now
 

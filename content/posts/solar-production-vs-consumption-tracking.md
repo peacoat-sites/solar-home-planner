@@ -58,7 +58,7 @@ The gold standard for a 200A residential service in 2026 looks something like th
 
 Sense is the flashier product with machine-learning appliance detection. Emporia Vue is more straightforward and cheaper, and works well for homeowners who want clean data without appliance-level breakdown.
 
-Here's a real scenario breakdown:
+Here's a hypothetical scenario breakdown:
 
 **Scenario 1:** Homeowner has 7.2 kW system, no consumption monitoring. Monthly bill averages $47, down from $210. They assume the system is working perfectly. 
 

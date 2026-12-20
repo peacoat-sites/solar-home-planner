@@ -32,7 +32,7 @@ The way to settle that question is to look at how the panels perform on actual r
 
 The REC Alpha panel line has become one of the most-discussed premium options in the residential market, and for once the hype has some data behind it. As of July 2026, REC's Alpha Pure Black and Alpha Pure REC 405-430W panels are sitting at the top of EnergySage's installer rating lists, and that matters because EnergySage aggregates real quotes and real contractor feedback, not manufacturer PR.
 
-But "top rated" doesn't automatically mean right for your roof, your budget, or your installer's supply chain. So let me walk you through what the numbers actually mean.
+But "top rated" doesn't automatically mean right for your roof, your budget, or your installer's supply chain. The following explains what the numbers actually mean.
 
 ## What Makes the Alpha Different From Most Panels You'll See Quoted
 
@@ -66,7 +66,7 @@ One thing that table doesn't show: SunPower's 40-year combined warranty is genui
 
 The following examples are illustrative scenarios of the kind of results and pitfalls buyers can run into:
 
-A homeowner in San Diego with a 1,400 sq ft of south-facing roof area, shaded on one edge by a neighbor's pine tree, installed 18x REC Alpha 430W panels (7.74 kW DC) → paired with a SolarEdge optimized inverter system → first-year production came in at 11,847 kWh, roughly 6% above the modeling estimate, primarily because the low-light performance in San Diego's marine layer mornings outperformed standard PERC projections.
+For example, suppose a homeowner in San Diego has 1,400 sq ft of south-facing roof area, shaded on one edge by a neighbor's pine tree, and installs 18x REC Alpha 430W panels (7.74 kW DC) paired with a SolarEdge optimized inverter system. First-year production might come in at 11,847 kWh, roughly 6% above the modeling estimate, primarily because the low-light performance in San Diego's marine layer mornings outperformed standard PERC projections.
 
 A Massachusetts homeowner replacing a failed 2011 system needed to match legacy production with fewer panels due to a second-floor addition that reduced roof space → swapped to 14x REC Alpha 430W from 22x older 250W panels → maintained equivalent annual production (approximately 9,200 kWh) while freeing up roof area for a small skylight addition the contractor had told them was otherwise impossible.
 

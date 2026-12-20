@@ -58,7 +58,7 @@ Here's a scenario that plays out more often than it should:
 
 Homeowner in Phoenix with a 24-panel Enphase IQ7A system installs in spring. By the following August, two units fail during a heat event (ambient temps above 113°F, attic-adjacent roof deck pushing panel temperatures past 160°F). Monitoring shows the dip, but the homeowner has alerts turned off. Detection happens 4 months later during an annual utility bill review. → Total lost production: roughly 408 kWh, or about $57 at Arizona Public Service rates. Warranty claim approved; Enphase ships replacement units free. Labor to swap them: $180 from a local solar tech. Net loss: the $180 labor plus 4 months of frustration.
 
-Contrast that with a homeowner in New Jersey who has Enlighten alerts set to flag any panel producing less than 80% of its array average for more than 3 consecutive days. Unit fails in October. Alert fires within 72 hours. Warranty claim filed; replacement installed before Thanksgiving. Total lost production: about 18 kWh, roughly $3.06. Same hardware failure, radically different outcome because of monitoring hygiene.
+Contrast that with a hypothetical homeowner in New Jersey who has Enlighten alerts set to flag any panel producing less than 80% of its array average for more than 3 consecutive days. Suppose a unit fails in October. The alert fires within 72 hours. A warranty claim is filed, and a replacement is installed before Thanksgiving. Total lost production: about 18 kWh, roughly $3.06. Same hardware failure, radically different outcome because of monitoring hygiene.
 
 ## Warranty reality check
 
@@ -76,7 +76,7 @@ What most people don't realize is that the warranty clock starts at the installa
 
 ## Diagnosing it yourself, step by step
 
-You don't need a meter on the roof for initial diagnosis. Here's what I'd do before calling anyone:
+You don't need a meter on the roof for initial diagnosis. Here's what to do before calling anyone:
 
 Log into your monitoring platform and pull up the per-panel lifetime production view. Sort by total output. Any panel producing significantly less than comparable panels in the same row over the same time period is suspect. Then pull the daily detail for that panel and look for the pattern: Is it zero all day? Intermittent? Declining over weeks?
 

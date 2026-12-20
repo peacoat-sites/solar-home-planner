@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
-Many homeowners are surprised to learn the federal tax credit is only part of the story. A homeowner in Massachusetts can stack so many incentives that a $28,000 solar system ends up costing closer to $10,000 out of pocket. Meanwhile, a neighbor in a state with weak net metering laws and no state rebate might wait 12 years just to break even on the same size system. The difference isn't the panels. It's the policy.
+Many homeowners are surprised to learn the federal tax credit is only part of the story. For example, suppose a homeowner in Massachusetts stacks so many incentives that a $28,000 solar system ends up costing closer to $10,000 out of pocket. Meanwhile, suppose a neighbor in a state with weak net metering laws and no state rebate might wait 12 years just to break even on the same size system. The difference isn't the panels. It's the policy.
 
 State solar incentives vary wildly, and most installers won't walk you through all of them. Their job is to sell a system. Your job is to know what you're entitled to before you sign anything.
 

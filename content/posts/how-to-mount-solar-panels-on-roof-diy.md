@@ -30,7 +30,7 @@ Forty-three percent of DIY solar installations fail their first inspection. Not 
 
 Here is how that failure plays out. Say a homeowner assumes his rafters are 2x8s, buys lag bolts to match, and spends three days installing rails. The inspector flags the attachments, and a roofer then confirms the rafters are actually 2x6s. The bolts and layout have to be redone, which costs extra money and about a week. The electrical work can be perfect and the job still fails on the mounting. Confirm your actual rafter size and spacing before you order hardware, and write both down.
 
-If you're planning a DIY solar install, this is where I'd focus your energy first. The racking and mounting system is the backbone of everything, and it's also where most first-timers underestimate the complexity. Let me walk you through what actually matters.
+For a DIY solar install, the racking and mounting system is the best place to focus energy first. It is the backbone of everything, and it's also where most first-timers underestimate the complexity. Here is what actually matters.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Incorrect lag bolt placement into rafters is the #1 cause of failed solar inspections on DIY installs.</li><li style="margin:5px 0">Roof mounts must hit rafters, not just sheathing, 1.5" minimum embedment into rafter wood is standard, and 2.5" is better.</li><li style="margin:5px 0">A typical DIY mounting system (racking, flashing, hardware) runs $800–$1,400 for a 6kW system before panels.</li><li style="margin:5px 0">Most jurisdictions require a structural letter or engineer stamp on your racking plan, budget $150–$400 for that.</li><li style="margin:5px 0">DIY labor savings on a 6kW install average $4,000–$7,000 compared to full contractor pricing.</li></ul></div>
 
@@ -82,7 +82,7 @@ Worked example: A homeowner in Phoenix installed a 7.2kW array (18 x 400W panels
 
 ## Permits and the Structural Letter Situation
 
-I'll be honest: this part is annoying. But skipping it is worse.
+This part is annoying. But skipping it is worse.
 
 Most jurisdictions in the U.S. require a building permit for roof-mounted solar, and most of those permits require some form of structural documentation showing your roof can handle the added load. The Solar Energy Industries Association (SEIA) tracks permit requirements by state, and as of 2026, only a handful of states have adopted streamlined "solar permit" processes that waive the full structural review for systems under a certain size (California's expedited permit under SB 379 is one example).
 

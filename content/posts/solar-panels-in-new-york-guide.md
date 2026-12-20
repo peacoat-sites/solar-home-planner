@@ -25,11 +25,9 @@ author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
-Forty-three dollars. That's what a homeowner in Westchester was paying per day on electricity last August during the heat wave. Not per month. Per day. She wasn't curious about solar in an abstract way. She was angry, and she wanted to know why nobody had told her sooner that there was a better option.
+Forty-three dollars. Suppose a homeowner in Westchester was paying that much per day on electricity last August during the heat wave. Not per month. Per day. She wouldn't be curious about solar in an abstract way. She would be angry, and she would want to know why nobody had told her sooner that there was a better option.
 
 If you're a New York homeowner, you might be wondering whether solar actually makes sense for you or whether it's one of those things that sounds great until you look at the details. Here's the reality for people in that position: New York is genuinely one of the best states in the country for residential solar, but not for the reasons most installers lead with. It's not the sunshine (you'll get to that). It's the combination of high utility rates, strong state incentives, and a [net metering policy](/net-metering-changes-threatening-solar-roi/) that still works heavily in your favor.
-
-Let me walk you through the real picture.
 
 ## Why New York's Electric Rates Change Everything
 
@@ -70,13 +68,13 @@ EnergySage's 2024 solar market data puts the average New York installation cost 
 
 If you're comparing quotes, watch the cost-per-watt number, not just the total. Installers in New York are often charging in the $3.00 to $4.00 range, with premium brands (SunPower, Maxeon, REC Alpha) at the higher end and mainstream options (Qcells, Canadian Solar, Jinko) at the lower end. For most homeowners, a Qcells or REC Alpha panel at $3.20 per watt will outperform a premium brand at $4.20 per watt on a payback basis. The efficiency difference rarely justifies the price gap.
 
-One thing I always recommend: get a home energy monitor installed before or alongside your solar panels. Something like the [Emporia Vue Energy Monitor](https://www.amazon.com/s?k=Emporia+Vue+Energy+Monitor) gives you real-time circuit-level data, which helps you understand whether your solar system is actually performing as promised and where else you might cut consumption. A lot of installers will tell you what your system should produce. Very few will help you verify it.
+One recommendation: get a home energy monitor installed before or alongside your solar panels. Something like the [Emporia Vue Energy Monitor](https://www.amazon.com/s?k=Emporia+Vue+Energy+Monitor) gives you real-time circuit-level data, which helps you understand whether your solar system is actually performing as promised and where else you might cut consumption. A lot of installers will tell you what your system should produce. Very few will help you verify it.
 
 For monitoring the solar system itself, most modern inverters (Enphase, SolarEdge) come with their own apps, but standalone monitoring devices like the [Emporia Solar Monitor](https://www.amazon.com/s?k=solar+energy+monitor) can give you a cross-check that doesn't depend on your installer's platform.
 
 ## The Cases Where Waiting Is Actually the Better Call
 
-I want to be honest here, because a lot of solar content is essentially sales material wearing an educational hat.
+A lot of solar content is essentially sales material wearing an educational hat.
 
 If your roof is more than 15 years old and will need replacement within 5 years, install the roof first or plan to do both simultaneously. Removing and reinstalling solar panels costs $1,500 to $3,500, and that expense will eat into your payback significantly. Many homeowners find out about this mid-process and are blindsided.
 

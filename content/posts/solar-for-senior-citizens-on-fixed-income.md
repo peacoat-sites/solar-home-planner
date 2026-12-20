@@ -87,7 +87,7 @@ If you're in a state without solar access protection and your HOA genuinely bloc
 
 ## Contractor Red Flags When You're a Senior
 
-I'm going to be direct here because seniors are disproportionately targeted by bad solar actors. This isn't opinion, it's documented in FTC complaint data and state AG actions.
+Seniors are disproportionately targeted by bad solar actors. This isn't opinion, it's documented in FTC complaint data and state AG actions.
 
 Watch out for these specific things:
 

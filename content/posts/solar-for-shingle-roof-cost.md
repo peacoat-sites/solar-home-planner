@@ -29,7 +29,7 @@ Most people get one or two quotes before they start wondering if the numbers are
 
 Shingle roofs are, by a wide margin, the most common solar installation surface in the United States. That's both good and bad news. Good, because installers know how to work on them, the hardware is mature, and competition keeps prices honest. Bad, because "shingle roof solar" is a huge category with a lot of variation hidden inside it, and the number you saw in an ad or heard from a neighbor may be completely irrelevant to your situation.
 
-Let me walk you through what actually drives the cost, where the real money goes, and what a fair number looks like in 2026.
+This article covers what actually drives the cost, where the real money goes, and what a fair number looks like in 2026.
 
 ---
 

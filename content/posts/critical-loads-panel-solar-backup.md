@@ -66,7 +66,7 @@ If you're only funding one battery for now, keep your critical loads panel ruthl
 
 ## The Permit and Install Reality
 
-I'll be direct: this is not a DIY project for most homeowners, even capable ones. Modifying your electrical panel requires a permit in virtually every jurisdiction, and your utility has to sign off on the grid-disconnect arrangement. The U.S. Department of Energy's homeowner solar guide spells out that battery storage systems connected to the grid require compliance with IEEE 1547 and UL 9540 standards. Those aren't suggestions.
+This is not a DIY project for most homeowners, even capable ones. Modifying your electrical panel requires a permit in virtually every jurisdiction, and your utility has to sign off on the grid-disconnect arrangement. The U.S. Department of Energy's homeowner solar guide spells out that battery storage systems connected to the grid require compliance with IEEE 1547 and UL 9540 standards. Those aren't suggestions.
 
 What you can do yourself: plan the circuit list, calculate your loads (I'd use a basic energy monitor like the Emporia Vue 3 to measure actual consumption before you commit), and specify exactly what you want to the installer. Going in with a planned critical loads list instead of "just back up whatever makes sense" will save you money and prevent the installer from oversizing unnecessarily.
 

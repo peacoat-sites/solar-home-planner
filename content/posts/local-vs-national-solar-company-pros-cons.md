@@ -70,7 +70,7 @@ Your solar panel manufacturer warranty (typically 25 years on product and perfor
 
 But your workmanship warranty, which covers penetration sealing, racking, wiring, and everything the installer actually touched, runs through the installer. If a local company closes in year 7, that warranty is gone. Same exact risk applies to a national company that gets acquired or restructures.
 
-Here's what I tell people: check your state's contractor licensing board before signing anything. Some states require solar installers to carry a bond or post a surety that survives company closure. California and Oregon have the most homeowner-protective rules around this. Florida and Texas, less so. The [U.S. Department of Energy's homeowner guide](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) has a good breakdown of what to verify before you sign, including licensing and insurance minimums.
+Check your state's contractor licensing board before signing anything. Some states require solar installers to carry a bond or post a surety that survives company closure. California and Oregon have the most homeowner-protective rules around this. Florida and Texas, less so. The [U.S. Department of Energy's homeowner guide](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) has a good breakdown of what to verify before you sign, including licensing and insurance minimums.
 
 The workmanship warranty argument cuts both ways. Local companies in business for two decades or longer may still service systems they installed years ago, which signals stability. Ask how long an installer has been operating specifically in solar, not just general electrical.
 

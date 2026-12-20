@@ -69,7 +69,7 @@ The microinverter premium over an optimizer system runs roughly $2,400 on an 8 k
 
 ## When Optimizers Are Not Worth It
 
-I'll be direct: if you have a clean, unshaded south-facing roof with a simple rectangular layout, the case for optimizers is thin. You're paying for insurance on a problem you don't have.
+For a clean, unshaded south-facing roof with a simple rectangular layout, the case for optimizers is thin. The cost amounts to insurance against a problem that doesn't exist.
 
 Say you're comparing quotes for a roof that's nearly ideal: 6/12 pitch, facing true south, with no shade sources within 100 feet. One installer quotes a SolarEdge optimizer system at $29,400 and another quotes a Fronius Primo string inverter setup at $25,800. On an unshaded, single-orientation roof, ask each installer for a production estimate for both designs. If neither can show a meaningful difference, the cheaper string inverter is usually the better buy.
 

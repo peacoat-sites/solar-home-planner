@@ -97,7 +97,7 @@ Rather than generalizing, here's how I'd actually call each situation:
 
 Worked example, real scenario:
 
-A homeowner in Portland with a 2015 architectural shingle roof (about 11 years old at consultation) priced both options. A roofer quoted $13,200 for a full replacement. Solar-only was $24,500. Bundled cost came to $35,800. He chose the bundle. Had he done solar-only and needed a removal-reinstall in year 8, his all-in cost would have been $28,500 versus $35,800.
+For example, suppose a homeowner in Portland with a 2015 architectural shingle roof (about 11 years old at consultation) priced both options. Suppose a roofer quoted $13,200 for a full replacement. Solar-only was $24,500. Bundled cost came to $35,800. Suppose he chose the bundle. Had he done solar-only and needed a removal-reinstall in year 8, his all-in cost would have been $28,500 versus $35,800.
 
 ## Sources
 

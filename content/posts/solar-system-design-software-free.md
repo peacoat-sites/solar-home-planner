@@ -99,9 +99,9 @@ If you're seriously entertaining a battery system, or you have a time-of-use rat
 
 **Worked example two:**
 
-**Scenario:** A reader in Massachusetts, 10.2 kW system quote, National Grid territory, TOU rates with on-peak at $0.32/kWh and off-peak at $0.11/kWh, considering a Tesla Powerwall 3 addition.
-**Action:** Ran SAM model with Massachusetts TMY data, actual TOU rate schedule, and Powerwall 3 specs. PVWatts simple estimate had shown $2,100/year savings. SAM showed $1,640/year for solar-only (because of TOU mismatch: production peaks midday, loads peak 5-8 PM) and $2,280/year with battery dispatching correctly.
-**Result:** The battery actually penciled out in that specific utility territory, which isn't true everywhere. Without SAM, you'd never know whether the extra $12,000 for the Powerwall made sense. In this case, the 25-year NPV analysis said yes, barely, at a 4.5% discount rate.
+**Scenario:** Suppose a reader in Massachusetts has a 10.2 kW system quote, is in National Grid territory, is on TOU rates with on-peak at $0.32/kWh and off-peak at $0.11/kWh, and is considering a Tesla Powerwall 3 addition.
+**Action:** A SAM model is run with Massachusetts TMY data, the actual TOU rate schedule, and Powerwall 3 specs. A PVWatts simple estimate shows $2,100/year savings. SAM shows $1,640/year for solar-only (because of TOU mismatch: production peaks midday, loads peak 5-8 PM) and $2,280/year with battery dispatching correctly.
+**Result:** In this hypothetical, the battery pencils out in that specific utility territory, which isn't true everywhere. Without SAM, you'd never know whether the extra $12,000 for the Powerwall made sense. In this case, the 25-year NPV analysis would say yes, barely, at a 4.5% discount rate.
 
 ## Sources
 

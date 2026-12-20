@@ -28,7 +28,7 @@ faqs:
 
 Forty-one states require a permit for residential solar installations. Not "most states." Not "many jurisdictions." Forty-one, and the other nine still have local municipal codes that often do the same job. This matters because the most common regret among DIY installers isn't "I wired it wrong" or "my panels underperform." It's "I didn't know I needed a permit."
 
-You might be wondering how hard the legal side actually is, or whether it's even worth figuring out before you start pricing panels. Here's what I tell people: the [permit process](/solar-panel-permit-process-explained/) is genuinely not that bad once you understand what's in front of you, but it has a specific sequence, and skipping steps doesn't save you time, it just moves the pain to a worse moment, usually right before you sell the house.
+You might be wondering how hard the legal side actually is, or whether it's even worth figuring out before you start pricing panels. The [permit process](/solar-panel-permit-process-explained/) is genuinely not that bad once you understand what's in front of you, but it has a specific sequence, and skipping steps doesn't save you time, it just moves the pain to a worse moment, usually right before you sell the house.
 
 The good news is that the requirements, while varied, follow a pretty predictable pattern. Most jurisdictions want roughly the same things. The specific forms, fees, and inspection timelines are where things diverge, and that's exactly what we're going to walk through.
 
@@ -73,7 +73,7 @@ Here's a hypothetical example of how a small omission causes a delay. Say a home
 
 Thirty-two states have solar access laws that restrict HOAs from prohibiting solar installations outright. If you're in one of those states, your HOA cannot say no. What they can do is impose "reasonable" restrictions on aesthetics, like panel color or placement away from street-facing slopes, and some HOAs try to stretch "reasonable" into something much more aggressive than the law allows.
 
-Here's what I tell people who are nervous about this: send your HOA a certified letter with your proposed installation and a copy of your state's solar rights statute before they can issue a blanket denial. In California, Civil Code Section 714 is your friend. In Florida, it's Florida Statute 163.04. In Colorado, CRS 38-30-168. Look yours up. Having the statute number in your letter changes the tone of the conversation immediately.
+For homeowners who are nervous about this, the best approach is to send the HOA a certified letter with the proposed installation and a copy of the state's solar rights statute before they can issue a blanket denial. In California, Civil Code Section 714 applies. In Florida, it's Florida Statute 163.04. In Colorado, CRS 38-30-168. Homeowners in other states should look up their own. Having the statute number in the letter changes the tone of the conversation immediately.
 
 The tricky part is that HOAs can still require pre-approval, and if you start installation without it, even in a solar-rights state, you can face fines during the dispute process. Get the approval first, even when you're confident you're legally protected. The approval process for HOAs is usually 30-60 days under most state laws, and they cannot deny you past that deadline in most solar-rights states.
 

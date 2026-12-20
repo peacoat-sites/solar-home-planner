@@ -83,7 +83,7 @@ Costs here reflect pre-credit pricing, using EnergySage's current market data fo
 
 ## What the Federal Incentives Actually Cover
 
-The 30% Residential Clean Energy Credit covered the Powerwall when installed alongside a new solar system. What tripped up a homeowner in Colorado: he added a Powerwall 12 months after his solar install and expected the same credit. That credit is no longer available for homeowners whose installation was completed after December 31, 2025. The Wall Connector itself ($395 retail) does not qualify for the residential credit. The EV charger credit (Form 8911) covers 30% of equipment and installation costs for a qualified EVSE, up to $1,000 for homeowners, for property placed in service by June 30, 2026, but check current IRS guidance because eligibility rules around charging location have been refined.
+The 30% Residential Clean Energy Credit covered the Powerwall when installed alongside a new solar system. For example, suppose a homeowner in Colorado adds a Powerwall 12 months after a solar install and expects the same credit. That credit is no longer available for homeowners whose installation was completed after December 31, 2025. The Wall Connector itself ($395 retail) does not qualify for the residential credit. The EV charger credit (Form 8911) covers 30% of equipment and installation costs for a qualified EVSE, up to $1,000 for homeowners, for property placed in service by June 30, 2026, but check current IRS guidance because eligibility rules around charging location have been refined.
 
 The Solar Energy Industries Association tracks incentive updates regularly and their state policy database is worth bookmarking if you're in the middle of a purchasing decision.
 

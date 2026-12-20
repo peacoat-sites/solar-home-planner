@@ -29,7 +29,7 @@ Most solar coverage assumes you own the roof. Full stop. The articles about tax 
 
 That framing is wrong, and it's costing renters real money every month.
 
-You don't need to own property to cut your electricity bill with solar. You have four practical paths: [community solar](/community-solar-how-it-works/) subscriptions, portable solar setups, balcony or plug-in solar systems, and negotiating with your landlord. Each has different tradeoffs in savings, effort, and hassle. Let me walk through all of them honestly, including where each falls short.
+You don't need to own property to cut your electricity bill with solar. You have four practical paths: [community solar](/community-solar-how-it-works/) subscriptions, portable solar setups, balcony or plug-in solar systems, and negotiating with your landlord. Each has different tradeoffs in savings, effort, and hassle. The sections below cover all of them honestly, including where each falls short.
 
 ## Community Solar: The Biggest Savings with the Least Setup
 

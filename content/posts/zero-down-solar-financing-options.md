@@ -105,7 +105,7 @@ The table tells the story. If you qualify for a loan, it wins on almost every fi
 
 ## Step-by-Step: How to Evaluate a Zero-Down Solar Offer
 
-When a quote lands in your inbox, most homeowners have no idea what to actually look at. Here's what I'd walk through:
+When a quote lands in your inbox, most homeowners have no idea what to actually look at. Here's what to walk through:
 
 1. **Identify the structure.** Is this a loan, lease, PPA, or PACE? Get this in writing before anything else.
 

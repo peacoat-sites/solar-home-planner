@@ -33,7 +33,7 @@ Here's the simple version: when your solar panels produce more electricity than 
 
 The thing most installers don't spell out clearly is that net metering is a *policy*, not a technology. Your panels don't care about net metering. Your inverter doesn't either. It's a billing agreement between you and your utility company, and it exists only because a state law, a utility tariff, or a public utilities commission ruling requires it. That distinction matters enormously, because it means the terms can change. And they have changed, in some states quite dramatically.
 
-Net metering rules vary significantly by state and utility. A homeowner in Arizona lives in a completely different financial reality than one in California, even if they have identical 8 kW systems on identical roofs.
+Net metering rules vary significantly by state and utility. For example, suppose a homeowner in Arizona and another in California each have identical 8 kW systems on identical roofs. They would still live in completely different financial realities.
 
 ## How the Credits Actually Get Calculated
 
@@ -85,7 +85,7 @@ A home energy monitor like the [Emporia Vue 2](https://www.amazon.com/dp/B09ZJ1W
 
 ## The Policy Risks Nobody Wants to Talk About
 
-I'll be honest: this is the section most solar salespeople skip, and they shouldn't.
+This is the section most solar salespeople skip, and they shouldn't.
 
 Net metering policies are not guaranteed. California moved from NEM 2.0 to NEM 3.0 in April 2023, and the export rates dropped by roughly 75% for new applicants. Homeowners who got their systems installed under NEM 2.0 were grandfathered in for a period, but new installations now operate under dramatically different financial terms. Hawaii went through a similar disruption years earlier. Several other states are actively revisiting their net metering rules.
 

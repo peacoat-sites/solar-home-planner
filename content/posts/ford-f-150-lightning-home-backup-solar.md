@@ -73,7 +73,7 @@ What the permit inspector will look at, and what you want done right before they
 
 HOA complication is real in some neighborhoods. Roughly 30 states have solar access laws that prevent HOAs from blocking installations outright, but "outright blocking" and "making it miserable" are different things. HOAs can still regulate placement, color of racking hardware, and visibility from the street. If you're in an HOA, get any approval in writing before you sign a contract with an installer.
 
-One thing I always tell people: the utility interconnection agreement is not the same as permission to operate. Get both confirmed before your installer leaves the job.
+The utility interconnection agreement is not the same as permission to operate. Get both confirmed before the installer leaves the job.
 
 ## The Honest Cost Picture
 

@@ -92,7 +92,7 @@ Worked example: A family in San Diego (high utility rates, typically $0.30+/kWh 
 - At $0.32/kWh: $192 to $256 per year in additional savings
 - Payback on the premium alone: approximately 25-33 years
 
-That's... right at the edge of the warranty period. San Diego is a case where you're basically breaking even on the premium. If you value the peace of mind and aesthetics, fine. But I'm not going to tell you it's a slam-dunk financial decision there.
+That's right at the edge of the warranty period. San Diego is a case where the premium roughly breaks even. For those who value peace of mind and aesthetics, it can still make sense. But it isn't a slam-dunk financial decision there.
 
 Contrast with Phoenix, where higher production hours and worse heat performance from conventional panels tighten that gap considerably:
 

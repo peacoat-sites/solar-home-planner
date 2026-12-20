@@ -82,7 +82,7 @@ If you're doing your own monitoring and want visibility into your whole system, 
 
 ## Brands to Avoid (Or Approach Very Carefully)
 
-I'm not going to name every no-name brand, but there are a few situations to watch for. Any inverter with a warranty backed by a company you can't independently verify has a U.S. presence deserves scrutiny. What most people don't realize is that a "25-year warranty" from a brand with no domestic distributor is worth roughly nothing when they exit the market.
+Not every no-name brand can be named here, but there are a few situations to watch for. Any inverter with a warranty backed by a company you can't independently verify has a U.S. presence deserves scrutiny. What most people don't realize is that a "25-year warranty" from a brand with no domestic distributor is worth roughly nothing when they exit the market.
 
 Growatt has become popular on the DIY import market and the hardware is often fine at the spec sheet level. But Growatt has a track record of monitoring connectivity issues and unclear warranty processes, so it's best suited to someone technically comfortable troubleshooting independently. Some Solis units have solid hardware but historically weak U.S. support, making them a similar fit for DIY-capable owners.
 

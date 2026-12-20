@@ -59,7 +59,7 @@ That last row is the one to watch for. Some installers still lag directly throug
 
 ## Permits, Structural Concerns, and the Inspector Question
 
-Here's a scenario that plays out more than it should: a homeowner in Phoenix with a 1990s home on a concrete tile roof gets a solar quote, the installer pulls a standard residential solar permit, the inspector comes out, and nobody has looked at the rafter spacing or the existing dead load the tiles are already placing on the structure.
+For example, suppose a homeowner in Phoenix with a 1990s home on a concrete tile roof gets a solar quote, the installer pulls a standard residential solar permit, the inspector comes out, and nobody has looked at the rafter spacing or the existing dead load the tiles are already placing on the structure.
 
 Tile is heavy. A concrete tile roof runs 9-12 lbs per square foot. Clay can be 5.5-10 lbs/sq ft depending on profile. You're adding panel weight (typically 2.5-4 lbs/sq ft depending on the module), mounting hardware, and wiring. In most jurisdictions, any structural adder to a roof triggers a review of the existing dead load versus the rafters' rated capacity. A good installer orders a structural engineering letter before permit submission. If your quote doesn't mention structural review and your house is pre-2000, ask.
 

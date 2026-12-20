@@ -78,7 +78,7 @@ Round up. That's the number of additional panels your system needs specifically 
 | Pacific Northwest (OR, WA) | 3.0 to 3.8 | 10 to 13 |
 | Northeast (NY, MA, ME) | 3.5 to 4.2 | 8 to 11 |
 
-I'll be honest: the geographic variation here is bigger than most people expect. The difference between charging an EV in Miami versus Portland isn't 10 or 20 percent. We're talking nearly double the panel count for the same miles driven.
+The geographic variation here is bigger than most people expect. The difference between charging an EV in Miami versus Portland isn't 10 or 20 percent. It amounts to nearly double the panel count for the same miles driven.
 
 Use the [U.S. Department of Energy's resources for homeowners](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) to look up your area's solar resource data, or use the National Renewable Energy Laboratory's PVWatts calculator, which is free and surprisingly accurate. Plug in your ZIP code, panel wattage, and system tilt. It'll spit out estimated annual production per kilowatt of installed capacity. That number is your ground truth for local planning.
 

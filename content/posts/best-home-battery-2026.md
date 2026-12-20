@@ -27,8 +27,6 @@ lastmod: 2026-11-24T12:00:00Z
 ---
 You finally went solar, or you're seriously thinking about it, and now someone mentioned "battery backup" and suddenly you're down a rabbit hole at 11pm trying to figure out if a Powerwall is worth $15,000 or whether some competing brand just made it obsolete. Sound familiar? The home battery market in 2025 moving into 2026 was genuinely exciting, but it was also full of marketing noise that could make even smart homeowners feel lost. The question most buyers start with is "which battery is best?" The better question is: "Do I even need one, and if I do, how do I choose without getting taken?"
 
-Let me walk you through exactly that.
-
 ## Why Home Batteries Are Having a Moment Right Now
 
 The numbers tell a clear story. According to [EnergySage's market data](https://news.energysage.com/), the percentage of solar quotes that include battery storage has climbed steadily, with storage add-ons now appearing in a majority of new residential solar proposals in states like California, Texas, and Florida. That's not a coincidence. Utilities in those states have been reducing net metering credits, meaning the old strategy of sending excess solar power to the grid and getting paid fairly for it is becoming less attractive. A battery lets you store that power yourself and use it at night, which is where the real savings are.

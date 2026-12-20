@@ -93,7 +93,7 @@ The federal Investment Tax Credit (ITC) for homeowner-owned residential solar sy
 
 ## Red Flags That Should End the Conversation
 
-I'll be direct here. Walk away if you encounter any of these.
+Walk away if you encounter any of these.
 
 **High-pressure same-day offers.** "This price is only good today" is a sales tactic, not a market reality. Panel prices don't swing 15% overnight.
 

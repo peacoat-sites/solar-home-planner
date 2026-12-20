@@ -36,7 +36,7 @@ Before solar, your bill was simple. You used electricity, the meter tracked it, 
 
 With solar, the same meter (or a newer bidirectional one) is now tracking two different things: how much electricity your home pulled from the grid, and how much your panels sent back to the grid. Those two numbers are almost never equal, which is where the confusion starts. Your utility reconciles them according to whatever net metering policy your state has, and the resulting bill looks nothing like what you saw before.
 
-Here's what I tell people who are new to this: stop reading your solar bill the way you read your old bill. They're measuring fundamentally different things. Your old bill was a simple debit. Your new bill is closer to a ledger, with both deposits and withdrawals.
+A solar bill should not be read the way an old bill was read. They measure fundamentally different things. An old bill was a simple debit. A new bill is closer to a ledger, with both deposits and withdrawals.
 
 ## Breaking Down the Line Items
 

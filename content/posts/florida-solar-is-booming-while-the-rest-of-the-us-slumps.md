@@ -53,7 +53,7 @@ What most people also don't realize is that the installer market right now is co
 
 ## Red Flags to Watch in This Market
 
-The post-ITC market created a specific new scam, and I want you to know what it looks like. Some sales reps are still quoting systems with language that implies the tax credit is available or that it's "coming back." It is not. As of this writing in July 2026, the Section 25D credit is gone, and there is no legislation passed to restore it. If a rep tells you to "plan around the credit returning," walk away.
+The post-ITC market created a specific new scam, and it helps to know what it looks like. Some sales reps are still quoting systems with language that implies the tax credit is available or that it's "coming back." It is not. As of July 2026, the Section 25D credit is gone, and there is no legislation passed to restore it. If a rep says to "plan around the credit returning," walk away.
 
 The national installer bankruptcy I mentioned earlier also spawned a secondary problem: warranty orphans. Homeowners whose systems were installed by the bankrupt company now have equipment with no active service agreement. Before you sign with any company, ask specifically who backs the workmanship warranty if the installer closes. The answer should be an insurance-backed warranty or a third-party service agreement, not just "don't worry, we've been in business for years."
 

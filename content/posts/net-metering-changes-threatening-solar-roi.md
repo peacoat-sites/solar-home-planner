@@ -52,9 +52,9 @@ Other states have been quick to treat California as a template rather than a cau
 
 Let me work through what this actually means for a homeowner.
 
-**Scenario 1:** A homeowner in Sacramento installed 8 kW of panels in early 2022, under NEM 2.0. Annual production roughly 11,200 kWh. Household uses about 8,500 kWh, exports around 2,700 kWh. At the old retail export rate of ~$0.28/kWh, those exports were worth about $756 per year. Under NEM 3.0 rates, that same export earns maybe $135. That's a $620/year swing. On a 25-year system, that's over $15,000 in expected return just gone.
+**Scenario 1:** Suppose a homeowner in Sacramento installed 8 kW of panels in early 2022, under NEM 2.0. Annual production is roughly 11,200 kWh. The household uses about 8,500 kWh and exports around 2,700 kWh. At the old retail export rate of ~$0.28/kWh, those exports were worth about $756 per year. Under NEM 3.0 rates, that same export earns maybe $135. That's a $620/year swing. On a 25-year system, that's over $15,000 in expected return just gone.
 
-**Scenario 2:** Say a couple in Phoenix is comparing quotes in late 2025. Their utility, APS, has already moved to a demand-charge-based rate structure that penalizes solar households who don't have storage. In this example, their calculated payback period stretches from 9 years to over 14 without a battery. Adding a Tesla Powerwall (call it $12,000 installed) brings the payback back down to about 11 years. The battery adds cost, but it recovers a few years of lost payback. If your utility uses demand charges, ask for quotes both with and without storage and compare the payback periods side by side.
+**Scenario 2:** Suppose a hypothetical couple in Phoenix is comparing quotes in late 2025. Their utility, APS, has already moved to a demand-charge-based rate structure that penalizes solar households who don't have storage. In this hypothetical example, their calculated payback period stretches from 9 years to over 14 without a battery. Adding a Tesla Powerwall (call it $12,000 installed) brings the payback back down to about 11 years. The battery adds cost, but it recovers a few years of lost payback. If your utility uses demand charges, ask for quotes both with and without storage and compare the payback periods side by side.
 
 **Scenario 3:** In North Carolina, Duke Energy offers a separate, lower export rate for new customers compared to the retail rate. An installer might quote using the current retail rate for both consumption offset and export credit, inflating projected savings. This discrepancy can amount to approximately $4,200 over a 10-year period.
 
@@ -74,7 +74,7 @@ If you want to track your home's energy flows before committing to a battery, a 
 
 ## What to Actually Do Before You Sign Anything
 
-The thing that irritates me about most solar advice on this topic is how abstract it stays. So here's what I'd actually walk through before signing a contract today:
+Most solar advice on this topic stays abstract. Here is what to walk through before signing a contract today:
 
 First, look up your state's current net metering rules specifically. The U.S. Department of Energy maintains a [homeowner's guide to going solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) that includes policy basics, but for state-specific current rules you want the DSIRE database (dsireusa.org), which tracks incentives and regulations by state with actual last-updated dates.
 

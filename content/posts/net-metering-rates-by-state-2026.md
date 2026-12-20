@@ -29,8 +29,6 @@ Net metering was never as simple as "sell your excess solar back to the grid for
 
 Here's what the coverage gets wrong: most articles still describe net metering like it's a fixed, nationwide policy. It's not. It's a patchwork of state rules, utility-specific riders, and regulatory decisions that have been quietly rewritten over the last three years. If you're sizing a system right now based on 2022 assumptions about bill credits, you may be leaving a significant chunk of your payback calculation on the floor.
 
-Let me walk you through where things actually stand.
-
 ## How Net Metering Actually Works (And Why the Rate Is the Whole Game)
 
 Your solar panels overproduce during the day, that surplus goes to the grid, you get a credit. At night, you draw power back and those credits offset what you owe. The mechanic is straightforward.

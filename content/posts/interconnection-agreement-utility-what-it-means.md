@@ -78,7 +78,7 @@ A common reason applications get kicked back is that the installer submitted the
 
 ## What Changes After You Sign
 
-Once the agreement is executed and PTO is issued, the terms aren't static forever. Utilities can revise their interconnection tariffs, and existing customers typically get some form of grandfathering protection, but not always forever. California's NEM 3.0 changes were a real example of how quickly the economics of an existing solar system can shift when the regulatory environment changes.
+Once the agreement is executed and PTO is issued, the terms aren't static forever. Utilities can revise their interconnection tariffs, and existing customers typically get some form of grandfathering protection, but not always forever. California's NEM 3.0 changes show how quickly the economics of an existing solar system can shift when the regulatory environment changes.
 
 Your agreement should state the duration of any grandfathered rates or billing structures. If it doesn't specify, ask. A 20-year system that loses its net metering rate in year seven because you didn't notice the sunset clause is a predictable, avoidable outcome.
 

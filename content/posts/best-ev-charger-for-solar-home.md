@@ -58,7 +58,7 @@ If you're building a solar home energy system that you actually want to optimize
 
 ## The Top Chargers Worth Considering
 
-I'm not going to give you a list of ten chargers with vague pros and cons. Here are the ones I actually recommend for solar-specific use cases, and why.
+This is not a list of ten chargers with vague pros and cons. Below are the chargers recommended for solar-specific use cases, and why.
 
 **SolarEdge EV Charger (for SolarEdge inverter owners).** If your system runs on SolarEdge, this is the obvious choice. It mounts near the inverter, shares communications with it directly, and manages power flow including storage if you have a SolarEdge battery. 7.2 kW output. The setup is not trivial but the integration payoff is real.
 

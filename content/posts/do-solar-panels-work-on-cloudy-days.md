@@ -46,7 +46,7 @@ Germany is the example I use every time someone tells me solar doesn't work in c
 
 The reason that worked isn't magic. Good system design, strong net metering policy, and the reality that annual solar resource (not daily production) determines whether a system actually pays off financially. A system producing 80% of what a Phoenix system produces, but costing the same to install, might still work financially if your electricity rates are high enough. Germany had high rates. Vermont, Massachusetts, and New York do too, which explains why residential solar adoption there has kept growing despite the lack of California-style sunshine.
 
-I'll be honest: the economics get messier in genuinely low-sunshine areas when you're calculating simple payback. But "it doesn't work" and "it produces less than in a sunnier place" are completely different claims. One is false. The other is just math.
+The economics get messier in genuinely low-sunshine areas when calculating simple payback. But "it doesn't work" and "it produces less than in a sunnier place" are completely different claims. One is false. The other is just math.
 
 ## What's Actually Happening Inside the Panel
 

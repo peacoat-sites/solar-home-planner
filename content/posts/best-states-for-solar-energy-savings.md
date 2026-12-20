@@ -27,7 +27,7 @@ lastmod: 2026-11-24T12:00:00Z
 ---
 My favorite myth to bust: the sunniest state is automatically the best state for solar savings. Homeowners in Phoenix can actually get worse returns on their panels than homeowners in Massachusetts, a difference most installers gloss over during the sales pitch.
 
-Sunlight matters. But utility rates, net metering policies, state rebates, and your roof's situation matter just as much, if not more. Let me walk you through which states are genuinely worth it right now, and why a few obvious candidates might disappoint you.
+Sunlight matters. But utility rates, net metering policies, state rebates, and your roof's situation matter just as much, if not more. This article covers which states are genuinely worth it right now, and why a few obvious candidates might disappoint.
 
 <div class="value-module">
  <div class="vm-head">Solar Savings Comparison: 6 States Analyzed</div>
@@ -56,7 +56,7 @@ Here's what most people don't realize. The [Solar Energy Industries Association 
 
 **Illinois** became much more interesting after the Climate and Equitable Jobs Act passed in 2021. Their Adjustable Block Program pays upfront incentives for solar, electricity rates have crept up toward 15 to 17 cents, and Chicago gets more peak sun hours than most people assume (around 4.2 to 4.5 per day). Not California, but respectable.
 
-**Texas** is complicated, and I'll be direct: it depends almost entirely on where in Texas you live. Houston residents served by CenterPoint Energy see rates of 12 to 14 cents, which is on the lower end. But Texans in deregulated areas can shop for retail plans that pair well with solar, and the state has no income tax. West Texas sun is exceptional. The problem is no statewide net metering mandate, so you're dependent on your utility's export policy.
+**Texas** is complicated: it depends almost entirely on where in Texas you live. Houston residents served by CenterPoint Energy see rates of 12 to 14 cents, which is on the lower end. But Texans in deregulated areas can shop for retail plans that pair well with solar, and the state has no income tax. West Texas sun is exceptional. The problem is no statewide net metering mandate, so you're dependent on your utility's export policy.
 
 **Maryland** is underrated. The state's net metering is solid, there's a residential clean energy rebate, and average rates around 14 to 17 cents make savings meaningful. The Baltimore/DC suburbs in particular have seen strong installer competition, which keeps prices down.
 
@@ -89,7 +89,7 @@ If you're thinking about monitoring your system's output yourself, a home energy
 
 ## How to Evaluate Your Own State
 
-The honest answer is that state-level generalizations only get you so far. Your specific utility matters more than your state label. A homeowner in Sacramento Municipal Utility District gets different net metering treatment than a PG&E customer 40 miles away.
+State-level generalizations only get you so far. Your specific utility matters more than your state label. For example, suppose a homeowner in Sacramento Municipal Utility District gets different net metering treatment than a PG&E customer 40 miles away.
 
 Here's a sequence that works for most homeowners:
 

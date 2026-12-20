@@ -39,7 +39,7 @@ Here's what realistic budgets looked like in 2024: an 8 kW solar array paired wi
 
 The federal tax credit for homeowner-installed solar battery storage has ended for installations completed after December 31, 2025. The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) is clear: the battery needs to be on-site with your solar system and hit certain capacity thresholds.
 
-Here's what surprised me: homeowners often install batteries a year or two after their solar system goes in, then discover they've tangled their taxes unnecessarily. If you're even thinking about storage, do it at the same time as solar. You capture the credit on everything in one shot. You pay one round of installation labor. You skip a second permitting process entirely.
+Homeowners often install batteries a year or two after their solar system goes in, then discover they've tangled their taxes unnecessarily. If you're even thinking about storage, do it at the same time as solar. You capture the credit on everything in one shot. You pay one round of installation labor. You skip a second permitting process entirely.
 
 State incentives add another layer. California's SGIP (Self-Generation Incentive Program) has offered $150 to $1,000 per kWh of storage capacity for eligible customers, though waitlists are common. New York, Massachusetts, and Maryland each have their own battery rebates. Check the Database of State Incentives for Renewables & Efficiency (DSIRE) for your state before you lock in any numbers.
 

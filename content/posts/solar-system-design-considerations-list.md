@@ -87,7 +87,7 @@ HOA restrictions affect a significant portion of neighborhoods. 26 states curren
 
 ## Panel and Inverter Selection
 
-I'll be direct here: panel brand matters less than most people think, and inverter architecture matters more.
+Panel brand matters less than most people think, and inverter architecture matters more.
 
 Most Tier 1 panels (REC, Panasonic, Q CELLS, Jinko Solar) will perform within a few percentage points of each other over 25 years. The differences in degradation rate between a 370W Q CELLS and a 380W REC Alpha are real but small, maybe 2-3% lifetime production difference. Where it actually matters is the warranty: specifically, whether the company will still exist in 15 years to honor it. SunPower reorganized in 2024 and its warranty situation got complicated for existing customers. That history is worth keeping in mind when you're evaluating newer brands making big claims.
 
