@@ -43,15 +43,15 @@ You might be wondering: why such a wide range? A few factors swing it hard.
 
 Roof pitch matters more than most people realize. A steeper pitch slows installers down, increases the number of safety setups required, and sometimes requires specialized mounting hardware. Labor on a 12/12 pitch can run 20-30% more than on a gentle 4/12. Bids on identical system sizes can differ by $3,000 based on roof angle alone.
 
-Panel brand is another variable people underestimate. There's a real difference between a system built around **SunPower Maxeon or REC Alpha panels** (premium efficiency, often $0.30-$0.50/watt more) versus mid-tier panels like **Jinko Solar or LONGi**, which are solid workhorses and where I'd tell most homeowners their money is well spent. Unless you have severe shading or very limited roof space where you genuinely need maximum watts per square foot, the premium efficiency panels rarely pencil out over the payback period.
+Panel brand is another variable people underestimate. There's a real difference between a system built around **SunPower Maxeon or REC Alpha panels** (premium efficiency, often $0.30-$0.50/watt more) versus mid-tier panels like **Jinko Solar or LONGi**, which are solid workhorses and where most homeowners' money is well spent. Unless there is severe shading or very limited roof space that makes maximum watts per square foot necessary, the premium efficiency panels rarely pencil out over the payback period.
 
 ---
 
 ## The Shingle Roof Factor Specifically
 
-Here's where I want to get specific, because this part gets glossed over in most cost guides.
+This is where specifics matter, because this part gets glossed over in most cost guides.
 
-Asphalt shingle installations use what's called a **flashed roof mount**. Installers drill through your shingles into the rafters, seal each penetration with flashing, and attach rails. Done correctly, this is watertight and durable. Done sloppily, it's a future leak waiting to happen. This is genuinely the part I'd scrutinize most on any installer proposal.
+Asphalt shingle installations use what's called a **flashed roof mount**. Installers drill through your shingles into the rafters, seal each penetration with flashing, and attach rails. Done correctly, this is watertight and durable. Done sloppily, it's a future leak waiting to happen. This is the part of any installer proposal that deserves the closest scrutiny.
 
 The mount hardware itself (typically **IronRidge XR or Unirac SolarMount systems**) runs $0.20-$0.35 per watt, depending on configuration. That's usually baked into the installed price, but if you're comparing itemized quotes, it's worth checking what racking system each installer is specifying.
 
@@ -99,11 +99,11 @@ A few real-world scenarios that illustrate how these variables play out:
 
 ## Red Flags When Getting Quotes
 
-I want to be direct here, because this is where people get burned.
+It pays to be direct here, because this is where people get burned.
 
 **Be skeptical of any installer who doesn't pull their own permits.** Some smaller shops use subcontractors or try to use homeowner permits. That's not always wrong, but it's worth understanding who's on the hook legally.
 
-**Watch the inverter spec.** Some budget proposals swap in no-name microinverters to hit a lower price. Enphase and SMA are the names I trust. APSystems is acceptable. If you don't recognize the brand, ask for the warranty terms and the company's U.S. support presence.
+**Watch the inverter spec.** Some budget proposals swap in no-name microinverters to hit a lower price. Enphase and SMA are widely trusted names. APSystems is generally considered acceptable. If you don't recognize the brand, ask for the warranty terms and the company's U.S. support presence.
 
 **Production guarantees are marketing, not math.** An installer telling you "we guarantee $X in savings" is making assumptions about your usage patterns, utility rate escalation, and panel degradation that are educated guesses at best. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has done solid work on actual vs. projected solar output, and real-world performance typically comes in 5-12% below optimistic sales projections. Not a crisis, but plan for it.
 
@@ -121,4 +121,4 @@ According to the [Solar Energy Industries Association (SEIA)](https://www.seia.o
 
 ---
 
-If you're still in the quote-gathering phase, the [EnergySage marketplace](https://www.energysage.com/) is genuinely useful for getting multiple bids on a standardized basis. And if you want to track your system's output once it's installed, a home energy monitor like the **Emporia Vue** (available on [Amazon](https://amzn.to/emporiavue), the site may earn a commission) pairs well with most inverter brands to give you real-time consumption data alongside your solar production. Knowing what you produce is only half the picture.
+If you're still in the quote-gathering phase, the [EnergySage marketplace](https://www.energysage.com/) is useful for getting multiple bids on a standardized basis. And if you want to track your system's output once it's installed, a home energy monitor like the **Emporia Vue** (available on [Amazon](https://amzn.to/emporiavue), the site may earn a commission) pairs well with most inverter brands to give you real-time consumption data alongside your solar production. Knowing what you produce is only half the picture.

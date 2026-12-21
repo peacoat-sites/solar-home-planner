@@ -46,7 +46,7 @@ There are three real approaches to tile roof solar mounting in 2026, and they di
 
 **Tile hook or tile hook-and-slide systems** thread a metal hook underneath the tile above the attachment point, anchoring to the batten or deck without removing the tile at all. SolarFASTEN by QuickBOLT does this reasonably well on flat concrete tile profiles. The limitation: it doesn't work on high-profile barrel tile, and you're trusting the hook's load distribution across the tile edge rather than a proper through-fastener into framing. Done well, these installs can hold up fine, but poor fit or uneven load can crack tiles under wind load over time. Ask how the hooks are sized to your tile profile, and check the roof for cracked tiles after the first windy season.
 
-**Comp-out patch approach** removes a section of tile, lays composite shingle material, and mounts standard flashing hardware. Cheaper to install, but visually obvious from the street, and you've now got a multi-material roof that will age differently in the same spots your panels are attached. I'd push back if a contractor proposes this on a high-quality clay tile roof. It's a cost-cutting move dressed up as a solution.
+**Comp-out patch approach** removes a section of tile, lays composite shingle material, and mounts standard flashing hardware. Cheaper to install, but visually obvious from the street, and the result is a multi-material roof that will age differently in the same spots where the panels are attached. Pushing back is reasonable if a contractor proposes this on a high-quality clay tile roof. It's a cost-cutting move dressed up as a solution.
 
 | Mounting Type | Best Tile Profile | Avg. Labor Adder per Attachment Point | Tile Risk | Long-Term Integrity |
 |---|---|---|---|---|

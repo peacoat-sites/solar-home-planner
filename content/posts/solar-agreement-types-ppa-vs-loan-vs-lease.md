@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
-The financing decision you make before a single panel goes on your roof will shape your relationship with solar for the next 10 to 25 years. Most coverage on this topic either oversimplifies ("leases are bad, loans are good!") or buries you in theoretical math without telling you what actually matters in practice. Let me fix both problems.
+The financing decision you make before a single panel goes on your roof will shape your relationship with solar for the next 10 to 25 years. Most coverage on this topic either oversimplifies ("leases are bad, loans are good!") or buries you in theoretical math without telling you what actually matters in practice. This guide addresses both problems.
 
 There are three structures you'll encounter: a Power Purchase Agreement (PPA), a lease, and a loan. A fourth option, cash purchase, is the obvious winner if you have the money sitting around, so this article is about what to do when you don't. The differences between these three structures go well beyond monthly payment size. They affect who owns the equipment, who claims the federal tax credit, what happens when you sell your house, and whether a company's repair crew shows up promptly in year seven or ghosts your service calls.
 
@@ -80,13 +80,13 @@ EnergySage's market data consistently shows that quotes through their platform r
 
 ## Which Structure Makes Sense for Whom
 
-A PPA or lease can genuinely be the right call if you have limited tax liability, you plan to stay in the house long-term (15+ years, long enough that the escalator math works out), you want zero maintenance involvement, and you've read the contract thoroughly and understood the buyout schedule.
+A PPA or lease can be the right call if you have limited tax liability, you plan to stay in the house long-term (15+ years, long enough that the escalator math works out), you want zero maintenance involvement, and you've read the contract thoroughly and understood the buyout schedule.
 
 A loan is the right call for most homeowners who can qualify for decent financing. Yes, you're taking on debt. But you own an asset, and in years 8 through 25 you're generating power essentially for free aside from occasional maintenance. Note that the federal residential clean energy tax credit is no longer available for systems installed after December 31, 2025.
 
 The worst version of either type is a 25-year lease with a 3% annual escalator from a company that launched four years ago. The best version of a loan is a 10-year term at under 7%. There's a lot of space in between.
 
-A [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=emporia+vue+home+energy+monitor) is genuinely useful once you own a system. It'll show you actual production vs. consumption in real time, which matters when you're trying to confirm your system is performing to spec. (Affiliate link, the site may earn a commission.)
+A [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=emporia+vue+home+energy+monitor) is useful once you own a system. It'll show you actual production vs. consumption in real time, which matters when you're trying to confirm your system is performing to spec. (Affiliate link, the site may earn a commission.)
 
 The decision isn't which structure is universally best. It's which structure fits your tax situation, your time horizon in the house, your tolerance for contract complexity, and your honest assessment of the company you're signing with for the next two decades. Get three quotes. Read the escalator clause. Ask for the cash price. That's most of the battle right there.
 

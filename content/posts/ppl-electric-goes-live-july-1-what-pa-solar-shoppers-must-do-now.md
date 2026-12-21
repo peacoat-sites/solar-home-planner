@@ -15,7 +15,7 @@ affiliate_disclosure: true
 lastmod: 2026-07-08
 ---
 
-Something changed in Pennsylvania on July 1, 2026, and most homeowners in PPL Electric territory have no idea it happened. The utility quietly activated its first rate hike since 2016, a $275 million distribution increase the PA PUC approved unanimously on June 4. That alone would've been enough to get my attention. But the rate hike is almost the secondary story. The bigger threat, the one solar shoppers especially need to understand, is what PPL is proposing to do to net metering credits. If it goes through, the financial case for rooftop solar in central and eastern Pennsylvania gets rewritten from the ground up.
+Something changed in Pennsylvania on July 1, 2026, and most homeowners in PPL Electric territory have no idea it happened. The utility quietly activated its first rate hike since 2016, a $275 million distribution increase the PA PUC approved unanimously on June 4. That alone would've been enough to get attention. But the rate hike is almost the secondary story. The bigger threat, the one solar shoppers especially need to understand, is what PPL is proposing to do to net metering credits. If it goes through, the financial case for rooftop solar in central and eastern Pennsylvania gets rewritten from the ground up.
 
 ## The Rate Hike Is Real, and It Compounds Fast
 
@@ -37,7 +37,7 @@ Right now, PPL customers with solar get credited at the full retail rate for eve
 
 PPL wants to replace that with hourly Locational Marginal Pricing credits, wholesale market rates that average somewhere between $0.04 and $0.08/kWh. That's not a small adjustment. As [NuWatt Energy's 2026 Pennsylvania net metering guide](https://nuwattenergy.com/en/pennsylvania/net-metering-guide-2026) frames it, the shift from retail to LMP-based credits could slash export value by 40 to 60 percent. A system sized to push surplus onto the grid under current rules suddenly becomes a very different financial proposition if those exports are worth a nickel instead of twenty cents.
 
-The legal complexity underneath this fight is notable. The Customer Generator Coalition formally intervened against the net metering classification provisions in the PUC settlement, and a separate Pennsylvania Supreme Court case, Penn Renewables LLC v. UGI, involving LMP-based net metering credits, is still active and unresolved. That means the outcome isn't certain in either direction. PPL may or may not get what it's asking for. The court case could constrain how far any Pennsylvania utility can push LMP-based compensation. The research here is genuinely mixed, and anyone who claims to know exactly how this ends is bluffing.
+The legal complexity underneath this fight is notable. The Customer Generator Coalition formally intervened against the net metering classification provisions in the PUC settlement, and a separate Pennsylvania Supreme Court case, Penn Renewables LLC v. UGI, involving LMP-based net metering credits, is still active and unresolved. That means the outcome isn't certain in either direction. PPL may or may not get what it's asking for. The court case could constrain how far any Pennsylvania utility can push LMP-based compensation. The research here is mixed, and anyone who claims to know exactly how this ends is bluffing.
 
 ## Grandfathering: The Window That May or May Not Exist
 
@@ -53,7 +53,7 @@ Speed matters here. A signed contract is not an interconnected system. The clock
 
 ## How to Actually Think About the Financial Case Right Now
 
-I'd push back gently on the framing that net metering erosion makes solar a bad deal. It changes the deal. There's a difference.
+Net metering erosion is sometimes framed as making solar a bad deal. A more accurate framing is that it changes the deal. There's a difference.
 
 If export credits drop by half, the smart response isn't necessarily to walk away from solar. It's to think more carefully about system sizing and pairing with storage. A battery-backed system that maximizes self-consumption, keeping your exported surplus low, is far less exposed to an LMP-based tariff change than an oversized system designed to bank credits. The $0.192/kWh you avoid paying PPL still has real value whether net metering reform passes or not.
 
@@ -61,7 +61,7 @@ The payback period math does shift. Under current 1:1 retail net metering with a
 
 The honest move right now is to get quotes that explicitly model two scenarios: one assuming current retail-rate net metering, and one assuming LMP-based credits in the $0.05 to $0.06/kWh range. Any installer who won't run both scenarios for you isn't giving you the full picture.
 
-The combination of PPL's first rate hike in a decade, a plausible grandfathering window that's narrowing in real time, and an unresolved legal fight over what solar exports are actually worth makes this one of the more consequential moments for Pennsylvania solar shoppers in years. I wouldn't rush into a bad contract out of fear. But I also wouldn't sit on this one indefinitely and assume the current rules will still be in place when you finally decide to move.
+The combination of PPL's first rate hike in a decade, a plausible grandfathering window that's narrowing in real time, and an unresolved legal fight over what solar exports are actually worth makes this one of the more consequential moments for Pennsylvania solar shoppers in years. Rushing into a bad contract out of fear is not advisable. But sitting on this one indefinitely and assuming the current rules will still be in place when the decision finally comes is not advisable either.
 
 ## Sources
 

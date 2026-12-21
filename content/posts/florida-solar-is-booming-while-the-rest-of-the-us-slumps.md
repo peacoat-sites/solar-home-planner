@@ -47,7 +47,7 @@ Florida didn't escape the ITC expiration. But it offset some of the pain with po
 
 ## What This Means If You're a Florida Homeowner Right Now
 
-If you're in Florida and you've been sitting on a solar decision, the permitting environment is genuinely better than it's ever been. The five-day permit window means your installer can plan jobs tighter, which means lower overhead for them and, if you negotiate, lower quotes for you. Ask any installer you're talking to what their current permit-to-install timeline looks like. If they say more than three weeks, either they're in a jurisdiction with some holdout compliance issues, or they're not running a tight operation.
+If you're in Florida and you've been sitting on a solar decision, the permitting environment is better than it's ever been. The five-day permit window means your installer can plan jobs tighter, which means lower overhead for them and, if you negotiate, lower quotes for you. Ask any installer you're talking to what their current permit-to-install timeline looks like. If they say more than three weeks, either they're in a jurisdiction with some holdout compliance issues, or they're not running a tight operation.
 
 What most people also don't realize is that the installer market right now is competitive in a way that favors buyers. Nationally, volume is down. That means good installers who had full pipelines in 2023 and 2024 are hungry for jobs. In Florida specifically, demand is up, but so is the number of contractors chasing that demand. Get at least three quotes. Check the license at the Florida Department of Business and Professional Regulation. Confirm the contractor pulls their own permits rather than outsourcing to a third-party permit runner, because any problems with a pulled permit come back to you.
 
@@ -55,7 +55,7 @@ What most people also don't realize is that the installer market right now is co
 
 The post-ITC market created a specific new scam, and it helps to know what it looks like. Some sales reps are still quoting systems with language that implies the tax credit is available or that it's "coming back." It is not. As of July 2026, the Section 25D credit is gone, and there is no legislation passed to restore it. If a rep says to "plan around the credit returning," walk away.
 
-The national installer bankruptcy I mentioned earlier also spawned a secondary problem: warranty orphans. Homeowners whose systems were installed by the bankrupt company now have equipment with no active service agreement. Before you sign with any company, ask specifically who backs the workmanship warranty if the installer closes. The answer should be an insurance-backed warranty or a third-party service agreement, not just "don't worry, we've been in business for years."
+The national installer bankruptcy mentioned earlier also spawned a secondary problem: warranty orphans. Homeowners whose systems were installed by the bankrupt company now have equipment with no active service agreement. Before you sign with any company, ask specifically who backs the workmanship warranty if the installer closes. The answer should be an insurance-backed warranty or a third-party service agreement, not just "don't worry, we've been in business for years."
 
 Florida's boom is real, but booms attract people who want to capitalize on homeowner confusion. The permitting reform removed one layer of bureaucracy. It didn't remove the need to vet your contractor.
 

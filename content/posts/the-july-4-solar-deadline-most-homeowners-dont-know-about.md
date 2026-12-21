@@ -50,7 +50,7 @@ This isn't a perfect product. You need to understand the transfer terms, what ha
 
 ## What the Battery Trend Tells You About the Market Right Now
 
-One number from Q1 2026 that I think is genuinely telling: 45% of new residential solar installations now include a battery, up from 35% in 2025. That's a significant jump in one year.
+One number from Q1 2026 that is telling: 45% of new residential solar installations now include a battery, up from 35% in 2025. That's a significant jump in one year.
 
 Part of that is grid reliability. But a big part is that installers and homeowners alike are rethinking the value proposition of solar [without the residential tax credit](/going-solar-without-the-30-tax-credit-what-it-actually-costs-now/). A battery changes the economics. It captures more of the solar energy you generate, reduces your grid dependence during peak rate hours, and in many cases qualifies for its own incentives. If you're going into a lease or PPA, ask whether storage is bundled and how the battery is handled under the third-party ownership structure.
 

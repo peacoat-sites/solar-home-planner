@@ -21,14 +21,14 @@ faqs:
   - q: "What happens to a solar lease if I need to sell my home or move to assisted living?"
     a: "This is a real consideration most people don't ask early enough. Solar leases are typically transferable to a new buyer, which most real estate agents will tell you has a neutral-to-positive effect on home sale. However, if you can't sell the home or need to break the lease, you may owe a buyout fee that can range from a few hundred to several thousand dollars. Read the contract's 'transfer' and 'early termination' clauses before you sign anything."
   - q: "Is a 20-year solar lease a bad idea for an older homeowner?"
-    a: "The research here is genuinely mixed. If you're 78 and signing a 25-year PPA, the math on whether you personally benefit depends heavily on how long you stay in the home and utility rate escalation. That said, the agreement transfers with the house, and homes with solar leases in competitive markets aren't selling at a discount in current data. A 15-year agreement is more conservative and probably appropriate if you're in your late 70s or older."
+    a: "The research here is mixed. If you're 78 and signing a 25-year PPA, the math on whether you personally benefit depends heavily on how long you stay in the home and utility rate escalation. That said, the agreement transfers with the house, and homes with solar leases in competitive markets aren't selling at a discount in current data. A 15-year agreement is more conservative and probably appropriate if you're in your late 70s or older."
   - q: "How do I find out if I qualify for the low-income bonus solar credits?"
     a: "The Low-Income Communities Bonus Credit program is generally accessed through community solar developers or nonprofits operating in designated census tracts, not directly by homeowners. Contact your state's energy office or use the DOE's community solar finder at energy.gov to locate projects in your area that have already qualified for the bonus credit and are accepting new subscribers."
 ---
 
-Most homeowners assume solar is a young person's game. You know, buy the system, wait 25 years for payback, enjoy the savings in retirement. But if you're already retired and on a fixed income, you might think the window has closed. I'm going to push back on that pretty hard.
+Most homeowners assume solar is a young person's game. You know, buy the system, wait 25 years for payback, enjoy the savings in retirement. But if you're already retired and on a fixed income, you might think the window has closed. That assumption deserves some pretty strong pushback.
 
-A well-structured solar deal can start saving money in month one, even if you are in your 70s or 80s. No waiting. No 25-year horizon required. The financing options and incentive programs available today, particularly for lower-income seniors, are genuinely different from what existed even five years ago. The test is simple: compare the proposed monthly payment or PPA cost against your current average electric bill, and only move forward if the payment is lower.
+A well-structured solar deal can start saving money in month one, even if you are in your 70s or 80s. No waiting. No 25-year horizon required. The financing options and incentive programs available today, particularly for lower-income seniors, are different from what existed even five years ago. The test is simple: compare the proposed monthly payment or PPA cost against your current average electric bill, and only move forward if the payment is lower.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">The federal solar tax credit ended for homeowner-owned systems installed after December 31, 2025, so low-income seniors who owe little tax may need loan or lease alternatives to capture any remaining value.</li><li style="margin:5px 0">USDA and HUD programs, plus state-level weatherization grants, can layer with any applicable credits to bring net costs down in some cases.</li><li style="margin:5px 0">A $0-down solar loan or lease can produce immediate bill savings if your current utility bill exceeds roughly $100/month.</li><li style="margin:5px 0">Social Security income alone does not disqualify you from most solar financing, lenders increasingly count it as stable income.</li><li style="margin:5px 0">Seniors in HOA communities still have federally protected solar rights in most states, though you'll need to navigate the approval process.</li></ul></div>
 
@@ -44,7 +44,7 @@ The better path for many fixed-income seniors is often a lease or a power purcha
 
 ## Income-Based Programs Most People Have Never Heard Of
 
-This is where the real opportunity is for seniors on fixed incomes, and it's genuinely underutilized.
+This is where the real opportunity is for seniors on fixed incomes, and it's underutilized.
 
 The Low Income Home Energy Assistance Program (LIHEAP) is the one people know. But there's also the Weatherization Assistance Program (WAP), administered through the DOE, which can cover insulation, air sealing, and in some states, solar water heating. Income limits for WAP are generally 200% of the federal poverty level. A single senior household at that threshold in 2026 earns roughly $29,000/year or less.
 
@@ -69,7 +69,7 @@ Prices have stabilized considerably after several years of supply chain volatili
 
 These are midpoint estimates. If you're in a market with competitive installers (Phoenix, Dallas, Tampa), you're likely closer to $2.50/watt. If you're rural or in a low-competition market, you might be paying $3.50 or more.
 
-For a senior who genuinely can't use the ITC, that gross cost column is closer to your real number unless you negotiate a lease or PPA. Run the lease scenario first. If the monthly payment is less than your current average bill, you win from day one.
+For a senior who can't use the ITC, that gross cost column is closer to your real number unless you negotiate a lease or PPA. Run the lease scenario first. If the monthly payment is less than your current average bill, you win from day one.
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Average monthly bill savings by financing type (6kW system)</div><div class="sc-row"><span class="sc-label">Cash purchase</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">Varies</span></div><div class="sc-row"><span class="sc-label">Solar loan</span><span class="sc-track"><span class="sc-bar" style="width:69%"></span></span><span class="sc-val">Varies</span></div><div class="sc-row"><span class="sc-label">Lease/PPA</span><span class="sc-track"><span class="sc-bar" style="width:43%"></span></span><span class="sc-val">$61</span></div><div class="sc-row"><span class="sc-label">Community solar</span><span class="sc-track"><span class="sc-bar" style="width:15%"></span></span><span class="sc-val">$22</span></div><div class="sc-src">Source: EnergySage market data, July 2026</div></div>
 
@@ -83,7 +83,7 @@ What actually happens in practice: the HOA will require you to submit an archite
 
 My recommendation: get the installer to mock up a rendering before you submit. A visual showing clean, flush-mounted panels goes a long way in an architectural review board meeting of people who've never thought about this before.
 
-If you're in a state without solar access protection and your HOA genuinely blocks you, community solar is your fallback. No installation, no HOA approval needed.
+If you're in a state without solar access protection and your HOA blocks you, community solar is your fallback. No installation, no HOA approval needed.
 
 ## Contractor Red Flags When You're a Senior
 

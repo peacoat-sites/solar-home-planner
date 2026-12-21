@@ -50,7 +50,7 @@ There are three dominant racking systems for residential asphalt-shingle roofs: 
 
 IronRidge is what most professional installers use. The XR100 rail system is over-engineered in the best way possible, and their [design software](/solar-system-design-software-free/) (called Aurora or their own Design Assistant) will actually generate a racking plan with engineered specs for your specific location's wind and snow loads. That plan is often what your building department wants to see. The hardware tolerances are tight and reliable.
 
-Renogy's kit is more approachable if you're doing a small array (4–6 panels) and your jurisdiction has a simpler permit process. I wouldn't put a 20-panel system on Renogy hardware, but for a 400-watt off-grid garage setup, it's fine.
+Renogy's kit is more approachable if you're doing a small array (4 to 6 panels) and your jurisdiction has a simpler permit process. Renogy hardware is not well suited to a 20-panel system, but for a 400-watt off-grid garage setup, it's fine.
 
 The comparison that matters most for your decision:
 
@@ -64,7 +64,7 @@ The comparison that matters most for your decision:
 
 ## The Actual Mounting Process, Step by Step
 
-This is the part where I'll be specific, because vague advice on roof penetrations is how people get leaks five years later.
+This is the part that gets specific, because vague advice on roof penetrations is how people get leaks five years later.
 
 **Step 1: Mark your rafter locations from inside the attic first.** Seriously, go up there. Drive a small finish nail up through the sheathing to mark the rafter center on each side of your planned array. Then pull the nail and you've got a clean reference point on the exterior. This takes 20 minutes and saves you from guessing on the roof.
 
@@ -94,7 +94,7 @@ Most building departments will tell you over the phone exactly what documents th
 
 ## What Can Actually Go Wrong
 
-Let me give you two more concrete scenarios because I think they're instructive.
+Two more concrete scenarios are instructive.
 
 For example, an array using sealant-only penetrations (no flashing) might hold fine initially but could fail when an L-foot is disturbed during a storm. Repairing such a leak requires removing multiple panels, pulling the L-feet, properly installing flashing, and reinstalling everything - an expensive fix that proper installation would have prevented.
 

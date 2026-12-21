@@ -110,7 +110,7 @@ Here's how you actually configure a working solar-to-car charging setup once har
 
 **Step 3: Configure your EVSE schedule.** Program charging to start at the beginning of your surplus window. If your EVSE supports solar-aware mode, enable it. The charger will throttle up and down automatically as production fluctuates.
 
-**Step 4: Set a minimum charge floor.** Most smart EVSEs let you set a minimum state of charge. Set it to 20% so the car falls back on grid power if you've had three cloudy days in a row and genuinely need charge.
+**Step 4: Set a minimum charge floor.** Most smart EVSEs let you set a minimum state of charge. Set it to 20% so the car falls back on grid power if you've had three cloudy days in a row and need charge.
 
 **Step 5: Review monthly.** After your first full billing cycle, compare your utility bill to your monitoring app's data. You should see reduced midday import and ideally a net metering credit. If you're not seeing surplus during your target window, your load profile or panel shading needs investigation.
 

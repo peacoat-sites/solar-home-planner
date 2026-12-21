@@ -58,7 +58,7 @@ The answer depends on which compensation mechanism your utility uses, and there 
 
 It is easy to focus heavily on system efficiency, panel specs, and inverter quality. And that stuff matters. But the single biggest variable in your actual financial return isn't a Panasonic HIT panel versus a Qcells Q.PEAK. It's whether you're in Arizona Public Service territory or SRP territory.
 
-Those two utilities serve overlapping Phoenix metro geography and their export compensation programs are genuinely that different. SRP's Customer Generation tariff historically resulted in much lower effective export credits than APS's standard NEM offering. Same rooftop, same system, same city, totally different financial outcome.
+Those two utilities serve overlapping Phoenix metro geography and their export compensation programs are that different. SRP's Customer Generation tariff historically resulted in much lower effective export credits than APS's standard NEM offering. Same rooftop, same system, same city, totally different financial outcome.
 
 NREL has done solid work on this. Their research shows that state-by-state effective export compensation rates vary from retail-rate NEM down to avoided-cost payments that are sometimes below $0.03/kWh. The gap is enormous. A 7kW system in Massachusetts under a favorable net metering rate structure might offset $1,800/year in electricity costs. A similar system in a state with degraded export rates might net $900/year. Same hardware, same sun hours, half the financial return.
 
@@ -86,12 +86,12 @@ Degraded export rates make batteries more financially logical than they used to 
 
 If you're only getting $0.04/kWh for power you export, but you'd pay $0.14/kWh to buy that same power back at night, a battery that captures that export and feeds it back to your home has an effective return of $0.10/kWh on every kWh it cycles. That math is far more compelling than it was under full retail NEM.
 
-This is exactly the dynamic California's NEM 3.0 was designed to create. It's working. Battery attachment rates in California jumped significantly after the new rate structure took effect. Whether that's good policy or a utility overreach is a genuinely contested question, but the practical effect for homeowners is clear: in low-export-rate environments, size your system for self-consumption, not maximum production.
+This is exactly the dynamic California's NEM 3.0 was designed to create. It's working. Battery attachment rates in California jumped significantly after the new rate structure took effect. Whether that's good policy or a utility overreach is a contested question, but the practical effect for homeowners is clear: in low-export-rate environments, size your system for self-consumption, not maximum production.
 
-What does that mean in practice? A home energy monitor like the [Emporia Vue 2](https://www.amazon.com/dp/B09ZJ1WVGK/?tag=contentportfo-20) is genuinely useful here. Running it for 30-60 days before you design a solar system gives you granular load data by circuit, so you can match system production to actual consumption patterns instead of just sizing for maximum kWh.
+What does that mean in practice? A home energy monitor like the [Emporia Vue 2](https://www.amazon.com/dp/B09ZJ1WVGK/?tag=contentportfo-20) is useful here. Running it for 30-60 days before you design a solar system gives you granular load data by circuit, so you can match system production to actual consumption patterns instead of just sizing for maximum kWh.
 
 
-Solar-plus-storage is increasingly the answer in degraded-NEM states, but it's not for every budget. And I'll note: even in states with strong NEM today, there's no guarantee it stays that way. If you're planning a 25-year system and betting on retail-rate exports for the whole period, you're making a significant policy assumption.
+Solar-plus-storage is increasingly the answer in degraded-NEM states, but it's not for every budget. It's also worth noting that even in states with strong NEM today, there's no guarantee it stays that way. If you're planning a 25-year system and betting on retail-rate exports for the whole period, you're making a significant policy assumption.
 
 ## What Red Flags Look Like in a Solar Proposal
 
@@ -103,7 +103,7 @@ Watch for proposals that assume retail-rate exports without documenting that you
 
 Ask to see the tariff schedule the proposal is based on. If the contractor can't produce it, that's telling.
 
-The buyback rate question doesn't have a universal answer, and anyone who tells you it's simple is probably selling something. What I'd leave you with is this: before the panels go on your roof, read your utility's actual tariff document. It's dry, it's bureaucratic, and it might be the most financially important hour of research you do on this whole project.
+The buyback rate question doesn't have a universal answer, and anyone who tells you it's simple is probably selling something. The key takeaway is this: before the panels go on your roof, read your utility's actual tariff document. It's dry, it's bureaucratic, and it might be the most financially important hour of research you do on this whole project.
 
 ## Further reading
 

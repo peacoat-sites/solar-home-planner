@@ -60,7 +60,7 @@ Most DIY guides get vague here. They say "check your peak sun hours" and link to
 
 Peak sun hours aren't hours of daylight. They're a measure of solar irradiance, specifically how many hours per day sunlight intensity averages 1,000 watts per square meter. Phoenix, Arizona sits around 6.5 peak sun hours. Seattle, Washington sits closer to 3.5. That difference nearly doubles the number of panels you'd need for the same annual output.
 
-The National Renewable Energy Laboratory's PVWatts calculator is the tool I recommend to every homeowner doing their own sizing. It's free, it pulls actual climate data for your specific zip code, and it accounts for roof tilt, azimuth angle, and system losses. Plug in your address, set your DC system size to 1 kW as a test, and it'll tell you the estimated annual production. Then you can scale from there.
+The National Renewable Energy Laboratory's PVWatts calculator is a widely recommended tool for homeowners doing their own sizing. It's free, it pulls actual climate data for a specific zip code, and it accounts for roof tilt, azimuth angle, and system losses. Plug in the address, set the DC system size to 1 kW as a test, and it'll show the estimated annual production. From there, the result can be scaled up.
 
 The math is straightforward. You need 12,000 kWh per year. PVWatts tells you a 1 kW system in your location produces about 1,400 kWh per year. Divide 12,000 by 1,400 and you get 8.57. Round up and you need roughly a 9 kW system. That's your target.
 
@@ -79,7 +79,7 @@ Now measure your usable roof space. A standard 60-cell panel is roughly 65 by 39
 
 Roof obstructions matter more than most sizing guides admit. Vents, skylights, chimneys, and HVAC equipment aren't just aesthetically annoying. They create shade, and shade destroys production disproportionately in string inverter systems. If a single panel in a series string gets shaded, it drags down the output of every other panel on that string. This is the main argument for microinverters or DC optimizers on roofs with any meaningful shading. They let each panel operate independently.
 
-If more than 20 percent of your usable roof area is subject to shading for more than an hour during peak sun hours, you need to have a real conversation about whether solar makes sense for your specific roof, not just your location. I'm not saying don't do it, but go in with eyes open.
+If more than 20 percent of your usable roof area is subject to shading for more than an hour during peak sun hours, it is worth having a real conversation about whether solar makes sense for your specific roof, not just your location. This does not mean solar should be ruled out, but it is best to go in with eyes open.
 
 ## Inverter and Battery Sizing: The Part People Undersize
 
@@ -87,11 +87,11 @@ Most DIY solar conversations focus on panels. The inverter and battery decisions
 
 **Inverter sizing** is relatively simple. Your inverter's AC output rating should match or slightly exceed your system's DC capacity. A 9 kW array needs at least a 7.6 kW to 10 kW inverter. Most grid-tied systems are sized so the inverter handles the full array output. String inverters from SMA, Fronius, or SolarEdge are reliable workhorses. Enphase microinverters add per-panel optimization at a higher cost per watt but lower installation complexity on complex roofs.
 
-**Battery sizing** is genuinely complicated, and the research on financial payback is mixed. Batteries make the most sense if you're in an area with time-of-use rates, frequent outages, or no net metering. If your utility offers full-retail net metering, batteries often don't pencil out financially for ROI, though they add resilience if the grid goes down.
+**Battery sizing** is complicated, and the research on financial payback is mixed. Batteries make the most sense if you're in an area with time-of-use rates, frequent outages, or no net metering. If your utility offers full-retail net metering, batteries often don't pencil out financially for ROI, though they add resilience if the grid goes down.
 
 For basic backup: figure out your critical loads. Refrigerator, lights, a few outlets, maybe a well pump. That's typically 5 to 10 kWh for an overnight backup. A single Tesla Powerwall 3 at 13.5 kWh usable covers that. If you want whole-home backup or multi-day autonomy, you're looking at two or more batteries and costs that can exceed $20,000 installed.
 
-A home energy monitor like the [Emporia Vue or Sense](https://www.amazon.com/s?k=home+energy+monitor&tag=contentportfo-20) *(affiliate link, the site may earn a commission)* is genuinely useful here. Installed on your main panel, it shows you real-time consumption by circuit over weeks, so you can identify actual critical loads versus everything else. Review the circuit data for a few weeks before you settle on a backup size, because the loads running overnight are often not the ones you'd guess.
+A home energy monitor like the [Emporia Vue or Sense](https://www.amazon.com/s?k=home+energy+monitor&tag=contentportfo-20) *(affiliate link, the site may earn a commission)* is useful here. Installed on your main panel, it shows you real-time consumption by circuit over weeks, so you can identify actual critical loads versus everything else. Review the circuit data for a few weeks before you settle on a backup size, because the loads running overnight are often not the ones you'd guess.
 
 ## Step-by-Step: Size Your Own System Before Calling a Contractor
 
@@ -120,7 +120,7 @@ Only if it makes financial or resilience sense for your situation. Run the numbe
 
 ## Permits, Utility Interconnection, and Why You Can't Skip These
 
-I see a troubling amount of solar content that glosses over permitting as though it's a minor administrative step.
+A troubling amount of solar content glosses over permitting as though it's a minor administrative step.
 
 Every grid-tied solar installation in the US requires a building permit and utility interconnection approval. No exceptions. Some states have streamlined this into a simple online process that takes days. Others involve full plan sets reviewed by a structural engineer. Your local jurisdiction's building department website is where you start.
 

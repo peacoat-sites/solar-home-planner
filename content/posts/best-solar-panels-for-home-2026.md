@@ -31,7 +31,7 @@ Most homeowners spend more time comparing refrigerators than solar panels. That'
 
 The solar industry loves throwing around efficiency numbers like they're the whole story. They're not.
 
-A panel rated at 23% efficiency converts 23% of the sunlight hitting its surface into electricity. SunPower's Maxeon 7 series currently leads residential panels at around 22.8%, and REC's Alpha Pure-R sits close behind. Those are genuinely impressive numbers. But efficiency only matters in proportion to your roof size. If you have ample south-facing space, a 20% efficient panel at a lower cost per watt can outperform a premium 23% panel on pure return-on-investment terms.
+A panel rated at 23% efficiency converts 23% of the sunlight hitting its surface into electricity. SunPower's Maxeon 7 series currently leads residential panels at around 22.8%, and REC's Alpha Pure-R sits close behind. Those are impressive numbers. But efficiency only matters in proportion to your roof size. If you have ample south-facing space, a 20% efficient panel at a lower cost per watt can outperform a premium 23% panel on pure return-on-investment terms.
 
 What the brochure rarely explains:
 
@@ -59,7 +59,7 @@ Efficiency: ~22.2%. All-black design, solid IBC technology, and a 25-year compre
 
 **4. Canadian Solar HiHero**
 Best for: Budget-conscious installs where roof space isn't limited.
-Efficiency: ~22.5% on the HiHero series. Canadian Solar is the second-largest solar manufacturer in the world by shipments. Their premium line has genuinely closed the quality gap with the tier-1 luxury brands, at a price point that can shave $3,000-5,000 off a typical 10 kW system.
+Efficiency: ~22.5% on the HiHero series. Canadian Solar is the second-largest solar manufacturer in the world by shipments. Their premium line has closed the quality gap with the tier-1 luxury brands, at a price point that can shave $3,000-5,000 off a typical 10 kW system.
 
 **5. Qcells Q.TRON BLK M-G2+**
 Best for: Mainstream installs, installer availability.

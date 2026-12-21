@@ -68,7 +68,7 @@ If you're only funding one battery for now, keep your critical loads panel ruthl
 
 This is not a DIY project for most homeowners, even capable ones. Modifying your electrical panel requires a permit in virtually every jurisdiction, and your utility has to sign off on the grid-disconnect arrangement. The U.S. Department of Energy's homeowner solar guide spells out that battery storage systems connected to the grid require compliance with IEEE 1547 and UL 9540 standards. Those aren't suggestions.
 
-What you can do yourself: plan the circuit list, calculate your loads (I'd use a basic energy monitor like the Emporia Vue 3 to measure actual consumption before you commit), and specify exactly what you want to the installer. Going in with a planned critical loads list instead of "just back up whatever makes sense" will save you money and prevent the installer from oversizing unnecessarily.
+What you can do yourself: plan the circuit list, calculate your loads (a basic energy monitor like the Emporia Vue 3 can measure actual consumption before you commit), and specify exactly what you want to the installer. Going in with a planned critical loads list instead of "just back up whatever makes sense" will save you money and prevent the installer from oversizing unnecessarily.
 
 Red flags to watch for during contractor conversations: any installer who doesn't discuss critical loads versus whole-home backup is being sloppy or is hoping you don't ask. Any quote that doesn't specify inverter model, battery capacity in usable kWh (not nameplate), and critical panel amperage is incomplete. Walk away from anyone who talks in vague "backup hours" without asking about your actual loads first.
 

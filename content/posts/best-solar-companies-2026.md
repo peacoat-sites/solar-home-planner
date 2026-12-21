@@ -53,11 +53,11 @@ Before any company names, you need a framework. Otherwise you're just comparing 
 
 These aren't paid placements. They're companies with track records worth examining.
 
-**SunPower (now Maxeon in some markets)** remains the gold standard for panel efficiency and warranty coverage. Their Maxeon cells degrade at roughly 0.25% per year, which is half the industry average. The 40-year combined warranty on panels and installation is genuinely rare. The tradeoff: SunPower is expensive, often 20-30% above the market average per watt. If you have a small or shaded roof where efficiency per square foot matters, the premium pays off. If you have plenty of unshaded space, cheaper panels may deliver equal returns.
+**SunPower (now Maxeon in some markets)** remains the gold standard for panel efficiency and warranty coverage. Their Maxeon cells degrade at roughly 0.25% per year, which is half the industry average. The 40-year combined warranty on panels and installation is rare. The tradeoff: SunPower is expensive, often 20-30% above the market average per watt. If you have a small or shaded roof where efficiency per square foot matters, the premium pays off. If you have plenty of unshaded space, cheaper panels may deliver equal returns.
 
 **Sunrun** is the largest residential solar company in the U.S. by installed volume. Scale brings legitimacy and stability, which matters for a 25-year warranty. Their BrightBox battery storage integration is competitively priced. The honest caveat: Sunrun's lease and PPA products lock you into long contracts (typically 20-25 years) that can complicate a home sale. If you're planning to move within 10 years, read that contract language carefully before signing.
 
-**Tesla Energy** continues to be divisive. The Solar Roof (integrated shingles) is genuinely beautiful and worth considering on a roof that needs replacement anyway. For standard panel systems, Tesla's pricing is competitive and the app-based monitoring is polished. A commonly reported concern is that customer service responsiveness has been inconsistent. Tesla's business model treats solar as one product line among many, and you feel that in how support calls get handled.
+**Tesla Energy** continues to be divisive. The Solar Roof (integrated shingles) is beautiful and worth considering on a roof that needs replacement anyway. For standard panel systems, Tesla's pricing is competitive and the app-based monitoring is polished. A commonly reported concern is that customer service responsiveness has been inconsistent. Tesla's business model treats solar as one product line among many, and that shows in how support calls get handled.
 
 **Palmetto Solar** has built a strong reputation in the mid-Atlantic and Southeast by combining a tech-forward customer experience with regional installation expertise. Their "Palmetto Protect" monitoring plan provides ongoing performance oversight, which is a genuine differentiator for homeowners who don't want to babysit their system.
 
@@ -105,7 +105,7 @@ Walk away if you encounter any of these.
 
 **Promises about net metering that don't match your utility's policy.** Net metering rules vary dramatically by state and utility. An installer who promises you'll "zero out" your bill without verifying your specific utility's compensation rate is either uninformed or being misleading.
 
-The solar market in 2026 gives homeowners genuinely good options at better prices than a decade ago. The companies worth hiring are the ones who can answer every question in this article without hesitation. The ones who hedge, deflect, or rush you toward a signature are telling you something important. Take the extra two weeks to get competitive quotes, check licenses, and talk to older customers. Twenty-five years of electricity savings is worth a careful decision.
+The solar market in 2026 gives homeowners good options at better prices than a decade ago. The companies worth hiring are the ones who can answer every question in this article without hesitation. The ones who hedge, deflect, or rush you toward a signature are telling you something important. Take the extra two weeks to get competitive quotes, check licenses, and talk to older customers. Twenty-five years of electricity savings is worth a careful decision.
 
 ## Sources
 

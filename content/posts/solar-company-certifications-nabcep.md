@@ -10,7 +10,7 @@ slug: "solar-company-certifications-nabcep"
 affiliate_disclosure: true
 faqs:
  - q: "Does every installer on a crew need to be NABCEP certified?"
-   a: "No. Typically, a NABCEP-certified professional is involved in system design, permit applications, and site supervision, but not every worker on the roof will hold the credential. The key question is whether a certified individual is genuinely overseeing the work, not just signing off remotely. Ask specifically about their presence on installation day."
+   a: "No. Typically, a NABCEP-certified professional is involved in system design, permit applications, and site supervision, but not every worker on the roof will hold the credential. The key question is whether a certified individual is overseeing the work, not just signing off remotely. Ask specifically about their presence on installation day."
  - q: "Can a small local company be NABCEP accredited, or is it mostly big national installers?"
    a: "Small companies absolutely can earn NABCEP accreditation, and many do. The requirements scale with company size. Smaller regional companies can have a higher ratio of certified technicians to installations than large national volume installers who rely heavily on subcontractors, though this varies by company. Don't assume bigger means better certified. Look up each company in the NABCEP directory and ask how many certified staff will actually be on your job."
  - q: "Is NABCEP certification required to get solar permits?"
@@ -104,7 +104,7 @@ NABCEP certification is a positive signal. The absence of one isn't automaticall
 
 ## Using NABCEP as Part of a Broader Vetting Process
 
-Certification matters, but it's one piece. Here's how I'd build a complete checklist as a homeowner:
+Certification matters, but it's one piece. Here's how a homeowner can build a complete checklist:
 
 Start with NABCEP verification using the steps above. Then check the contractor's license with your state licensing board (most have online lookup tools). Pull their BBB rating and read the actual complaint text, not just the letter grade. A company with 12 resolved complaints about installation delays tells a different story than one with 2 billing complaints.
 

@@ -86,7 +86,7 @@ Permitting in Florida is generally handled at the county level. Most counties ha
 
 Florida has a lot of solar installers. Some are excellent. Some are chasing the volume of a hot market and cutting corners on design, equipment selection, and post-installation support.
 
-A few things I'd insist on before signing anything:
+A few things worth insisting on before signing anything:
 
 Look at the inverter choice carefully. String inverters are cheaper but perform worse if you have any shading, a complex roof, or multiple orientations. Microinverters (Enphase is the dominant brand) or power optimizers (SolarEdge) give you panel-level monitoring and better performance in real-world Florida roof conditions. For a Florida home that might have one slope shaded by a palm tree or a chimney, this matters more than the salesperson will tell you.
 
@@ -94,11 +94,11 @@ Ask for a production estimate in kWh, not just a dollar figure. The kWh estimate
 
 Check their license. Florida requires solar contractors to hold either a state Electrical Contractor license or a Building Contractor license with a solar specialty. You can verify this through the Florida DBPR (Department of Business and Professional Regulation) online lookup in about two minutes. Don't skip this.
 
-Get at least three quotes. EnergySage's marketplace is genuinely useful for this, not because every installer on the platform is perfect, but because it forces competition on price and makes it easy to compare equipment side by side. The average savings from comparing multiple quotes versus taking the first one is around $5,000 to $7,000, according to EnergySage's own data.
+Get at least three quotes. EnergySage's marketplace is useful for this, not because every installer on the platform is perfect, but because it forces competition on price and makes it easy to compare equipment side by side. The average savings from comparing multiple quotes versus taking the first one is around $5,000 to $7,000, according to EnergySage's own data.
 
 ---
 
-The sun in Florida is genuinely exceptional. Nearly 5.5 peak sun hours per day in most of the state, year-round. What separates a good solar investment from a mediocre one here is mostly execution: getting the system sized right, choosing equipment that performs on a real Florida roof with real shading conditions, understanding the net metering rules before you sign anything, and, increasingly, pairing panels with storage so you're actually insulated from grid dependence when the next storm rolls through. The solar math works. You just have to run it correctly.
+The sun in Florida is exceptional. Nearly 5.5 peak sun hours per day in most of the state, year-round. What separates a good solar investment from a mediocre one here is mostly execution: getting the system sized right, choosing equipment that performs on a real Florida roof with real shading conditions, understanding the net metering rules before signing anything, and, increasingly, pairing panels with storage so a home is actually insulated from grid dependence when the next storm rolls through. The solar math works. It just has to be run correctly.
 
 ## Sources
 

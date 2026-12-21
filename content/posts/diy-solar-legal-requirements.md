@@ -28,7 +28,7 @@ faqs:
 
 Forty-one states require a permit for residential solar installations. Not "most states." Not "many jurisdictions." Forty-one, and the other nine still have local municipal codes that often do the same job. This matters because the most common regret among DIY installers isn't "I wired it wrong" or "my panels underperform." It's "I didn't know I needed a permit."
 
-You might be wondering how hard the legal side actually is, or whether it's even worth figuring out before you start pricing panels. The [permit process](/solar-panel-permit-process-explained/) is genuinely not that bad once you understand what's in front of you, but it has a specific sequence, and skipping steps doesn't save you time, it just moves the pain to a worse moment, usually right before you sell the house.
+You might be wondering how hard the legal side actually is, or whether it's even worth figuring out before you start pricing panels. The [permit process](/solar-panel-permit-process-explained/) is not that bad once you understand what's in front of you, but it has a specific sequence, and skipping steps doesn't save you time, it just moves the pain to a worse moment, usually right before you sell the house.
 
 The good news is that the requirements, while varied, follow a pretty predictable pattern. Most jurisdictions want roughly the same things. The specific forms, fees, and inspection timelines are where things diverge, and that's exactly what we're going to walk through.
 
@@ -44,9 +44,9 @@ There are usually three separate regulatory layers, and you have to deal with th
 
 **Utility interconnection agreement.** This is separate from the building permit and it's the one people forget. Before your utility will allow you to run a grid-tied system, you need their written approval. This is called a Permission to Operate (PTO), and some utilities issue it quickly (Pacific Gas & Electric has a standard small generator interconnection process that takes about 20 business days) while others are notoriously slow. My worst experience was a homeowner in rural Tennessee who waited 14 weeks because the local co-op had a one-person interconnection department. Plan accordingly.
 
-**HOA approval** (if applicable). This is separate from both of the above, and it can be the most unpredictable. I'll cover this more below.
+**HOA approval** (if applicable). This is separate from both of the above, and it can be the most unpredictable. This is covered in more detail below.
 
-These layers aren't redundant, they serve genuinely different purposes, and you'll need all three signed off before your system is legally complete.
+These layers aren't redundant, they serve different purposes, and all three need to be signed off before a system is legally complete.
 
 ## What Your Permit Application Actually Needs
 
@@ -65,7 +65,7 @@ The following components show up on almost every checklist, current as of July 2
 
 The structural letter often catches people off guard. Not every jurisdiction requires one, but many do for roofs older than 15 years, or for certain racking configurations. A structural engineer letter typically runs $300-$600. Rather than contest this requirement, budget for it and move forward.
 
-For the electrical single-line diagram, you don't need to be an electrician to draw one, but it needs to be accurate. There are free templates online through the [U.S. Department of Energy's homeowner solar resource](https://www.energy.gov/eere/solar/homeowners-guide-going-solar), and Enphase's IQ series inverters actually include pre-drawn single-line diagrams in their installation documentation, which is one reason I recommend them for confident DIY installers.
+For the electrical single-line diagram, you don't need to be an electrician to draw one, but it needs to be accurate. There are free templates online through the [U.S. Department of Energy's homeowner solar resource](https://www.energy.gov/eere/solar/homeowners-guide-going-solar), and Enphase's IQ series inverters actually include pre-drawn single-line diagrams in their installation documentation, which is one reason they are a common choice for confident DIY installers.
 
 Here's a hypothetical example of how a small omission causes a delay. Say a homeowner in Austin, Texas submits a permit application with a single-line diagram drawn in PowerPoint. The building department rejects it, not because the wiring is wrong, but because the diagram lacks the required NEC reference callouts (specifically NEC Article 690 for solar PV systems). The homeowner revises the diagram, resubmits, and waits for approval again. The lesson isn't "hire someone to draw it." The lesson is "look up what NEC 690 requires and label your diagram accordingly" before you submit. Ask the building department whether it publishes a sample diagram, and compare yours against it line by line.
 
@@ -77,7 +77,7 @@ For homeowners who are nervous about this, the best approach is to send the HOA 
 
 The tricky part is that HOAs can still require pre-approval, and if you start installation without it, even in a solar-rights state, you can face fines during the dispute process. Get the approval first, even when you're confident you're legally protected. The approval process for HOAs is usually 30-60 days under most state laws, and they cannot deny you past that deadline in most solar-rights states.
 
-If you're in one of the eighteen states without strong solar access protection, you'll need to review your HOA's CC&Rs directly, and potentially get a real estate attorney involved if they're being obstructionist. I don't have great data on HOA dispute outcomes by state, so I can't give you a reliable win rate, but the trend toward homeowner protection has been consistent over the past decade.
+If you're in one of the eighteen states without strong solar access protection, you'll need to review your HOA's CC&Rs directly, and potentially get a real estate attorney involved if they're being obstructionist. Reliable data on HOA dispute outcomes by state is limited, so a dependable win rate can't be given, but the trend toward homeowner protection has been consistent over the past decade.
 
 ## The Tax Credit Question (Because Everyone Asks)
 

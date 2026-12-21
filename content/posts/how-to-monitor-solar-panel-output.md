@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Your electric bill drops in month one, and you feel great. Month two, still good. Then somewhere around month four or five, you start wondering: is this thing actually doing what it's supposed to do? You can't see the electricity. You can't hear it. You just have to trust it, and trusting something you spent $15,000 to $30,000 on without any way to verify it is genuinely uncomfortable.
+Your electric bill drops in month one, and you feel great. Month two, still good. Then somewhere around month four or five, you start wondering: is this thing actually doing what it's supposed to do? You can't see the electricity. You can't hear it. You just have to trust it, and trusting something you spent $15,000 to $30,000 on without any way to verify it is uncomfortable.
 
 That's where most new solar owners end up, and the answer is the same for nearly all of them: monitoring your solar output isn't optional. It's the single most important habit you can build as a solar homeowner.
 
@@ -80,9 +80,9 @@ If you're not sure what your system should be producing, the [National Renewable
 
 Your inverter app tells you what your panels are generating. It doesn't tell you what your house is consuming, or where the energy is actually going. For that, you need a separate device.
 
-The two I recommend most often are the Emporia Vue 2 and the Sense Home Energy Monitor. They install in your main electrical panel (or have a licensed electrician do it, seriously, panels are not the place to learn on the job) and use current transformers clamped around your main service conductors and individual circuits.
+The two most commonly recommended are the Emporia Vue 2 and the Sense Home Energy Monitor. They install in the main electrical panel (or a licensed electrician can do it, since panels are not the place to learn on the job) and use current transformers clamped around the main service conductors and individual circuits.
 
-The [Emporia Vue 2](https://www.amazon.com/s?k=Emporia+Vue+2+energy+monitor) runs around $150-$170 and gives you whole-home consumption data plus individual circuit monitoring if you buy the expansion sensors. For a solar home, you want to monitor your solar production feed, your main consumption, and a few high-draw circuits like your HVAC, water heater, and EV charger if you have one. The app is genuinely good and lets you overlay production versus consumption in real time. *As an Amazon Associate this site earns from qualifying purchases.*
+The [Emporia Vue 2](https://www.amazon.com/s?k=Emporia+Vue+2+energy+monitor) runs around $150-$170 and gives you whole-home consumption data plus individual circuit monitoring if you buy the expansion sensors. For a solar home, you want to monitor your solar production feed, your main consumption, and a few high-draw circuits like your HVAC, water heater, and EV charger if you have one. The app is good and lets you overlay production versus consumption in real time. *As an Amazon Associate this site earns from qualifying purchases.*
 
 Sense costs around $299 and uses machine learning to identify individual devices by their electrical signatures. It's impressive when it works. It can also be frustrating, because device identification takes time to learn and can mislabel appliances, such as tagging a dishwasher as a dryer, for weeks or months. Treat it as a good choice if you like seeing device-level detail. For serious production monitoring, the Emporia Vue gives you harder data faster.
 

@@ -36,7 +36,7 @@ The honest answer is that solar permitting in the U.S. is a patchwork, and not i
 
 These two things get confused constantly. A building permit comes from your local government, the city or county's building department. An [interconnection agreement](/interconnection-agreement-utility-what-it-means/) comes from your utility. You need both before your system can legally generate power and feed into the grid.
 
-The building permit covers the structural and electrical installation. An inspector (usually a city building inspector) verifies that the racking is attached properly, conduit runs meet code, wire sizing is correct, and the AC disconnect is in the right place. The interconnection agreement is the utility's approval to connect your system to their lines. Some utilities turn this around in a week. Others, I'm looking at you, Con Edison and some of the California investor-owned utilities, can drag it out for months if the grid in your area is congested.
+The building permit covers the structural and electrical installation. An inspector (usually a city building inspector) verifies that the racking is attached properly, conduit runs meet code, wire sizing is correct, and the AC disconnect is in the right place. The interconnection agreement is the utility's approval to connect your system to their lines. Some utilities turn this around in a week. Others, such as Con Edison and some of the California investor-owned utilities, can drag it out for months if the grid in your area is congested.
 
 One thing that surprises most homeowners: you often have to apply for interconnection before the system is even installed. Some utilities want the application concurrent with the permit application. Others review it separately. Check your utility's specific tariff filing with your state's public utilities commission. It's dense reading, but it tells you exactly what they're required to do and by when.
 
@@ -52,7 +52,7 @@ No article can cover all 50 states with equal depth, so here is a concrete break
 
 **Florida** passed legislation that preempts local governments from blocking solar on zoning grounds, and the permitting process at the state level is relatively streamlined. Average permit processing runs 5-7 business days based on EnergySage's installer network data. Utility interconnection in Florida is more variable. FPL (Florida Power & Light) has a dedicated solar team and processes applications reasonably fast. Some of the smaller rural co-ops are much slower.
 
-**New York and New Jersey** are the slow ones. Both states have excellent incentives (NYSERDA's programs, NJ's SREC-II successor program), but the interconnection process through utilities like Con Edison or PSE&G can genuinely take 6-8 weeks. NYSERDA has a dashboard where you can track application queue times, which can reach 11 weeks during busy installation seasons.
+**New York and New Jersey** are the slow ones. Both states have excellent incentives (NYSERDA's programs, NJ's SREC-II successor program), but the interconnection process through utilities like Con Edison or PSE&G can take 6-8 weeks. NYSERDA has a dashboard where you can track application queue times, which can reach 11 weeks during busy installation seasons.
 
 **Arizona** is interesting. The state has a clear solar rights law that limits HOA restrictions and municipality overreach. Many cities, including Phoenix, Tempe, and Scottsdale, have adopted the SolarAPP+ platform (developed by the National Renewable Energy Laboratory), which automates permit approval for code-compliant systems and can issue approval in under an hour.
 
@@ -72,7 +72,7 @@ These fees are separate from any [utility interconnection](/utility-interconnect
 
 ## What You Actually Need to Submit
 
-I'm going to walk through what a typical permit application package looks like, because most guides handwave this. The specifics vary, but this is roughly what most AHJs want for a sub-10 kW residential grid-tied system:
+This section walks through what a typical permit application package looks like, because most guides handwave this. The specifics vary, but this is roughly what most AHJs want for a sub-10 kW residential grid-tied system:
 
 1. Site plan showing the house footprint, roof layout, panel locations, and setbacks from edges and ridgelines.
 2. Electrical single-line diagram showing module strings, inverter(s), AC and DC disconnects, utility meter, and interconnection point.

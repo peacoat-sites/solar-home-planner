@@ -16,7 +16,7 @@ faqs:
  - q: "What inverter do I need for an off-grid battery system?"
    a: "You need a true inverter-charger, not just a grid-tie inverter. For whole-home off-grid systems, look at Victron Quattro or MultiPlus series, Sol-Ark 12K or 15K, or Schneider Electric XW+. These units manage battery charging from both solar (via a charge controller) and a backup generator, and they handle the power conversion from DC battery to AC household current. Make sure the inverter's battery voltage (12V, 24V, or 48V) matches your bank configuration."
  - q: "Is a generator still necessary with a battery bank?"
-   a: "For most full-time off-grid homes, yes. A generator is your backup for extended low-solar periods. The goal is to run it rarely, not constantly. A well-sized battery bank and solar array in a decent solar climate might mean running a generator only 5 to 10 times per year. I usually recommend sizing your battery bank for 3 days of autonomy and treating the generator as a fourth-day failsafe rather than a daily crutch."
+   a: "For most full-time off-grid homes, yes. A generator is your backup for extended low-solar periods. The goal is to run it rarely, not constantly. A well-sized battery bank and solar array in a decent solar climate might mean running a generator only 5 to 10 times per year. A common approach is sizing the battery bank for 3 days of autonomy and treating the generator as a fourth-day failsafe rather than a daily crutch."
  - q: "Do I need a permit to install an off-grid battery system?"
    a: "In most U.S. jurisdictions, yes. Even off-grid systems typically require an electrical permit, and many areas require the installation to meet NEC Article 706 (for energy storage) and Article 690 (for solar). Some rural counties have minimal enforcement, but skipping permits creates problems with homeowner's insurance and property resale. If you're DIYing the install, check with your local building department before you start. The honest truth about off-grid battery selection is that there's no perfect battery for every situation, only the right battery for your specific loads, climate, budget"
 author: "Solar Home Planner Editorial Team"
@@ -55,7 +55,7 @@ Worth mentioning because they last almost absurdly long, sometimes 20 to 30 year
 
 This is where most DIY off-grid systems crack. People either overbuild and overspend, or undersize and spend the next decade watching "low battery" alerts.
 
-Here's the framework I use:
+Here's the framework:
 
 **Step 1: Calculate daily energy use in watt-hours.**
 

@@ -53,8 +53,6 @@ Let's be fair here. A PPA isn't a scam. For the right household, it makes a lot 
 
 ## The Real Cons: What Installers Might Not Emphasize
 
-Here's where I need to be blunt.
-
 **You lose the federal tax credit.** That goes to the PPA company, not you. Over a 20-25 year contract, the cumulative value of ownership, including that credit, often exceeds the savings you'd get from a PPA. EnergySage's data consistently shows that owned systems generate better long-term returns than leased or PPA systems for most homeowners.
 
 **The rate escalator can erode your savings.** Many PPAs include an annual escalator, typically 1-3%, written into the contract. Sounds small. But at 2.9% over 20 years, your per-kWh rate nearly doubles. If utility rates don't rise as fast as projected, or if technology makes solar cheaper (which it has, dramatically), you could end up paying above-market rates in the back half of your contract.
@@ -112,7 +110,7 @@ If you want to monitor your home's energy usage independently, the [Emporia Vue 
 
 ## Who Should Seriously Consider a PPA
 
-I don't steer people away from PPAs across the board. There are situations where they're genuinely the right call.
+PPAs are not something to steer people away from across the board. There are situations where they're the right call.
 
 Consider one if you have little or no federal tax liability and can't use the 30% credit. Consider it if your roof will need replacement in 10 years anyway and you'd rather not invest heavily in a permanent system now. Consider it if you're planning to stay in the home long-term, want someone else to handle all maintenance, and the rate offered is well below your current utility rate.
 
@@ -122,7 +120,7 @@ The math usually favors ownership for people with tax liability and good credit.
 
 ---
 
-A solar PPA can be a genuinely good deal for the right homeowner, or a 25-year financial constraint for the wrong one. The difference usually comes down to how carefully you read the contract, how well the numbers match your actual situation, and whether you've honestly compared it to what an owned system would cost. Take your time. Ask hard questions. And if a salesperson is pressuring you to sign today, that's all the reason you need to wait until tomorrow.
+A solar PPA can be a good deal for the right homeowner, or a 25-year financial constraint for the wrong one. The difference usually comes down to how carefully you read the contract, how well the numbers match your actual situation, and whether you've honestly compared it to what an owned system would cost. Take your time. Ask hard questions. And if a salesperson is pressuring you to sign today, that's all the reason you need to wait until tomorrow.
 
 ## Sources
 

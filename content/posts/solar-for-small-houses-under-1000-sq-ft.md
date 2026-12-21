@@ -19,7 +19,7 @@ faqs:
   - q: "Is solar worth it on a small house if payback takes 8+ years?"
     a: "It depends on your time horizon. An 8-year payback on a 25-year system still leaves 17 years of near-free electricity, and it raises your home's resale value. What it's not is the 4–5 year payback some salespeople suggest, so go in with realistic expectations."
   - q: "Can I install solar panels myself on a small home to cut costs?"
-    a: "In some jurisdictions, yes. Owner-builder permits exist in many states and can cut installation cost by 40–60% by eliminating labor markups. You still need a licensed electrician for the service panel work in most places. It's genuinely more feasible on a small system (6 panels is a weekend project for someone comfortable on a roof) but don't skip the permit because an uninspected system can create problems at resale."
+    a: "In some jurisdictions, yes. Owner-builder permits exist in many states and can cut installation cost by 40 to 60% by eliminating labor markups. You still need a licensed electrician for the service panel work in most places. It's more feasible on a small system (6 panels is a weekend project for someone comfortable on a roof) but don't skip the permit because an uninspected system can create problems at resale."
   - q: "What if my roof is too small or too shaded for panels?"
     a: "Community solar subscriptions are the underrated option here. You buy a share of a larger offsite solar farm and receive bill credits, no installation required. Savings run 10–15% annually and there's typically no upfront cost. Check EnergySage's community solar marketplace to see availability in your area."
   - q: "Does the 30% federal solar tax credit apply to small systems?"
@@ -46,7 +46,7 @@ Here's the constraint that bites small homeowners hardest. You might have only 4
 
 A standard 400-watt panel runs about 22 square feet. Six panels need roughly 132 square feet. That's workable. But if you need eight panels and only have 160 square feet, you're suddenly in a conversation about high-efficiency panels.
 
-Panels like the Maxeon 6 (430W, ~$480/panel retail) or LG's NEON R line before LG exited the U.S. market pack more watts per square foot. Currently, Maxeon and [REC Alpha](/rec-alpha-solar-panel-review/) panels are the two I'd seriously consider for constrained roofs. You'll pay a 20–30% premium over standard Tier 1 panels, but the math can work out if roof space is truly your bottleneck. If it's not, save the money.
+Panels like the Maxeon 6 (430W, ~$480/panel retail) or LG's NEON R line before LG exited the U.S. market pack more watts per square foot. Currently, Maxeon and [REC Alpha](/rec-alpha-solar-panel-review/) panels are the two options worth serious consideration for constrained roofs. You'll pay a 20 to 30% premium over standard Tier 1 panels, but the math can work out if roof space is truly your bottleneck. If it's not, save the money.
 
 When counting usable roof space, measure twice. For example, estimating usable area from the ground using Google Earth can produce errors of 40 square feet or more when a dormer throws a shadow that isn't immediately visible. Use a tool like PVWatts or Aurora Solar for a sanity check, but nothing beats actually getting up there.
 
@@ -66,11 +66,11 @@ Consider a hypothetical example: a homeowner in Austin with a 912-square-foot bu
 
 ## Battery Storage: Tempting, But Do the Numbers First
 
-Batteries come up constantly for small homes, and the honest answer is this: for most sub-1,000-square-foot homes that don't experience frequent outages, a battery adds cost that's genuinely hard to justify today. A Tesla Powerwall 3 runs about $9,500 installed. A Enphase IQ Battery 5P is closer to $7,000–$8,000 installed. For a home using 400 kWh a month, that's roughly 13 kWh per day. One Powerwall stores 13.5 kWh. That covers you for maybe one night. Before you price a battery, look at your outage history and ask whether a small portable backup option for a refrigerator and a few outlets would meet your real needs.
+Batteries come up constantly for small homes, and the honest answer is this: for most sub-1,000-square-foot homes that don't experience frequent outages, a battery adds cost that's hard to justify today. A Tesla Powerwall 3 runs about $9,500 installed. An Enphase IQ Battery 5P is closer to $7,000 to $8,000 installed. For a home using 400 kWh a month, that's roughly 13 kWh per day. One Powerwall stores 13.5 kWh. That covers you for maybe one night. Before you price a battery, look at your outage history and ask whether a small portable backup option for a refrigerator and a few outlets would meet your real needs.
 
 If you lose power twice a year for 12 hours each time, the math on $7,500 in battery hardware is rough. You're essentially paying $3,750 per outage event for a few years until the calculus changes.
 
-Where batteries do make sense on small homes: if you're in a state like California or Nevada where net metering has been significantly reduced (California's NEM 3.0 pays exported power at roughly 25–75% less than the retail rate, depending on time of day), then self-consuming your solar via a battery starts penciling out. The Solar Energy Industries Association (SEIA) has been tracking this shift state by state, and it's genuinely changed the math in a handful of markets.
+Where batteries do make sense on small homes: if you're in a state like California or Nevada where net metering has been significantly reduced (California's NEM 3.0 pays exported power at roughly 25 to 75% less than the retail rate, depending on time of day), then self-consuming your solar via a battery starts penciling out. The Solar Energy Industries Association (SEIA) has been tracking this shift state by state, and it's changed the math in a handful of markets.
 
 ## Permits, HOAs, and the Paperwork Nobody Warns You About
 

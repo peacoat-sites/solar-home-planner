@@ -36,7 +36,7 @@ A common mistake on a first serious off-grid build is buying a capable inverter/
 
 ## Why Off-Grid Monitoring Is Completely Different from Grid-Tied
 
-Grid-tied monitoring is mostly about production tracking. Off-grid monitoring is about survival. I don't mean that dramatically. I mean that on a grid-tied system, a monitoring gap is an inconvenience. Off-grid, it's how you kill a lithium battery bank by accidentally taking it below 10% state of charge repeatedly because you had no idea your load was running at 800W overnight.
+Grid-tied monitoring is mostly about production tracking. Off-grid monitoring is about survival. That is not meant dramatically. On a grid-tied system, a monitoring gap is an inconvenience. Off-grid, it's how a lithium battery bank gets killed by accidentally taking it below 10% state of charge repeatedly because there was no awareness that the load was running at 800W overnight.
 
 The core metrics that matter for off-grid systems are: battery state of charge (not voltage, more on that in a second), net power flow (are you charging or discharging right now, and by how much), PV array output, and load consumption. If your monitoring solution doesn't show all four of those simultaneously, it's incomplete for off-grid purposes. Full stop.
 
@@ -44,9 +44,9 @@ One thing that trips up almost everyone: voltage is not the same as state of cha
 
 ## The Main Platforms, Compared Honestly
 
-Let me give you the realistic field view here, because the marketing materials for all of these are pretty optimistic.
+Here is the realistic field view, because the marketing materials for all of these are pretty optimistic.
 
-**Victron VRM + Cerbo GX** is the ecosystem most serious off-grid installers use. The Cerbo GX (~$189) acts as a communication hub, pulling data from Victron components via VE.Can or VE.Direct and pushing it to the free Victron Remote Monitoring (VRM) portal. You get historical graphs, configurable alerts via email or SMS, remote inverter control, and a genuinely clean interface. The catch: it works best with an all-Victron system. You can add non-Victron devices, but it requires extra adapters and some patience.
+**Victron VRM + Cerbo GX** is the ecosystem most serious off-grid installers use. The Cerbo GX (~$189) acts as a communication hub, pulling data from Victron components via VE.Can or VE.Direct and pushing it to the free Victron Remote Monitoring (VRM) portal. You get historical graphs, configurable alerts via email or SMS, remote inverter control, and a clean interface. The catch: it works best with an all-Victron system. You can add non-Victron devices, but it requires extra adapters and some patience.
 
 **Renogy ONE Core** is a newer entry that's gotten better. At around $149, it supports Renogy's charge controllers, inverters, and battery monitors through their BT-2 Bluetooth modules. The app is solid for a single-brand system. But if you're mixing equipment brands (which is extremely common in DIY off-grid builds), you'll hit walls fast.
 
@@ -84,7 +84,7 @@ For sites with cell service, a 4G router like the GL.iNet GL-X3000 (~$129) paire
 
 ## A Note on DIY Data Logging
 
-Some people prefer to own their data entirely, especially off-grid homesteaders who are skeptical of cloud services or have genuinely unreliable internet. For them, running a local Home Assistant setup on a Raspberry Pi 5 (~$80), pulling data from a Victron Cerbo GX via MQTT, is a legitimately good option. The Solar Energy Industries Association (SEIA) doesn't really track this, but in the DIY solar forums this setup has become pretty common over the last couple of years. You get full historical data, local dashboards, and zero dependence on anyone's server staying online.
+Some people prefer to own their data entirely, especially off-grid homesteaders who are skeptical of cloud services or have unreliable internet. For them, running a local Home Assistant setup on a Raspberry Pi 5 (~$80), pulling data from a Victron Cerbo GX via MQTT, is a legitimately good option. The Solar Energy Industries Association (SEIA) doesn't really track this, but in the DIY solar forums this setup has become pretty common over the last couple of years. You get full historical data, local dashboards, and zero dependence on anyone's server staying online.
 
 It's not for everyone. You need to be comfortable with a Linux command line, at least a little. But if that describes you, it's worth the weekend.
 

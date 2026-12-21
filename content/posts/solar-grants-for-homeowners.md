@@ -26,7 +26,7 @@ faqs:
     a: "No, not as reliably as before, because the federal tax credit for homeowner-installed solar is no longer available for systems installed after December 31, 2025. A homeowner in Texas with no state grants but a decent utility net metering policy may still see reasonable payback periods on a well-sized system, depending on state incentives, utility rebates, and local net metering terms. Run the numbers on your specific roof and utility rate before letting the absence of grants be a dealbreaker."
 ---
 
-Only 4% of U.S. homeowners who go solar receive any form of direct grant funding. Most homeowners expect a grants landscape full of free money, but what's available tends to be messier, more fragmented, and genuinely harder to access than many installers acknowledge upfront.
+Only 4% of U.S. homeowners who go solar receive any form of direct grant funding. Most homeowners expect a grants landscape full of free money, but what's available tends to be messier, more fragmented, and harder to access than many installers acknowledge upfront.
 
 That doesn't mean grants don't exist. They absolutely do. But the way they're structured, who actually qualifies, and where the real money is hiding? That story is almost always buried.
 
@@ -36,7 +36,7 @@ The single largest federal benefit available to homeowners today is state and ut
 
 Here's what surprises many homeowners: people routinely conflate this with a grant. It's not. It's a nonrefundable tax credit, which means if you don't owe at least $7,200 in federal income taxes for the year you install, you won't capture the full benefit. You can carry it forward to future tax years, but a lot of retirees on fixed incomes or lower-income households get burned by this assumption. Many people have installed systems expecting a check and got nothing that year because their tax liability was too small. That's a painful surprise.
 
-The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) runs the official homeowner guide and is upfront about this distinction, which I appreciate. They also administer several programs that do fund direct grants, just not to most individual homeowners directly.
+The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) runs the official homeowner guide and is upfront about this distinction. They also administer several programs that do fund direct grants, just not to most individual homeowners directly.
 
 ## Where actual grants live
 
@@ -54,7 +54,7 @@ The Inflation Reduction Act created two bonus credit adders that most homeowners
 
 Applying for Section 48E isn't self-service. You typically go through a developer or installer who submits on your behalf, and not every installer is set up to do it. Some installers may not be familiar with Section 48E. That's not malice, it's just a specialized process many small contractors haven't bothered learning.
 
-The LIHEAP weatherization program, while not solar-specific, sometimes bundles solar or efficiency upgrades into its scope depending on your state administrator. I don't have clean national numbers on how often solar gets included, so I can't speak to it confidently, but it's worth asking your local Community Action Agency.
+The LIHEAP weatherization program, while not solar-specific, sometimes bundles solar or efficiency upgrades into its scope depending on your state administrator. Clean national numbers on how often solar gets included are not available, so it is hard to say with confidence, but it's worth asking your local Community Action Agency.
 
 ## State grant availability compared
 
@@ -77,7 +77,7 @@ Three scenarios worth walking through, because the numbers mean different things
 
 **Scenario 1:** Say a homeowner in suburban Albany, NY, installs an 8 kW system at $24,000. Applies for NY-Sun rebate ($5,000). Net cost after the state rebate: roughly $19,000. → That's a reduction from list price, achieved without any grant-hunting beyond a standard NYSERDA application.
 
-**Scenario 2:** Low-income homeowner in a qualifying census tract in Hartford, CT. Same system. Qualifies for CT rebate ($6,000). The federal ITC (30%) and IRA low-income adder (20% bonus) are no longer available for homeowner-owned systems installed after December 31, 2025. Total incentive stack and net cost: Varies. → This is the scenario where stacking genuinely transforms the math.
+**Scenario 2:** Low-income homeowner in a qualifying census tract in Hartford, CT. Same system. Qualifies for CT rebate ($6,000). The federal ITC (30%) and IRA low-income adder (20% bonus) are no longer available for homeowner-owned systems installed after December 31, 2025. Total incentive stack and net cost: Varies. → This is the scenario where stacking transforms the math.
 
 **Scenario 3:** Rural homeowner in western Kansas running a small market garden. Qualifies for USDA REAP at 40% of a $20,000 system. Grant covers $8,000. The federal residential solar tax credit is no longer available for systems installed after December 31, 2025. Net out-of-pocket: Varies. → Most people don't realize REAP even exists as an option here.
 

@@ -21,7 +21,7 @@ July 2026 is the month plug-in solar stopped being a niche workaround that early
 
 ## What "Plug-In Solar" Actually Means (and Why It's Different)
 
-I want to clear something up before we go further, because the marketing around these products is genuinely confusing. Plug-in solar, sometimes called balcony solar or apartment solar, refers to small photovoltaic panels you mount on a balcony railing, a fence, or a south-facing wall, connected through a standard outlet or a dedicated socket directly to your home's circuits. The system offsets whatever appliances happen to be drawing power at that moment. No battery required, no installer required, no permit required in states with enabling legislation.
+Some clarification is useful before going further, because the marketing around these products is confusing. Plug-in solar, sometimes called balcony solar or apartment solar, refers to small photovoltaic panels mounted on a balcony railing, a fence, or a south-facing wall, connected through a standard outlet or a dedicated socket directly to a home's circuits. The system offsets whatever appliances happen to be drawing power at that moment. No battery required, no installer required, no permit required in states with enabling legislation.
 
 The price range is real and worth knowing: these systems run roughly $300 to $1,900 depending on wattage and whether you add storage. That's it. No $15,000 rooftop installation, no credit check for financing, no waiting six months for a utility interconnection agreement.
 
@@ -53,7 +53,7 @@ UL Solutions addressed this directly in early 2026 by launching UL 3700, the fir
 
 ## What to Actually Check Before You Buy Anything
 
-Here's where I want to save you some frustration. Having a state law on the books doesn't automatically mean your specific situation is clean. A few things to verify before you order panels:
+Here's where some frustration can be avoided. Having a state law on the books doesn't automatically mean your specific situation is clean. A few things to verify before ordering panels:
 
 Your state's watt limit matters for system sizing. Colorado's 1,920W ceiling is generous. New York's proposed 1,200W is more typical. Some states haven't specified limits yet, which creates ambiguity. Check the actual legislation text, not a summary.
 

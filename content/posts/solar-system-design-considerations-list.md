@@ -48,7 +48,7 @@ Here's where the design gets physical. Roof orientation, tilt, and shading aren'
 
 South-facing arrays at a tilt between 15° and 40° are the textbook answer. But the textbook isn't always right for your financial situation. A true south array maximizes production. An east/west split, where you put panels on both roof faces, spreads production across more of the day and can actually align better with time-of-use utility rates that peak in late afternoon. If you're on a TOU rate, ask your installer to model both layouts against your rate schedule. In some cases a west-facing array alone can pay back faster than a south-facing one, because it produces more during the expensive late-afternoon hours.
 
-Shading is the one thing that will genuinely wreck a system if it's ignored. A single tree branch hitting one corner of a string-wired system at 2pm can drop the output of your entire array, not just that one panel. This is why microinverters (Enphase IQ8 series, around $180-220 per unit) or DC power optimizers (SolarEdge, around $70-90 per unit plus a central inverter) matter on shaded roofs. On a completely unshaded roof, a standard string inverter from Fronius or SMA will serve you fine and cost less.
+Shading is the one thing that will wreck a system if it's ignored. A single tree branch hitting one corner of a string-wired system at 2pm can drop the output of your entire array, not just that one panel. This is why microinverters (Enphase IQ8 series, around $180-220 per unit) or DC power optimizers (SolarEdge, around $70-90 per unit plus a central inverter) matter on shaded roofs. On a completely unshaded roof, a standard string inverter from Fronius or SMA will serve you fine and cost less.
 
 ## The Numbers Side: What Size Actually Costs
 
@@ -71,7 +71,7 @@ Everyone wants to know if they need a battery. My honest answer is: probably not
 
 A Tesla Powerwall 3 runs about $11,500 installed as of this year. A Enphase IQ Battery 5P is around $10,000-$13,000 installed depending on configuration. Neither of these pencils out on pure economics in most markets with decent net metering. The payback math just doesn't work for the average grid-tied homeowner in a stable utility territory.
 
-Where it does make sense: California's NEM 3.0 rate structure, which dramatically cut solar export compensation starting in 2023, genuinely changes the battery calculus. Homeowners on NEM 3.0 get about $0.05/kWh for exported power but pay $0.35-$0.55/kWh to buy it back at peak times. In that scenario, self-consumption matters enormously, and a battery can shave real money. Same story in Hawaii, where grid exports have been curtailed heavily.
+Where it does make sense: California's NEM 3.0 rate structure, which dramatically cut solar export compensation starting in 2023, changes the battery calculus. Homeowners on NEM 3.0 get about $0.05/kWh for exported power but pay $0.35-$0.55/kWh to buy it back at peak times. In that scenario, self-consumption matters enormously, and a battery can shave real money. Same story in Hawaii, where grid exports have been curtailed heavily.
 
 Worked example: a San Diego homeowner with a 9kW system under NEM 3.0, adding one Powerwall 3, shifted enough consumption to cut her annual true-up bill from $1,840 to $340. That's about $1,500/year saved. At $11,500 installed, that's a ~7.7-year battery payback. Not great. Not terrible either, especially if she keeps the house 20+ years.
 
@@ -91,7 +91,7 @@ Panel brand matters less than most people think, and inverter architecture matte
 
 Most Tier 1 panels (REC, Panasonic, Q CELLS, Jinko Solar) will perform within a few percentage points of each other over 25 years. The differences in degradation rate between a 370W Q CELLS and a 380W REC Alpha are real but small, maybe 2-3% lifetime production difference. Where it actually matters is the warranty: specifically, whether the company will still exist in 15 years to honor it. SunPower reorganized in 2024 and its warranty situation got complicated for existing customers. That history is worth keeping in mind when you're evaluating newer brands making big claims.
 
-Inverters are where I'd spend the extra attention. A string inverter failure on a 10kW system kills all production until it's replaced; a microinverter failure on one panel costs you one panel's worth. Enphase has built a strong monitoring platform and their IQ8 series are solid. SolarEdge had some reliability issues with earlier generations of their HD-Wave inverters, though the current models have improved. Either will outperform a cheap no-name string inverter from a contractor looking to pad margin.
+Inverters deserve extra attention. A string inverter failure on a 10kW system kills all production until it's replaced; a microinverter failure on one panel costs you one panel's worth. Enphase has built a strong monitoring platform and their IQ8 series are solid. SolarEdge had some reliability issues with earlier generations of their HD-Wave inverters, though the current models have improved. Either will outperform a cheap no-name string inverter from a contractor looking to pad margin.
 
 ## Sources
 

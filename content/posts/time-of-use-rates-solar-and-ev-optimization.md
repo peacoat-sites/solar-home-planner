@@ -28,8 +28,6 @@ lastmod: 2026-11-24T12:00:00Z
 
 Most articles about time-of-use rates spend three paragraphs explaining what a rate schedule is, then tell you to "shift your loads to off-peak hours." Thanks. Very helpful. What they skip is the actual math, the tricky interactions between solar production and TOU windows, and why an EV charger can either be your best weapon or quietly wreck your bill if you're not paying attention.
 
-Let me fix that.
-
 ## What TOU Rates Actually Do to Your Solar Math
 
 Here's the part installers often gloss over: going solar doesn't automatically mean TOU rates help you. It depends entirely on when your utility's peak window falls.
@@ -53,7 +51,7 @@ An EV is either a liability or an asset on a TOU plan. Nothing in between.
 
 A 60 kWh battery pack (a standard Model 3 Long Range or a Chevy Equinox EV) that you charge from empty during peak hours at $0.50/kWh costs $30 just for that fill-up. Charge the same car overnight at $0.13/kWh and you spent $7.80. That delta, repeated across a year of commuting, is roughly $800 to $1,100 difference on your electric bill. Annually. For one behavior change.
 
-Every Level 2 charger worth buying has scheduling built in. The [Emporia Vue Level 2 Smart Charger](https://www.amazon.com/s?k=emporia+vue+level+2+ev+charger&tag=contentportfo-20) lets you set charge windows down to 15-minute increments and integrates with home energy monitoring. The ChargePoint Home Flex does the same and connects to most smart home platforms. Set it to start charging at the beginning of your utility's off-peak window and stop before peak returns. Done. This is one of the rare cases where "set it and forget it" is genuinely the right call.
+Every Level 2 charger worth buying has scheduling built in. The [Emporia Vue Level 2 Smart Charger](https://www.amazon.com/s?k=emporia+vue+level+2+ev+charger&tag=contentportfo-20) lets you set charge windows down to 15-minute increments and integrates with home energy monitoring. The ChargePoint Home Flex does the same and connects to most smart home platforms. Set it to start charging at the beginning of your utility's off-peak window and stop before peak returns. Done. This is one of the rare cases where "set it and forget it" is the right call.
 
 The contrarian take: solar-owners often assume they should charge their EV from solar during the day rather than from the grid overnight. However, for most people this approach is wrong. If your net metering rate gives you credit at, say, $0.08/kWh for solar exports, but overnight grid power costs $0.13/kWh, you're better off exporting that solar and charging from cheap off-peak grid power at night. The math closes only if you have battery storage, your export rate is very low (below $0.10), and your overnight rate is not much cheaper than your export rate. Run those specific numbers for your utility before you commit to a daytime EV charging habit.
 

@@ -17,13 +17,13 @@ faqs:
   - q: "Will snow damage my solar panels if I leave it on?"
     a: "Structurally, probably not. Most panels are rated to handle 40-50 lbs per square foot of snow load, which covers most residential snowfall. The real cost is production loss, not physical damage, though refreezing ice can occasionally stress frame seals over many seasons."
   - q: "Can I use a leaf blower or heat gun to clear panels?"
-    a: "A leaf blower works reasonably well on fresh, light powder before it bonds. A heat gun is too risky: uneven heating across a cold glass surface is hard to control and could stress the tempered glass or laminate layer. I wouldn't use one."
+    a: "A leaf blower works reasonably well on fresh, light powder before it bonds. A heat gun is too risky: uneven heating across a cold glass surface is hard to control and could stress the tempered glass or laminate layer. Using one is not advisable."
   - q: "Does removing snow myself void my warranty?"
     a: "It can, if you cause physical damage while doing it. Most manufacturer warranties (LG, Jinko, Q Cells) cover defects and performance, not owner-caused damage. Using approved soft-contact tools and staying off the panel surface mechanically keeps you in the clear. Check your specific warranty language before using any chemical treatments."
   - q: "How do I know if ice or snow caused a panel problem versus something else?"
-    a: "A sudden output drop during or right after a snow event is almost always coverage-related. If output doesn't recover fully within a day or two after the array is clearly visible and unobstructed, that's when I'd check the inverter error logs and consider calling your installer. Microinverter systems (Enphase) let you see individual panel output through the app, which makes diagnosis much faster."
+    a: "A sudden output drop during or right after a snow event is almost always coverage-related. If output doesn't recover fully within a day or two after the array is clearly visible and unobstructed, that's when to check the inverter error logs and consider calling the installer. Microinverter systems (Enphase) let you see individual panel output through the app, which makes diagnosis much faster."
   - q: "Is there a coating I can apply myself to help snow slide off?"
-    a: "Yes. Rain-X and similar hydrophobic treatments are sometimes suggested, but they're not formulated for solar glass and can affect light transmission. There are solar-specific anti-soiling and anti-ice coatings (Hydrotect is one brand sometimes used by installers) that are pH neutral and won't degrade the anti-reflective layer. I'd rather you reapply a proper product every few years than improvise with an auto-parts store alternative."
+    a: "Yes. Rain-X and similar hydrophobic treatments are sometimes suggested, but they're not formulated for solar glass and can affect light transmission. There are solar-specific anti-soiling and anti-ice coatings (Hydrotect is one brand sometimes used by installers) that are pH neutral and won't degrade the anti-reflective layer. Reapplying a proper product every few years is preferable to improvising with an auto-parts store alternative."
 ---
 
 Three inches of fresh snow on a Monday morning, and your solar system output has dropped to near zero. A common mistake after the first snowfall is assuming a sudden drop in output means the inverter has failed, when buried panels are usually the cause. Happens constantly in the first winter after installation, because most installers spend exactly zero time on snow management during the sales process.
@@ -75,7 +75,7 @@ One practical detail nobody mentions: when you're raking in cold temps, the foam
 | Anti-icing coatings (applied at install) | $150-$400 per array | Reapplication ~$80 every 3-5 yrs | Very low | Works best on steep roofs |
 | Waiting for natural melt | $0 | $0 | Zero hardware risk | Steep roofs, 2-3 day windows |
 
-As of July 2026, panel heating mat systems have come down in price from where they were a few years ago, but I'd still tell most homeowners in moderate-snow climates to skip them. The math just doesn't work: if you're losing $50-$80 in production per winter season to snow, a $1,500 heating system with electricity costs isn't recouping that investment in any reasonable timeframe. I don't have solid data on payback period for very heavy-snow climates like northern Minnesota or the UP of Michigan, so if that's you, I'd get a localized calculation before spending the money.
+As of July 2026, panel heating mat systems have come down in price from where they were a few years ago, but most homeowners in moderate-snow climates are better off skipping them. The math just doesn't work: if you're losing $50-$80 in production per winter season to snow, a $1,500 heating system with electricity costs isn't recouping that investment in any reasonable timeframe. Solid data on payback period for very heavy-snow climates like northern Minnesota or the UP of Michigan is lacking, so homeowners in those areas should get a localized calculation before spending the money.
 
 ## Your Roof Pitch is Doing Most of the Work Already
 

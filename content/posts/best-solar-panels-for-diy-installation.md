@@ -36,7 +36,7 @@ Picking a panel for a DIY install comes down to handling, not spec-sheet braggin
 
 ## What "DIY-Friendly" Actually Means in a Panel
 
-Let me be specific. A DIY-friendly solar panel checks most of these:
+A DIY-friendly solar panel checks most of these:
 
 Weight under 50 lbs. Anything heavier gets dangerous on a ladder. The sweet spot is 40-48 lbs for a standard 400W-class module.
 
@@ -70,7 +70,7 @@ As of July 2026, the 400-430W monocrystalline PERC format has basically won the 
 
 **Aptos Solar DNA-120-BF27-410W.** The bifacial sleeper pick. If you have a standing seam metal roof or a flat/low-slope surface where you can get a few inches of clearance, bifacial panels will outperform monofacial by 5-15% in real-world production. Aptos is underrated, probably because they don't advertise much. Around $190-215 per panel. The catch: bifacial installs need specific mounting considerations (no solid surfaces blocking the rear), and they're a little trickier to ground properly.
 
-**Jackery SolarSaga 200W.** This one's different from the rest of the list. It's not a rooftop panel. If you're starting with a [smaller off-grid or backup system](/off-grid-solar-diy-setup/), ground-mounted or balcony-mounted, the SolarSaga panels are genuinely plug-and-play in a way permanent panels aren't. Worth knowing about. Not the path to a whole-home system, but a legitimate entry point.
+**Jackery SolarSaga 200W.** This one's different from the rest of the list. It's not a rooftop panel. If you're starting with a [smaller off-grid or backup system](/off-grid-solar-diy-setup/), ground-mounted or balcony-mounted, the SolarSaga panels are plug-and-play in a way permanent panels aren't. Worth knowing about. Not the path to a whole-home system, but a legitimate entry point.
 
 ---
 
@@ -80,7 +80,7 @@ Here's where a lot of DIYers hit a wall they didn't see coming.
 
 Most jurisdictions allow homeowners to pull their own permits for solar. But "allow" and "easy" aren't the same word. You'll typically need a site plan, a single-line electrical diagram, a structural letter (or at minimum a load calculation showing your roof can handle the panels), and in some cases a shading analysis.
 
-Some counties are genuinely helpful. Others will require plan check revisions on technicalities that seem designed to frustrate you into hiring a contractor. I don't have a clean answer for navigating the difficult ones other than: call before you apply, ask specifically what's required for homeowner-permitted solar, and get the name of whoever you talked to.
+Some counties are helpful. Others will require plan check revisions on technicalities that seem designed to frustrate applicants into hiring a contractor. There is no clean answer for navigating the difficult ones other than: call before applying, ask specifically what's required for homeowner-permitted solar, and get the name of whoever was on the call.
 
 Worked example: Say a homeowner in Maricopa County, AZ has a 6kW system sized and ready to buy, and assumes the permit will be straightforward. Then the jurisdiction requires a wet-stamped structural engineering letter ($450), a fire setback diagram showing the correct 3-foot perimeter clearance, and a specific AHJ-approved single-line template. That could easily mean six weeks of delay and about $520 in extra cost, and the project would not fit into the weekend originally planned. The fix is to get the full submittal checklist from your AHJ before you buy equipment.
 
@@ -110,7 +110,7 @@ If he'd just covered his roof (which could fit 24 panels), he'd have over-built 
 
 Panels are the visible part. The inverter is what determines whether this actually works long-term.
 
-For DIY installs specifically, I'd push hard toward microinverters (Enphase IQ8 series) or power optimizers with a string inverter (SolarEdge HD-Wave). Both systems allow panel-level monitoring, which is invaluable for troubleshooting when you're the one who has to fix it. If panel 7 is underperforming in month 3, you want to know it's panel 7, not guess.
+For DIY installs specifically, microinverters (Enphase IQ8 series) or power optimizers with a string inverter (SolarEdge HD-Wave) are strongly favored. Both systems allow panel-level monitoring, which is invaluable for troubleshooting when you're the one who has to fix it. If panel 7 is underperforming in month 3, you want to know it's panel 7, not guess.
 
 Enphase IQ8M microinverters run about $170-190 each through distribution. Not cheap, but they also eliminate DC wiring on your roof, which reduces both fire risk and installation complexity meaningfully.
 

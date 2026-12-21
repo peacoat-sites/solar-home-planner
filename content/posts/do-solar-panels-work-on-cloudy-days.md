@@ -16,7 +16,7 @@ faqs:
   - q: "Is solar worth it in a place like Seattle or London?"
     a: "The math is tighter than in a sunnier climate, but not necessarily negative. Seattle gets around 3.5-4.0 peak sun hours per day annually, which is lower than Phoenix's 6.5, but Seattle also has relatively high electricity rates. Use NREL's PVWatts calculator with your actual address to get location-specific projections, then run a real payback calculation. Don't let anyone tell you it's automatically a good or bad deal without doing that math first."
   - q: "Do clouds actually ever help solar panel output?"
-    a: "Yes, temporarily. The edge-of-cloud effect, where the border of a cloud concentrates diffuse light, can create brief spikes in irradiance that push output above what you'd get on a perfectly clear day. This is real but short-lived. It won't meaningfully change your annual production estimate, but it's a genuinely interesting quirk and a good rebuttal to anyone who claims clouds are nothing but a problem."
+    a: "Yes, temporarily. The edge-of-cloud effect, where the border of a cloud concentrates diffuse light, can create brief spikes in irradiance that push output above what you'd get on a perfectly clear day. This is real but short-lived. It won't meaningfully change your annual production estimate, but it's an interesting quirk and a good rebuttal to anyone who claims clouds are nothing but a problem."
   - q: "Will adding a battery help my solar system perform better on cloudy days?"
     a: "A battery doesn't make your panels produce more, but it changes how you use what they do produce. On cloudy days, your panels may still generate a meaningful amount of power during daylight hours, and a battery lets you shift that energy to evening use rather than exporting it at a low net metering rate. In climates with frequent cloud cover, this can make battery payback more attractive than it would be somewhere with reliable daily solar peaks."
 author: "Solar Home Planner Editorial Team"
@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people assume solar panels basically shut down on cloudy days. That assumption is wrong, and it's been costing homeowners real money in the form of undersized systems and misplaced skepticism about solar viability in places like Seattle, Portland, or pretty much anywhere north of the Mason-Dixon line.
 
-Here's what actually happens: solar panels generate electricity from diffuse light, not direct sunlight. Clouds scatter and filter photons, sure, but they don't block all of them. On a typical overcast day, a well-installed residential system might produce somewhere between 10% and 25% of its rated output. On a lightly overcast day, closer to 50%. Those aren't my numbers, by the way. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has published detailed irradiance data going back decades, and the relationship between cloud cover and panel output is well-documented and, honestly, more forgiving than the solar skeptics will admit.
+Here's what actually happens: solar panels generate electricity from diffuse light, not direct sunlight. Clouds scatter and filter photons, sure, but they don't block all of them. On a typical overcast day, a well-installed residential system might produce somewhere between 10% and 25% of its rated output. On a lightly overcast day, closer to 50%. Those figures are not original estimates, either. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has published detailed irradiance data going back decades, and the relationship between cloud cover and panel output is well-documented and, honestly, more forgiving than the solar skeptics will admit.
 
 One more surprise: sometimes panels produce *more* power during partial cloud cover than on a clear day. It's called the "edge of cloud" effect. When the sun is partially obscured and the edge of a cloud acts like a lens, concentrating and redirecting light, you can get a brief spike in irradiance beyond the standard 1000 W/m² used in panel ratings. If you have a live monitoring dashboard, watch it on a partly cloudy day. Short spikes above your usual clear-day peak are normal, not a sign of a faulty meter. They also matter for equipment: an inverter sized close to the array's rated output may clip these spikes.
 
@@ -42,11 +42,11 @@ One more surprise: sometimes panels produce *more* power during partial cloud co
 
 ## Why Germany Proves the Point
 
-Germany is the example I use every time someone tells me solar doesn't work in cloudy climates. For years, Germany was one of the top solar markets in the world, punching well above its weight in installed capacity relative to its latitude and cloud cover. They're roughly on par with Canada weather-wise. Not exactly the Sahara.
+Germany is a common example when someone claims solar doesn't work in cloudy climates. For years, Germany was one of the top solar markets in the world, punching well above its weight in installed capacity relative to its latitude and cloud cover. They're roughly on par with Canada weather-wise. Not exactly the Sahara.
 
 The reason that worked isn't magic. Good system design, strong net metering policy, and the reality that annual solar resource (not daily production) determines whether a system actually pays off financially. A system producing 80% of what a Phoenix system produces, but costing the same to install, might still work financially if your electricity rates are high enough. Germany had high rates. Vermont, Massachusetts, and New York do too, which explains why residential solar adoption there has kept growing despite the lack of California-style sunshine.
 
-The economics get messier in genuinely low-sunshine areas when calculating simple payback. But "it doesn't work" and "it produces less than in a sunnier place" are completely different claims. One is false. The other is just math.
+The economics get messier in low-sunshine areas when calculating simple payback. But "it doesn't work" and "it produces less than in a sunnier place" are completely different claims. One is false. The other is just math.
 
 ## What's Actually Happening Inside the Panel
 
@@ -64,7 +64,7 @@ Bifacial panels are another consideration. They capture reflected light from bel
 
 If you already have solar, check your monitoring app on a cloudy day. Most systems will still generate output during cloud cover, typically showing a flattened curve rather than the sharp peak of a clear day. Common monitoring platforms include Enphase Enlighten and SolarEdge's system.
 
-One thing I tell everyone: get a home energy monitor if you don't have panel-level monitoring already. Something like the [Emporia Vue](https://www.amazon.com/s?k=Emporia+Vue+energy+monitor&tag=contentportfo-20) (around $80-100) gives you real-time whole-home data and lets you correlate your solar production against weather events. *(Note: this site may earn a commission on qualifying Amazon purchases.)* Watching that data through the seasons teaches you more about your system than any installer conversation will.
+One common recommendation: get a home energy monitor if panel-level monitoring isn't already in place. Something like the [Emporia Vue](https://www.amazon.com/s?k=Emporia+Vue+energy+monitor&tag=contentportfo-20) (around $80-100) gives you real-time whole-home data and lets you correlate your solar production against weather events. *(Note: this site may earn a commission on qualifying Amazon purchases.)* Watching that data through the seasons teaches you more about your system than any installer conversation will.
 
 Seasonal swings are large, so expect them. For example, say a system in the mid-Atlantic region produces 1,000 kWh in July. If December comes in at about 35% of that, you would see roughly 350 kWh. That is a hypothetical figure, but the pattern is typical: December brings short days, low sun angle, and frequent cloud cover. Still, 35% of peak summer is still electricity, and it is grid power you're not buying. Compare your own December and July totals after a full year of monitoring to see where your system lands.
 
@@ -78,7 +78,7 @@ A competent installer pulls location-specific data from PVWatts, which is NREL's
 
 The other lever is battery storage. If you're in a cloudy climate and you want energy independence, a battery like the Tesla Powerwall 3 (currently around $11,500 installed, though pricing varies by region and installer) or the Enphase IQ Battery 5P lets you bank excess production from sunny days against cloudy stretches. The [Solar Energy Industries Association (SEIA)](https://www.seia.org/) has reported that paired solar-plus-storage installations are growing sharply, and honestly, in a high-cloud-cover region, that pairing makes more sense than it does in Arizona where you're likely to have production when you need it.
 
-I'll admit that battery storage math in cloudy climates gets complicated fast. If your system is producing 25% of rated output for five consecutive days, a single Powerwall might not cover your overnight needs every day. This isn't a reason to avoid solar; it is a reason to size your storage honestly and not let an installer oversell you on a battery system that can't actually do what you're hoping.
+Battery storage math in cloudy climates gets complicated fast. If your system is producing 25% of rated output for five consecutive days, a single Powerwall might not cover your overnight needs every day. This isn't a reason to avoid solar; it is a reason to size your storage honestly and not let an installer oversell you on a battery system that can't actually do what you're hoping.
 
 ## Seasonal Expectations vs. Seasonal Reality
 

@@ -19,7 +19,7 @@ faqs:
   - q: "How does the Enphase IQ Battery compare to the Tesla Powerwall 3?"
     a: "The Powerwall 3 is DC-coupled and slightly more efficient (round-trip ~97.5% vs. Enphase's ~89%). It also delivers higher peak power output. Enphase's advantage is modular expansion, panel-level monitoring, and easier retrofit onto existing microinverter systems. Neither is categorically better; it depends on your existing setup."
   - q: "Can I add an Enphase battery to my existing solar system?"
-    a: "Yes, if your system uses Enphase IQ microinverters, integration is straightforward. If you have a string inverter from another manufacturer, AC coupling still works but requires the IQ System Controller and may need an electrical panel upgrade. I'd get a written assessment from a licensed installer before assuming it's plug-and-play."
+    a: "Yes, if your system uses Enphase IQ microinverters, integration is straightforward. If you have a string inverter from another manufacturer, AC coupling still works but requires the IQ System Controller and may need an electrical panel upgrade. A written assessment from a licensed installer is advisable before assuming it's plug-and-play."
   - q: "Does the Enphase battery qualify for the federal tax credit?"
     a: "Yes, as of July 2026, the 30% federal ITC no longer applies to home battery systems installed by homeowners. The credit ended for residential installations completed after December 31, 2025. Consult a tax professional for your specific situation."
   - q: "How long does an Enphase IQ Battery installation take?"
@@ -34,7 +34,7 @@ The rest of the article covers the current product line, installed costs and inc
 
 ## The Product Line, Sorted Out
 
-Enphase has renamed and revised these batteries more times than I can count, which genuinely confuses homeowners. As of July 2026, the active products you'll encounter are the **IQ Battery 5P** and **IQ Battery 10T**. The old IQ8 Battery lineup has been largely phased out for new installs, though you'll still find them in existing systems.
+Enphase has renamed and revised these batteries many times, which confuses homeowners. As of July 2026, the active products you'll encounter are the **IQ Battery 5P** and **IQ Battery 10T**. The old IQ8 Battery lineup has been largely phased out for new installs, though you'll still find them in existing systems.
 
 The 5P delivers 5 kWh usable capacity with 3.84 kW continuous power output. The 10T packs 10.08 kWh usable with 7.68 kW continuous. Both use lithium iron phosphate (LFP) chemistry, which trades slightly lower energy density for better thermal stability and longer cycle life. That's a real advantage, not marketing copy.
 
@@ -44,7 +44,7 @@ One thing installers know that customers rarely hear: these are AC-coupled batte
 
 ## What It Actually Costs
 
-Here's the table I wish every salesperson handed over before the pitch:
+Here's the table every homeowner should get from a salesperson before the pitch:
 
 | System | Battery Cost (equipment) | Installed Cost (est.) | Good For |
 |---|---|---|---|
@@ -59,7 +59,7 @@ The federal investment tax credit (ITC) no longer applies to homeowner-owned sta
 
 ## The Architecture That Makes It Different
 
-Enphase's approach is modular and stackable. You can start with one 10T and add another later without replacing your microinverters or your IQ System Controller 3 (the brain that manages backup switching). That's genuinely useful for homeowners who want to expand over time.
+Enphase's approach is modular and stackable. You can start with one 10T and add another later without replacing your microinverters or your IQ System Controller 3 (the brain that manages backup switching). That's useful for homeowners who want to expand over time.
 
 When retrofitting storage onto an existing solar system that uses string inverters from, say, 2018, AC coupling is cleaner than a full DC-coupled rip-and-replace. You won't need to touch the existing inverter or re-run DC home runs. If you're keeping an older string inverter, a Powerwall is AC-coupled too, so you're not giving anything up on efficiency. Enphase's ecosystem management is tighter, though.
 

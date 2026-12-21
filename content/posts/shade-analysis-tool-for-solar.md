@@ -21,7 +21,7 @@ faqs:
   - q: "Does shading matter less if I have microinverters?"
     a: "It matters less in terms of system-wide production losses, but it still matters for sizing and placement decisions. Microinverters prevent one shaded panel from dragging down the whole string, which is a real benefit. They don't make shade irrelevant; they just localize its impact. You still want to know where the shade falls and for how long before you finalize panel placement."
   - q: "What Solar Access Value is too low to justify installing solar?"
-    a: "Most financial models start to break down below an SAV of 75%, though this depends heavily on your electricity rate, available incentives, and whether you can route panels around the worst shade zones. I'd treat anything below 70% as a sign to get a second opinion before signing anything."
+    a: "Most financial models start to break down below an SAV of 75%, though this depends heavily on your electricity rate, available incentives, and whether you can route panels around the worst shade zones. Anything below 70% is a sign to get a second opinion before signing anything."
   - q: "Will my shade situation change over time as trees grow?"
     a: "Yes, and this is something almost nobody talks about upfront. A tree that's currently 20 feet tall and casting a minor shadow in December can, in 10 years, shade your array for 6 hours a day year-round. A thorough shade analysis should include notes on nearby trees and their growth trajectory. If yours didn't, ask your installer how they accounted for tree growth over the 25-year system lifespan. The silence that follows that question tells you a lot."
 ---
@@ -46,7 +46,7 @@ The SAV isn't one number for the whole roof, though. The south-facing slope behi
 
 The range of what's actually out there is wide.
 
-**Google Project Sunroof** is the starting point most people find first. It pulls satellite imagery and combines it with 3D modeling of local terrain to estimate your roof's solar potential. It's genuinely useful as a first pass. According to Google's own documentation, Project Sunroof uses weather data from NREL (the National Renewable Energy Laboratory) and accounts for regional cloud cover patterns. What it doesn't catch well: tree canopy that's grown since the satellite image was taken, neighbors' structures at close range, or your specific chimney and HVAC equipment placement. In heavily treed suburban neighborhoods, it can overestimate a home's usable roof area by 20 percent.
+**Google Project Sunroof** is the starting point most people find first. It pulls satellite imagery and combines it with 3D modeling of local terrain to estimate your roof's solar potential. It's useful as a first pass. According to Google's own documentation, Project Sunroof uses weather data from NREL (the National Renewable Energy Laboratory) and accounts for regional cloud cover patterns. What it doesn't catch well: tree canopy that's grown since the satellite image was taken, neighbors' structures at close range, or your specific chimney and HVAC equipment placement. In heavily treed suburban neighborhoods, it can overestimate a home's usable roof area by 20 percent.
 
 **PVWatts Calculator** (from NREL, free at pvwatts.nrel.gov) is a step up in rigor. You manually enter system parameters, roof tilt, azimuth, and a shading percentage you estimate yourself. It's excellent for running "what if" scenarios once you have real shade data, but it doesn't generate that shade data for you. Think of it as the modeling engine without the sensor.
 
@@ -54,7 +54,7 @@ The range of what's actually out there is wide.
 
 **Solmetric SunEye 210** is the handheld device worth considering for a DIY assessment. It runs about $1,400 to $1,600 new, but you can rent one through some solar co-ops and maker spaces, or find used ones on eBay for around $600 to $800. You hold it at the roof plane, it uses a fisheye lens and GPS to map the full sky hemisphere, and it calculates your Solar Access Value on the spot. It also shows you exactly which obstructions are causing losses and during which months.
 
-**Merlin Solar Shade Report** and **Nearmap** are newer options some installers use, particularly in high-density markets where LIDAR coverage is better. I don't have enough hands-on experience with Merlin to endorse it specifically, so take that for what it is.
+**Merlin Solar Shade Report** and **Nearmap** are newer options some installers use, particularly in high-density markets where LIDAR coverage is better. Hands-on experience with Merlin is limited, so no specific endorsement is offered here.
 
 ## Comparison of Shade Analysis Tools
 
@@ -84,7 +84,7 @@ If your SAV comes back below 70%, you have a real decision to make. Homeowners i
 
 For systems where some shading is unavoidable, panel-level power electronics help substantially. According to EnergySage's market data, systems with microinverters or DC optimizers recover 15 to 25% of shade-related losses compared to string inverter systems in the same shading conditions. The SolarEdge P370 optimizer and Enphase IQ8 microinverter are two of the most common choices on residential installs. They add $0.10 to $0.20 per watt to system cost. For example, on a 6 kW system that is $600 to $1,200 extra, which is real money, but it often pencils out if your shade situation is moderate.
 
-One thing I'll say clearly: if your installer hands you a proposal without showing you a formal shade analysis report, ask for it. If they say they "looked at it on Google Maps," that's not a shade analysis. Ask specifically what tool they used and what Solar Access Value they modeled. If they can't answer that question, keep looking.
+One point worth stating clearly: if an installer hands over a proposal without a formal shade analysis report, ask for it. If they say they "looked at it on Google Maps," that's not a shade analysis. Ask specifically what tool they used and what Solar Access Value they modeled. If they can't answer that question, keep looking.
 
 ## Sources
 

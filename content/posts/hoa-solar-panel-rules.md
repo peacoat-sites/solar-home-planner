@@ -68,7 +68,7 @@ Submitting something vague is how you invite endless back-and-forth. The approva
 
 **Step 1: Read your CC&Rs.** Get the current version from your HOA management company or the county recorder's office. Look for language about solar panels, renewable energy, or architectural modifications. Highlight every relevant clause.
 
-**Step 2: Pull your state's solar access statute.** Print it. Include a one-paragraph summary in your application explaining what the law allows and what it prohibits. You're not threatening anyone, you're educating them. Many HOA boards are volunteers who genuinely don't know what they can enforce.
+**Step 2: Pull your state's solar access statute.** Print it. Include a one-paragraph summary in your application explaining what the law allows and what it prohibits. You're not threatening anyone, you're educating them. Many HOA boards are volunteers who don't know what they can enforce.
 
 **Step 3: Get a site plan from your installer.** This shows panel placement on the roof, dimensions, tilt angle, and racking system. It makes your request concrete and reviewable. Ask for this before submitting. Good installers provide it routinely. If yours won't, that's a red flag.
 
@@ -94,7 +94,7 @@ Mediation comes before litigation. Many disputes settle faster and cheaper throu
 
 If you're at the lawsuit stage, the economics matter. An $18,000 system might not justify $10,000 in legal fees unless you expect to recover attorney fees. Some states, including California, allow prevailing homeowners to recover attorney fees in solar access disputes. That changes the math.
 
-Condos and attached townhomes hit a genuinely harder wall. That situation deserves its own look, which [this article on whether condos can get solar panels](/can-condos-get-solar-panels/) covers in detail.
+Condos and attached townhomes hit a harder wall. That situation deserves its own look, which [this article on whether condos can get solar panels](/can-condos-get-solar-panels/) covers in detail.
 
 ## Choosing the Right Installer for an HOA Property
 

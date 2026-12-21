@@ -34,7 +34,7 @@ Here's what many homeowners learn too late: the solar industry has almost no mea
 
 ## The Only Credential That Actually Matters
 
-The North American Board of Certified Energy Practitioners (NABCEP) PV Installation Professional credential is the industry's gold standard. I say "the only one that matters" not because others are worthless, but because it's the one thing I'd require before a conversation got any further. NABCEP requires documented field hours (minimum 58 hours of hands-on work), passing a proctored exam, and continuing education for renewal. It's not a paid membership badge.
+The North American Board of Certified Energy Practitioners (NABCEP) PV Installation Professional credential is the industry's gold standard. It is described here as "the only one that matters" not because others are worthless, but because it is the one thing worth requiring before a conversation goes any further. NABCEP requires documented field hours (minimum 58 hours of hands-on work), passing a proctored exam, and continuing education for renewal. It's not a paid membership badge.
 
 To verify: go directly to NABCEP's website, click the "Verify a Certificate Holder" lookup, and type the installer's name or ID number. Takes 90 seconds. If a salesperson gives you a name that doesn't pull up, or says "our company is NABCEP certified" (companies aren't, individuals are), that's a tell. If a salesperson can't produce an individual's name to verify, that's a yellow flag.
 
@@ -85,7 +85,7 @@ The warranty question is one of the most consequential. Panel manufacturers like
 
 A bad installer often reveals itself before you ever see a proposal. Some patterns correlate with problems downstream:
 
-Salespeople who can't answer basic technical questions about your system are a warning. Not "what are your inverter options?" level basic. I mean: "Where will the conduit run from the roof to the panel?" and "How will you handle my attic insulation where the penetration goes?" If the salesperson stares blankly and promises to "have the tech follow up," they're selling you something they don't understand.
+Salespeople who can't answer basic technical questions about your system are a warning. Not "what are your inverter options?" level basic. Think of questions like: "Where will the conduit run from the roof to the panel?" and "How will you handle my attic insulation where the penetration goes?" If the salesperson stares blankly and promises to "have the tech follow up," they're selling you something they don't understand.
 
 High-pressure close tactics ("this pricing is only good until Friday," "we only have two slots left in your area") are not exclusive to bad companies, but they correlate. A contractor confident in their quality doesn't need to manufacture urgency. These windows often remain available weeks later if you call back.
 

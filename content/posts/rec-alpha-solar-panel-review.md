@@ -38,7 +38,7 @@ But "top rated" doesn't automatically mean right for your roof, your budget, or 
 
 The Alpha line uses heterojunction technology, or HJT. You might be wondering what that means in practice. Picture a thin amorphous silicon layer sandwiched between two crystalline silicon layers. The result is a cell that captures more light across a broader spectrum, especially in low-light and diffuse-light conditions, and one that degrades significantly more slowly over time.
 
-REC claims a first-year degradation of just 2% and an annual degradation of 0.25% afterward. To put that in perspective, standard monocrystalline PERC panels typically degrade at 0.45-0.55% per year. According to data from the [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/), panel degradation rates have a compounding effect that can reduce a 25-year system's output by 12-15% more than the spec sheets imply. At 0.25%, the REC Alpha's degradation story is genuinely strong, not just marketing.
+REC claims a first-year degradation of just 2% and an annual degradation of 0.25% afterward. To put that in perspective, standard monocrystalline PERC panels typically degrade at 0.45-0.55% per year. According to data from the [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/), panel degradation rates have a compounding effect that can reduce a 25-year system's output by 12-15% more than the spec sheets imply. At 0.25%, the REC Alpha's degradation story is strong, not just marketing.
 
 The temperature coefficient is worth attention when comparing panels. The Alpha series comes in at -0.24%/°C, compared to -0.35% to -0.40% for most standard mono panels. On a hot Texas roof hitting 65°C in August, that difference is real money over 20 years.
 
@@ -60,7 +60,7 @@ Here's a side-by-side of the current REC Alpha variants against their closest co
 
 The installed cost per watt figures come from averaged [EnergySage market data](https://news.energysage.com/) across multiple quote samples. Your actual number will vary by region, system size, and installer markup, but these ranges are realistic ballpark figures.
 
-One thing that table doesn't show: SunPower's 40-year combined warranty is genuinely unusual in this industry, and if long-term warranty security is your primary concern, that's worth the premium. I don't want to gloss over that.
+One thing that table doesn't show: SunPower's 40-year combined warranty is unusual in this industry, and if long-term warranty security is the primary concern, that's worth the premium. This point deserves attention rather than being glossed over.
 
 ## Real-World Scenarios: What This Looks Like in Practice
 
@@ -84,7 +84,7 @@ A few things that should make you slow down when a contractor is proposing REC A
 
 If the quote doesn't specify installer certification for the ProTrust warranty, ask directly. Ask the contractor to show you their REC ProTrust certification number. A good installer won't flinch at that question.
 
-If the per-watt installed price is below $2.90 for the Alpha line, something's off. Either they're sourcing uncertified product, quoting older Alpha 1 inventory (there are still some floating around in distributor warehouses as of this year), or the margins are being cut somewhere else in the system design. I'm not saying it can't happen, but it should prompt questions.
+If the per-watt installed price is below $2.90 for the Alpha line, something's off. Either they're sourcing uncertified product, quoting older Alpha 1 inventory (there are still some floating around in distributor warehouses as of this year), or the margins are being cut somewhere else in the system design. That doesn't mean it can't happen, but it should prompt questions.
 
 Also: pay attention to whether they're pairing the Alpha panels with a microinverter or optimizer system. The REC Alpha's strong low-light performance gets partially wasted if you're running a string inverter with no per-panel optimization on a roof that has any shading at all. Poor inverter choices can undermine an otherwise excellent panel selection.
 

@@ -25,9 +25,7 @@ author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Your electric bill arrives and you think: solar makes sense, but I rent. Or you own your home but the roof faces north, or it's shaded by a 60-year-old oak you'd never cut down, or you simply can't swing the $18,000 upfront. Community solar was built for exactly this moment. Not as a consolation prize. As a genuinely smart option that millions of people overlook because the marketing around it is confusing and the internet is full of vague explainer articles that never actually tell you what happens step by step.
-
-Let me fix that.
+Your electric bill arrives and you think: solar makes sense, but I rent. Or you own your home but the roof faces north, or it's shaded by a 60-year-old oak you'd never cut down, or you simply can't swing the $18,000 upfront. Community solar was built for exactly this moment. Not as a consolation prize. As a smart option that millions of people overlook because the marketing around it is confusing and the internet is full of vague explainer articles that never actually tell you what happens step by step.
 
 <div class="value-module">
   <div class="vm-head">Community Solar Savings Breakdown Example</div>
@@ -84,7 +82,7 @@ Community solar is not the same as rooftop solar, and it's worth being honest ab
 
 Community solar also won't help you during a grid outage unless you separately have battery backup. Some people think community solar means their lights stay on when the grid goes down. They don't.
 
-If you own your home, have a south or west-facing roof with minimal shading, and you plan to stay put for 10+ years, rooftop solar will almost certainly beat community solar financially over the long run. But if you rent, if your roof situation is poor, if you're not ready to tie up capital or take on a loan, or if you just want the simplest possible way to support solar and cut your bill without any installation complexity, community solar is genuinely worth considering.
+If you own your home, have a south or west-facing roof with minimal shading, and you plan to stay put for 10+ years, rooftop solar will almost certainly beat community solar financially over the long run. But if you rent, if your roof situation is poor, if you're not ready to tie up capital or take on a loan, or if you just want the simplest possible way to support solar and cut your bill without any installation complexity, community solar is worth considering.
 
 Both approaches work for different situations. Neither is wrong.
 

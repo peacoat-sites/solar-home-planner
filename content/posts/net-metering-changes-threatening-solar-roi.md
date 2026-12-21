@@ -22,7 +22,7 @@ faqs:
   - q: "How should I evaluate a solar quote given uncertain future export rates?"
     a: "Ask the installer to show you a scenario where the export rate drops to $0.04 to $0.06/kWh (the low-end 'avoided cost' rate that several states now use) and recalculate the payback period from there. If the system still pencils out within 15 years under that conservative assumption, you have a more durable investment. If it only works at current retail export rates, you're taking on policy risk."
   - q: "Are there solar financing structures that reduce my exposure to net metering changes?"
-    a: "A fully owned system (cash or loan) gives you the most flexibility to adapt as policies change, because you control the hardware. PPAs and leases lock you into a third-party arrangement where the solar company captures the export credits, which may or may not be favorable depending on future rate environments. I generally recommend ownership unless the upfront cost is genuinely prohibitive."
+    a: "A fully owned system (cash or loan) gives you the most flexibility to adapt as policies change, because you control the hardware. PPAs and leases lock you into a third-party arrangement where the solar company captures the export credits, which may or may not be favorable depending on future rate environments. Ownership is generally the better fit unless the upfront cost is prohibitive."
 lastmod: 2026-11-24T12:00:00Z
 ---
 
@@ -50,8 +50,6 @@ Other states have been quick to treat California as a template rather than a cau
 | Scenario 2 | Phoenix, AZ | Unknown | Unknown | Retail rate | 9-year payback | Demand charges | 14-year payback (no battery) | Extended timeline | +5 years |
 | Scenario 3 | North Carolina | Unknown | Unknown | Retail rate (quote) | Better | Lower export rate (actual) | Reduced | $4,200 over 10 years | $4,200 |
 
-Let me work through what this actually means for a homeowner.
-
 **Scenario 1:** Suppose a homeowner in Sacramento installed 8 kW of panels in early 2022, under NEM 2.0. Annual production is roughly 11,200 kWh. The household uses about 8,500 kWh and exports around 2,700 kWh. At the old retail export rate of ~$0.28/kWh, those exports were worth about $756 per year. Under NEM 3.0 rates, that same export earns maybe $135. That's a $620/year swing. On a 25-year system, that's over $15,000 in expected return just gone.
 
 **Scenario 2:** Suppose a hypothetical couple in Phoenix is comparing quotes in late 2025. Their utility, APS, has already moved to a demand-charge-based rate structure that penalizes solar households who don't have storage. In this hypothetical example, their calculated payback period stretches from 9 years to over 14 without a battery. Adding a Tesla Powerwall (call it $12,000 installed) brings the payback back down to about 11 years. The battery adds cost, but it recovers a few years of lost payback. If your utility uses demand charges, ask for quotes both with and without storage and compare the payback periods side by side.
@@ -62,7 +60,7 @@ Let me work through what this actually means for a homeowner.
 
 ## The Battery Question Just Got More Complicated
 
-Batteries are now the go-to solution that installers pitch when customers raise net metering concerns, and I'm not saying they're wrong to pitch it. Self-consumption is genuinely the better hedge against deteriorating export rates. Use your own power, skip the export entirely, stop letting the utility arbitrage against you.
+Batteries are now the go-to solution that installers pitch when customers raise net metering concerns, and the pitch is not necessarily wrong. Self-consumption is the better hedge against deteriorating export rates. Use your own power, skip the export entirely, stop letting the utility arbitrage against you.
 
 But the payback math on batteries is still rough. EnergySage's market data shows the average battery installation in 2025 ran between $10,000 and $14,000 before incentives. The federal 30% residential clean energy credit under the Inflation Reduction Act has ended for homeowners; it is no longer available for installations completed after December 31, 2025. For battery installations completed by that date, the credit can still be claimed or amended if missed. Going forward, homeowners should look to state tax credits, utility rebates, and other local incentives to offset costs.
 
@@ -80,7 +78,7 @@ First, look up your state's current net metering rules specifically. The U.S. De
 
 Second, ask your installer two pointed questions: what export rate did you use in this production estimate, and what happens to my payback period if that rate drops 50%? If they fumble those questions or get defensive, that's a red flag. A good installer will already have a sensitivity analysis ready.
 
-Third, check whether your state is in an active net metering proceeding. If it is, consider whether grandfathering provisions apply to customers who sign before a certain date. Several states have explicitly grandfathered existing customers for 10 to 20 years, which is genuinely valuable. Others haven't. California's NEM 3.0 grandfathered NEM 2.0 customers for 20 years from their interconnection date, which is why some installers in California were sprinting to get customers connected before the deadline.
+Third, check whether your state is in an active net metering proceeding. If it is, consider whether grandfathering provisions apply to customers who sign before a certain date. Several states have explicitly grandfathered existing customers for 10 to 20 years, which is valuable. Others haven't. California's NEM 3.0 grandfathered NEM 2.0 customers for 20 years from their interconnection date, which is why some installers in California were sprinting to get customers connected before the deadline.
 
 ---
 

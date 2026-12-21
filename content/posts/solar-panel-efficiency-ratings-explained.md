@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 A common misconception is that higher efficiency always equals better panels. Full stop. That logic makes sense with most appliances. A more efficient refrigerator uses less electricity. A more efficient furnace wastes less gas. A 22% efficient panel isn't automatically better than a 19% one. This misconception causes real problems when you're spending $15,000 to $30,000 on a system, since it can lead to paying thousands extra for efficiency that doesn't match your actual needs.
 
-Let me back up and explain what the number actually means, because the solar industry does a terrible job of this.
+It helps to back up and explain what the number actually means, because the solar industry does a terrible job of this.
 
 ## What the Efficiency Rating Is Actually Measuring
 
@@ -50,7 +50,7 @@ Efficiency is a useful shorthand, not a verdict.
 
 Three main cell technologies dominate the residential market right now, and understanding them explains most of what you'll see on spec sheets.
 
-Monocrystalline panels are made from a single silicon crystal. The manufacturing process is more controlled, which means fewer impurities and more paths for electrons to move freely. Most monocrystalline panels on the market today run between 19% and 23% efficiency. SunPower's Maxeon line sits at the top around 22.8%. Panasonic's EverVolt HK series hits around 22.2%. REC's Alpha Pure-R panels come in around 22.3%. These are genuinely premium products.
+Monocrystalline panels are made from a single silicon crystal. The manufacturing process is more controlled, which means fewer impurities and more paths for electrons to move freely. Most monocrystalline panels on the market today run between 19% and 23% efficiency. SunPower's Maxeon line sits at the top around 22.8%. Panasonic's EverVolt HK series hits around 22.2%. REC's Alpha Pure-R panels come in around 22.3%. These are premium products.
 
 Polycrystalline panels, made from multiple silicon crystals fused together, used to be the workhorse of the residential market. Efficiencies typically ranged from 15% to 17%. They've fallen out of favor mostly because the price gap between poly and mono has narrowed enough that the extra efficiency of mono makes sense for most installs. You'll still see poly on low-budget installs or rural agricultural applications.
 
@@ -64,7 +64,7 @@ Here's the practical part most guides skip.
 
 If you have a large, unshaded south-facing roof, you don't need the most efficient panels on the market. You have space. A 400W panel rated at 20% efficiency and a 420W panel rated at 22% efficiency will give you roughly the same system output if you just add one more of the less efficient panels. The cost difference can be $1,500 to $3,000 on a typical 8-10 kW system, and you often don't get that back in additional production within any reasonable payback window.
 
-Here is what that looks like in a hypothetical case. Say a homeowner with a large, unshaded south-facing roof is quoted a system built on premium Maxeon panels, which are genuinely excellent. Because the roof has plenty of room and no shading, a comparable system using a 20.6% efficient panel such as the Qcells Q.PEAK DUO BLK ML-G10+ can hit the same production target by adding a couple of extra panels. In this example, the swap might cut a $22,000 quote by about $2,800. Same output, shorter payback, and no premium paid for efficiency the roof never needed. To test this on your own quote, ask the installer to price the same system size with a mid-tier panel and compare the cost per watt and the panel count.
+Here is what that looks like in a hypothetical case. Say a homeowner with a large, unshaded south-facing roof is quoted a system built on premium Maxeon panels, which are excellent. Because the roof has plenty of room and no shading, a comparable system using a 20.6% efficient panel such as the Qcells Q.PEAK DUO BLK ML-G10+ can hit the same production target by adding a couple of extra panels. In this example, the swap might cut a $22,000 quote by about $2,800. Same output, shorter payback, and no premium paid for efficiency the roof never needed. To test this on your own quote, ask the installer to price the same system size with a mid-tier panel and compare the cost per watt and the panel count.
 
 Now flip that. You've got a small roof, a portion of it shaded by a chimney or a neighbor's tree, and you need to hit a 9 kW system size to offset your bills. Efficiency matters a lot. Every square foot is working harder. Going from 19% to 22% efficiency might mean the difference between hitting your production target and falling short, or between fitting the system on your main roof versus adding a ground mount you didn't want.
 
@@ -72,13 +72,13 @@ The [U.S. Department of Energy's homeowner solar guide](https://www.energy.gov/e
 
 ## Temperature Coefficient: The Spec Nobody Reads
 
-This one genuinely frustrates me because it matters so much and almost nobody talks about it.
+This issue matters a great deal, yet almost nobody talks about it.
 
 Every solar panel has a temperature coefficient rating, listed as a negative percentage per degree Celsius. A typical rating might look like -0.30%/°C or -0.45%/°C. What that means: for every degree Celsius above 25°C (the STC baseline), the panel's output drops by that percentage.
 
 A panel with a -0.45%/°C coefficient sitting on a hot roof in August at 65°C is losing about 18% of its rated output just from heat. A panel with a -0.30%/°C coefficient loses about 12%. Over the lifetime of a system in a hot climate, that difference adds up to thousands of kilowatt-hours.
 
-SunPower Maxeon panels have a coefficient of around -0.27%/°C. That's genuinely impressive and part of what justifies their price in hot climates. The REC Alpha series comes in around -0.26%/°C. Cheaper commodity panels often run -0.40% or worse.
+SunPower Maxeon panels have a coefficient of around -0.27%/°C. That's impressive and part of what justifies their price in hot climates. The REC Alpha series comes in around -0.26%/°C. Cheaper commodity panels often run -0.40% or worse.
 
 If you're in Phoenix, Austin, Miami, or anywhere temperatures regularly push into triple digits, check this number before anything else. A panel with a modest efficiency rating but a better temperature coefficient can outperform a higher-rated panel all summer long.
 

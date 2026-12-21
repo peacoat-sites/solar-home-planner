@@ -154,7 +154,7 @@ If the above steps haven't resolved the issue, it's time for a professional. Mos
 
 ## When to Call a Professional (And What to Tell Them)
 
-Some issues genuinely require a licensed professional, not just because they're complicated, but because working with live electrical systems and rooftop equipment is dangerous. Here's when to stop DIYing immediately:
+Some issues require a licensed professional, not just because they're complicated, but because working with live electrical systems and rooftop equipment is dangerous. Here's when to stop DIYing immediately:
 
 - You see burn marks, melted components, or smell something electrical burning
 - Your inverter is completely dead and unresponsive despite power being present

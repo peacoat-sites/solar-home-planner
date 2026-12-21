@@ -32,7 +32,7 @@ Older homes, meaning anything built in the 1950s or 1960s, can absolutely suppor
 
 ## The electrical system is where it starts (and where it usually hurts)
 
-Homes from this era were typically wired for 60-amp service. Some larger homes had 100-amp panels, but 60-amp was standard in the postwar building boom, and it's genuinely insufficient for modern solar interconnection. Most utilities require a minimum 200-amp service to connect a grid-tied solar system. That upgrade alone, a full service panel replacement including the meter base, runs $3,500 to $7,000 depending on your region and how much the utility's line crew has to do on their end.
+Homes from this era were typically wired for 60-amp service. Some larger homes had 100-amp panels, but 60-amp was standard in the postwar building boom, and it's insufficient for modern solar interconnection. Most utilities require a minimum 200-amp service to connect a grid-tied solar system. That upgrade alone, a full service panel replacement including the meter base, runs $3,500 to $7,000 depending on your region and how much the utility's line crew has to do on their end.
 
 Knob-and-tube wiring is a separate issue. If your attic has it, your homeowner's insurance company may non-renew your policy once they find out you've added a solar system and are doing electrical work. Get clarity from your insurer before you pull the permit, not after.
 
@@ -86,7 +86,7 @@ The [National Renewable Energy Laboratory](https://www.nrel.gov/) publishes benc
 
 When you're getting quotes for an older home, require each installer to put the following in writing: their assessment of your electrical panel and whether an upgrade is needed, their specific racking approach for your roof type, whether they've identified any roof work that needs to happen first, and their interconnection timeline with your utility. A quote that doesn't address these items isn't a real quote. It's a number that will change.
 
-Red flags I'd walk away from immediately: an installer who doesn't want to go in the attic, any quote delivered same-day without a site visit, pressure to sign before a permit has been researched, and anyone who tells you the HOA or historic district stuff "won't be a problem" without having verified it.
+Red flags that justify walking away immediately: an installer who doesn't want to go in the attic, any quote delivered same-day without a site visit, pressure to sign before a permit has been researched, and anyone who says the HOA or historic district stuff "won't be a problem" without having verified it.
 
 One more worked example worth knowing:
 

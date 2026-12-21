@@ -98,7 +98,7 @@ This is the question sellers always ask, and the honest answer is: it depends en
 
 The National Renewable Energy Laboratory (NREL) has found that owned solar systems can add a meaningful premium to home sale prices, with studies citing roughly $4 per watt of installed capacity added to home value in some markets. But leased systems are different. The value to a buyer is tied to whether the lease payments are lower than what they'd pay for grid electricity, and whether the terms are favorable enough to bother.
 
-A leased system with low monthly payments, a short remaining term, and no escalator can be genuinely attractive. A leased system with eight years left, a 2.9% annual escalator, and a $22,000 buyout is a harder sell.
+A leased system with low monthly payments, a short remaining term, and no escalator can be attractive. A leased system with eight years left, a 2.9% annual escalator, and a $22,000 buyout is a harder sell.
 
 The Solar Energy Industries Association (SEIA) has tracked the explosive growth of residential solar, noting that leases and power purchase agreements (PPAs) drove early adoption, but today most new installations are purchased outright or financed through a solar loan. That shift in the market means your buyers are more likely to be unfamiliar with lease terms and possibly more resistant to taking one on.
 

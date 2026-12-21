@@ -27,7 +27,7 @@ lastmod: 2026-11-24T12:00:00Z
 ---
 My favorite myth to bust: the sunniest state is automatically the best state for solar savings. Homeowners in Phoenix can actually get worse returns on their panels than homeowners in Massachusetts, a difference most installers gloss over during the sales pitch.
 
-Sunlight matters. But utility rates, net metering policies, state rebates, and your roof's situation matter just as much, if not more. This article covers which states are genuinely worth it right now, and why a few obvious candidates might disappoint.
+Sunlight matters. But utility rates, net metering policies, state rebates, and your roof's situation matter just as much, if not more. This article covers which states are worth it right now, and why a few obvious candidates might disappoint.
 
 <div class="value-module">
  <div class="vm-head">Solar Savings Comparison: 6 States Analyzed</div>
@@ -77,11 +77,11 @@ The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-gui
 
 ## States That Disappoint More Than You'd Expect
 
-Florida is bright, beautiful, and genuinely decent for solar. But the state weakened its net metering rules under SB 2626, which took effect in 2023. Utilities now compensate excess generation at a lower "avoided cost" rate rather than full retail rate for new customers. That meaningfully lowers lifetime system value. Florida is still probably fine if you're a heavy AC user with big summer bills, but it's not the slam dunk it would've been in 2021.
+Florida is bright, beautiful, and decent for solar. But the state weakened its net metering rules under SB 2626, which took effect in 2023. Utilities now compensate excess generation at a lower "avoided cost" rate rather than full retail rate for new customers. That meaningfully lowers lifetime system value. Florida is still probably fine if you're a heavy AC user with big summer bills, but it's not the slam dunk it would've been in 2021.
 
 Arizona is similar to Texas in that the sun is incredible and rates in Phoenix-area APS service territory have risen to around 12 to 14 cents, but net metering battles have left export credits well below retail in some areas. Not a bad state, but not the automatic home run people expect.
 
-Louisiana, Mississippi, and most of the Gulf Coast face a harder math problem. Low electricity rates from cheap natural gas undermine the bill offset equation. It's genuinely tough to build a strong business case for residential solar in states where electricity averages 9 to 10 cents per kWh.
+Louisiana, Mississippi, and most of the Gulf Coast face a harder math problem. Low electricity rates from cheap natural gas undermine the bill offset equation. It's tough to build a strong business case for residential solar in states where electricity averages 9 to 10 cents per kWh.
 
 Hawaii is technically incredible for solar. Rates exceed 40 cents per kWh in some cases. But grid saturation has led to export restrictions that require battery storage to make a system truly valuable. If you're willing to add an LG RESU or a Tesla Powerwall, Hawaii makes sense. Without storage, the value proposition gets murkier.
 

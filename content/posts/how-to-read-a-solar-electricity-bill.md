@@ -26,9 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Your first solar bill arrives and you feel like someone handed you a tax form written in a foreign language. Rows of numbers, unfamiliar terms, a balance that might be a credit or a charge, you're honestly not sure. This moment of confusion is common, and it's not a sign you're bad at paperwork. Solar bills are genuinely weird, at least until someone explains what's actually going on.
-
-So let me do that.
+Your first solar bill arrives and you feel like someone handed you a tax form written in a foreign language. Rows of numbers, unfamiliar terms, a balance that might be a credit or a charge, you're honestly not sure. This moment of confusion is common, and it's not a sign you're bad at paperwork. Solar bills are weird, at least until someone explains what's actually going on.
 
 ## What Makes a Solar Bill Different From a Regular Utility Bill
 
@@ -79,15 +77,15 @@ Pull up your bill and find these four things in order:
 
 That's your real story. Everything else, the dollar amounts, the fees, those are outputs of those four numbers. Once you track them across a few months, you'll start to see patterns. High export months in spring and summer. Higher grid draws in December and January when sunlight hours drop.
 
-I'd also strongly suggest pairing your utility bill review with data from your inverter's monitoring app. SolarEdge, Enphase, and most other inverter brands offer free apps that show production in much more detail than your bill will. If the kWh your inverter says it produced doesn't roughly match what your bill is showing as exported plus self-consumed, something is worth investigating. A home energy monitor like the [Emporia Vue](https://www.amazon.com/s?k=Emporia+Vue+energy+monitor) (the site may earn a commission on purchases) can give you real-time visibility into both solar production and household consumption, which makes billing reconciliation a lot easier.
+Pairing a utility bill review with data from the inverter's monitoring app is also strongly recommended. SolarEdge, Enphase, and most other inverter brands offer free apps that show production in much more detail than a bill will. If the kWh the inverter says it produced doesn't roughly match what the bill shows as exported plus self-consumed, something is worth investigating. A home energy monitor like the [Emporia Vue](https://www.amazon.com/s?k=Emporia+Vue+energy+monitor) (the site may earn a commission on purchases) can give real-time visibility into both solar production and household consumption, which makes billing reconciliation a lot easier.
 
 ## The Contrarian Take on "Zero Dollar Bills"
 
-Most solar marketing leans hard into the promise of a $0 electric bill. I think this sets people up for disappointment, and honestly, the goal shouldn't be a zero bill anyway.
+Most solar marketing leans hard into the promise of a $0 electric bill. This sets people up for disappointment, and the goal shouldn't be a zero bill anyway.
 
 Here's why: if you're consistently getting zero bills, it probably means your system was oversized for your current consumption. That's money you spent on panels that are producing credits that might expire unused (see above). A better-sized system that covers 90-95% of your annual consumption often delivers better financial returns than one chasing the headline of zeroing out your bill every month.
 
-The smarter target, in my opinion, is minimizing your annual net cost after all fees, not zeroing out any individual month. Those are different goals and they lead to different system sizing decisions.
+The smarter target is minimizing your annual net cost after all fees, not zeroing out any individual month. Those are different goals and they lead to different system sizing decisions.
 
 ---
 

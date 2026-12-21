@@ -48,7 +48,7 @@ There are three tools worth your time. Everything else is either a lead-gen form
 
 **SolarEdge Designer / Aurora Solar:** These are contractor-facing tools that homeowners can request the output from. If an installer is using one of these, ask them to export the tilt sensitivity report. It'll show you a production curve across a range of tilt angles specific to your address.
 
-**Global Solar Atlas (World Bank):** Less known for residential use, but genuinely excellent for verifying numbers and understanding seasonal variation. Useful if you're in a marginal climate and want a second opinion on annual yield estimates.
+**Global Solar Atlas (World Bank):** Less known for residential use, but excellent for verifying numbers and understanding seasonal variation. Useful for those in a marginal climate who want a second opinion on annual yield estimates.
 
 Walkthrough for a typical homeowner:
 
@@ -102,7 +102,7 @@ A [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=emporia+
 
 You can theoretically adjust your panel tilt twice a year, steeper in winter to catch lower sun angles, shallower in summer. The [U.S. Department of Energy's homeowner solar guide](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) acknowledges this but notes the gains are modest for most grid-tied homeowners.
 
-NREL data backs that up: seasonal adjustment in a location like Denver improves annual output by roughly 4.1% over fixed optimal-tilt. On a 6kW system, that's about 230 kWh. At $0.14/kWh, $32/year. Unless you're genuinely off-grid or obsessive about optimization, the juice isn't worth the squeeze for twice-yearly manual adjustment.
+NREL data backs that up: seasonal adjustment in a location like Denver improves annual output by roughly 4.1% over fixed optimal-tilt. On a 6kW system, that's about 230 kWh. At $0.14/kWh, $32/year. Unless a system is truly off-grid or the owner is obsessive about optimization, the juice isn't worth the squeeze for twice-yearly manual adjustment.
 
 The one exception is off-grid cabins and RV/tiny home installs where every kilowatt-hour matters for battery autonomy. For those, an [adjustable tilt mount](https://www.amazon.com/s?k=adjustable+solar+panel+tilt+mount&tag=contentportfo-20) (site may earn a commission) is often the right call.
 

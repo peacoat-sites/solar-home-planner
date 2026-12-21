@@ -16,7 +16,7 @@ faqs:
  - q: "What's the difference between partial and whole-home backup?"
    a: "Partial backup protects only specific 'critical load' circuits, your refrigerator, a few lights, medical equipment, internet. A licensed electrician installs a critical load panel, and only those circuits draw from the battery during an outage. Whole-home backup protects every circuit, which requires either significantly more battery capacity or a load management system that automatically sheds non-essential loads. Whole-home backup is technically more complex and meaningfully more expensive. Most residential installs in the $30,000 to $45,000 range provide partial backup only."
  - q: "Do solar batteries increase home value?"
-   a: "The research here is genuinely mixed. A widely cited Lawrence Berkeley National Laboratory study found solar panels increase home value by roughly $15,000 on average. But batteries are newer and the data is thinner. Some appraisers treat battery storage similarly to solar panels; others don't account for it at all. In areas with frequent outages or high electricity rates (think California, Hawaii, the Northeast), anecdotal evidence from real estate agents suggests storage meaningfully improves buyer interest. In areas with reliable grids and low rates, it's less clear."
+   a: "The research here is mixed. A widely cited Lawrence Berkeley National Laboratory study found solar panels increase home value by roughly $15,000 on average. But batteries are newer and the data is thinner. Some appraisers treat battery storage similarly to solar panels; others don't account for it at all. In areas with frequent outages or high electricity rates (think California, Hawaii, the Northeast), anecdotal evidence from real estate agents suggests storage meaningfully improves buyer interest. In areas with reliable grids and low rates, it's less clear."
  - q: "Can I add solar plus battery storage to a house with an older electrical panel?"
    a: "You can, but you'll probably need to upgrade the panel first. Most homes built before the 1990s have 100-amp service panels, and a solar-plus-storage installation, especially with an EV charger, typically requires 200-amp service. Panel upgrades run $1,500 to $4,000 depending on your location and the complexity of the work. This cost is often the surprise item that wasn't mentioned in early quotes. Ask your installer explicitly whether your current panel is compatible before you get too far into the process."
 author: "Solar Home Planner Editorial Team"
@@ -51,7 +51,7 @@ A battery doesn't generate anything. Its financial value comes from specific sit
 
 That doesn't mean batteries are a bad deal. It means you need to be honest about what you're actually buying. If resilience is your main goal, specifically keeping your food cold and lights on during outages, payback is the wrong lens. You're buying insurance. Would you demand a seven-year return from your homeowner's policy?
 
-Time-of-use rates change the entire picture. California's TOU-C or Arizona's time-of-use tariffs make battery economics work much faster. Storing cheap overnight solar and discharging during peak hours (often 4 to 9 p.m. at $0.40 to $0.55/kWh in some California utilities) genuinely cuts payback time. In areas with steep time-of-use rates, battery payback can drop below eight years through TOU arbitrage alone.
+Time-of-use rates change the entire picture. California's TOU-C or Arizona's time-of-use tariffs make battery economics work much faster. Storing cheap overnight solar and discharging during peak hours (often 4 to 9 p.m. at $0.40 to $0.55/kWh in some California utilities) cuts payback time. In areas with steep time-of-use rates, battery payback can drop below eight years through TOU arbitrage alone.
 
 ## System Size and Battery Sizing: The Decisions That Move the Cost Most
 
@@ -94,7 +94,7 @@ The inverter choice matters far more with storage. A string inverter works fine 
 
 ---
 
-Getting solar plus battery right is genuinely more complex than either one alone. The difference between a system that delivers and one that disappoints often comes down to decisions made before the first panel goes up. The numbers here are real, but your utility's rates, your state's incentives, your outage history, your actual electricity use, these all shape your real return. Spend a few hours understanding your electricity bill and what problem you're solving before you sign. The installers who help you think that through clearly are worth hiring.
+Getting solar plus battery right is more complex than either one alone. The difference between a system that delivers and one that disappoints often comes down to decisions made before the first panel goes up. The numbers here are real, but your utility's rates, your state's incentives, your outage history, your actual electricity use, these all shape your real return. Spend a few hours understanding your electricity bill and what problem you're solving before you sign. The installers who help you think that through clearly are worth hiring.
 
 ## Sources
 

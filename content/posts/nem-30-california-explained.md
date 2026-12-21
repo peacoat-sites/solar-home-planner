@@ -110,7 +110,7 @@ A proposal that shows 90-plus percent bill elimination on a solar-only system wi
 
 Payback period projections under 8 years for solar-only with no storage. That math doesn't hold up under current avoided cost export rates unless the customer has extremely high self-consumption and very low overall usage.
 
-Any installer who dismisses battery storage as "optional" without explaining the NEM 3.0 export rate structure. It might genuinely be optional for your specific situation, but you deserve the full explanation before you decide.
+Any installer who dismisses battery storage as "optional" without explaining the NEM 3.0 export rate structure. It might be optional for your specific situation, but you deserve the full explanation before you decide.
 
 Proposals that don't mention the avoided cost calculator or time-of-export rates at all. This is the foundational mechanism of NEM 3.0. If it's not in the proposal, the proposal is incomplete.
 
@@ -118,6 +118,6 @@ An installer who can't clearly explain the difference between your retail TOU ra
 
 ---
 
-NEM 3.0 is a real shift, not a minor tweak, and the homeowners who do well under it are the ones who treat it as a fundamentally different product than what their neighbors bought in 2020. The good news is that smart system design, the right battery pairing, and a solid grasp of your TOU rates can still produce a genuinely strong return on investment. You just have to go in with eyes open, ask harder questions, and refuse to accept proposals that were built for a policy that no longer exists.
+NEM 3.0 is a real shift, not a minor tweak, and the homeowners who do well under it are the ones who treat it as a fundamentally different product than what their neighbors bought in 2020. The good news is that smart system design, the right battery pairing, and a solid grasp of your TOU rates can still produce a strong return on investment. It takes going in with eyes open, asking harder questions, and refusing to accept proposals that were built for a policy that no longer exists.
 
 *Photo: [Jan van der Wolf](https://www.pexels.com/@jan-van-der-wolf-11680885) via Pexels*

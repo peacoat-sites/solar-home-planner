@@ -29,7 +29,7 @@ Most people wait too long to clean their solar panels. Then they finally do it w
 
 You're probably here because your electric bill crept back up, or you noticed the panels look grimy, or someone told you cleaning them would bump up production. Maybe you're just being thorough. All solid reasons. Dirty panels aren't just ugly, they're a real performance drain. Depending on where you live, soiling losses can hit anywhere from 1.5% to over 25% of annual production, [according to the National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/). In dusty parts of California or the Southwest, that's not rounding error. That's actual money sitting on your roof.
 
-Cleaning is genuinely simple, but you need to know a few specific things first. Skip them, and you risk cracking a panel, getting shocked, or getting into a warranty dispute you really don't want.
+Cleaning is simple, but a few specific things need to be known first. Skip them, and the risk includes cracking a panel, getting shocked, or getting into a warranty dispute that is best avoided.
 
 ---
 
@@ -50,7 +50,7 @@ Never clean panels in the middle of a hot day. Glass sitting in direct sun for h
 
 Turn off your solar system before you start. Non-negotiable. Most modern inverters have a DC isolator or solar supply main switch right at the inverter box. Some systems need a shutdown procedure. Check your manual. You're protecting yourself from electrical current on the roof, but also preventing a ground fault if water seeps into any cracked conduit or junction box. Enphase microinverter systems? Use the Rapid Shutdown switch if you've got one.
 
-Roof safety matters more than clean panels. If your system's on a steep roof, a second story, or you're generally uncomfortable on ladders, hire someone. I'll tell you what to look for when you do. But don't talk yourself into being more sure-footed than you actually are. Roof falls aren't a learning experience.
+Roof safety matters more than clean panels. If your system's on a steep roof, a second story, or you're generally uncomfortable on ladders, hire someone. What to look for in a hired cleaner is covered below. But don't talk yourself into being more sure-footed than you actually are. Roof falls aren't a learning experience.
 
 Ground mounts and low-slope roofs change everything. Most of the work can happen from the ground or a stepstool, making it far safer and faster.
 
@@ -58,7 +58,7 @@ Ground mounts and low-slope roofs change everything. Most of the work can happen
 
 ## What You Actually Need (And What to Skip)
 
-You don't need fancy solar-specific cleaning solution. Most of what's sold for solar panels is either regular dish soap in a premium bottle or deionized water, which is genuinely useful but not required for most homeowners.
+You don't need fancy solar-specific cleaning solution. Most of what's sold for solar panels is either regular dish soap in a premium bottle or deionized water, which is useful but not required for most homeowners.
 
 This actually works:
 
@@ -102,7 +102,7 @@ Pull up your monitoring app, Enphase Enlighten, SolarEdge, whatever your system 
 
 ## If You're Hiring Someone
 
-Professional cleaning for a typical residential system runs $150-$300 depending on system size, roof angle, and location. Reasonable once a year. Not reasonable every month, so be skeptical of quarterly "maintenance contracts" unless you're in a genuinely high-soiling area.
+Professional cleaning for a typical residential system runs $150-$300 depending on system size, roof angle, and location. Reasonable once a year. Not reasonable every month, so be skeptical of quarterly "maintenance contracts" unless the system is in a high-soiling area.
 
 Red flags: anyone using a pressure washer, anyone who doesn't shut the system off first, anyone who can't tell you what brush or cleaning agent they're using. Ask those questions before they're on your roof.
 

@@ -49,7 +49,7 @@ If you're wondering whether to just wait, keep in mind that supply chain disrupt
 
 The two names you'll hear most as likely beneficiaries are Enphase and SolarEdge. Enphase is a California-based company with U.S. manufacturing capacity. SolarEdge is headquartered in Israel and also has U.S. production. Both make strong residential products, and both are already dominant in the American residential market. If demand for their equipment surges because commercial installers are suddenly locked out of Chinese options, lead times extend and pricing pressure increases. It probably won't be dramatic overnight, but if you're planning a system for late 2026 or early 2027, the equipment cost you're quoted today might not hold.
 
-The other thing to watch is whether installers start discounting existing Chinese-brand inventory aggressively to move it before any rule takes effect. You might see deals on Sungrow equipment in the near term. Whether that's a smart buy depends entirely on what the final rule says about warranty support, replacement parts, and grid interconnection approval for units installed before the ban. I'd be cautious about chasing that discount without getting clarity on those questions in writing.
+The other thing to watch is whether installers start discounting existing Chinese-brand inventory aggressively to move it before any rule takes effect. Deals on Sungrow equipment may appear in the near term. Whether that's a smart buy depends entirely on what the final rule says about warranty support, replacement parts, and grid interconnection approval for units installed before the ban. Caution is warranted when chasing that discount without getting clarity on those questions in writing.
 
 ## What to Ask Your Solar Contractor Right Now
 

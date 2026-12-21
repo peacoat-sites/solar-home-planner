@@ -79,7 +79,7 @@ This is where installers go quiet because it costs them a sale. If you live some
 
 Real resilience, where you're actually comfortable and not rationing power on day four, requires stacked batteries (2-3 units minimum), a larger capacity system like the Enphase IQ Battery 10T (10.08 kWh per unit, designed to stack), or supplemental backup like a propane generator for the heavy loads.
 
-The marketing around residential batteries often implies independence that a single battery doesn't deliver. I've read product pages claiming "power your home through any outage" without mentioning the 12-hour math.
+The marketing around residential batteries often implies independence that a single battery doesn't deliver. Some product pages claim "power your home through any outage" without mentioning the 12-hour math.
 
 ### FAQ
 

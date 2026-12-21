@@ -28,8 +28,6 @@ faqs:
 
 Most people come to this topic from one of two directions. Either they just bought an EV (or are about to), they already have solar panels on their roof, and they've heard something about "using your car as a battery." Or they've been down a YouTube rabbit hole at 11pm and now they're not sure what's real and what's a car manufacturer's marketing department talking. Either way, you're probably wondering if this is actually practical, what it costs, and whether it'll work with the system you already have. The short answer: bidirectional EV charging is real and it works, but the details matter enormously and many installers won't walk you through them. This guide does.
 
-Let me do that here.
-
 ## What "Bidirectional" Actually Means
 
 Your car charges from the grid. That's one direction. Bidirectional means power can also flow the other way: out of your EV's battery pack, back into your home or onto the grid. The battery in a modern EV is enormous compared to a home battery storage system. A Tesla Powerwall 3 holds about 13.5 kWh. A Ford F-150 Lightning's extended-range battery holds 131 kWh. The math on that comparison is pretty striking.
@@ -48,7 +46,7 @@ For a solar home setup, V2H is where most people end up. It's practical today.
 
 A common misconception is that any EV + any charger can handle bidirectional charging. That's completely false. Both the vehicle and the charging equipment have to support the bidirectional standard, and they have to match.
 
-Currently, the vehicles with real, deployable V2H or V2G capability (not just a "coming soon" firmware update) include the Ford F-150 Lightning, Ford Escape Plug-In Hybrid (limited), Nissan Leaf (older CHAdeMO models only, which is increasingly awkward), Hyundai Ioniq 5 and 6, Kia EV6, and the Genesis GV60. The Rivian R1T and R1S have Camp & Kitchen mode but that's V2L only. Tesla still doesn't support V2H or V2G as of this writing, despite having the most popular home battery product on the market, which I find genuinely frustrating.
+Currently, the vehicles with real, deployable V2H or V2G capability (not just a "coming soon" firmware update) include the Ford F-150 Lightning, Ford Escape Plug-In Hybrid (limited), Nissan Leaf (older CHAdeMO models only, which is increasingly awkward), Hyundai Ioniq 5 and 6, Kia EV6, and the Genesis GV60. The Rivian R1T and R1S have Camp & Kitchen mode but that's V2L only. Tesla still doesn't support V2H or V2G as of this writing, despite having the most popular home battery product on the market, which is frustrating for many owners.
 
 The charger side is equally specific. The Ford Charge Station Pro (made by Sunrun, sold through Ford dealers, around $1,310 installed) works with the F-150 Lightning. The Wallbox Quasar 2 supports CCS (the more common North American DC standard) and costs roughly $3,500 before installation. Fermata Energy's FE-15 is another CCS option aimed more at commercial installs but showing up in residential projects. SolarEdge and Enphase are both working on bidirectional integration at the inverter level, though the Enphase IQ EV Charger Bidirectional is one to watch if you're already on an Enphase system.
 
@@ -94,7 +92,7 @@ A natural concern: if you cycle your EV battery as a home storage device every d
 
 Modern lithium battery management systems are designed to handle partial state-of-charge cycling pretty well. The degradation culprit in EV batteries is primarily high temperatures, fast DC charging at high states of charge, and deep discharges. A well-designed V2H system keeps the battery operating in the 20 to 80% range, which is actually gentler on cells than a lot of regular driving charge patterns. Ford's warranty language specifically covers the Lightning's bidirectional use, which is telling.
 
-I don't have precise independent degradation data comparing identical vehicles used with and without V2H over a 10-year period, so I can't give you a hard number. Honest answer: I'd expect marginal additional wear over a decade, probably under 3 to 5% extra capacity loss, but that's an educated estimate, not a study result. The Ford and Hyundai engineering teams have both made public statements suggesting their cells are rated for this use case. I'll take that with appropriate skepticism but also some comfort.
+Precise independent degradation data comparing identical vehicles used with and without V2H over a 10-year period is not available, so no hard number can be given. The honest answer is that marginal additional wear over a decade is a reasonable expectation, probably under 3 to 5% extra capacity loss, but that is an educated estimate, not a study result. The Ford and Hyundai engineering teams have both made public statements suggesting their cells are rated for this use case. Those statements are worth treating with appropriate skepticism, though they also offer some comfort.
 
 If this is a major concern for your situation, a dedicated home battery (LFP chemistry like a Powerwall or Franklin WH5000) has longer cycle life than most automotive NMC cells. Worth considering if you're running a medical device or a critical load you absolutely can't risk.
 

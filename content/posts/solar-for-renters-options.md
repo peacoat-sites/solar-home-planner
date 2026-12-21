@@ -12,7 +12,7 @@ faqs:
   - q: "Can renters get the federal solar tax credit?"
     a: "No, not for a rooftop installation, because you don't own the property. However, community solar subscribers may be eligible for credits depending on the program structure, and if you purchase a portable solar system for a home-based business, there may be a partial deduction available. Talk to a tax professional before assuming either way."
   - q: "Does community solar actually save money, or is it just a marketing pitch?"
-    a: "It genuinely saves money in states with well-structured programs. The savings depend on your current utility rate, the solar operator's pricing, and how much of your usage the subscription covers. A subscription that covers 90% of your usage in a state with $0.22/kWh rates will deliver meaningful savings. In a state with $0.10/kWh rates, the math is less exciting. Read the contract before you sign."
+    a: "It saves money in states with well-structured programs. The savings depend on your current utility rate, the solar operator's pricing, and how much of your usage the subscription covers. A subscription that covers 90% of your usage in a state with $0.22/kWh rates will deliver meaningful savings. In a state with $0.10/kWh rates, the math is less exciting. Read the contract before you sign."
   - q: "What happens to my community solar subscription if I move?"
     a: "It depends on the contract. Month-to-month subscriptions are easy: cancel and move on. Longer-term contracts usually have a transfer clause or a relocation exit provision. Confirm the exit terms before you sign, and make sure 'relocation' is defined broadly enough to cover moving to a different utility territory, not just moving across town."
   - q: "Is plug-in balcony solar legal in the US?"
@@ -33,7 +33,7 @@ You don't need to own property to cut your electricity bill with solar. You have
 
 ## Community Solar: The Biggest Savings with the Least Setup
 
-If you're paying full retail rates to a utility and community solar is available in your state, stop reading right now and go sign up for it. Seriously. This is the one I push hardest for renters because you don't touch any hardware, you don't need landlord permission, and the savings are real.
+If you're paying full retail rates to a utility and community solar is available in your state, it is worth signing up for right away. This is the option most strongly suited to renters because there is no hardware to touch, no landlord permission is needed, and the savings are real.
 
 Here's how it works: a solar farm gets built somewhere in your utility territory, often on farmland or a commercial rooftop. You subscribe to a share of its output. The energy feeds into the grid, and your utility credits your bill for your portion. You pay the solar operator a rate that's typically 5 to 15 percent below your utility's retail rate. EnergySage's market data shows that community solar subscribers save an average of $150 to $200 per year, though savings vary depending on your state's program structure and how competitive the project pricing is.
 
@@ -45,7 +45,7 @@ Before you sign anything, read the contract length and cancellation terms carefu
 
 A 200-watt portable panel hooked to a 500Wh battery station won't replace your utility bill. But it can power your laptop, phone charging, desk lamps, a small fan, and a router for several days off a single sunny afternoon. If your electricity rate is $0.18/kWh or higher (which, post-2022, describes a lot of the country), those loads add up.
 
-The Jackery Explorer 500 and the EcoFlow River 2 Pro are the two I'd point someone toward if they're starting out. Jackery runs around $350-400 on its own, pairs with a 100W foldable panel for another $120-150. EcoFlow charges faster and handles higher-wattage appliances more gracefully, but it costs more. (Both are on [Amazon](https://www.amazon.com/s?k=portable+solar+generator+kit), where prices fluctuate regularly and this site may earn a commission on purchases made through that link.)
+The Jackery Explorer 500 and the EcoFlow River 2 Pro are two common starting points for someone new to portable solar. Jackery runs around $350-400 on its own, pairs with a 100W foldable panel for another $120-150. EcoFlow charges faster and handles higher-wattage appliances more gracefully, but it costs more. (Both are on [Amazon](https://www.amazon.com/s?k=portable+solar+generator+kit), where prices fluctuate regularly and this site may earn a commission on purchases made through that link.)
 
 What portable solar won't do: power your HVAC, electric water heater, dryer, or anything else that draws heavy current. It's an offset tool, not a replacement system. A well-used portable setup in a sunny climate might save $15 to $40 per month on electricity, depending on what you're running through it. Not transformative. But it pays for itself in two to three years and moves with you when you leave.
 
@@ -57,7 +57,7 @@ In the US, it's technically possible but legally murky. Some utilities explicitl
 
 If you want to try this, you need a microinverter designed for plug-in use (the Hoymiles HMS-800W-2T is the most commonly imported unit right now, around $150 to $200), panels, and a mounting solution for your specific balcony or window setup. Before you buy anything, check two things: your lease terms (some specifically prohibit exterior modifications or anything plugged into exterior outlets), and your utility's interconnection rules for small systems. The U.S. Department of Energy's homeowner solar guide doesn't cover plug-in systems directly, but their overview of net metering rules is a useful starting point for understanding your utility's framework.
 
-I'm watching this space closely. The regulatory picture in the US will clarify over the next few years, and when it does, plug-in solar for renters will become a much bigger deal.
+This space is worth watching closely. The regulatory picture in the US will clarify over the next few years, and when it does, plug-in solar for renters will become a much bigger deal.
 
 ## Talking to Your Landlord: Lower Odds, But Sometimes It Works
 
@@ -68,7 +68,7 @@ I'm watching this space closely. The regulatory picture in the US will clarify o
 | Plug-In Solar | Medium | Check lease | Varies (utility-dependent) | Possible (with effort) |
 | Landlord Negotiation | High | Required | Varies | No (fixed to property) |
 
-Most renters assume this conversation is a dead end. Sometimes it is. But there are specific situations where landlords genuinely open to installing solar, and knowing which arguments land makes a difference.
+Most renters assume this conversation is a dead end. Sometimes it is. But there are specific situations where landlords are open to installing solar, and knowing which arguments land makes a difference.
 
 The pitch that works: solar increases property value and lowers vacancy. A 2021 Zillow analysis found solar homes sell for 4.1% more on average. In markets where renters increasingly factor utility costs into their decision (basically everywhere with $0.20+ rates), a landlord offering lower electricity bills is offering something real.
 

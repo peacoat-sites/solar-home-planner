@@ -21,7 +21,7 @@ faqs:
   - q: "Can I connect a DIY ground mount to the grid myself?"
     a: "The electrical connection to the grid (through your main panel and utility meter) is regulated work in most states. Many states allow licensed homeowners to pull their own permits and do their own electrical, but you'll still need final inspection and utility interconnection approval. Check your state's electrical licensing rules before wiring anything."
   - q: "What's the best racking system for a DIY ground mount?"
-    a: "IronRidge and Unirac are the most DIY-friendly because they publish clear installation manuals, provide free engineering tools online, and offer stamped structural letters that satisfy most inspectors. Both use similar rail-and-clamp designs. IronRidge's XR100 system is what I'd recommend for most first-time builders."
+    a: "IronRidge and Unirac are the most DIY-friendly because they publish clear installation manuals, provide free engineering tools online, and offer stamped structural letters that satisfy most inspectors. Both use similar rail-and-clamp designs. IronRidge's XR100 system is a common choice for first-time builders."
   - q: "How long does a DIY ground mount installation actually take?"
     a: "For one person with basic construction skills, plan for 4–6 days: one day for layout, post holes, and concrete; one to two days for racking assembly; one day for panel installation; and one to two days for electrical. Add time for permit review, which typically runs 2–6 weeks depending on your jurisdiction."
 ---
@@ -40,7 +40,7 @@ A ground mount is three systems stacked on top of each other: a foundation (usua
 
 The foundation is the part that changes most by location. In Florida, you might drive galvanized Schedule 80 steel pipes two feet into sandy soil and be done. In Chicago, you're pouring concrete to 54 inches because that's the frost line, and you'll wait 72 hours minimum before you can set racking on fresh piers. Skipping the cure time is a common shortcut, and the risk is racking that shifts over winter as the footings settle or heave under load. Don't do it.
 
-For racking, IronRidge and Unirac are the two brands you'll see most on residential projects, and both have free engineering tools online (IronRidge's XR100 rail calculator is genuinely good). As of July 2026, galvanized steel post sets for a 6kW system are running roughly $400–$650 depending on array size and post count.
+For racking, IronRidge and Unirac are the two brands most often seen on residential projects, and both have free engineering tools online (IronRidge's XR100 rail calculator is one example). As of July 2026, galvanized steel post sets for a 6kW system are running roughly $400 to $650 depending on array size and post count.
 
 ## Permits and Setbacks: The Part That Bites People
 
@@ -78,19 +78,19 @@ Those contractor numbers assume a standard Midwest market. Coastal California or
 
 ## The Actual Installation Sequence
 
-This is where I want to be specific, because vague advice is useless.
+This is where specifics matter, because vague advice is useless.
 
 **Step 1: Layout and soil assessment.** Mark your post locations with stakes. Hand-dig 6–12 inches at each location to check for rock, utility lines (call 811 first, always), or unexpected groundwater. The presence of clay soil matters a lot; clay heaves in freeze-thaw cycles and can push posts over time if you don't go deep enough.
 
 **Step 2: Post holes.** Rent a two-man towable auger (typically $180–$250/day from Sunbelt or United Rentals). For a 6kW array in a moderate frost zone, you're looking at 4–6 posts at 36–42 inch depth, 10-inch diameter holes. Each hole uses roughly one 80-pound bag of fast-setting concrete plus water.
 
-**Step 3: Set posts and let concrete cure.** Check plumb on each post with a level before the concrete sets. This is the one place I'd say you almost can't be too obsessive about getting right, because out-of-plumb posts make every subsequent step harder. Wait a full 72 hours in warm weather, longer if temps are below 50°F.
+**Step 3: Set posts and let concrete cure.** Check plumb on each post with a level before the concrete sets. This is the one place where it is almost impossible to be too obsessive about getting it right, because out-of-plumb posts make every subsequent step harder. Wait a full 72 hours in warm weather, longer if temps are below 50°F.
 
 **Step 4: Attach racking rails.** Follow the manufacturer's torque specs. IronRidge publishes these clearly; they're not suggestions. Over-torqued hardware will deform the rail extrusions.
 
 **Step 5: Panel mounting.** Set panels starting from one corner. Most racking systems use mid-clamps between panels and end-clamps at the row edges. Use a torque wrench. Panels should be snug but not deforming the frame.
 
-**Step 6: Electrical.** This is a full article on its own, but the short version is: panel strings run to a combiner box (or directly to microinverter trunk cables if you're using Enphase), then conduit runs to your inverter, then from the inverter to your main panel via a new breaker. For DIY, I'd strongly suggest a [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=emporia+vue+energy+monitor&tag=contentportfo-20) installed at commissioning so you can verify production from day one. (The site may earn a commission on purchases.)
+**Step 6: Electrical.** This is a full article on its own, but the short version is: panel strings run to a combiner box (or directly to microinverter trunk cables if you're using Enphase), then conduit runs to your inverter, then from the inverter to your main panel via a new breaker. For DIY, a [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=emporia+vue+energy+monitor&tag=contentportfo-20) installed at commissioning is strongly suggested so production can be verified from day one. (The site may earn a commission on purchases.)
 
 Scenario example: A reader in rural Ohio installed a 7.5kW ground mount in spring 2025 using IronRidge XR100 rails and Enphase IQ8 micros. He pulled his own permit (took 3 weeks, one revision to his site plan), rented an auger, and poured his own footings. Total out-of-pocket: $7,100. A local installer quoted him $18,400 for a similar system. His payback period dropped from 11 years to under 5.
 

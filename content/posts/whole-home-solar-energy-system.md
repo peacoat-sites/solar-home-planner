@@ -20,9 +20,9 @@ faqs:
  - q: "Do I need battery storage for a whole home solar system?"
    a: "No. Most whole home systems work fine without batteries if you're on a reasonable net metering program. Batteries make financial sense if your utility charges high time-of-use rates, if you have frequent outages, or if your net metering policy is unfavorable. Don't let anyone tell you the system is incomplete without them."
  - q: "How long does a whole home solar installation take?"
-   a: "The physical installation usually takes one to three days. Permitting, utility interconnection approval, and inspection scheduling can stretch the total timeline to six to twelve weeks from signed contract to system activation. That's the part that's genuinely frustrating, and it varies a lot by municipality."
+   a: "The physical installation usually takes one to three days. Permitting, utility interconnection approval, and inspection scheduling can stretch the total timeline to six to twelve weeks from signed contract to system activation. That's the part that's frustrating, and it varies a lot by municipality."
  - q: "What happens to my solar system if I sell my house?"
-   a: "Generally, a fully paid-off solar system adds to your home's value. A 2023 Zillow analysis found solar homes sold for roughly 4% more than comparable non-solar homes. If you have a solar loan, it either transfers with the house or gets paid off at closing. Leased systems are more complicated and can sometimes complicate a sale, which is one more reason I'd steer most people toward ownership."
+   a: "Generally, a fully paid-off solar system adds to your home's value. A 2023 Zillow analysis found solar homes sold for roughly 4% more than comparable non-solar homes. If you have a solar loan, it either transfers with the house or gets paid off at closing. Leased systems are more complicated and can sometimes complicate a sale, which is one more reason ownership is generally the better fit for most households."
 lastmod: 2026-11-24T12:00:00Z
 ---
 
@@ -53,15 +53,15 @@ The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) publish
 | Roof Age Threshold for Inspection | 15+ years | Recommended before solar installation |
 | Typical Roof Lifespan | 25-30 years | Matches solar panel lifespan (25+ years) |
 
-A system genuinely designed to cover your whole home typically runs between 8 kW and 15 kW for most residential installations. At current pricing (roughly $2.50 to $3.50 per watt installed before incentives), that's a $20,000 to $52,000 gross cost. The federal 30% Residential Clean Energy Credit is no longer available for systems installed after December 31, 2025, so homeowners installing in 2026 or later receive no federal tax credit to offset this cost.
+A system designed to cover your whole home typically runs between 8 kW and 15 kW for most residential installations. At current pricing (roughly $2.50 to $3.50 per watt installed before incentives), that's a $20,000 to $52,000 gross cost. The federal 30% Residential Clean Energy Credit is no longer available for systems installed after December 31, 2025, so homeowners installing in 2026 or later receive no federal tax credit to offset this cost.
 
-On panels: the premium tier right now is pretty clearly REC Alpha Pure or Panasonic EverVolt for efficiency and warranty terms. Both push 22%+ panel efficiency. If your roof space is limited, efficiency matters a lot. If you've got a big south-facing roof with no shading, you can use slightly less efficient panels and make it up in quantity. SunPower's Maxeon line is excellent but tends to come with a price premium that's hard to justify unless space is genuinely constrained.
+On panels: the premium tier right now is pretty clearly REC Alpha Pure or Panasonic EverVolt for efficiency and warranty terms. Both push 22%+ panel efficiency. If your roof space is limited, efficiency matters a lot. If you've got a big south-facing roof with no shading, you can use slightly less efficient panels and make it up in quantity. SunPower's Maxeon line is excellent but tends to come with a price premium that's hard to justify unless space is constrained.
 
 Battery storage is where buyers run into the most confusion, and it is also where overselling is most common.
 
 You don't need a battery to go solar. That's a fact a lot of installers who make money on battery sales won't lead with. If you're on net metering and your utility has a reasonable policy, your grid connection functions as effective storage. You export excess power during the day and draw it back at night. Simple, cheap, no maintenance.
 
-Where batteries genuinely make sense: if your utility has time-of-use rates with expensive peak pricing (typically 4pm to 9pm), a Tesla Powerwall 3 or Enphase IQ Battery 5P can shift your consumption and reduce bills meaningfully. Or if you live somewhere with frequent outages. Or if your utility's net metering policy is terrible (looking at you, certain California utilities post-NEM 3.0). In those cases, 1-2 battery units make real financial sense.
+Where batteries make sense: if your utility has time-of-use rates with expensive peak pricing (typically 4pm to 9pm), a Tesla Powerwall 3 or Enphase IQ Battery 5P can shift your consumption and reduce bills meaningfully. Or if you live somewhere with frequent outages. Or if your utility's net metering policy is terrible (as with certain California utilities post-NEM 3.0). In those cases, 1-2 battery units make real financial sense.
 
 One battery for backup, two for meaningful daily cycling. That's usually the practical range for a whole home system.
 
@@ -79,7 +79,7 @@ The 30% federal tax credit was real and significant, but it is no longer availab
 
 State incentives vary wildly. Massachusetts, New York, and Illinois have strong additional programs. Texas has almost nothing at the state level (though low electricity prices in some parts partly offset this). EnergySage maintains an updated database of state and utility incentives that's more reliable than what any individual installer will tell you.
 
-Payback periods. The honest range for a well-designed system in a good market is 7 to 11 years. Installers who tell you 5 years are probably cherry-picking assumptions. Anyone quoting you more than 12 years in a net-metered state, barring unusual circumstances, has probably oversized your system or the electricity rates in your area are genuinely very low. After payback, you're generating essentially free electricity for another 15 to 20 years. That's the actual value proposition.
+Payback periods. The honest range for a well-designed system in a good market is 7 to 11 years. Installers who tell you 5 years are probably cherry-picking assumptions. Anyone quoting you more than 12 years in a net-metered state, barring unusual circumstances, has probably oversized your system or the electricity rates in your area are very low. After payback, you're generating essentially free electricity for another 15 to 20 years. That's the actual value proposition.
 
 One thing worth monitoring after installation: a [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=emporia+vue+energy+monitor&tag=contentportfo-20) *(the site may earn a commission on this link)* gives you real-time visibility into what your system is producing versus what your home is consuming. It costs around $70 and it's one of the best investments you can make alongside a solar install. Real-time monitoring can catch underperforming panels long before standard installer checks would flag the problem.
 

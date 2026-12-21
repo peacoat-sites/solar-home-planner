@@ -27,7 +27,7 @@ lastmod: 2026-07-08
 ---
 Picture this: you've got a workshop shed at the back of your property, and every time you want to run your table saw or charge your cordless tools, you're dragging a 100-foot extension cord across the yard, tripping over it in the dark, and wondering why you haven't fixed this already. Running a dedicated circuit from your main panel costs between $1,500 and $4,000 depending on distance and local labor rates. A small solar setup on that shed roof might solve the problem for less money. No trenching required.
 
-Shed solar is genuinely one of the best entry points for DIY solar. The systems are small. The stakes are lower than a full roof installation. You'll learn more about electrical fundamentals in a weekend than most people pick up in years of homeownership. Let's get into how to do it right.
+Shed solar is one of the best entry points for DIY solar. The systems are small. The stakes are lower than a full roof installation. You'll learn more about electrical fundamentals in a weekend than most people pick up in years of homeownership. The sections below cover how to do it right.
 
 ## What Can a Shed Solar System Actually Power?
 
@@ -136,13 +136,13 @@ Here's a realistic component list for a reliable 400W shed system. Prices fluctu
 | Wire, fuses, connectors | Various | $40 to $80 |
 | **Total** | | **~$860 to $1,280** |
 
-Most of these components are available on Amazon, and some of the panel and battery kits come bundled together. The site may earn a small commission on purchases through these links, but the recommendations above are based on what actually works. [EnergySage's market data](https://news.energysage.com/) consistently shows that component prices have dropped significantly over the past five years, so this is genuinely more affordable than it was in 2020.
+Most of these components are available on Amazon, and some of the panel and battery kits come bundled together. The site may earn a small commission on purchases through these links, but the recommendations above are based on what actually works. [EnergySage's market data](https://news.energysage.com/) consistently shows that component prices have dropped significantly over the past five years, so this is more affordable than it was in 2020.
 
 For a more capable standalone setup that could power a full off-grid cabin or larger outbuilding, the [off-grid solar DIY setup guide](/off-grid-solar-diy-setup/) covers larger system design in detail.
 
 ---
 
-Shed solar is one of the few home improvement projects where you genuinely learn something useful, solve a real problem, and potentially save money compared to conventional alternatives. The first time you flip on a light in that workshop and know it's running entirely off the sun and a battery you wired yourself, it sticks with you. Start with a realistic load calculation, buy components from reputable brands, and don't cut corners on wire sizing or fusing. The technical details aren't difficult once you understand why they matter.
+Shed solar is one of the few home improvement projects where you learn something useful, solve a real problem, and potentially save money compared to conventional alternatives. The first time you flip on a light in that workshop and know it's running entirely off the sun and a battery you wired yourself, it sticks with you. Start with a realistic load calculation, buy components from reputable brands, and don't cut corners on wire sizing or fusing. The technical details aren't difficult once you understand why they matter.
 
 ---
 

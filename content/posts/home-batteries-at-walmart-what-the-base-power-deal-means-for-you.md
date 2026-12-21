@@ -60,7 +60,7 @@ Read the subscription contract carefully. The key questions are: What's the mini
 
 Base Power's current market is Texas, where ERCOT's grid structure makes grid services revenue straightforward. Expansion outside Texas means different grid operators, different rules, and potentially different economics for the subscriber. If you're not in Texas right now, you're waiting for the rollout, and the terms you're eventually offered may differ from what current Texas members have.
 
-The subscription model also means you're building no equity. If you move in four years, that battery stays with the house or the contract transfers or terminates. Compare that to an owned battery, which can be listed as a home feature and may add resale value, though that value is genuinely hard to quantify in most markets.
+The subscription model also means you're building no equity. If you move in four years, that battery stays with the house or the contract transfers or terminates. Compare that to an owned battery, which can be listed as a home feature and may add resale value, though that value is hard to quantify in most markets.
 
 Base Power's Walmart deal marks the moment home battery storage stopped being a product for early adopters with cash to spend and started being a service you pick up between the grocery and hardware aisles. With the federal tax credit gone for owned systems, the low-upfront subscription path looks more competitive than it did even a year ago. Whether that's the right call for your home depends on your time horizon, your state's incentive picture, and what a subscription contract actually says once you read the fine print.
 

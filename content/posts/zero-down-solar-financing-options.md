@@ -16,7 +16,7 @@ faqs:
  - q: "Can I still get the 30% federal tax credit with zero-down financing?"
    a: "No, regardless of whether you own the system through a loan or PACE, or lease or sign a PPA. The federal residential clean energy tax credit (Section 25D) is no longer available for systems installed after December 31, 2025. For systems installed by that date, the credit went to whoever owned the panels: with a loan, that was you; with a lease or PPA, the solar company owned the panels and claimed the credit themselves. This was one of the most misunderstood points in residential solar, and some less-than-honest sales reps implied that lease customers received the credit indirectly. They did not, at least not in a way that flowed real dollars back to them."
  - q: "What credit score do I need for a solar loan?"
-   a: "Most solar-specific lenders want a FICO score of at least 650, with the best rates reserved for scores above 720 or 740. Some lenders will go down to 600 with higher rates or a co-signer. If your credit is below 650, PACE financing (where available) or a solar lease may be your practical options, though I'd strongly encourage working on your credit first if you can afford to wait 6 to 12 months."
+   a: "Most solar-specific lenders want a FICO score of at least 650, with the best rates reserved for scores above 720 or 740. Some lenders will go down to 600 with higher rates or a co-signer. If your credit is below 650, PACE financing (where available) or a solar lease may be your practical options, though working on your credit first is strongly encouraged if waiting 6 to 12 months is affordable."
  - q: "What happens at the end of a solar lease or PPA?"
    a: "This varies by contract, but most agreements offer three options at the 20 or 25-year mark: renew the contract for another term, have the company remove the equipment at no cost to you, or purchase the system at fair market value. Fair market value on a 20-year-old solar system is typically quite low, sometimes just a few thousand dollars. Get the end-of-term terms in writing before you sign, not during the closing conversation."
 author: "Solar Home Planner Editorial Team"
@@ -29,7 +29,7 @@ Most people assume solar is out of reach because they can't write a $20,000 chec
 
 Zero-down solar financing has become accessible enough that the upfront cost barrier is essentially gone for most qualified homeowners. The real question isn't "can I afford this?" anymore. It's "which option actually makes sense for me?"
 
-Here's the honest part: not all zero-down options are created equal. Some are genuinely good deals. Others are financial traps dressed up in green marketing. The gap between the best and worst zero-down options is substantial.
+Not all zero-down options are created equal. Some are good deals. Others are financial traps dressed up in green marketing. The gap between the best and worst zero-down options is substantial.
 
 ## The Four Zero-Down Solar Financing Options (And What They Actually Cost You)
 
@@ -56,13 +56,13 @@ For most homeowners, a solar loan is the best zero-down path.
 
 Ownership matters enormously. According to research from [the National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/), homes with owned solar systems sell for an average of $4 per watt more than comparable homes without solar. On a 7-kilowatt system, that's roughly $28,000 in added home value. Leased systems? They can actually complicate a home sale because the lease obligation transfers to the buyer, and some buyers won't take that on.
 
-The loan market has gotten genuinely competitive. Rates through specialized solar lenders like Mosaic, Sunlight Financial, and GreenSky typically range from around 2.99% to 7.99% for well-qualified borrowers, though promotional rates can be as low as 1.49% with certain installers. Here's the catch: a suspiciously low rate usually means a "dealer fee" baked into the loan principal, which inflates your balance by 10 to 30%. A 1.49% loan with a 25% dealer fee on a $20,000 system means you're actually borrowing $25,000. Run those numbers before you sign.
+The loan market has gotten competitive. Rates through specialized solar lenders like Mosaic, Sunlight Financial, and GreenSky typically range from around 2.99% to 7.99% for well-qualified borrowers, though promotional rates can be as low as 1.49% with certain installers. Here's the catch: a suspiciously low rate usually means a "dealer fee" baked into the loan principal, which inflates your balance by 10 to 30%. A 1.49% loan with a 25% dealer fee on a $20,000 system means you're actually borrowing $25,000. Run those numbers before you sign.
 
 If you want to track your system's output and make sure you're actually getting what you paid for, a home energy monitor like the [Emporia Smart Outlet with Energy Monitoring](https://www.amazon.com/dp/B07PHBFQXQ?tag=contentportfo-20) is worth having. *(As an Amazon Associate this site earns from qualifying purchases.)*
 
 ## Leases and PPAs: When Do They Actually Make Sense?
 
-I want to push back against the blanket advice that "leases are always bad." They're not always bad. They're just bad for most people.
+The blanket advice that "leases are always bad" deserves some pushback. They're not always bad. They're just bad for most people.
 
 Leases and PPAs make sense if:
 
@@ -79,7 +79,7 @@ The escalator clause is the detail most people miss. Many leases include annual 
 
 PACE financing gets a complicated reputation, and it deserves more nuance than it usually gets.
 
-The appeal is obvious: no credit score requirements, no down payment, terms up to 25 years, repayments built into your property tax bill. For homeowners with bruised credit who genuinely want to own their system, PACE can work.
+The appeal is obvious: no credit score requirements, no down payment, terms up to 25 years, repayments built into your property tax bill. For homeowners with bruised credit who want to own their system, PACE can work.
 
 The serious concerns: PACE liens are senior to your mortgage in most states, meaning if you default on property taxes, your mortgage lender can't easily protect their interest. Several major mortgage servicers have flagged PACE obligations during refinancing, and some homeowners have had refinance applications denied or complicated by existing PACE liens. [The U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) recommends reviewing all loan terms carefully and consulting with a HUD-approved housing counselor if you're uncertain about PACE's implications for your mortgage.
 

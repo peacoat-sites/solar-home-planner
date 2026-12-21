@@ -56,7 +56,7 @@ Once you have your annual kWh, here's the basic calculation:
 
 **Number of panels = Annual kWh usage / (panel wattage x peak sun hours x 365)**
 
-Let me use real numbers. Say your home uses 10,500 kWh per year. You're considering 400-watt panels, which was standard in 2024 (Qcells Q.PEAK DUO BLK ML-G10 and REC Alpha Pure-Black both sat around that range). Your location gets about 4.5 peak sun hours per day, which is roughly average for somewhere like Nashville or Charlotte.
+Consider real numbers. Say your home uses 10,500 kWh per year. You're considering 400-watt panels, which was standard in 2024 (Qcells Q.PEAK DUO BLK ML-G10 and REC Alpha Pure-Black both sat around that range). Your location gets about 4.5 peak sun hours per day, which is roughly average for somewhere like Nashville or Charlotte.
 
 400W x 4.5 hours x 365 days = 657 kWh per panel per year (in theory)
 
@@ -70,17 +70,15 @@ That's an 8-kilowatt system, which is fairly typical for average consumption. Mo
 
 Peak sun hours make a dramatic difference in system sizing. Take that same home and drop it in Seattle (3.1 peak sun hours) versus Phoenix (6.5 peak sun hours), and you're looking at 29 panels versus 14 panels for identical electricity needs. That's a $10,000 to $15,000 difference.
 
-You can look up your location's peak sun hours through NREL's PVWatts Calculator, which is free and genuinely useful.
+You can look up your location's peak sun hours through NREL's PVWatts Calculator, which is free and useful.
 
 ## The Two Factors Most Installers Gloss Over
-
-Here's where I get opinionated.
 
 **Factor one: what you're planning to add to your home.** If you're buying an EV in the next two years, or you're swapping a gas furnace for a heat pump, your electricity consumption is going to spike. A Chevy Equinox EV driven 12,000 miles a year will add roughly 3,000 to 4,000 kWh to your annual consumption. A cold-climate heat pump replacing gas heat can add 4,000 to 8,000 kWh depending on your climate and house size.
 
 A common mistake is sizing a system for today's usage, adding an EV six months after installation, and then still buying grid electricity every month. You can't easily add panels later in some cases (roof constraints, inverter capacity limits), and retrofitting is always more expensive per watt than getting it right the first time. Size for your 5-year life, not your life today. Before you sign, ask the installer whether the inverter and roof layout leave room for expansion.
 
-**Factor two: your net metering policy.** This one is genuinely complicated because it varies so much by state and even by individual utility. If your utility offers full retail net metering (you get credited at the same rate you pay for electricity), you can reasonably size your system to produce 100% or even 110% of your annual usage. You overproduce in summer, bank credits, and draw them down in winter. It works.
+**Factor two: your net metering policy.** This one is complicated because it varies so much by state and even by individual utility. If your utility offers full retail net metering (you get credited at the same rate you pay for electricity), you can reasonably size your system to produce 100% or even 110% of your annual usage. You overproduce in summer, bank credits, and draw them down in winter. It works.
 
 But if you're in California and you got interconnected after April 2023, you're under NEM 3.0, which pays you roughly 75% less for exported electricity than the old rules did. That changes everything. Exporting power is now much less valuable, which means oversizing your system is a bad financial move. You'd want to size closer to your actual daytime consumption, not your total annual usage. EnergySage's market data shows how NEM 3.0 changed the payback period in California, pushing it from 6 years to closer to 9 years for many systems without battery storage.
 
@@ -92,7 +90,7 @@ Roof space is usually a constraint people worry about too early. A 400-watt pane
 
 A roof that gets significant shading from trees or an adjacent structure between 9am and 3pm is a problem that no amount of panels fully fixes. Microinverters (like the Enphase IQ8 series) and power optimizers (SolarEdge's system is most common) help because they let each panel operate independently instead of dragging down the whole string. But they don't make shading free. A panel that's shaded 40% of peak hours produces maybe 60% of what an unshaded panel does, regardless of your inverter.
 
-I'd always recommend getting a proper shading analysis done before signing anything. A good installer will do this with software like Aurora Solar or Solargraf. If they don't offer it, ask why.
+A proper shading analysis is always worth getting before signing anything. A good installer will do this with software like Aurora Solar or Solargraf. If they don't offer it, ask why.
 
 Roof orientation matters too. South-facing is optimal in the Northern Hemisphere, but west-facing is increasingly interesting because it captures afternoon peak production, which often aligns with peak grid rates under time-of-use pricing. East-facing is workable. North-facing is not great. For a rough guide: south = 100% production potential, west or east = roughly 85%, north = maybe 60%.
 

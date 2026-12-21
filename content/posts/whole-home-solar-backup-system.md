@@ -104,7 +104,7 @@ HOA approval is a separate issue. Most states have solar access laws that limit 
 
 Outback and Schneider Electric equipment is more common in off-grid and complex hybrid setups where a licensed electrician is designing a custom system. For most grid-tied homes going backup-capable, Enphase, Tesla, and Generac are the practical field.
 
-To monitor your system's real-time performance, a home energy monitor like the [Emporia Vue](https://www.amazon.com/dp/B09ZJ1WVGK/?tag=contentportfo-20) gives you circuit-level data that's genuinely useful for catching inefficiencies and verifying your battery is cycling correctly.
+To monitor your system's real-time performance, a home energy monitor like the [Emporia Vue](https://www.amazon.com/dp/B09ZJ1WVGK/?tag=contentportfo-20) gives you circuit-level data that's useful for catching inefficiencies and verifying your battery is cycling correctly.
 
 
 ## Red Flags When Getting Contractor Quotes

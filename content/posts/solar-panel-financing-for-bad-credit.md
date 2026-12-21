@@ -14,7 +14,7 @@ slug: "solar-panel-financing-for-bad-credit"
 affiliate_disclosure: true
 faqs:
   - q: "Can I get solar panels with a credit score under 600?"
-    a: "Yes, though your options narrow significantly. PACE financing is often available regardless of credit score as long as you have property equity. Some credit unions and FHA Title I lenders also work with scores in the 580-620 range. Solar leases and PPAs typically have the lowest credit thresholds among mainstream options."
+    a: "Yes, though the available options narrow significantly. PACE financing is often available regardless of credit score as long as there is equity in the property. Some credit unions and FHA Title I lenders also work with scores in the 580-620 range. Solar leases and PPAs typically have the lowest credit thresholds among mainstream options."
   - q: "Does applying for solar financing hurt my credit score?"
     a: "A hard inquiry from a loan application typically drops your score 5-10 points temporarily. If you apply to multiple lenders within a short window (usually 14-45 days depending on the scoring model), the bureaus often treat those as a single inquiry for rate-shopping purposes. Ask each lender whether they do a hard or soft pull before you formally apply."
   - q: "What's the minimum credit score for a solar loan?"
@@ -22,7 +22,7 @@ faqs:
   - q: "Will a solar lease hurt my ability to refinance or sell my home?"
     a: "A solar lease doesn't typically affect refinancing the way a PACE lien does, but it does complicate home sales. The buyer has to either assume the lease or you pay it off at closing. Lenders reviewing your refinance may count the lease payment as a liability. It's not disqualifying, but it adds paperwork and occasionally headaches."
   - q: "Is PACE financing actually worth it for bad credit borrowers?"
-    a: "The research here is genuinely mixed. PACE makes solar accessible to people who have no other path, which is real value. But the interest rates are higher than conventional solar loans, the lien structure carries risks if you sell or refinance, and some states have passed consumer protection restrictions on PACE after complaints about aggressive sales practices. Go in knowing what you're agreeing to, especially the lien terms, before signing anything."
+    a: "The research here is mixed. PACE makes solar accessible to people who have no other path, which is real value. But the interest rates are higher than conventional solar loans, the lien structure carries risks if you sell or refinance, and some states have passed consumer protection restrictions on PACE after complaints about aggressive sales practices. Go in knowing what you're agreeing to, especially the lien terms, before signing anything."
 lastmod: 2026-11-24T12:00:00Z
 ---
 
@@ -58,13 +58,13 @@ A common mistake is calling one installer, getting quoted a solar loan you don't
 
 PACE loans carry real risks. Interest rates run 7-12% or higher, and if you sell your home, the lien typically transfers to the new buyer, which can complicate or kill a sale. You need to go in with eyes open.
 
-**FHA Title I loans and HUD-backed programs.** The FHA Title I Property Improvement Loan is underused and underrated. It doesn't require home equity, and FHA lenders are generally more flexible on credit than conventional lenders. Loan amounts go up to $25,000 for single-family homes. I don't have clean aggregated data on the minimum credit score across all FHA Title I lenders, so I won't pretend otherwise, but individual lenders set their own floors, and some approve borrowers in the 580-620 range.
+**FHA Title I loans and HUD-backed programs.** The FHA Title I Property Improvement Loan is underused and underrated. It doesn't require home equity, and FHA lenders are generally more flexible on credit than conventional lenders. Loan amounts go up to $25,000 for single-family homes. Clean aggregated data on the minimum credit score across all FHA Title I lenders is not available, but individual lenders set their own floors, and some approve borrowers in the 580-620 range.
 
 **Credit unions.** Credit unions are structurally different from banks. They're nonprofits, they serve members, and they frequently carry personal loan products with more flexibility than traditional banks. Credit union personal loans can finance solar at 10-12% for borrowers who'd been turned down by conventional lenders. Not glamorous rates, but workable.
 
 **Secured personal loans or home equity products.** If you have equity, a HELOC or home equity loan lets you use your house as collateral, which dramatically softens the credit requirement. Current HELOC rates are variable and running around 8-10% depending on your lender and market conditions, which is not better than a good solar-specific loan, but it's accessible to more people.
 
-**Leases and PPAs.** Here's where a lot of people land, and there are genuinely mixed feelings about it. Solar leases and power purchase agreements (PPAs) often have lower credit thresholds than loans, sometimes as low as 620, because the installer owns the panels and just charges you for the electricity they produce. You avoid the upfront cost entirely. But you also give up any federal tax credit benefit, as the 30% Residential Clean Energy Credit for homeowner-owned systems ended for installations completed after December 31, 2025, and for third-party-owned systems the credit goes to the installing company, not to you, and reaches you only through pricing. Your long-term savings are capped. It's a tradeoff, not a slam dunk.
+**Leases and PPAs.** Here's where a lot of people land, and there are mixed feelings about it. Solar leases and power purchase agreements (PPAs) often have lower credit thresholds than loans, sometimes as low as 620, because the installer owns the panels and just charges you for the electricity they produce. You avoid the upfront cost entirely. But you also give up any federal tax credit benefit, as the 30% Residential Clean Energy Credit for homeowner-owned systems ended for installations completed after December 31, 2025, and for third-party-owned systems the credit goes to the installing company, not to you, and reaches you only through pricing. Your long-term savings are capped. It's a tradeoff, not a slam dunk.
 
 ---
 
@@ -74,7 +74,7 @@ PACE loans carry real risks. Interest rates run 7-12% or higher, and if you sell
 
 **Scenario 2:** Renter-turned-homeowner in Georgia, credit score 585, has 20% equity but spotty payment history. Got declined by two solar-specific lenders. Found a Ygrene PACE loan at 10.9%, financed $16,500 system. PACE payments are $210/month via property tax. Pre-solar electric bill was $180/month. Paying more now, but locked into a fixed payment while neighbors watch their utility bills climb.
 
-**Scenario 3:** Homeowner in New Jersey, credit score 630, no equity (bought recently). Couldn't access PACE (not available in their county), couldn't qualify for standard solar loans. Signed a 20-year PPA at $0.11/kWh versus their utility rate of $0.19/kWh. Saved roughly $800/year without ownership, no tax credit. Not perfect, but genuinely better than doing nothing.
+**Scenario 3:** Homeowner in New Jersey, credit score 630, no equity (bought recently). Couldn't access PACE (not available in their county), couldn't qualify for standard solar loans. Signed a 20-year PPA at $0.11/kWh versus their utility rate of $0.19/kWh. Saved roughly $800/year without ownership, no tax credit. Not perfect, but better than doing nothing.
 
 ---
 
@@ -82,7 +82,7 @@ PACE loans carry real risks. Interest rates run 7-12% or higher, and if you sell
 
 Pull your credit reports first. Not just your score. Your actual reports from all three bureaus, which you can get free at AnnualCreditReport.com. A score only tells you where you stand, not why. Say your score is 628 and the real drag is a collections account that doesn't belong to you. Disputing that error with the bureau could lift the score enough to qualify with more lenders, and that only shows up if you read the full report. Dispute investigations can take weeks, so start before you apply anywhere.
 
-Errors on credit reports are more common than people think. The FTC estimated years ago that roughly one in five consumers has a material error. That stat may be stale, but I haven't seen anything credible suggesting it's gotten dramatically better.
+Errors on credit reports are more common than people think. The FTC estimated years ago that roughly one in five consumers has a material error. That stat may be stale, but nothing credible suggests it has gotten dramatically better.
 
 Once you know your actual credit profile, get quotes from at least three installers and tell each one upfront that you're financing with credit challenges. A good installer should tell you what their financing partners' floors are before you submit a hard inquiry. Hard inquiries cost you points, and stacking a bunch of them for solar loans you won't qualify for is counterproductive.
 

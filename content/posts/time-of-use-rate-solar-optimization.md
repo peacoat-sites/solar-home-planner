@@ -52,11 +52,11 @@ For example, suppose a homeowner in Phoenix is on APS's Saver Choice Max plan. P
 
 **Scenario 2:** Homeowner in Austin on Austin Energy's Value of Solar TOU tariff, 7kW system, no storage. TOU peak is 2–7 p.m. This is actually closer alignment with solar production than California's schedule, so the mismatch is smaller. Annual bill savings from solar alone: $1,640. Adding a battery here had a payback of 14+ years. My honest take: skip the battery if you're in Austin. Your rate structure is friendlier to solar-only setups.
 
-That second example matters. The answer to "should I add a battery for TOU optimization?" is genuinely utility-specific. Don't let any installer give you a generic yes.
+That second example matters. The answer to "should I add a battery for TOU optimization?" is utility-specific. Don't let any installer give a generic yes.
 
 ## The Free Optimization That Most People Skip
 
-Before you spend $10,000 on a battery, spend 45 minutes on appliance scheduling. I'm serious.
+Before spending $10,000 on a battery, spend 45 minutes on appliance scheduling. This is not an exaggeration.
 
 The average U.S. household's dishwasher, clothes washer, clothes dryer, and EV charger represent roughly 30–35% of daily electricity consumption according to the U.S. Department of Energy's residential energy use data. Every one of those loads is schedulable. You don't have to run the dishwasher at 6 p.m. when peak rates are running. Run it at 10 a.m. when your panels are cranking and your rate is at its lowest.
 
@@ -68,7 +68,7 @@ The [home energy monitor category on Amazon](https://www.amazon.com/s?k=home+ene
 
 ## Comparing TOU Rate Structures by State
 
-This is where it gets genuinely complicated, because there's no national standard. Here's what current TOU peak windows and rates look like across several major markets, as of August 2026:
+This is where it gets complicated, because there's no national standard. Here's what current TOU peak windows and rates look like across several major markets, as of August 2026:
 
 | State / Utility | Peak Window | Peak Rate ($/kWh) | Off-Peak Rate ($/kWh) | Solar-Only Viable? |
 |---|---|---|---|---|

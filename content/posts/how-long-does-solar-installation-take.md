@@ -23,7 +23,7 @@ faqs:
   - q: "Does system size significantly change the installation timeline?"
     a: "The physical installation time scales with size, but modestly. A 20 kW system takes longer on the roof than a 6 kW system, but the permitting and interconnection timeline is largely the same either way. Size matters less than your jurisdiction and utility territory."
   - q: "As of 2026, are timelines getting faster or slower overall?"
-    a: "Mixed picture. Some utilities and jurisdictions have genuinely improved, particularly in markets where solar volume is high and they've invested in online permitting portals. Others are backlogged because installation volume has outpaced their administrative capacity. Current as of August 2026, California and New York remain among the slowest markets; Texas, Florida, and Arizona are generally faster."
+    a: "Mixed picture. Some utilities and jurisdictions have improved, particularly in markets where solar volume is high and they've invested in online permitting portals. Others are backlogged because installation volume has outpaced their administrative capacity. Current as of August 2026, California and New York remain among the slowest markets; Texas, Florida, and Arizona are generally faster."
 ---
 
 Installing solar takes only one to three days on the roof, but going from signed contract to a live system averages **two to four months**, depending mostly on local permitting and utility approval. Slow markets such as California and New York can run past six months, while Texas and Florida often move faster. A needed electrical panel upgrade, an HOA review, or a backed-up utility queue can add more time.
@@ -42,7 +42,7 @@ But here's the thing nobody in the sales meeting emphasizes: that one or two day
 
 ## The Full Timeline, Stage by Stage
 
-I want to walk through every stage because each one has a different cause of delay, and knowing which stage you're in helps you ask the right questions.
+This section walks through every stage because each one has a different cause of delay, and knowing which stage you're in helps you ask the right questions.
 
 **Site assessment and system design** usually takes one to two weeks after you sign the contract. Your installer sends someone (or uses satellite imagery, which has gotten remarkably accurate) to evaluate your roof pitch, shading, available square footage, and electrical panel situation. If you need a panel upgrade, tack on another week or two, and sometimes more if there's a permit required for that separately. A needed panel upgrade can add six weeks or more to a project, especially in older homes.
 
@@ -62,7 +62,7 @@ I want to walk through every stage because each one has a different cause of del
 
 ## Where You Live Changes Everything
 
-This is the variable I wish more articles spent time on. The Solar Energy Industries Association has tracked significant regional differences in soft costs, which include permitting and interconnection time, and they're substantial. A streamlined market like Texas (particularly Austin Energy's territory) can get you from contract to power in six to eight weeks. Compare that to parts of New England or California's more congested utility territories, where four to six months is routine and nobody bats an eye.
+This is a variable that deserves more attention than it usually gets. The Solar Energy Industries Association has tracked significant regional differences in soft costs, which include permitting and interconnection time, and they're substantial. A streamlined market like Texas (particularly Austin Energy's territory) can get you from contract to power in six to eight weeks. Compare that to parts of New England or California's more congested utility territories, where four to six months is routine and nobody bats an eye.
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Average weeks from contract to live system by state</div><div class="sc-row"><span class="sc-label">Texas</span><span class="sc-track"><span class="sc-bar" style="width:40%"></span></span><span class="sc-val">8 weeks</span></div><div class="sc-row"><span class="sc-label">Florida</span><span class="sc-track"><span class="sc-bar" style="width:50%"></span></span><span class="sc-val">10 weeks</span></div><div class="sc-row"><span class="sc-label">Arizona</span><span class="sc-track"><span class="sc-bar" style="width:45%"></span></span><span class="sc-val">9 weeks</span></div><div class="sc-row"><span class="sc-label">California</span><span class="sc-track"><span class="sc-bar" style="width:90%"></span></span><span class="sc-val">18 weeks</span></div><div class="sc-row"><span class="sc-label">New York</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">20 weeks</span></div><div class="sc-row"><span class="sc-label">Massachusetts</span><span class="sc-track"><span class="sc-bar" style="width:80%"></span></span><span class="sc-val">16 weeks</span></div><div class="sc-src">Source: SEIA and NREL installer surveys, 2025-2026</div></div>
 
@@ -72,7 +72,7 @@ Con Edison's interconnection queue has been notoriously backed up, and unless yo
 
 ## Worked Examples From Real Projects
 
-**Small system, cooperative utility, rural Ohio:** 6.4 kW system on a simple south-facing ranch roof. Installer submitted a complete permit package on day one, local township turned it around in 12 days, installation took 7 hours, and the rural electric co-op had the interconnection approved in 11 days. Total time: contract to live system in 34 days. This is genuinely the best-case scenario, and it requires everything to go right.
+**Small system, cooperative utility, rural Ohio:** 6.4 kW system on a simple south-facing ranch roof. Installer submitted a complete permit package on day one, local township turned it around in 12 days, installation took 7 hours, and the rural electric co-op had the interconnection approved in 11 days. Total time: contract to live system in 34 days. This is the best-case scenario, and it requires everything to go right.
 
 **Medium system, investor-owned utility, suburban New Jersey:** 10.2 kW system, split between a south and west face, required a 200-amp panel upgrade. Permit for the panel upgrade came back in three weeks, solar permit took another six weeks from that point, installation was two days, PSE&G interconnection approval took five weeks. Total: 4.5 months. Frustrating but completely normal for that territory.
 
@@ -80,7 +80,7 @@ Con Edison's interconnection queue has been notoriously backed up, and unless yo
 
 ## What Slows It Down (and What You Can Actually Control)
 
-Most of the timeline is outside your hands. But a few things genuinely help.
+Most of the timeline is outside your hands. But a few things help.
 
 Choose an installer who handles permitting in-house with dedicated permit technicians, not one who outsources it to a third-party permit service that treats your project like one of hundreds in a pile. Ask directly: "Who submits our permit and how do they track its status?" A good installer should be able to name a person. In-house permitting teams typically cut two to four weeks off timelines compared to outsourced services, mostly because they catch issues and resubmit faster.
 

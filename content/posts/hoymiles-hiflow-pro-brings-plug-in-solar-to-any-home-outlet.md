@@ -41,7 +41,7 @@ What the laws don't do, and this is where people often get confused, is guarante
 
 ## The Competition: HiFlow Pro vs. APsystems EZ1-LV
 
-You should know you're not looking at a single option here. APsystems released the EZ1-LV in May 2026, which [Electrek covered](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/) as part of the broader category taking shape. The two units are genuinely different products, and the right one depends on your situation.
+You should know you're not looking at a single option here. APsystems released the EZ1-LV in May 2026, which [Electrek covered](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/) as part of the broader category taking shape. The two units are different products, and the right one depends on your situation.
 
 | Feature | Hoymiles HiFlow Pro | APsystems EZ1-LV |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ Use a proper mounting rail rated for wind in your area. Don't trust a panel zip-
 
 Also: your outlet matters. These units plug into a standard 120V outlet, but you want one that's on a dedicated or lightly loaded circuit, and you want to confirm the outlet and its wiring are in good shape before you start pushing power through it. If the outlet is old, loose, or wired with aluminum, get an electrician to look at it first. That's a $75 service call that could save you a real headache.
 
-The broader shift here is real. Residential rooftop solar just hit a rough patch after the Section 25D expiration, and products like the HiFlow Pro are filling a gap that genuinely needed to be filled. If you've been waiting for plug-in solar to be something you could point to and say "this is a legitimate product with a legitimate safety standard," that moment arrived on July 15, 2026.
+The broader shift here is real. Residential rooftop solar just hit a rough patch after the Section 25D expiration, and products like the HiFlow Pro are filling a gap that needed to be filled. If you've been waiting for plug-in solar to be something you could point to and say "this is a legitimate product with a legitimate safety standard," that moment arrived on July 15, 2026.
 
 ## Sources
 - [Electrek, The US's first UL 3700 balcony solar microinverter is here](https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/) (July 20, 2026)

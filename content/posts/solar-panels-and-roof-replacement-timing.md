@@ -15,7 +15,7 @@ slug: "solar-panels-and-roof-replacement-timing"
 affiliate_disclosure: true
 faqs:
   - q: "Can I install solar panels on a roof that's 15 years old?"
-    a: "Technically yes, but I'd strongly recommend a professional roofing inspection first. If the shingles are architectural and in genuinely good condition, you may have 10+ years left. If they're 3-tab or show granule loss and brittleness, replace the roof first or you're likely paying for a remove-reinstall before the panels hit year 15."
+    a: "Technically yes, but a professional roofing inspection first is strongly recommended. If the shingles are architectural and in good condition, there may be 10+ years left. If they're 3-tab or show granule loss and brittleness, replace the roof first or a remove-reinstall is likely before the panels hit year 15."
   - q: "Does a new roof increase the cost of a solar installation?"
     a: "Not directly. But removing and working around existing panels dramatically increases roofing labor costs. Doing the roof before solar, or simultaneously, typically saves $1,000 to $2,000 in combined labor compared to sequential projects done years apart."
   - q: "Will my solar warranty cover removal and reinstallation if my roof fails?"
@@ -83,7 +83,7 @@ Consider a hypothetical example: a homeowner in a hot climate like Phoenix has a
 
 ## The Scenarios, Ranked
 
-Rather than generalizing, here's how I'd actually call each situation:
+Rather than generalizing, here's how each situation breaks down:
 
 **Roof under 5 years old:** Install solar immediately. Don't overthink this.
 

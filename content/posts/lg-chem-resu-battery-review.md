@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-24T12:00:00Z
 ---
 
-LG Chem makes a genuinely good battery. That's not a popular opener for a review, but homeowners are often burned by overhyped storage systems that can't deliver in a real grid outage, so a reliable workhorse beats a flashy underperformer every time.
+LG Chem makes a good battery. That's not a popular opener for a review, but homeowners are often burned by overhyped storage systems that can't deliver in a real grid outage, so a reliable workhorse beats a flashy underperformer every time.
 
 The RESU (Residential Energy Storage Unit) line has been around long enough that we have real-world performance data now, not just manufacturer spec sheets. And that's where things get interesting.
 
@@ -94,7 +94,7 @@ Worked example: Homeowner in San Diego on SDG&E time-of-use rates averaging $0.4
 
 ## Red Flags to Watch For From Installers
 
-This is the part I feel most strongly about. A few things that should make you push back:
+This is the part that deserves the most attention. A few things should make a homeowner push back:
 
 Any installer who quotes you a RESU10H for "whole-home backup" without discussing the 5 kW continuous limit and your home's actual load profile doesn't know what they're selling, or they're hoping you won't ask.
 

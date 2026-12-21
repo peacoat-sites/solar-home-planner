@@ -38,7 +38,7 @@ Here's what you actually need to know to use this tool correctly.
 
 PVWatts Version 8, the current iteration as of July 2026, models hourly solar irradiance data drawn from NREL's Typical Meteorological Year datasets (TMY3 and TMY4, depending on location). It runs those hourly figures through a fairly complete performance model that accounts for [panel efficiency](/solar-panel-efficiency-ratings-explained/) degradation with temperature, inverter conversion losses, wiring resistance, shading from horizon angles, and more. The output is an estimated annual energy production in kilowatt-hours, along with a monthly breakdown.
 
-What it doesn't do: [shade analysis](/shade-analysis-tool-for-solar/) from actual trees and structures on your specific property. That requires a site-specific tool like Solmetric SunEye or Aurora Solar's shade import feature. PVWatts lets you input a shading derate, but you have to calculate or estimate that separately. I'll show you how below.
+What it doesn't do: [shade analysis](/shade-analysis-tool-for-solar/) from actual trees and structures on your specific property. That requires a site-specific tool like Solmetric SunEye or Aurora Solar's shade import feature. PVWatts lets you input a shading derate, but you have to calculate or estimate that separately. The steps below show how.
 
 It also doesn't model battery storage. If you're sizing a system for self-consumption with a Tesla Powerwall 3 or a Panasonic EverVolt, PVWatts gives you the generation side only.
 
@@ -95,7 +95,7 @@ The lesson: use default losses for comparing systems or auditing a contractor's 
 
 ## Validating a Contractor Quote
 
-Here's the workflow I recommend before signing anything:
+Here's the workflow recommended before signing anything:
 
 Run PVWatts at your address with the exact system size, panel type, tilt, and azimuth your contractor specified. Compare their annual production estimate to PVWatts' output. A well-configured quote should be within 5-8% of PVWatts. Under-estimates suggest the contractor is sandbagging (setting low expectations so they look good), which is actually a minor red flag for system sizing integrity. Over-estimates above 10% deserve a direct question: "What are you inputting for system losses, and why is it different from NREL's default?"
 

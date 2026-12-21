@@ -38,9 +38,9 @@ Scale is real. Companies like Sunrun, SunPower (now operating under new ownershi
 
 They're also faster at permitting in markets where they've already built relationships with local utilities and AHJs (authorities having jurisdiction). National installers with a high volume of submissions in a given market may pull permits in 10 days, while a local company doing their 40th install in that jurisdiction might take three weeks.
 
-And financing options are genuinely broader. National companies have their own loan products, lease agreements, and PPA structures that local shops typically don't underwrite themselves. If you're not paying cash or using a third-party lender like Mosaic or GoodLeap, this matters.
+And financing options are broader. National companies have their own loan products, lease agreements, and PPA structures that local shops typically don't underwrite themselves. If you're not paying cash or using a third-party lender like Mosaic or GoodLeap, this matters.
 
-Here's where I push back on what most people assume, though: the fact that a national company is "established" doesn't mean they'll be around to honor your workmanship warranty in year 12. Sungevity was one of the biggest names in residential solar. It went bankrupt in 2017. Vivint Solar got absorbed. The solar industry consolidates constantly. A national brand on the quote doesn't guarantee long-term accountability any more than a local name does.
+Here's where the common assumption deserves pushback, though: the fact that a national company is "established" doesn't mean they'll be around to honor your workmanship warranty in year 12. Sungevity was one of the biggest names in residential solar. It went bankrupt in 2017. Vivint Solar got absorbed. The solar industry consolidates constantly. A national brand on the quote doesn't guarantee long-term accountability any more than a local name does.
 
 ## Where Local Installers Win, Often by a Lot
 
@@ -58,7 +58,7 @@ Here's where I push back on what most people assume, though: the fact that a nat
 
 The installer who actually gets on your roof is almost never the salesperson who sold you the system. At national companies, those are completely different people, often in different states. The salesperson works on commission and hands you off. What you get next is a subcontracted crew, sometimes well-trained, sometimes not.
 
-Local installers typically do their own installs. The owner of a 10-person shop in your city has a direct reputation stake in every job. They know your utility's interconnection quirks, they've dealt with your roof type before, and when something goes wrong, you can walk into their office. That accountability is worth something you genuinely can't price-compare on a quote sheet.
+Local installers typically do their own installs. The owner of a 10-person shop in your city has a direct reputation stake in every job. They know your utility's interconnection quirks, they've dealt with your roof type before, and when something goes wrong, you can walk into their office. That accountability is worth something you can't price-compare on a quote sheet.
 
 Local installers may catch issues national reps miss: a roof that needs reinforcement before racking installation, a shading issue from a neighbor's tree that would reduce production, or a main panel that needs a breaker space before interconnect. Missing the roof reinforcement issue, for example, can mean your install gets flagged at final inspection and delayed by weeks.
 

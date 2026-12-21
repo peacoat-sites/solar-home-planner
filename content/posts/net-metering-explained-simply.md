@@ -67,7 +67,7 @@ Go pull 12 months of utility bills right now. You want your annual kWh consumpti
 
 ## How to Read Your Net Metering Bill (Step by Step)
 
-Utility bills with solar can look genuinely confusing the first few times you read one. This step-by-step walkthrough shows what to look for on each line.
+Utility bills with solar can look confusing the first few times you read one. This step-by-step walkthrough shows what to look for on each line.
 
 **Step 1: Find your billing period dates.** Note whether this is a monthly statement or part of an annual true-up cycle.
 

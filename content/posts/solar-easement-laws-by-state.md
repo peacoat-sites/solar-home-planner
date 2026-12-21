@@ -15,7 +15,7 @@ slug: "solar-easement-laws-by-state"
 affiliate_disclosure: true
 faqs:
   - q: "Do I need a lawyer to record a solar easement?"
-    a: "In most states, no, though I'd recommend at least a one-hour consult ($150–$250) to review the document language before you record it. The actual recording is a clerk's office transaction, not a legal proceeding."
+    a: "In most states, no, though at least a one-hour consult ($150 to $250) is advisable to review the document language before you record it. The actual recording is a clerk's office transaction, not a legal proceeding."
   - q: "What happens if my neighbor refuses to grant a solar easement?"
     a: "You generally can't force one. Solar easement statutes in most states are enabling, not compulsory. Your options are negotiation, offering compensation, or accepting the risk and hoping the shading issue never materializes."
   - q: "Does my solar easement transfer when I sell my house?"
@@ -44,7 +44,7 @@ The critical distinction: solar access rights are passive (they protect you from
 
 ## State-by-State: What You're Actually Working With
 
-The patchwork of state law here is genuinely maddening. EnergySage's market data confirms that solar adoption correlates strongly with the strength of state-level access protections, which makes sense when you think about it from a risk perspective.
+The patchwork of state law here is maddening. EnergySage's market data confirms that solar adoption correlates strongly with the strength of state-level access protections, which makes sense when considered from a risk perspective.
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Solar Easement Legal Strength by State (Score 1–5)</div><div class="sc-row"><span class="sc-label">California</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">5 score</span></div><div class="sc-row"><span class="sc-label">Colorado</span><span class="sc-track"><span class="sc-bar" style="width:80%"></span></span><span class="sc-val">4 score</span></div><div class="sc-row"><span class="sc-label">Florida</span><span class="sc-track"><span class="sc-bar" style="width:60%"></span></span><span class="sc-val">3 score</span></div><div class="sc-row"><span class="sc-label">Texas</span><span class="sc-track"><span class="sc-bar" style="width:40%"></span></span><span class="sc-val">2 score</span></div><div class="sc-row"><span class="sc-label">Georgia</span><span class="sc-track"><span class="sc-bar" style="width:40%"></span></span><span class="sc-val">2 score</span></div><div class="sc-row"><span class="sc-label">Mississippi</span><span class="sc-track"><span class="sc-bar" style="width:20%"></span></span><span class="sc-val">1 score</span></div><div class="sc-src">Source: National Renewable Energy Laboratory state policy database, 2025</div></div>
 
@@ -86,7 +86,7 @@ The general steps, current as of July 2026:
 
 ## The HOA Problem Is Separate From the Easement Problem
 
-I want to be clear about this because it's where the most confusion lives. Solar easements protect you from neighbor obstructions. HOA restrictions are a different fight, governed by a different set of statutes.
+This point is worth stating clearly because it is where the most confusion lives. Solar easements protect you from neighbor obstructions. HOA restrictions are a different fight, governed by a different set of statutes.
 
 California's Civil Code §714 is the gold standard here: HOAs "shall not prohibit or restrict" solar energy systems, and any restriction that has "the effect of increasing the cost" by more than $1,000 or decreasing efficiency by more than 10% is unenforceable. Florida and Colorado have similar teeth. Texas is weaker on this, allowing HOAs to impose "reasonable" restrictions on placement. In states with no HOA solar protection statute (Mississippi, Alabama, and several others), your HOA's CC&Rs are essentially the final word.
 

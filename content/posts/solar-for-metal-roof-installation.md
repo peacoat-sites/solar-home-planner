@@ -25,7 +25,7 @@ faqs:
     a: "A stud finder sometimes works through thin metal, but most experienced installers use the existing exposed fastener pattern as a guide, since those screws were driven into purlins or rafters during the original install. The layout of the existing fasteners maps the framing below. An installer who doesn't know this trick is worth scrutinizing."
 ---
 
-Metal roofs and solar panels are genuinely well-matched, and the installation is straightforward once you understand which attachment method your roof actually needs. The confusion usually comes from contractors who specialize in asphalt shingles trying to retrofit their standard workflow onto a standing seam or corrugated metal surface. That's where the problems start.
+Metal roofs and solar panels are well-matched, and the installation is straightforward once you understand which attachment method your roof actually needs. The confusion usually comes from contractors who specialize in asphalt shingles trying to retrofit their standard workflow onto a standing seam or corrugated metal surface. That's where the problems start.
 
 The good news: metal roofs typically last 40 to 70 years, which means you won't have to tear off panels mid-system-life to reroof the way you would with composition shingles. That alone makes metal one of the better substrates for solar.
 

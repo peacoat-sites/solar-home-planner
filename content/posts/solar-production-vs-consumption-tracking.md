@@ -36,7 +36,7 @@ Many homeowners watch their solar production like it's a stock ticker. Kilowatts
 
 ## Production Data Is Easy. Consumption Data Is the Hard Part.
 
-Every grid-tied inverter sold today ships with some form of production monitoring. SolarEdge has its mySolarEdge app, Enphase has Enlighten, Fronius has Solar.web. These are genuinely good tools for watching panel-level output, spotting degraded microinverters, and flagging shading issues.
+Every grid-tied inverter sold today ships with some form of production monitoring. SolarEdge has its mySolarEdge app, Enphase has Enlighten, Fronius has Solar.web. These are good tools for watching panel-level output, spotting degraded microinverters, and flagging shading issues.
 
 The blind spot is that none of them, by default, know what's happening inside your house. They see power leaving the inverter. They don't see the 240V dryer running at 5,000 watts while your panels are only producing 2,400W, which means you're drawing 2,600W from the grid that you're getting billed for. That gap, production minus consumption at any given moment, is where your money lives.
 

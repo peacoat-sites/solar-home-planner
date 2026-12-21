@@ -27,7 +27,7 @@ lastmod: 2026-11-24T12:00:00Z
 ---
 Forty-three dollars. Suppose a homeowner in Westchester was paying that much per day on electricity last August during the heat wave. Not per month. Per day. She wouldn't be curious about solar in an abstract way. She would be angry, and she would want to know why nobody had told her sooner that there was a better option.
 
-If you're a New York homeowner, you might be wondering whether solar actually makes sense for you or whether it's one of those things that sounds great until you look at the details. Here's the reality for people in that position: New York is genuinely one of the best states in the country for residential solar, but not for the reasons most installers lead with. It's not the sunshine (you'll get to that). It's the combination of high utility rates, strong state incentives, and a [net metering policy](/net-metering-changes-threatening-solar-roi/) that still works heavily in your favor.
+If you're a New York homeowner, you might be wondering whether solar actually makes sense for you or whether it's one of those things that sounds great until you look at the details. Here's the reality for people in that position: New York is one of the best states in the country for residential solar, but not for the reasons most installers lead with. It's not the sunshine (you'll get to that). It's the combination of high utility rates, strong state incentives, and a [net metering policy](/net-metering-changes-threatening-solar-roi/) that still works heavily in your favor.
 
 ## Why New York's Electric Rates Change Everything
 
@@ -35,7 +35,7 @@ The average retail electricity price in New York sits around 21 to 23 cents per 
 
 A typical 8 kW system in New York generates roughly 8,500 to 9,500 kWh per year, according to NREL's PVWatts calculator, which accounts for actual New York irradiance data. At 24 cents per kWh, that's over $2,000 in annual savings. At 16 cents, it's about $1,400. Same panels, same sun. The difference is your utility rate.
 
-I'd push back on the assumption that New York is cloudy and therefore bad for solar. Buffalo gets 156 sunny days a year, which yes, is lower than Phoenix. But Germany, the country that built the most solar per capita for a decade straight, gets less sun than Buffalo. Solar panels work on diffuse light too. Overcast days still generate power, just at a reduced rate. New York City gets about 4.1 peak sun hours per day on average. That's plenty.
+The assumption that New York is cloudy and therefore bad for solar deserves some pushback. Buffalo gets 156 sunny days a year, which is lower than Phoenix. But Germany, the country that built the most solar per capita for a decade straight, gets less sun than Buffalo. Solar panels work on diffuse light too. Overcast days still generate power, just at a reduced rate. New York City gets about 4.1 peak sun hours per day on average. That's plenty.
 
 ## The Incentives Are Genuinely Stacked Here
 
@@ -82,7 +82,7 @@ If you're in a co-op or condo in New York City, your path to rooftop solar is al
 
 And if you're planning to sell your home within 3 to 4 years, the math gets more complicated. Solar does increase home value, but whether you'll recoup the full remaining cost in sale price depends heavily on your market and how solar-savvy buyers in your area are. The [U.S. Department of Energy's homeowner guide](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) has a clear breakdown of the ownership vs. lease considerations that's worth reading before you commit.
 
-Leases and PPAs: here it is plainly. Unless you truly can't qualify for the tax credits or afford even a financed purchase, I'd avoid solar leases in New York. You give up the tax credits, which go to the financier. You complicate your home sale. You lose control. A solar loan through a credit union or through the NY Green Bank (which offers competitive rates specifically for energy projects) will almost always serve you better over 10 to 20 years.
+Leases and PPAs: here it is plainly. Unless a household truly can't qualify for the tax credits or afford even a financed purchase, solar leases are best avoided in New York. The tax credits are given up, since they go to the financier. A home sale becomes more complicated. Control is lost. A solar loan through a credit union or through the NY Green Bank (which offers competitive rates specifically for energy projects) will almost always serve a homeowner better over 10 to 20 years.
 
 Solar in New York isn't a perfect fit for everyone, but for a homeowner with a reasonably young south-facing roof, a meaningful utility bill, and the tax liability to use the credits, few home investments have a comparable combination of financial return and practical benefit. Get multiple quotes, ask about net metering specifics, and don't let anyone rush you into signing before you understand what you're buying.
 

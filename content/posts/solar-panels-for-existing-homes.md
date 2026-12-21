@@ -25,11 +25,11 @@ author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
-Your electric bill arrives in July, and it's $340. Central AC running, a couple teenagers, maybe a home office humming all day. You glance at the neighbors' roof, see those panels gleaming, and think: *could I actually do that?* The answer's yes. But there's a canyon between "thinking about solar" and "having a system that actually saves you money," and most installers won't walk you through it honestly. Let's fix that.
+Your electric bill arrives in July, and it's $340. Central AC running, a couple teenagers, maybe a home office humming all day. You glance at the neighbors' roof, see those panels gleaming, and think: *could I actually do that?* The answer's yes. But there's a canyon between "thinking about solar" and "having a system that actually saves you money," and most installers won't walk you through it honestly. This article closes that gap.
 
 ## Is Your Existing Home Actually a Good Candidate?
 
-Nobody wants to answer this directly, because sometimes the honest answer is no. So let me be blunt about what actually matters.
+Nobody wants to answer this directly, because sometimes the honest answer is no. So here is a blunt look at what actually matters.
 
 **Roof condition first.** If your roof's more than 15 years old, deal with that before you touch solar. Bolting a 25-year system onto a roof that needs replacing in five years means paying $3,000 to $6,000 later just to pull the panels off and reinstall them. That's not a small hit. Get a roofer out there first. If you're a few years away from replacement, do it now and coordinate with your solar installer. Many will schedule the work together.
 

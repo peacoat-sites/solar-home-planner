@@ -38,7 +38,7 @@ Outside California, programs exist but are less mature. Texas, Hawaii, and sever
 
 ## The Tax Credit Workaround Nobody Is Advertising Enough
 
-Here's where the ownership structure of your system gets genuinely important. If you buy your solar-plus-battery system outright or with a loan, the federal Section 25D credit is gone. Full stop. But if you go with a lease or power purchase agreement, the installer owns the hardware, and they can claim the Section 48E commercial investment tax credit, which covers standalone storage and solar-plus-storage. That credit is currently 30% of system cost for projects placed in service before the phase-down kicks in.
+Here's where the ownership structure of your system becomes important. If you buy your solar-plus-battery system outright or with a loan, the federal Section 25D credit is gone. Full stop. But if you go with a lease or power purchase agreement, the installer owns the hardware, and they can claim the Section 48E commercial investment tax credit, which covers standalone storage and solar-plus-storage. That credit is currently 30% of system cost for projects placed in service before the phase-down kicks in.
 
 Some installers are passing a portion of that value back to customers through lower monthly payments or reduced buyout prices. Some are not. This isn't charity; it's competition. If you're getting quotes and one installer is offering a significantly lower PPA rate than others, the 48E credit is probably part of why. Ask directly: "Are you claiming the Section 48E credit on this system, and how does that affect my rate?" If they look confused, that's information.
 
@@ -60,7 +60,7 @@ Watch for these specific problems. First, any installer claiming you'll earn a f
 
 Also check permit scope. Battery storage systems require their own permits separate from solar in most jurisdictions, and they need to meet NEC 706 and your local fire marshal's requirements for placement and ventilation. An installer who is pulling a solar permit and treating the battery as an add-on without separate inspection is cutting a corner that could affect both your insurance and your ability to participate in utility programs that require compliant installations.
 
-The financial case for home batteries in 2026 is genuinely different than it was two years ago: less federal subsidy, more utility revenue, and a faster-evolving program landscape. The homeowners who come out ahead will be the ones who treat VPP enrollment as a deliverable they're buying, not a bonus they might get.
+The financial case for home batteries in 2026 is different than it was two years ago: less federal subsidy, more utility revenue, and a faster-evolving program landscape. The homeowners who come out ahead will be the ones who treat VPP enrollment as a deliverable they're buying, not a bonus they might get.
 
 ## Sources
 

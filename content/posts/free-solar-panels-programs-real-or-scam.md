@@ -27,7 +27,7 @@ lastmod: 2026-11-24T12:00:00Z
 ---
 You've seen the ads. "Get solar panels installed on your home for FREE." Maybe it was a Facebook post, a mailer with a suspiciously professional logo, or a neighbor who swears she's getting solar at zero cost. And now you're sitting here wondering if you missed something, or if the whole thing is a trap.
 
-The answer is genuinely both. Some "free solar" programs are completely legitimate. Others are borderline predatory. The difference comes down to understanding what "free" actually means in each case, because the word is doing a lot of work in that headline.
+The answer is both. Some "free solar" programs are completely legitimate. Others are borderline predatory. The difference comes down to understanding what "free" actually means in each case, because the word is doing a lot of work in that headline.
 
 This section covers what's real, what's misleading, and how to tell the difference before signing anything.
 
@@ -48,7 +48,7 @@ Here's the actual mechanics: a solar company installs panels on your roof for no
 
 PPA rates are often advertised at $0.09 to $0.13 per kilowatt-hour, which sounds competitive against utility rates. But read page six of that 30-page contract. There's an annual escalator clause, usually 2 to 3 percent. Over 20 years that compounds into something drastically different from what the sales rep described.
 
-Solar leases and PPAs aren't automatically bad deals. If your credit's not strong enough to qualify for a solar loan, or if you can't use the federal tax credit (more on this in a moment), a lease still cuts your electricity bill and gets panels on your roof. For certain households it genuinely makes sense. You just need to know what you're actually buying. "Free solar panels" is marketing language. That's all.
+Solar leases and PPAs aren't automatically bad deals. If your credit's not strong enough to qualify for a solar loan, or if you can't use the federal tax credit (more on this in a moment), a lease still cuts your electricity bill and gets panels on your roof. For certain households it makes sense. You just need to know what you're actually buying. "Free solar panels" is marketing language. That's all.
 
 ## The Programs That Actually Come Close to Free
 

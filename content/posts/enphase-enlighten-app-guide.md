@@ -76,7 +76,7 @@ One thing the alerts won't tell you: whether your system is underperforming rela
 | Battery status (IQ Battery) | IQ Battery installed | Free | State of charge, charge/discharge cycles |
 | Advanced reporting / API access | Installer or developer account | Enlighten Manager (installer tier) | Custom integrations, fleet monitoring |
 
-The free tier is genuinely sufficient for most homeowners. You don't need to pay for upgraded monitoring to get the data that matters for a residential install. If a salesperson pitches you on a third-party monitoring upgrade on top of Enlighten, ask what specific problem it solves that Enlighten doesn't already address.
+The free tier is sufficient for most homeowners. You don't need to pay for upgraded monitoring to get the data that matters for a residential install. If a salesperson pitches you on a third-party monitoring upgrade on top of Enlighten, ask what specific problem it solves that Enlighten doesn't already address.
 
 For homeowners who want to go deeper, pairing Enlighten data with a dedicated [home energy monitor](https://www.amazon.com/s?k=home+energy+monitor&tag=contentportfo-20) (like a Sense or Emporia Vue) can fill in the appliance-level detail that Enlighten doesn't provide. Enlighten tells you about your panels; a home energy monitor tells you what your refrigerator, dryer, and EV charger are doing to your consumption curve. They complement each other. *(This site may earn a commission on purchases made through Amazon links.)*
 

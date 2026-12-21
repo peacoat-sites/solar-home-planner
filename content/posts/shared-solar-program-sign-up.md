@@ -63,13 +63,13 @@ Low-to-moderate income (LMI) programs often offer steeper discounts, sometimes 2
 
 ## How the actual sign-up works
 
-This is where I want to be specific, because the process varies by state and it trips people up.
+This is where specifics matter, because the process varies by state and it trips people up.
 
 **Step one: Confirm your utility is a participating provider.** Not every utility in a community solar state works with every project. Go to your state's Public Utilities Commission website or the NREL's community solar directory (nrel.gov) and search by zip code. This takes about 4 minutes and saves you from filling out an application for a program your utility won't honor.
 
 **Step two: Check waitlists.** Popular projects, especially in Massachusetts and New York, have waitlists running 6-18 months. A wait of a year or more is frustrating but not unusual. Ask each developer how long the current wait is and whether you can join several lists at once. Sign up anyway. The credits are worth waiting for.
 
-**Step three: Compare developers, not just programs.** The state program is the framework; the developer is who you're actually contracting with. Developers like Ampion, Nexamp, Arcadia, and Solstice all operate in multiple states. Their contract terms, exit flexibility, and customer service quality differ considerably. Nexamp has a reputation for cleaner exit terms. Arcadia's platform is slick and useful for tracking credits. I'd read reviews on the Better Business Bureau and Google before signing with anyone.
+**Step three: Compare developers, not just programs.** The state program is the framework; the developer is who you're actually contracting with. Developers like Ampion, Nexamp, Arcadia, and Solstice all operate in multiple states. Their contract terms, exit flexibility, and customer service quality differ considerably. Nexamp has a reputation for cleaner exit terms. Arcadia's platform is slick and useful for tracking credits. Reading reviews on the Better Business Bureau and Google before signing with any developer is a sound step.
 
 **Step four: Submit your utility account number and recent bills.** Most developers want 12 months of billing history to size your subscription correctly. Over-subscribing (buying more capacity than you use) is a problem in states that don't allow credit banking or rollover. You'll generate credits you can't use. A good developer will flag this for you. If they're pushing you toward the largest subscription without asking about your usage, that's a red flag.
 

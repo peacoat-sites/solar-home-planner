@@ -47,11 +47,11 @@ The **performance warranty** is different. It guarantees the panel will produce 
 
 What most people don't realize is that the warranty you're reading is from the manufacturer, not your installer. If your installer goes out of business (which happens constantly in this industry), you still have a direct claim pathway to the manufacturer. You might need to hire a licensed electrician to do the diagnostic work the installer would have done, but the coverage itself doesn't disappear with the company.
 
-A few things that genuinely void coverage, depending on the manufacturer: improper installation (wrong racking, too much mechanical stress on the frame), damage from walking on the panels, pressure washing, modifications to the junction box, or connecting the panels to equipment outside their rated specs. Read those exclusions. They're usually in section 4 or 5 of the warranty document, and they're specific.
+A few things that void coverage, depending on the manufacturer: improper installation (wrong racking, too much mechanical stress on the frame), damage from walking on the panels, pressure washing, modifications to the junction box, or connecting the panels to equipment outside their rated specs. Read those exclusions. They're usually in section 4 or 5 of the warranty document, and they're specific.
 
 ## Getting the Documentation Right Before Anything Goes Wrong
 
-I know this is the boring part. Do it anyway.
+This is the boring part. Do it anyway.
 
 When your system is installed, you should have: a signed copy of the installation contract, the manufacturer warranty certificates for the panels and inverter (these are usually separate documents), your building permit and final inspection sign-off, photos of the completed installation from multiple angles, the monitoring system baseline data from the first 60 days, and the installer's ROC or contractor license number.
 

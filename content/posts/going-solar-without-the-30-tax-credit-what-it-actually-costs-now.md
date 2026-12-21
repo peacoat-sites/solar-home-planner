@@ -34,7 +34,7 @@ BloombergNEF's June 15, 2026 report projects U.S. residential solar additions wi
 
 There is still a federal incentive for solar, but it doesn't work the way the old credit did. The commercial Section 48E credit runs through the end of 2027 and is accessible to homeowners through solar leases and power purchase agreements (PPAs). In a lease or PPA, a third-party company owns your system and claims the commercial credit. You pay a fixed monthly rate for the power, usually below your current utility rate.
 
-This isn't a great deal for everyone. You don't own the system, which complicates home sales. You're locked into a contract, often 20 to 25 years, with escalator clauses that can raise your rate annually. But for homeowners who can't use a tax credit anyway (retirees with low tax liability, for instance) or who can't afford the upfront cost, it keeps solar accessible. Just read the contract carefully. I mean that literally. Read every line about the escalator rate and what happens when you sell the house.
+This isn't a great deal for everyone. You don't own the system, which complicates home sales. You're locked into a contract, often 20 to 25 years, with escalator clauses that can raise your rate annually. But for homeowners who can't use a tax credit anyway (retirees with low tax liability, for instance) or who can't afford the upfront cost, it keeps solar accessible. Just read the contract carefully, and that means literally. Read every line about the escalator rate and what happens when you sell the house.
 
 The Section 48E path itself isn't permanent. Solar.com flagged in January 2026 that even this route has an expiration clock, with the 2027 deadline approaching. If you're considering a lease or PPA, this isn't a decision to drag out for another year.
 
@@ -58,7 +58,7 @@ Before you talk to a single installer, spend 30 minutes on your state's public u
 
 ## Contractor Red Flags That Matter More in This Market
 
-When the market is hot and installers are slammed, mediocre companies survive on volume. When the market softens, some of those companies start cutting corners or, worse, fold mid-project. In 2026, I'd be more selective than ever about who touches your roof.
+When the market is hot and installers are slammed, mediocre companies survive on volume. When the market softens, some of those companies start cutting corners or, worse, fold mid-project. In 2026, homeowners are better off being more selective than ever about who touches the roof.
 
 Red flag one: any installer who leads with the tax credit before you've corrected them. If they're quoting 2025 assumptions in June 2026, either they're uninformed or they're hoping you are.
 
@@ -68,7 +68,7 @@ Red flag three: pressure around the Section 48E deadline. Yes, 2027 is real. No,
 
 Get three quotes. Ask each contractor for a full itemized breakdown: panels, inverter, racking, labor, permits, utility interconnection fees. Compare apples to apples. The permit and interconnection fees alone can vary by $1,000 to $2,000 between jurisdictions, and some installers bury those costs.
 
-Solar still makes sense for a lot of homeowners in 2026. The electricity is still free once the system is paid off, utility rates keep climbing, and a well-installed system still adds value to your home. But the calculation has genuinely changed, and you deserve to make it with current numbers, not the ones from the brochure a salesperson printed last year.
+Solar still makes sense for a lot of homeowners in 2026. The electricity is still free once the system is paid off, utility rates keep climbing, and a well-installed system still adds value to your home. But the calculation has changed, and homeowners deserve to make it with current numbers, not the ones from the brochure a salesperson printed last year.
 
 ## Sources
 

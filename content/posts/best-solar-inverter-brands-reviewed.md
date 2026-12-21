@@ -29,13 +29,13 @@ Your inverter will outlast most of the other decisions you make on your solar pr
 
 A decent 400W panel from Jinko or Canadian Solar will perform within a few percentage points of a premium panel from a tier-one manufacturer. But the gap between a well-engineered inverter and a cheap one shows up in monitoring quality, shade tolerance, grid interaction, and especially what happens five years from now when something needs diagnosing remotely. Some inverter brands have been abandoned by their U.S. distributors, leaving homeowners with apps that no longer work and warranties that become impossible to use.
 
-So let's talk about the brands that consistently hold up, and a few that I'd approach with real caution.
+So let's talk about the brands that consistently hold up, and a few that call for real caution.
 
 ## String Inverters: Where Most Homes Still Land
 
 The majority of residential systems in the U.S. still use a [single string inverter](/string-inverter-sizing-guide/), and there's nothing wrong with that on the right roof. Clean south-facing exposure, minimal shading, simple layout. A string inverter converts your panels' combined DC output to AC at one central point. Fewer components, lower cost, easier to service.
 
-**SolarEdge** is the dominant player here, and mostly for good reason. Their HD-Wave series, particularly the SE7600H and SE10000H, are workhorses. What separates SolarEdge from a basic string inverter is their DC power optimizer system, a small device mounted behind each panel that does per-panel MPPT (maximum power point tracking). So you get string inverter economics with something close to microinverter-level shade tolerance. Monitoring is genuinely excellent. Their monitoring portal shows panel-level production, which is the kind of data that helps you actually diagnose problems. Warranty is 12 years, extendable to 25.
+**SolarEdge** is the dominant player here, and mostly for good reason. Their HD-Wave series, particularly the SE7600H and SE10000H, are workhorses. What separates SolarEdge from a basic string inverter is their DC power optimizer system, a small device mounted behind each panel that does per-panel MPPT (maximum power point tracking). So you get string inverter economics with something close to microinverter-level shade tolerance. Monitoring is excellent. Their monitoring portal shows panel-level production, which is the kind of data that helps you actually diagnose problems. Warranty is 12 years, extendable to 25.
 
 The catch with SolarEdge: they've had some quality control issues in their US-market units over the past few years, specifically around capacitor failures in hotter climates. Multiple installers in Arizona and Texas have reported this, not just internet forum complaints. Their customer support has also gotten slower as they've scaled. Still a top recommendation, but go in with eyes open.
 
@@ -66,7 +66,7 @@ Cost is the real drawback. Expect to pay roughly $0.15 to $0.25 more per watt in
 
 Enphase microinverters are mounted on the roof under your panels, so replacing one requires a service call. The 25-year warranty covers replacements, but logistics vary by installer workload and can take anywhere from one week to six weeks.
 
-**APsystems** deserves a mention as the value alternative in the microinverter space. Their DS3 series is a dual-module microinverter (handles two panels per unit) which brings the cost closer to string inverter territory while keeping most of the microinverter advantages. They're genuinely solid hardware, not just a cheap knockoff. Monitoring is competent. Warranty is 25 years. If an installer quotes APsystems and it saves $1,000 over Enphase on a straightforward install, that is a reasonable trade-off worth accepting.
+**APsystems** deserves a mention as the value alternative in the microinverter space. Their DS3 series is a dual-module microinverter (handles two panels per unit) which brings the cost closer to string inverter territory while keeping most of the microinverter advantages. They're solid hardware, not just a cheap knockoff. Monitoring is competent. Warranty is 25 years. If an installer quotes APsystems and it saves $1,000 over Enphase on a straightforward install, that is a reasonable trade-off worth accepting.
 
 ## Hybrid Inverters: The Battery-Ready Play
 

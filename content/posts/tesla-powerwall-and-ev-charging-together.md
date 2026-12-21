@@ -21,14 +21,14 @@ faqs:
   - q: "Does the Powerwall work with non-Tesla EVs?"
     a: "The Powerwall itself is brand-agnostic for home backup, but the smart load management features (auto-adjusting EV charge rate based on solar or battery level) only work natively with Tesla Wall Connectors and Tesla vehicles through the Tesla app. If you drive a Ford F-150 Lightning or a Rivian, you can still use a Powerwall for home backup and charge the car on a schedule, but you won't get the same real-time energy routing integration."
   - q: "How many Powerwalls do I need if I have two EVs?"
-    a: "For two daily-driven EVs plus home backup coverage, I'd strongly recommend two Powerwall 3 units paired with at least a 10–12 kW solar array. Two Powerwall 2 units can work but you'll feel constrained on winter or cloudy-week production. Budget $50,000–$62,000 installed before incentives for a well-sized system in most U.S. markets."
+    a: "For two daily-driven EVs plus home backup coverage, two Powerwall 3 units paired with at least a 10 to 12 kW solar array are the better fit. Two Powerwall 2 units can work but will feel constrained on winter or cloudy-week production. Budget $50,000 to $62,000 installed before incentives for a well-sized system in most U.S. markets."
   - q: "Does adding a Powerwall affect my solar net metering agreement?"
     a: "Sometimes, yes. A handful of utilities have been revising their interconnection agreements to treat battery storage differently than straight solar. In some cases, adding a Powerwall triggers a new application and a different rate structure. Before you sign a contract, call your utility's interconnection department directly and ask: 'Does adding battery storage require a new NEM application or change my current agreement?' Don't rely on your installer to do this for you. They're not always current on each utility's specific rules."
 ---
 
 Most people considering this setup are sitting on two big purchases at once: a Powerwall they just had installed (or are about to), and an EV either in the driveway or on order. The question is whether these two play nicely together, or whether the car will drain the battery before the sun comes back up. That's a real concern, and the answer is more nuanced than Tesla's marketing materials let on.
 
-The short version: the combination works, and it can be genuinely powerful, but only if you configure it correctly and understand the tradeoffs going in. The default settings are not optimized for EV charging. You have to do some work.
+The short version: the combination works, and it can be powerful, but only if you configure it correctly and understand the tradeoffs going in. The default settings are not optimized for EV charging. You have to do some work.
 
 The good news is that Tesla designed the Powerwall and its Wall Connector to talk to each other through the Tesla app, and as of August 2026, that integration has gotten meaningfully better with the Powerwall 3 rollout. The less good news is that "works together" doesn't mean "automatically does what you'd want."
 

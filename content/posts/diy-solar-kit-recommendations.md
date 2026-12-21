@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 For example, a homeowner might save $14,000 by installing a 6kW solar kit himself over two weekends. His neighbor across the street, same neighborhood, same roof type, paid a contractor $28,000 for the equivalent system. The difference wasn't luck or skill level. It was research, the right kit, and knowing exactly what he was getting into before he bought anything.
 
-DIY solar has come a long way. The kits available today are genuinely designed for skilled homeowners, not just electricians. But "designed for DIY" doesn't mean all kits are created equal, and the wrong choice can mean stranded equipment, failed inspections, or a system that underperforms for 25 years. Let's get specific about what's actually worth buying.
+DIY solar has come a long way. The kits available today are designed for skilled homeowners, not just electricians. But "designed for DIY" doesn't mean all kits are created equal, and the wrong choice can mean stranded equipment, failed inspections, or a system that underperforms for 25 years. Here is a specific look at what's actually worth buying.
 
 ## What a "Solar Kit" Actually Includes (And What It Doesn't)
 
@@ -68,11 +68,11 @@ Also factor in whether you're planning to add an EV or go fully electric with ap
 | CivicSolar / Wholesale Solar | Variable (component-based) | Experienced DIYers, custom builds | Professional-grade equipment, better selection | Requires system design knowledge |
 | Contractor Install (reference) | $2.50-$3.50 | Turn-key installation | No design work required | Higher cost than DIY |
 
-These are real products, not hypotheticals. I'm comparing them on what actually matters for DIY success: component quality, documentation clarity, customer support, and how well the included racking handles field conditions.
+These are real products, not hypotheticals. They are compared here on what actually matters for DIY success: component quality, documentation clarity, customer support, and how well the included racking handles field conditions.
 
 **Renogy Solar Kit (4kW-8kW range)**
 
-Renogy is the most widely sold DIY solar brand in the US for a reason. Their kits use Tier 1 panels and come with genuinely readable installation manuals. The 400W monocrystalline panels are efficient and widely available for replacement if needed 15 years from now. Their string inverter kits work well for straightforward roof layouts; their microinverter bundles (usually Enphase IQ7 or IQ8 series) are worth the extra cost if you have any shading or a complex multi-plane roof. Budget: $1.20 to $1.60 per watt for the kit alone before installation labor and balance-of-system costs.
+Renogy is the most widely sold DIY solar brand in the US for a reason. Their kits use Tier 1 panels and come with readable installation manuals. The 400W monocrystalline panels are efficient and widely available for replacement if needed 15 years from now. Their string inverter kits work well for straightforward roof layouts; their microinverter bundles (usually Enphase IQ7 or IQ8 series) are worth the extra cost if you have any shading or a complex multi-plane roof. Budget: $1.20 to $1.60 per watt for the kit alone before installation labor and balance-of-system costs.
 
 **Grape Solar**
 
@@ -94,7 +94,7 @@ For a full grid-tied system, stick with Renogy kits or build your own from a who
 
 ## Permits, Inspections, and Utility Interconnection: Don't Skip This
 
-I know this isn't the fun part. But it's where DIY projects either succeed or fall apart.
+This isn't the fun part. But it's where DIY projects either succeed or fall apart.
 
 Almost every jurisdiction requires a permit for a grid-tied solar installation. The permit process typically involves submitting a site plan showing panel layout on the roof, a single-line electrical diagram, equipment spec sheets for your panels and inverter, and a structural letter or calculation for the racking load.
 

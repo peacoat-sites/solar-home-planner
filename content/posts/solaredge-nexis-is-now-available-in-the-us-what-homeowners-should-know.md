@@ -21,25 +21,25 @@ Most homeowners shopping for solar right now are making a decision they probably
 
 The headline feature is the "Simple-Click" battery architecture. No wiring between modules. You stack them, click them together, and you're done. Electrek reported on July 9, 2026, that installers are completing full system setups in under 30 minutes, compared to several hours for a traditional battery install like a Tesla Powerwall or Enphase IQ Battery setup. Tight garage spaces and conduit runs that don't line up are where battery installs usually lose time, so a wiring-free stack is worth asking about. Ask your installer how long they expect your specific install to take, and whether your wall space, panel location, and conduit route would let them hit that number.
 
-The capacity range runs from 5 kWh on the low end up to 80 kWh, which is genuinely wide. The inverter handles up to 13 kW grid-tied and 14.5 kW off-grid, supporting solar arrays from 3.8 kW to 13 kW. That covers the vast majority of residential systems. The Lego analogy the company uses is a little cutesy, but it's accurate. You start small and add modules later as your needs or budget change.
+The capacity range runs from 5 kWh on the low end up to 80 kWh, which is wide. The inverter handles up to 13 kW grid-tied and 14.5 kW off-grid, supporting solar arrays from 3.8 kW to 13 kW. That covers the vast majority of residential systems. The Lego analogy the company uses is a little cutesy, but it's accurate. You start small and add modules later as your needs or budget change.
 
 This maps cleanly onto real homeowner upgrade patterns. People don't buy 80 kWh of storage on day one. They buy 10 kWh, live with it for two years, then want more when utility rates spike again.
 
 ## The Tax Credit Angle You Need to Understand Right Now
 
-This is where things get genuinely consequential for anyone shopping in mid-2026. SolarEdge manufactures Nexis in the U.S., which means projects using it may be positioned favorably under domestic content and FEOC (Foreign Entity of Concern) requirements that have been reshaping which products actually pencil out financially for third-party-owned systems and their installers. Not every battery on the market can clear that bar.
+This is where things get consequential for anyone shopping in mid-2026. SolarEdge manufactures Nexis in the U.S., which means projects using it may be positioned favorably under domestic content and FEOC (Foreign Entity of Concern) requirements that have been reshaping which products actually pencil out financially for third-party-owned systems and their installers. Not every battery on the market can clear that bar.
 
-I want to be careful here: tax credit eligibility depends on your whole system configuration, your installer's documentation, and how your project is filed. Don't take the manufacturer's word alone as gospel. But the domestic content positioning is real, and it's a differentiator worth asking your installer to confirm in writing before you sign anything.
+Caution is warranted here: tax credit eligibility depends on your whole system configuration, your installer's documentation, and how your project is filed. Don't take the manufacturer's word alone as gospel. But the domestic content positioning is real, and it's a differentiator worth asking your installer to confirm in writing before you sign anything.
 
 ## The Market Context: Storage Is No Longer Optional for Most Buyers
 
-Bloomberg reported on July 1, 2026, that U.S. home battery storage is booming even as overall solar growth has flattened. That tracks with what Aurora Solar found in their 2026 Snapshot: nearly 50% of new residential solar systems installed in Q1 2026 were paired with batteries, and only 3% of solar shoppers said they don't want storage at all. Three percent. That number floored me. Two years ago, storage felt like an add-on for enthusiasts and people in hurricane country. Now it's basically the default.
+Bloomberg reported on July 1, 2026, that U.S. home battery storage is booming even as overall solar growth has flattened. That tracks with what Aurora Solar found in their 2026 Snapshot: nearly 50% of new residential solar systems installed in Q1 2026 were paired with batteries, and only 3% of solar shoppers said they don't want storage at all. Three percent. That number is striking. Two years ago, storage felt like an add-on for enthusiasts and people in hurricane country. Now it's basically the default.
 
 Utility Dive confirmed the macro picture in late June 2026, noting record Q1 energy storage installations across the U.S. The demand side is clearly there. The question is which platforms are ready to meet it without the painful install timelines and compatibility headaches that have plagued the category.
 
 ## How Nexis Compares: The Practical Breakdown
 
-Here's where I'll try to give you something more useful than marketing copy. The research here is mixed on real-world pricing since Nexis just opened U.S. orders and installer quotes are only starting to come in, but the specs comparison is solid enough to be worth laying out.
+This section aims to give something more useful than marketing copy. The research is mixed on real-world pricing since Nexis just opened U.S. orders and installer quotes are only starting to come in, but the specs comparison is solid enough to be worth laying out.
 
 | Feature | SolarEdge Nexis | Tesla Powerwall 3 | Enphase IQ Battery 5P |
 |---|---|---|---|
@@ -55,7 +55,7 @@ The off-grid output number for Nexis is legitimately strong. 14.5 kW covers most
 
 ## Red Flags and Open Questions to Watch
 
-I want to be straight with you about what I don't know yet, because Nexis is genuinely new in the U.S. market as of this writing.
+Some details about Nexis are still unknown, because it is new in the U.S. market as of this writing.
 
 SolarEdge has had a rough few years. The company lost roughly 90% of its stock value between 2023 and late 2025. They're counting heavily on Nexis to sustain the recovery that's started. That's not a reason to avoid the product, but it's context. You want to think about long-term warranty support and parts availability when you're choosing a battery platform. Ask your installer what their plan is if SolarEdge undergoes further restructuring.
 

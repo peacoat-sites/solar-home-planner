@@ -36,11 +36,11 @@ What stands out is how much the switching efficiency compounds over time. A half
 
 ## The Tax Credit Situation Changes the Math Completely
 
-Here's where the timing gets genuinely uncomfortable for homeowners. The Section 25D residential solar tax credit, that 30% federal credit that made a $20,000 system effectively cost $14,000, expired on December 31, 2025. It's gone. There's no phase-down, no extension as of now. You're paying full price.
+Here's where the timing gets uncomfortable for homeowners. The Section 25D residential solar tax credit, that 30% federal credit that made a $20,000 system effectively cost $14,000, expired on December 31, 2025. It's gone. There's no phase-down, no extension as of now. You're paying full price.
 
 That changes what efficiency means in a practical sense. When the federal government was covering 30 cents of every dollar, you could afford to be slightly less precise about hardware choices. Now every percentage point of efficiency you leave on the table is money you personally don't get back. The IQ9N's efficiency improvement isn't just a nice feature anymore. It's one of the few remaining levers homeowners have to improve their return on investment.
 
-Installers report that the IQ9N's performance numbers are genuinely competitive against string inverter setups that some installers still push because they're cheaper to install. String inverters shade the entire string when one panel underperforms. Microinverters optimize each panel independently. With the IQ9N, that per-panel optimization is now happening at a higher efficiency baseline, which matters more in real-world conditions with partial shading, panel mismatch, or sub-optimal roof angles.
+Installers report that the IQ9N's performance numbers are competitive against string inverter setups that some installers still push because they're cheaper to install. String inverters shade the entire string when one panel underperforms. Microinverters optimize each panel independently. With the IQ9N, that per-panel optimization is now happening at a higher efficiency baseline, which matters more in real-world conditions with partial shading, panel mismatch, or sub-optimal roof angles.
 
 ## If You Already Have IQ7 or IQ8 Panels, Read This Carefully
 
@@ -66,7 +66,7 @@ Second, ask about the full system efficiency picture. The IQ9N's 97.5% CEC effic
 
 Third, verify your installer is certified for Enphase equipment and can access Enlighten monitoring setup for the IQ9N. The monitoring side is where a lot of DIY-adjacent homeowners get stuck after install.
 
-The IQ9N is a genuinely better microinverter than what came before it, and the GaN architecture suggests Enphase has headroom to push efficiency further in future iterations. In a post-tax-credit market where every kilowatt-hour counts more than it did eighteen months ago, that's exactly the kind of hardware improvement worth understanding before you sign a contract.
+The IQ9N is a better microinverter than what came before it, and the GaN architecture suggests Enphase has headroom to push efficiency further in future iterations. In a post-tax-credit market where every kilowatt-hour counts more than it did eighteen months ago, that's exactly the kind of hardware improvement worth understanding before you sign a contract.
 
 ## Sources
 

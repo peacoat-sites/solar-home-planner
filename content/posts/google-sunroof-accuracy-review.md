@@ -36,7 +36,7 @@ So let's talk about what Sunroof actually gets right, where it quietly fails you
 
 The tool uses aerial and satellite imagery, combined with 3D modeling of your roofline, to estimate how many hours of usable sunlight your roof receives each year. It factors in your local weather patterns, roof pitch and orientation, and shading from trees or neighboring structures. Then it layers in local utility rates and average system costs to project savings.
 
-That's genuinely impressive for a free tool. And for a lot of roofs, it's in the right ballpark.
+That's impressive for a free tool. And for a lot of roofs, it's in the right ballpark.
 
 Here's what most people don't realize though: Sunroof's accuracy is heavily dependent on the age and resolution of the imagery in your area. Google updates its aerial data on no fixed schedule. In fast-growing suburbs or rural counties, imagery can be three or four years old. A tree that got taken down in 2023, a new addition on the west side of your house, or a neighbor's second story that now shades your array in the afternoon won't show up if the satellite photo predates it.
 
@@ -53,7 +53,7 @@ The 3D modeling is also a generalization. It works better on standard gable roof
 | Simple ranch roof | Within 8% accuracy | Baseline | ±8% | Minimal impact |
 | Complex hip-and-valley roof | 20% overestimate usable area | Baseline | -20% | Significant panel count/output variance |
 
-This is where I'd ask you to be most skeptical.
+This is where the most skepticism is warranted.
 
 Sunroof pulls electricity rate data, but it's often working with state or regional averages, not your specific utility's rate structure. If you're on a time-of-use plan with Pacific Gas & Electric, or if your co-op in rural Georgia has below-average rates, the generic number will be wrong in ways that matter. As of July 2026, residential electricity rates vary from around 10 cents per kWh in parts of the South to over 30 cents in Hawaii and California. A tool averaging those together will produce wildly different accuracy depending on where you live.
 
@@ -65,7 +65,7 @@ A common mistake is using Sunroof projections as a sanity check on quotes withou
 
 ## What It Gets Right
 
-I'm being critical here, but I don't want to leave you thinking Sunroof is useless. For roof orientation and basic solar potential, it's genuinely solid. If Sunroof says your north-facing roof in Seattle is a bad candidate for solar, believe it. That conclusion is almost certainly right.
+The criticism here is not meant to suggest Sunroof is useless. For roof orientation and basic solar potential, it's solid. If Sunroof says your north-facing roof in Seattle is a bad candidate for solar, believe it. That conclusion is almost certainly right.
 
 The shading analysis is also better than it looks at first glance. By modeling the sun's path across your specific address at different times of year, it can flag situations where morning or afternoon shading would cost you meaningful production. It tends to work best on roofs with straightforward obstructions, such as one large tree to the southwest. To check it for your own roof, compare Sunroof's shading figure against the shade report from an installer's design software, such as Aurora or Solargraf. If the two differ by much more than 10-15%, ask the installer what obstructions or roof details explain the difference.
 
