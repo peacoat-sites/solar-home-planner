@@ -1,7 +1,7 @@
 ---
-title: "Solar Installer Warranty: What 80% of Homeowners Don't Know"
+title: "Solar Installer Warranty: What It Covers and What It Doesn't"
 date: 2026-07-21T23:30:17.732880+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T20:00:00Z
 draft: false
 description: "Understand what solar installer warranties actually cover. Learn protection limits, exclusions, and how to maximize your coverage for long-term savings."
 image: "/img/heroes/12243093.jpg"
@@ -17,7 +17,7 @@ faqs:
   - q: "Does my solar warranty transfer if I sell my house?"
     a: "Most panel and inverter manufacturer warranties transfer automatically to new owners, though some require written notification within 30-90 days of sale. Workmanship warranties from installers vary: national companies like Sunrun and SunPower typically allow transfer, while smaller local installers often write non-transferability into their contracts. Check yours before listing the home."
   - q: "What voids a solar panel warranty?"
-    a: "Physical damage from improper cleaning, modifications to the system not authorized by the manufacturer, installation outside the manufacturer's specified guidelines, and using incompatible components can all void a panel warranty. Abrasive cleaners and stiff brushes are a common homeowner-caused problem because they can scratch the glass coating, so check the manufacturer's cleaning instructions before you wash anything. A soft-bristle solar panel cleaning kit (the site may earn a commission) designed for PV panels costs around $40 and avoids that risk."
+    a: "Physical damage from improper cleaning, modifications to the system not authorized by the manufacturer, installation outside the manufacturer's specified guidelines, and using incompatible components can all void a panel warranty. Abrasive cleaners and stiff brushes are a common homeowner-caused problem because they can scratch the glass coating, so check the manufacturer's cleaning instructions before you wash anything. A soft-bristle brush made for solar panels avoids that risk."
   - q: "What happens to my warranty if my installer goes out of business?"
     a: "Equipment warranties from manufacturers remain valid as long as you registered the products and can provide purchase documentation. The workmanship warranty is generally gone unless the installer carried a surety bond or the warranty was underwritten by a third-party insurer. This is why asking about bond backing before you sign matters."
   - q: "How do I actually file a warranty claim?"
@@ -26,7 +26,7 @@ faqs:
     a: "The research here is mixed. Large panel manufacturers like Jinko, SunPower (under its current ownership), and LONGi have been in business long enough to build credibility. Smaller inverter and battery companies are harder to evaluate. NREL has noted that most bankrupt solar manufacturers' warranties have been absorbed through acquisitions or partner programs, but that's not guaranteed. Buying equipment from established manufacturers with long track records isn't paranoia. It's how you make a 25-year warranty worth more than the paper it's on."
 ---
 
-Only 17% of homeowners who file a solar warranty claim actually get what they expected paid out. That figure, drawn from an industry survey, points to a widespread and costly misunderstanding. Not because the warranties are outright fraudulent, but because there are so many overlapping documents, exclusions, and responsible parties that most homeowners have no real idea what they signed.
+A solar system comes with several warranties from different companies, and each one covers a different kind of failure. With so many overlapping documents, exclusions and responsible parties, it is easy to sign without knowing who pays when something breaks.
 
 It is easy to assume the warranty picture is simple. Panel maker covers the panels, inverter maker covers the inverter, installer covers the labor. Done. That mental model turns out to be catastrophically wrong in practice. The warranties interact, contradict each other, and in some cases create gaps that nobody covers unless you specifically ask.
 
