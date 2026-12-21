@@ -67,19 +67,11 @@ That question in step 4 is critical. Some companies have one or two certified in
 
 ## Comparing What Certifications and Credentials Actually Cover
 
-| Credential | Who Holds It | Experience Required | Exam | What It Signals |
-|---|---|---|---|
-| NABCEP PVIP | Individual | Yes (58+ field hours) | Yes, proctored | Advanced technical competence |
-| NABCEP PV Associate | Individual | No | Yes | Basic education, early career |
-| NABCEP Company Accreditation | Company | Employs certified staff | N/A | Company-level quality commitment |
-| State Electrical License | Individual | Varies by state | Yes | Legal authority to do electrical work |
-| General Contractor License | Individual/Company | Varies by state | Varies | Legal authority to manage construction |
-
 Here's a breakdown of what you're actually looking at:
 
 | Credential | Who Holds It | Experience Required | Exam | What It Signals |
 |---|---|---|---|---|
-| NABCEP PVIP | Individual | Yes (58+ field hours) | Yes, proctored | Advanced technical competence |
+| NABCEP PVIP | Individual | Yes (58 hours of advanced training plus install experience) | Yes, proctored | Advanced technical competence |
 | NABCEP PV Associate | Individual | No | Yes | Basic education, early career |
 | NABCEP Company Accreditation | Company | Employs certified staff | N/A | Company-level quality commitment |
 | State Electrical License | Individual | Varies by state | Yes | Legal authority to do electrical work |
