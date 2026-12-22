@@ -41,6 +41,8 @@ Nobody wants to answer this directly, because sometimes the honest answer is no.
 
 Bigger isn't better. The goal is matching your system output to what you actually use, not cramming as many panels as your roof can hold.
 
+![A suburban house with solar panels on the roof and a homeowner looking up from the driveway](/img/heroes/z2-solar-panels-for-existing-homes.jpg)
+
 Pull the last 12 months of electric bills. Add them up. Say you used 14,400 kWh over the year (roughly the U.S. residential average). Divide by 365. You're at about 39 kWh per day.
 
 Now apply a production factor. NREL maintains solar resource data across the entire country through their PVWatts calculator. You plug in your location, system size, roof tilt, and orientation, and it spits back a realistic annual production estimate based on decades of actual weather data. In Phoenix, a 1 kW system facing south might produce around 1,800 kWh yearly. In Seattle, that same 1 kW produces 1,000 kWh. These aren't guesses.

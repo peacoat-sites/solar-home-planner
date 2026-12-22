@@ -48,6 +48,8 @@ The devil is in the contract terms. The things that most often sting subscribers
 
 Minnesota was actually the first state to pass a community solar statute, back in 2013, and its program is still one of the best-run in the country. New York's NY-Sun program has the highest subscriber count largely because utilities there are mandated to facilitate enrollment. Illinois launched its Community Renewable Energy Act (CREA) program in 2022 and has been playing catch-up fast.
 
+![A community solar field beside a small neighborhood of houses](/img/heroes/z2-shared-solar-program-sign-up.jpg)
+
 If you're in a state without a formal shared solar program, it doesn't mean you have no options. Some utilities run their own opt-in green tariff programs that function similarly. Xcel Energy's Renewable*Connect is one example. They're usually less savings-focused and more about matching your consumption with renewable generation on paper, but they exist and they're real.
 
 | State | Typical savings | Average contract length | Exit penalty | Income-targeted program? |

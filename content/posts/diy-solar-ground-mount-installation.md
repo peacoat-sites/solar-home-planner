@@ -46,6 +46,8 @@ For racking, IronRidge and Unirac are the two brands most often seen on resident
 
 Expect any inspector to ask for documentation before approving a ground mount. The Solar Energy Industries Association [notes that local permitting is one of the top cost drivers](https://www.seia.org/) for residential solar, so budget time and money for it, and gather your paperwork before you apply.
 
+![A ground mounted row of solar panels in a grassy backyard beside a garden shed](/img/heroes/z2-diy-solar-ground-mount-installation.jpg)
+
 Here's what you'll typically need:
 
 - A site plan showing the array's location relative to property lines, structures, and easements

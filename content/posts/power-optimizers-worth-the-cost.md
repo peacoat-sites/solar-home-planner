@@ -44,6 +44,8 @@ This is meaningfully different from a microinverter (Enphase IQ8, for example), 
 
 EnergySage's market data currently puts the national average optimizer system cost at about $3.20–$3.50/watt installed, versus $2.70–$3.10/watt for a comparable string system without optimizers. On a 8 kW install, that's a $1,600–$3,200 premium. You're going to need a real production gain, or a real risk factor, to justify that.
 
+![A small black electronic box mounted under the edge of a solar panel](/img/heroes/z2-power-optimizers-worth-the-cost.jpg)
+
 Here's where it gets interesting. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has published modeling showing that in partial-shade scenarios, module-level power electronics (MLPEs, which include both optimizers and microinverters) can recover 8 to 25% of annual production compared to a string inverter without any shade mitigation. On an 8 kW system producing around 10,000 kWh/year at $0.15/kWh, that's $120 to $375 back in your pocket annually. At the low end of that shade impact, your optimizer premium pays back in roughly 8 years. At the high end, under 5 years.
 
 The wrinkle: that 8–25% range is wide because it depends entirely on your specific shading profile. For example, a system where a palm tree hits one panel for about 40 minutes each morning may see almost no measurable difference in annual production from optimizers. But a house with a mature oak creating intermittent coverage across three panels for four hours a day would see a different outcome.

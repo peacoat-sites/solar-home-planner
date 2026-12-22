@@ -52,6 +52,8 @@ EnergySage's market data consistently shows off-grid quotes running 40-60% highe
 
 Think of an off-grid system as six distinct line items. Every installer should be able to quote you each one separately. If they can't, find a different installer.
 
+![A small white cabin with solar panels on its roof in an open field](/img/heroes/z2-off-grid-solar-system-cost-breakdown.jpg)
+
 **1. Solar Panels: $0.80-$1.50 per watt**
 
 Panels are actually the cheapest part per watt. A 10 kW array of quality tier-1 panels (Qcells, REC, Jinko, Canadian Solar) runs $8,000-$15,000 for equipment alone. Off-grid systems often need oversized arrays because you're charging batteries in addition to running loads. Count on sizing your array 20-30% larger than your daily consumption would suggest.

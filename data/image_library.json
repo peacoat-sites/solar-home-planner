@@ -1,46 +1,951 @@
 [
-{"file": "11644973.jpg", "topics": ["How Bifacial Solar Panels Boost Your System's Power"]},
-{"file": "12284244.jpg", "topics": ["Solar Lease vs PPA vs Prepaid Lease: The New Math in 2026"]},
-{"file": "14384695.jpg", "topics": ["Install Your Own Solar Panels: A Homeowner's Guide"]},
-{"file": "14614021.jpg", "topics": ["Free Solar Programs For Low-Income Homeowners"]},
-{"file": "15751141.jpg", "topics": ["The Best Solar Panel Brands for Your Home"]},
-{"file": "18012555.jpg", "topics": ["Community Solar vs Rooftop Solar: Which Fits Your Home"]},
-{"file": "27873610.jpg", "topics": ["Hail Damage to Solar Panels: File Your Insurance Claim"]},
-{"file": "3639037.jpg", "topics": ["Keep Your Lights On: Solar Backup Power During Outages"]},
-{"file": "37177070.jpg", "topics": ["Battery Storage Sizing: The Off-Grid Home Guide"]},
-{"file": "37372077.jpg", "topics": ["Solar Panels Last Longer Than You Think"]},
-{"file": "37860727.jpg", "topics": ["Microinverter vs String Inverter: Which Solar Setup Wins"]},
-{"file": "4254161.jpg", "topics": ["Stop Solar Panel Hot Spots Before They Kill Efficiency"]},
-{"file": "4320449.jpg", "topics": ["Your HOA Can't Block Solar Panels: Here's Why"]},
-{"file": "4320475.jpg", "topics": ["Size Your Solar System for EV Charging Right"]},
-{"file": "5322775.jpg", "topics": ["The Bare Minimum: What Off-Grid Solar Really Needs"]},
-{"file": "5987512.jpg", "topics": ["Do Solar Panels Work in Winter? What You Need to Know"]},
-{"file": "6814524.jpg", "alt": "Two business professionals shake hands across a wooden desk in a modern office conference room", "tags": ["handshake", "business", "meeting", "office", "agreement", "partnership", "negotiation", "corporate"], "topics": ["Best Roof Type for Solar Panels: Material by Material"]},
-{"file": "6876535.jpg", "alt": "Large-scale solar panel array installed in a rural landscape under blue sky", "tags": ["solar energy", "renewable energy", "photovoltaic panels", "sustainability", "green technology", "power generation", "agriculture"], "topics": ["Monocrystalline vs Polycrystalline Panels: Efficiency Facts"]},
-{"file": "6961088.jpg", "alt": "Workers in yellow vests maintain solar panels on industrial rooftop installation", "tags": ["solar energy", "renewable energy", "solar panels", "maintenance", "workers", "sustainability", "power generation"], "topics": ["What Size Solar System Does a 2,000 Sq Ft House Need"]},
-{"file": "7054517.jpg", "alt": "Person writing or signing a document with a blue pen at a desk", "tags": ["writing", "document", "contract", "signature", "paperwork", "pen", "desk", "business"], "topics": ["Decode Your Solar Proposal: A Buyer's Guide"]},
-{"file": "7255270.jpg", "alt": "Two businessmen discuss a whiteboard diagram in a modern office with city views", "tags": ["business", "meeting", "strategy", "planning", "collaboration", "office", "presentation", "teamwork"]},
-{"file": "7255382.jpg", "alt": "Two business professionals discuss strategy at a whiteboard in a modern office", "tags": ["business meeting", "whiteboard", "office", "teamwork", "strategy", "presentation", "planning", "professionals"], "topics": ["Find Your Best Solar Company: 5 Key Questions To Ask"]},
-{"file": "7434654.jpg", "alt": "White sedan parked in front of a large Victorian-style home with green and cream trim", "tags": ["architecture", "victorian house", "residential street", "automobile", "new england", "urban neighborhood"]},
-{"file": "7562475.jpg", "alt": "Olive branch with green and dark ripening olives hanging from tree with blurred background", "tags": ["olives", "olive tree", "agriculture", "fruit", "harvest", "Mediterranean", "food production", "nature"]},
-{"file": "7654168.jpg", "alt": "Three business professionals collaborate at a wooden desk in a modern office workspace", "tags": ["teamwork", "office", "collaboration", "professionals", "workplace", "business", "meeting", "startup"]},
-{"file": "7693200.jpg", "alt": "Two professionals review architectural blueprints and design plans at a table together", "tags": ["architecture", "blueprint", "collaboration", "business", "planning", "design", "meeting", "teamwork"], "topics": ["Flat Roof Solar: Installation Guide for Homeowners"]},
-{"file": "7693231.jpg", "alt": "Team members collaborate on design sketches and wireframes at a white desk workspace", "tags": ["collaboration", "design", "sketching", "teamwork", "workplace", "creative process", "planning", "prototyping"], "topics": ["Solar for Homes With Trees and Shade: What to Know"]},
-{"file": "7693699.jpg", "alt": "Business professionals review financial data and charts at a modern office table", "tags": ["business", "finance", "teamwork", "data analysis", "office", "meeting", "laptop", "charts"]},
-{"file": "7693743.jpg", "alt": "Business professionals collaborate on tablet and documents at white desk workspace", "tags": ["teamwork", "business meeting", "tablet", "collaboration", "office", "technology", "planning", "professionals"], "topics": ["Solar Home Planner: Plan Your Installation in Minutes"]},
-{"file": "8312917.jpg", "alt": "Aerial view of rooftop with solar panels installed on white building surface", "tags": ["solar panels", "renewable energy", "rooftop", "sustainability", "aerial photography", "green technology", "installation"], "topics": ["How Often Should You Clean Solar Panels?"]},
-{"file": "8782730.jpg", "alt": "Aerial view of a large commercial rooftop covered with numerous solar panels", "tags": ["solar panels", "renewable energy", "rooftop installation", "sustainability", "aerial view", "commercial building", "photovoltaic", "green energy"]},
-{"file": "8853500.jpg", "alt": "Worker in yellow gloves installs solar panel on rooftop in bright daylight", "tags": ["solar energy", "renewable energy", "installation", "worker", "safety gloves", "panels", "sustainability", "construction"]},
-{"file": "8853536.jpg", "alt": "Two construction workers install solar panels on rooftop in urban industrial setting", "tags": ["solar energy", "renewable energy", "construction", "workers", "installation", "sustainability", "rooftop", "safety"], "topics": ["Fix Your Solar Inverter: Common Problems and Solutions"]},
-{"file": "9229395.jpg", "alt": "Aerial view of agricultural fields with alternating crop rows and fallow strips", "tags": ["agriculture", "farming", "crops", "aerial photography", "land use", "rows", "cultivation"], "topics": ["Cracked Solar Panel? Here's What To Do Next"]},
-{"file": "9638475.jpg", "alt": "Aerial view of residential houses with solar panels along a coastal street", "tags": ["solar energy", "suburban homes", "aerial photography", "renewable energy", "residential development", "coastal property", "rooftop solar"], "topics": ["North Facing Solar Panels: How Much Power Do They Generate?"]},
-{"file": "9799762.jpg", "alt": "Solar panels mounted on metal structures in a sunny outdoor setting with palm trees", "tags": ["solar energy", "renewable energy", "photovoltaic panels", "sustainability", "green technology", "installation"], "topics": ["Why Is My Solar Production Low Today? Common Causes"]},
-{"file": "9800005.jpg", "alt": "Aerial view of a large warehouse or industrial facility beside a busy multi-lane freeway", "tags": ["warehouse", "industrial", "freeway", "logistics", "infrastructure", "aerial", "facility", "commerce"]},
-{"file": "9800008.jpg", "alt": "White vehicle parked under solar panel canopy structure in sunny outdoor setting", "tags": ["solar energy", "renewable energy", "electric vehicle", "carport", "sustainability", "clean technology", "parking structure"], "topics": ["How Long Until Solar Panels Pay For Themselves"]},
-{"file": "9875421.jpg", "alt": "Solar panel mounted on terracotta roof tiles with trees in background", "tags": ["solar energy", "renewable energy", "rooftop installation", "photovoltaic", "sustainability", "green technology"], "topics": ["Battery Backup vs. Generator: Which Powers Your Home"]},
-{"file": "9875439.jpg", "alt": "Solar panel installed on wooden logs in a backyard garden setting", "tags": ["solar energy", "renewable energy", "solar panel", "backyard", "sustainable living", "green technology"], "topics": ["Solar Batteries Hit Record Attach Rates as Federal Credit Disappears"]},
-{"file": "9875442.jpg", "alt": "Solar panels installed on residential rooftop with tropical vegetation and house visible", "tags": ["solar energy", "renewable energy", "solar panels", "residential", "sustainability", "rooftop installation", "green energy", "home improvement"], "topics": ["Why Your Electric Bill Is Still High With Solar Panels"]},
-{"file": "9875443.jpg", "alt": "Workers in safety gear install a large solar panel outdoors in daylight", "tags": ["solar energy", "renewable energy", "installation", "workers", "sustainability", "construction", "photovoltaic", "green technology"]},
-{"file": "9875445.jpg", "alt": "Solar panel installed on a residential roof with clay tiles in a sunny outdoor setting", "tags": ["solar energy", "renewable energy", "photovoltaic panel", "rooftop installation", "sustainable power", "home energy", "alternative energy"]},
-{"file": "9875681.jpg", "alt": "Aerial view of sprawling suburban residential neighborhood with single-family homes and tree-lined streets", "tags": ["suburban development", "residential neighborhood", "aerial photography", "housing", "urban sprawl", "real estate", "community planning"]}
+ {
+  "file": "11644973.jpg",
+  "topics": [
+   "How Bifacial Solar Panels Boost Your System's Power"
+  ]
+ },
+ {
+  "file": "12284244.jpg",
+  "topics": [
+   "Solar Lease vs PPA vs Prepaid Lease: The New Math in 2026"
+  ]
+ },
+ {
+  "file": "14384695.jpg",
+  "topics": [
+   "Install Your Own Solar Panels: A Homeowner's Guide"
+  ]
+ },
+ {
+  "file": "14614021.jpg",
+  "topics": [
+   "Free Solar Programs For Low-Income Homeowners"
+  ]
+ },
+ {
+  "file": "15751141.jpg",
+  "topics": [
+   "The Best Solar Panel Brands for Your Home"
+  ]
+ },
+ {
+  "file": "18012555.jpg",
+  "topics": [
+   "Community Solar vs Rooftop Solar: Which Fits Your Home"
+  ]
+ },
+ {
+  "file": "27873610.jpg",
+  "topics": [
+   "Hail Damage to Solar Panels: File Your Insurance Claim"
+  ]
+ },
+ {
+  "file": "3639037.jpg",
+  "topics": [
+   "Keep Your Lights On: Solar Backup Power During Outages"
+  ]
+ },
+ {
+  "file": "37177070.jpg",
+  "topics": [
+   "Battery Storage Sizing: The Off-Grid Home Guide"
+  ]
+ },
+ {
+  "file": "37372077.jpg",
+  "topics": [
+   "Solar Panels Last Longer Than You Think"
+  ]
+ },
+ {
+  "file": "37860727.jpg",
+  "topics": [
+   "Microinverter vs String Inverter: Which Solar Setup Wins"
+  ]
+ },
+ {
+  "file": "4254161.jpg",
+  "topics": [
+   "Stop Solar Panel Hot Spots Before They Kill Efficiency"
+  ]
+ },
+ {
+  "file": "4320449.jpg",
+  "topics": [
+   "Your HOA Can't Block Solar Panels: Here's Why"
+  ]
+ },
+ {
+  "file": "4320475.jpg",
+  "topics": [
+   "Size Your Solar System for EV Charging Right"
+  ]
+ },
+ {
+  "file": "5322775.jpg",
+  "topics": [
+   "The Bare Minimum: What Off-Grid Solar Really Needs"
+  ]
+ },
+ {
+  "file": "5987512.jpg",
+  "topics": [
+   "Do Solar Panels Work in Winter? What You Need to Know"
+  ]
+ },
+ {
+  "file": "6814524.jpg",
+  "alt": "Two business professionals shake hands across a wooden desk in a modern office conference room",
+  "tags": [
+   "handshake",
+   "business",
+   "meeting",
+   "office",
+   "agreement",
+   "partnership",
+   "negotiation",
+   "corporate"
+  ],
+  "topics": [
+   "Best Roof Type for Solar Panels: Material by Material"
+  ]
+ },
+ {
+  "file": "6876535.jpg",
+  "alt": "Large-scale solar panel array installed in a rural landscape under blue sky",
+  "tags": [
+   "solar energy",
+   "renewable energy",
+   "photovoltaic panels",
+   "sustainability",
+   "green technology",
+   "power generation",
+   "agriculture"
+  ],
+  "topics": [
+   "Monocrystalline vs Polycrystalline Panels: Efficiency Facts"
+  ]
+ },
+ {
+  "file": "6961088.jpg",
+  "alt": "Workers in yellow vests maintain solar panels on industrial rooftop installation",
+  "tags": [
+   "solar energy",
+   "renewable energy",
+   "solar panels",
+   "maintenance",
+   "workers",
+   "sustainability",
+   "power generation"
+  ],
+  "topics": [
+   "What Size Solar System Does a 2,000 Sq Ft House Need"
+  ]
+ },
+ {
+  "file": "7054517.jpg",
+  "alt": "Person writing or signing a document with a blue pen at a desk",
+  "tags": [
+   "writing",
+   "document",
+   "contract",
+   "signature",
+   "paperwork",
+   "pen",
+   "desk",
+   "business"
+  ],
+  "topics": [
+   "Decode Your Solar Proposal: A Buyer's Guide"
+  ]
+ },
+ {
+  "file": "7255270.jpg",
+  "alt": "Two businessmen discuss a whiteboard diagram in a modern office with city views",
+  "tags": [
+   "business",
+   "meeting",
+   "strategy",
+   "planning",
+   "collaboration",
+   "office",
+   "presentation",
+   "teamwork"
+  ]
+ },
+ {
+  "file": "7255382.jpg",
+  "alt": "Two business professionals discuss strategy at a whiteboard in a modern office",
+  "tags": [
+   "business meeting",
+   "whiteboard",
+   "office",
+   "teamwork",
+   "strategy",
+   "presentation",
+   "planning",
+   "professionals"
+  ],
+  "topics": [
+   "Find Your Best Solar Company: 5 Key Questions To Ask"
+  ]
+ },
+ {
+  "file": "7434654.jpg",
+  "alt": "White sedan parked in front of a large Victorian-style home with green and cream trim",
+  "tags": [
+   "architecture",
+   "victorian house",
+   "residential street",
+   "automobile",
+   "new england",
+   "urban neighborhood"
+  ]
+ },
+ {
+  "file": "7562475.jpg",
+  "alt": "Olive branch with green and dark ripening olives hanging from tree with blurred background",
+  "tags": [
+   "olives",
+   "olive tree",
+   "agriculture",
+   "fruit",
+   "harvest",
+   "Mediterranean",
+   "food production",
+   "nature"
+  ]
+ },
+ {
+  "file": "7654168.jpg",
+  "alt": "Three business professionals collaborate at a wooden desk in a modern office workspace",
+  "tags": [
+   "teamwork",
+   "office",
+   "collaboration",
+   "professionals",
+   "workplace",
+   "business",
+   "meeting",
+   "startup"
+  ]
+ },
+ {
+  "file": "7693200.jpg",
+  "alt": "Two professionals review architectural blueprints and design plans at a table together",
+  "tags": [
+   "architecture",
+   "blueprint",
+   "collaboration",
+   "business",
+   "planning",
+   "design",
+   "meeting",
+   "teamwork"
+  ],
+  "topics": [
+   "Flat Roof Solar: Installation Guide for Homeowners"
+  ]
+ },
+ {
+  "file": "7693231.jpg",
+  "alt": "Team members collaborate on design sketches and wireframes at a white desk workspace",
+  "tags": [
+   "collaboration",
+   "design",
+   "sketching",
+   "teamwork",
+   "workplace",
+   "creative process",
+   "planning",
+   "prototyping"
+  ],
+  "topics": [
+   "Solar for Homes With Trees and Shade: What to Know"
+  ]
+ },
+ {
+  "file": "7693699.jpg",
+  "alt": "Business professionals review financial data and charts at a modern office table",
+  "tags": [
+   "business",
+   "finance",
+   "teamwork",
+   "data analysis",
+   "office",
+   "meeting",
+   "laptop",
+   "charts"
+  ]
+ },
+ {
+  "file": "7693743.jpg",
+  "alt": "Business professionals collaborate on tablet and documents at white desk workspace",
+  "tags": [
+   "teamwork",
+   "business meeting",
+   "tablet",
+   "collaboration",
+   "office",
+   "technology",
+   "planning",
+   "professionals"
+  ],
+  "topics": [
+   "Solar Home Planner: Plan Your Installation in Minutes"
+  ]
+ },
+ {
+  "file": "8312917.jpg",
+  "alt": "Aerial view of rooftop with solar panels installed on white building surface",
+  "tags": [
+   "solar panels",
+   "renewable energy",
+   "rooftop",
+   "sustainability",
+   "aerial photography",
+   "green technology",
+   "installation"
+  ],
+  "topics": [
+   "How Often Should You Clean Solar Panels?"
+  ]
+ },
+ {
+  "file": "8782730.jpg",
+  "alt": "Aerial view of a large commercial rooftop covered with numerous solar panels",
+  "tags": [
+   "solar panels",
+   "renewable energy",
+   "rooftop installation",
+   "sustainability",
+   "aerial view",
+   "commercial building",
+   "photovoltaic",
+   "green energy"
+  ]
+ },
+ {
+  "file": "8853500.jpg",
+  "alt": "Worker in yellow gloves installs solar panel on rooftop in bright daylight",
+  "tags": [
+   "solar energy",
+   "renewable energy",
+   "installation",
+   "worker",
+   "safety gloves",
+   "panels",
+   "sustainability",
+   "construction"
+  ]
+ },
+ {
+  "file": "8853536.jpg",
+  "alt": "Two construction workers install solar panels on rooftop in urban industrial setting",
+  "tags": [
+   "solar energy",
+   "renewable energy",
+   "construction",
+   "workers",
+   "installation",
+   "sustainability",
+   "rooftop",
+   "safety"
+  ],
+  "topics": [
+   "Fix Your Solar Inverter: Common Problems and Solutions"
+  ]
+ },
+ {
+  "file": "9229395.jpg",
+  "alt": "Aerial view of agricultural fields with alternating crop rows and fallow strips",
+  "tags": [
+   "agriculture",
+   "farming",
+   "crops",
+   "aerial photography",
+   "land use",
+   "rows",
+   "cultivation"
+  ],
+  "topics": [
+   "Cracked Solar Panel? Here's What To Do Next"
+  ]
+ },
+ {
+  "file": "9638475.jpg",
+  "alt": "Aerial view of residential houses with solar panels along a coastal street",
+  "tags": [
+   "solar energy",
+   "suburban homes",
+   "aerial photography",
+   "renewable energy",
+   "residential development",
+   "coastal property",
+   "rooftop solar"
+  ],
+  "topics": [
+   "North Facing Solar Panels: How Much Power Do They Generate?"
+  ]
+ },
+ {
+  "file": "9799762.jpg",
+  "alt": "Solar panels mounted on metal structures in a sunny outdoor setting with palm trees",
+  "tags": [
+   "solar energy",
+   "renewable energy",
+   "photovoltaic panels",
+   "sustainability",
+   "green technology",
+   "installation"
+  ],
+  "topics": [
+   "Why Is My Solar Production Low Today? Common Causes"
+  ]
+ },
+ {
+  "file": "9800005.jpg",
+  "alt": "Aerial view of a large warehouse or industrial facility beside a busy multi-lane freeway",
+  "tags": [
+   "warehouse",
+   "industrial",
+   "freeway",
+   "logistics",
+   "infrastructure",
+   "aerial",
+   "facility",
+   "commerce"
+  ]
+ },
+ {
+  "file": "9800008.jpg",
+  "alt": "White vehicle parked under solar panel canopy structure in sunny outdoor setting",
+  "tags": [
+   "solar energy",
+   "renewable energy",
+   "electric vehicle",
+   "carport",
+   "sustainability",
+   "clean technology",
+   "parking structure"
+  ],
+  "topics": [
+   "How Long Until Solar Panels Pay For Themselves"
+  ]
+ },
+ {
+  "file": "9875421.jpg",
+  "alt": "Solar panel mounted on terracotta roof tiles with trees in background",
+  "tags": [
+   "solar energy",
+   "renewable energy",
+   "rooftop installation",
+   "photovoltaic",
+   "sustainability",
+   "green technology"
+  ],
+  "topics": [
+   "Battery Backup vs. Generator: Which Powers Your Home"
+  ]
+ },
+ {
+  "file": "9875439.jpg",
+  "alt": "Solar panel installed on wooden logs in a backyard garden setting",
+  "tags": [
+   "solar energy",
+   "renewable energy",
+   "solar panel",
+   "backyard",
+   "sustainable living",
+   "green technology"
+  ],
+  "topics": [
+   "Solar Batteries Hit Record Attach Rates as Federal Credit Disappears"
+  ]
+ },
+ {
+  "file": "9875442.jpg",
+  "alt": "Solar panels installed on residential rooftop with tropical vegetation and house visible",
+  "tags": [
+   "solar energy",
+   "renewable energy",
+   "solar panels",
+   "residential",
+   "sustainability",
+   "rooftop installation",
+   "green energy",
+   "home improvement"
+  ],
+  "topics": [
+   "Why Your Electric Bill Is Still High With Solar Panels"
+  ]
+ },
+ {
+  "file": "9875443.jpg",
+  "alt": "Workers in safety gear install a large solar panel outdoors in daylight",
+  "tags": [
+   "solar energy",
+   "renewable energy",
+   "installation",
+   "workers",
+   "sustainability",
+   "construction",
+   "photovoltaic",
+   "green technology"
+  ]
+ },
+ {
+  "file": "9875445.jpg",
+  "alt": "Solar panel installed on a residential roof with clay tiles in a sunny outdoor setting",
+  "tags": [
+   "solar energy",
+   "renewable energy",
+   "photovoltaic panel",
+   "rooftop installation",
+   "sustainable power",
+   "home energy",
+   "alternative energy"
+  ]
+ },
+ {
+  "file": "9875681.jpg",
+  "alt": "Aerial view of sprawling suburban residential neighborhood with single-family homes and tree-lined streets",
+  "tags": [
+   "suburban development",
+   "residential neighborhood",
+   "aerial photography",
+   "housing",
+   "urban sprawl",
+   "real estate",
+   "community planning"
+  ]
+ },
+ {
+  "file": "zl-solar-panels-on-the-asphalt-shingle-roof-of-a.jpg",
+  "alt": "Solar panels on the asphalt shingle roof of a suburban house",
+  "tags": [
+   "solar",
+   "panels",
+   "roof",
+   "home",
+   "worth",
+   "it"
+  ]
+ },
+ {
+  "file": "zl-a-close-view-of-solar-panel-mounting-rails-attached.jpg",
+  "alt": "A close view of solar panel mounting rails attached to roof shingles",
+  "tags": [
+   "roof",
+   "mounting",
+   "rail",
+   "installation",
+   "damage",
+   "protect"
+  ]
+ },
+ {
+  "file": "zl-an-older-roof-with-worn-shingles-beside-a-ladder.jpg",
+  "alt": "A ladder leaning on an older shingle roof",
+  "tags": [
+   "roof",
+   "age",
+   "condition",
+   "replace",
+   "suitable",
+   "old"
+  ]
+ },
+ {
+  "file": "zl-a-steep-slate-roof-on-a-historic-brick-house.jpg",
+  "alt": "A steep slate roof on an old brick house",
+  "tags": [
+   "historic",
+   "home",
+   "restrictions",
+   "roof"
+  ]
+ },
+ {
+  "file": "zl-a-row-of-townhouses-with-solar-panels-on-their.jpg",
+  "alt": "A row of townhouses with solar panels on their roofs",
+  "tags": [
+   "townhouse",
+   "hoa",
+   "row",
+   "homes",
+   "condo"
+  ]
+ },
+ {
+  "file": "zl-a-large-modern-house-with-a-wide-roof-full.jpg",
+  "alt": "A large modern house with a wide roof full of solar panels",
+  "tags": [
+   "large",
+   "home",
+   "system",
+   "size",
+   "big",
+   "house"
+  ]
+ },
+ {
+  "file": "zl-an-apartment-building-balcony-with-two-small-solar-panels.jpg",
+  "alt": "An apartment building balcony with two small solar panels on the railing",
+  "tags": [
+   "apartment",
+   "renter",
+   "balcony",
+   "plug",
+   "in",
+   "small"
+  ]
+ },
+ {
+  "file": "zl-a-small-rental-duplex-with-solar-panels-and-a.jpg",
+  "alt": "A small house with solar panels and a front lawn",
+  "tags": [
+   "rental",
+   "property",
+   "landlord",
+   "duplex",
+   "renter"
+  ]
+ },
+ {
+  "file": "zl-a-neighborhood-street-of-matching-houses-with-solar-panels.jpg",
+  "alt": "A neighborhood street of matching houses with solar panels on one roof",
+  "tags": [
+   "hoa",
+   "approval",
+   "neighborhood",
+   "deed",
+   "restrictions"
+  ]
+ },
+ {
+  "file": "zl-a-portable-power-station-beside-a-folding-solar-panel.jpg",
+  "alt": "A portable power station beside a folding solar panel on grass",
+  "tags": [
+   "portable",
+   "battery",
+   "backup",
+   "generator",
+   "diy"
+  ]
+ },
+ {
+  "file": "zl-a-white-propane-tank-beside-a-house-with-solar.jpg",
+  "alt": "A white propane tank beside a house with solar panels",
+  "tags": [
+   "propane",
+   "generator",
+   "hybrid",
+   "backup",
+   "system"
+  ]
+ },
+ {
+  "file": "zl-a-living-room-lit-by-a-lamp-during-a.jpg",
+  "alt": "A living room lit by a lamp with a dark sky outside",
+  "tags": [
+   "outage",
+   "backup",
+   "power",
+   "storm",
+   "hurricane",
+   "preparedness"
+  ]
+ },
+ {
+  "file": "zl-palm-trees-bending-in-the-wind-beside-a-sturdy.jpg",
+  "alt": "Palm trees beside a house with solar panels",
+  "tags": [
+   "hurricane",
+   "wind",
+   "storm",
+   "preparedness",
+   "fema"
+  ]
+ },
+ {
+  "file": "zl-hail-stones-scattered-on-grass-beside-a-solar-panel.jpg",
+  "alt": "Hail stones scattered on grass beside a solar panel",
+  "tags": [
+   "hail",
+   "damage",
+   "weather",
+   "inspect"
+  ]
+ },
+ {
+  "file": "zl-a-dusty-solar-panel-with-one-wiped-clean-strip.jpg",
+  "alt": "A solar panel with a patch of dust and pollen",
+  "tags": [
+   "dirty",
+   "dust",
+   "cleaning",
+   "output",
+   "less",
+   "production"
+  ]
+ },
+ {
+  "file": "zl-a-soft-brush-and-a-hose-rinsing-a-solar.jpg",
+  "alt": "A soft brush scrubbing a solar panel",
+  "tags": [
+   "cleaning",
+   "maintenance",
+   "maximize",
+   "output",
+   "wash"
+  ]
+ },
+ {
+  "file": "zl-tree-shade-falling-across-half-of-a-rooftop-solar.jpg",
+  "alt": "A leafy branch lying on a rooftop solar array",
+  "tags": [
+   "shade",
+   "shading",
+   "trees",
+   "production",
+   "less",
+   "output"
+  ]
+ },
+ {
+  "file": "zl-an-electric-utility-meter-on-the-outside-wall-of.jpg",
+  "alt": "An electric utility meter on the outside wall of a house",
+  "tags": [
+   "utility",
+   "meter",
+   "net",
+   "metering",
+   "bill",
+   "excess",
+   "power"
+  ]
+ },
+ {
+  "file": "zl-tall-power-lines-crossing-a-field-at-sunset.jpg",
+  "alt": "Tall power lines crossing a field at sunset",
+  "tags": [
+   "grid",
+   "utility",
+   "interconnection",
+   "excess",
+   "power",
+   "export"
+  ]
+ },
+ {
+  "file": "zl-a-multimeter-resting-beside-solar-connectors-on-a-table.jpg",
+  "alt": "A multimeter resting beside solar connectors on a table",
+  "tags": [
+   "test",
+   "check",
+   "working",
+   "multimeter",
+   "troubleshooting"
+  ]
+ },
+ {
+  "file": "zl-rolled-house-plans-a-pencil-and-a-hard-hat.jpg",
+  "alt": "Rolled house plans, a pencil and a hard hat on a table",
+  "tags": [
+   "permit",
+   "plans",
+   "drawings",
+   "city",
+   "fees",
+   "design"
+  ]
+ },
+ {
+  "file": "zl-a-clipboard-and-a-hard-hat-resting-on-a.jpg",
+  "alt": "A clipboard and a hard hat resting on a truck hood in front of a house",
+  "tags": [
+   "inspection",
+   "inspector",
+   "checklist",
+   "visit"
+  ]
+ },
+ {
+  "file": "zl-a-white-work-van-with-a-ladder-rack-parked.jpg",
+  "alt": "A white work van with a ladder rack parked at a house",
+  "tags": [
+   "installer",
+   "company",
+   "contractor",
+   "compare",
+   "bids"
+  ]
+ },
+ {
+  "file": "zl-safety-harness-gloves-and-rope-laid-out-on-a.jpg",
+  "alt": "A safety harness, gloves and rope laid out on a ledge",
+  "tags": [
+   "safety",
+   "harness",
+   "diy",
+   "fall",
+   "protection",
+   "tips"
+  ]
+ },
+ {
+  "file": "zl-a-drill-torque-wrench-and-mounting-clamps-on-a.jpg",
+  "alt": "A drill, torque wrench and mounting clamps on a tarp",
+  "tags": [
+   "diy",
+   "tools",
+   "install",
+   "mounting",
+   "hardware"
+  ]
+ },
+ {
+  "file": "zl-a-calculator-coins-and-a-small-model-house-on.jpg",
+  "alt": "A calculator, coins and a small model house on a desk",
+  "tags": [
+   "payback",
+   "savings",
+   "return",
+   "investment",
+   "cost",
+   "loan"
+  ]
+ },
+ {
+  "file": "zl-a-tablet-leaning-on-a-kitchen-counter-with-simple.jpg",
+  "alt": "A tablet standing on a counter",
+  "tags": [
+   "monitoring",
+   "app",
+   "production",
+   "data",
+   "track",
+   "savings"
+  ]
+ },
+ {
+  "file": "zl-a-smart-thermostat-on-a-hallway-wall.jpg",
+  "alt": "A smart thermostat on a wall",
+  "tags": [
+   "energy",
+   "management",
+   "system",
+   "smart",
+   "home",
+   "usage"
+  ]
+ },
+ {
+  "file": "zl-an-electric-car-charging-under-a-wooden-solar-carport.jpg",
+  "alt": "An electric car charging under a wooden solar carport",
+  "tags": [
+   "solar",
+   "carport",
+   "ev",
+   "charging",
+   "car"
+  ]
+ },
+ {
+  "file": "zl-a-charging-cable-plugged-into-a-car-at-night.jpg",
+  "alt": "A charging cable plugged into an electric car in front of a house",
+  "tags": [
+   "ev",
+   "charging",
+   "off",
+   "peak",
+   "night",
+   "vehicle",
+   "v2h"
+  ]
+ },
+ {
+  "file": "zl-a-dry-sunny-california-hillside-neighborhood-with-solar-roofs.jpg",
+  "alt": "A dry sunny California hillside neighborhood with solar roofs",
+  "tags": [
+   "california",
+   "nem",
+   "state",
+   "incentives",
+   "rules"
+  ]
+ },
+ {
+  "file": "zl-a-wall-mounted-solar-inverter-with-neat-conduit-in.jpg",
+  "alt": "A white solar inverter box with a small screen mounted on a garage wall with neat grey conduit pipes",
+  "tags": [
+   "inverter",
+   "string",
+   "wiring",
+   "troubleshooting",
+   "not",
+   "working"
+  ]
+ },
+ {
+  "file": "zl-two-black-home-batteries-mounted-side-by-side-on.jpg",
+  "alt": "Two white home energy storage cabinets on a garage wall",
+  "tags": [
+   "battery",
+   "storage",
+   "backup",
+   "whole",
+   "home",
+   "capacity"
+  ]
+ },
+ {
+  "file": "zl-coils-of-black-and-red-solar-cable-with-connectors.jpg",
+  "alt": "Coiled black solar cable and coiled red solar cable side by side on a wooden workbench with wire cutters",
+  "tags": [
+   "wiring",
+   "diagram",
+   "cable",
+   "connectors",
+   "diy"
+  ]
+ },
+ {
+  "file": "zl-three-blank-folders-side-by-side-with-a-calculator.jpg",
+  "alt": "Three blank paper proposals laid side by side on a wooden desk with a calculator and a pen",
+  "tags": [
+   "quotes",
+   "bids",
+   "compare",
+   "proposal",
+   "financing"
+  ]
+ },
+ {
+  "file": "zl-a-blank-document-with-a-pen-and-house-keys.jpg",
+  "alt": "A contract on a wooden desk with a pen and a set of house keys",
+  "tags": [
+   "lease",
+   "contract",
+   "agreement",
+   "ppa",
+   "warranty",
+   "sign"
+  ]
+ },
+ {
+  "file": "zl-a-white-refrigerator-in-a-sunny-kitchen.jpg",
+  "alt": "A plain white refrigerator standing in a bright kitchen between white cabinets",
+  "tags": [
+   "refrigerator",
+   "appliances",
+   "how",
+   "many",
+   "panels",
+   "run"
+  ]
+ }
 ]

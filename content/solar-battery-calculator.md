@@ -9,7 +9,8 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 categories: ["Off-Grid & Backup Power"]
 tags: ["battery storage", "home backup"]
-image: "/img/heroes/37177070.jpg"
+image: "/img/heroes/z-solar-battery-calculator.jpg"
+image_alt: "A white home battery unit mounted on the wall of a clean garage beside a solar inverter"
 ---
 
 Adding battery storage to a solar system changes what solar can do for you. Instead of exporting excess power to the grid and buying it back at night, a battery lets you store that energy at home and use it when the sun is not shining, or when the grid goes down. The challenge most homeowners face is figuring out **how much battery capacity they actually need**.

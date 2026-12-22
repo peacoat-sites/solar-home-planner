@@ -42,6 +42,8 @@ EnergySage's market data shows that homeowners in snowy climates lose an average
 
 This is where the most damage gets done, usually by well-meaning homeowners who grab whatever's in the garage.
 
+![A long soft foam roof rake clearing snow from solar panels on a snowy roof](/img/heroes/z2-solar-panel-snow-removal-guide.jpg)
+
 **What works:**
 
 A foam-head solar panel snow rake is the answer for most single-story and accessible second-story installations. The Roof Razor (around $45 on Amazon) has become the go-to for a lot of DIYers, though the extension poles are a separate purchase. For solar-specific work, the DocaPole with a soft-bristle or foam attachment (roughly $65-$85 depending on length) gives you enough reach without the metal contact risk. (Disclosure: this site may earn a small commission on Amazon purchases.)

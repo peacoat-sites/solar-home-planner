@@ -44,6 +44,8 @@ But here's the thing nobody in the sales meeting emphasizes: that one or two day
 
 This section walks through every stage because each one has a different cause of delay, and knowing which stage you're in helps you ask the right questions.
 
+![Two installers with harnesses and helmets setting a solar panel on a shingle roof](/img/heroes/z2-how-long-does-solar-installation-take.jpg)
+
 **Site assessment and system design** usually takes one to two weeks after you sign the contract. Your installer sends someone (or uses satellite imagery, which has gotten remarkably accurate) to evaluate your roof pitch, shading, available square footage, and electrical panel situation. If you need a panel upgrade, tack on another week or two, and sometimes more if there's a permit required for that separately. A needed panel upgrade can add six weeks or more to a project, especially in older homes.
 
 **Permit submission and approval** is where the wide variation lives. Some jurisdictions, like Maricopa County in Arizona, have streamlined online systems that turn permits around in three to five business days. Others, like many boroughs in New Jersey or neighborhoods in Los Angeles County, are running eight to twelve weeks. That's not an exaggeration. Permits in some LA areas have been known to take eleven weeks or longer. The permit examiner will want to see stamped structural and electrical drawings, which your installer should be producing, so if they're not providing engineered drawings, that's a red flag worth raising before you sign.

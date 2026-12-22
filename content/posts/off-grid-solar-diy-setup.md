@@ -49,6 +49,8 @@ Grid-tied systems are simpler because the grid acts as infinite backup storage. 
 
 Battery banks are often undersized by 40% or more when homeowners guess at their loads instead of measuring them. Don't guess. Sit down and do a real load audit.
 
+![A solar panel standing between an inverter and a row of batteries](/img/heroes/z2-off-grid-solar-diy-setup.jpg)
+
 For every appliance you plan to run, write down:
 - Wattage (check the label or use a kill-a-watt meter)
 - Hours per day you'll run it

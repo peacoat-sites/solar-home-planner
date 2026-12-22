@@ -62,6 +62,8 @@ What whole home backup is *not*: a generator with a transfer switch, a single Po
 
 A 10 kWh battery quoted as whole home backup often falls short. It might run essential loads for about four hours at night without air conditioning. That's not whole home backup, that's a marketing claim.
 
+![A house with solar panels and warm lit windows at dusk beside darker houses](/img/heroes/z2-whole-home-solar-backup-system.jpg)
+
 Size your system in this order:
 
 **1. Calculate your actual load.** Pull your last 12 months of utility bills and find your highest daily consumption month. Divide the monthly kWh by 30. That's your average daily load. For whole home backup, use 1.25 times that number as your target, because outages love to happen when you're running extra equipment.
