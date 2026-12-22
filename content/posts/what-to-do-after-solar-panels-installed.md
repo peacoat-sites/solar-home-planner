@@ -3,7 +3,7 @@ title: "What to Do After Solar Panels Are Installed"
 date: 2026-12-17T02:39:07.780113+00:00
 draft: false
 description: "Essential steps to take after your solar panel installation is complete, from monitoring to maintenance and maximizing your system's performance."
-image: ""
+image: "/img/heroes/14384695.jpg"
 categories: ["Solar Planning Tools"]
 tags: ["monitoring", "maintenance", "production estimates"]
 author: "Solar Home Planner Editorial Team"

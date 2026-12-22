@@ -9,7 +9,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 categories: ["Solar Cost & Savings"]
 tags: ["solar costs", "production estimates"]
-image: "https://images.pexels.com/photos/159397/solar-panel-array-power-sun-electricity-159397.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+image: "/img/heroes/9875421.jpg"
 ---
 
 {{< solar-calc >}}

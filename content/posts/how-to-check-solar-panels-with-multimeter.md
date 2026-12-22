@@ -3,7 +3,7 @@ title: "How to Test Solar Panels With a Multimeter"
 date: 2026-12-15T16:11:56.464525+00:00
 draft: false
 description: "Learn the step-by-step process to test your solar panels with a multimeter and identify voltage, current, and performance issues."
-image: ""
+image: "/img/heroes/8853500.jpg"
 categories: ["Solar Maintenance & Troubleshooting"]
 tags: ["maintenance", "panel damage"]
 author: "Solar Home Planner Editorial Team"

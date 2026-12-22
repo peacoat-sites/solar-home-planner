@@ -3,7 +3,7 @@ title: "Going Off Grid: Essential Systems and Real-World Costs"
 date: 2026-12-19T01:31:49.164635+00:00
 draft: false
 description: "Learn how to build an off-grid home with solar power, water systems, and backup generators. Understand setup costs and maintenance requirements."
-image: ""
+image: "/img/heroes/5322775.jpg"
 categories: ["Off-Grid & Backup Power"]
 tags: ["off-grid", "solar costs", "system sizing"]
 author: "Solar Home Planner Editorial Team"

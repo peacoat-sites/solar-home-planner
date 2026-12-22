@@ -10,6 +10,7 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
+image: "/img/heroes/9875442.jpg"
 ---
 Going solar is rarely a "wrong" decision long-term, but **timing** matters more than most people expect. The right year is the one where your roof, your budget mindset, and your plans for the home all line up, so the panels start working for you instead of sitting on a to-do list.
 
