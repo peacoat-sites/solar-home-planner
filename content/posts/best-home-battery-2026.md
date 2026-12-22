@@ -55,7 +55,7 @@ Before any specific product is named, here are the specs that actually matter. I
 | --- | --- | --- | --- | --- | --- |
 | Tesla Powerwall 3 | 13.5 kWh | 11.5 kW | $12,000-$16,000 | LFP | High power demand, Tesla ecosystem |
 | Enphase IQ Battery 5P | 5 kWh (per unit) | 3.84 kW | $5,000-$7,000 (per unit) | LFP | Modular scaling, Enphase systems |
-| Franklin WH5000 | 10 kWh | Not specified | Competitive | LFP | Cost-conscious, newer technology |
+| FranklinWH aPower 2 | 15 kWh (stated capacity) | 10 kW | Get a quote | LFP | Larger loads, long warranty |
 | SolarEdge Home Battery | 9.7 kWh+ | Not specified | Not specified | LFP | SolarEdge inverter integration |
 
 Here's an honest look at the leading options. No single battery is the universal winner because the right choice depends heavily on your home's size, your utility's policies, and how you plan to use it.
@@ -68,9 +68,9 @@ The Powerwall 3 is impressive hardware. At 13.5 kWh of usable storage and a cont
 
 Enphase built its reputation on microinverters, and the IQ Battery 5P reflects that modular, system-level thinking. Each unit stores 5 kWh and delivers 3.84 kW continuous output, and you can stack them. The real advantage is how well it integrates with Enphase microinverter solar systems. If you have Enphase panels, this pairing is hard to beat for monitoring granularity and reliability. Per unit pricing installed is roughly $5,000 to $7,000, making it scalable.
 
-**Franklin WH5000 (Franklin Electric)**
+**FranklinWH aPower 2**
 
-A newer player worth serious attention. The Franklin WH5000 uses LFP chemistry, offers 10 kWh of usable storage, and has impressed a lot of installers with its clean installation specs and competitive pricing. It's not as widely known, but it gained traction in 2024-2025 and is worth getting a quote on alongside the bigger names.
+FranklinWH lists the [FranklinWH aPower 2](https://www.franklinwh.com/products/apower2-home-battery-backup) at 15 kWh of capacity and 10 kW of continuous power, with LFP cells and a 15-year warranty that also has a 60 MWh throughput limit. That is more storage per unit than a Powerwall 3 and slightly less continuous power. It works with a separate controller, the aGate, so ask for both on the same quote. FranklinWH is a different company from Franklin Electric, the pump maker.
 
 **SolarEdge Home Battery**
 
@@ -86,7 +86,7 @@ Generac brings generator-brand credibility to this space. Their modular system i
 |---|---|---|---|---|---|
 | Tesla Powerwall 3 | 13.5 kWh | 11.5 kW | LFP | $12,000-$16,000 | High-power homes, Tesla solar users |
 | Enphase IQ 5P | 5 kWh (stackable) | 3.84 kW | LFP | $5,000-$7,000 per unit | Enphase solar owners, modular builds |
-| Franklin WH5000 | 10 kWh | 5 kW | LFP | $8,000-$11,000 | Value-focused buyers, LFP preference |
+| FranklinWH aPower 2 | 15 kWh (stated capacity) | 10 kW | LFP | Get a quote | Larger loads, long warranty |
 | SolarEdge Home Battery | 9.7 kWh | 5 kW | LFP | $9,000-$13,000 | SolarEdge inverter owners |
 | Generac PWRcell | 9-18 kWh (modular) | 4.5-9 kW | NMC | $12,000-$20,000 | Strong dealer support regions |
 

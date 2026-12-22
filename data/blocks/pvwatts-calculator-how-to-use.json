@@ -1,10 +1,4 @@
 {
- "ranges": {
-  "title": "Shade, tilt and direction lower annual output from the best case",
-  "cols": [
-   4
-  ]
- },
  "decide": {
   "title": "Is your contractor's estimate believable?",
   "intro": "Run PVWatts with the contractor's exact inputs, then compare the two annual figures.",

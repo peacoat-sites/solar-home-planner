@@ -14,7 +14,7 @@ faqs:
  - q: "Is solar still worth it in California under NEM 3.0?"
    a: "Yes, but the calculus is different. The combination of high California electricity rates (often 30 to 40 cents per kWh for peak consumption) and the strong case for battery storage still makes solar-plus-storage a viable investment. The payback period has gotten longer for solar-only systems, which is real, but well-designed solar-plus-storage systems in California can still achieve payback in 9 to 13 years with significant long-term savings."
  - q: "What's the best battery to pair with a NEM 3.0 system?"
-   a: "There isn't one universal answer. The Tesla Powerwall 3 offers 13.5 kWh usable capacity and strong software for TOU optimization. Enphase IQ batteries are modular and pair well with Enphase microinverter systems. Franklin Electric aGate has gotten strong reviews for efficiency and warranty terms. What matters most under NEM 3.0 is usable capacity, round-trip efficiency (look for 90% or better), and software that can automatically schedule charging and discharging around your TOU rate windows."
+   a: "There isn't one universal answer. The Tesla Powerwall 3 offers 13.5 kWh usable capacity and strong software for TOU optimization. Enphase IQ batteries are modular and pair well with Enphase microinverter systems. The FranklinWH aPower 2 is rated at 15 kWh and carries a 15-year warranty. What matters most under NEM 3.0 is usable capacity, round-trip efficiency (look for 90% or better), and software that can automatically schedule charging and discharging around your TOU rate windows."
  - q: "Can I add a battery to an existing NEM 2.0 solar system?"
    a: "Generally yes, and in most cases adding a battery to an existing NEM 2.0 system does not trigger a switch to NEM 3.0, as long as you're not also adding solar capacity. The CPUC has provided guidance supporting battery additions without tariff changes. Confirm this with your utility before proceeding and get any assurances in writing."
  - q: "How do I find out my specific export rates under NEM 3.0?"
@@ -55,7 +55,7 @@ The logic is straightforward: if midday export rates are near worthless, you don
 
 The National Renewable Energy Laboratory has published analysis showing that solar-plus-storage systems will generally outperform solar-only systems under avoided-cost-style net metering structures, which is precisely what NEM 3.0 creates. The pairing isn't marketing hype, it's the intended design of the new tariff.
 
-For sizing purposes, most NEM 3.0 analysis suggests pairing each 5 to 6 kW of solar capacity with roughly 10 kWh of usable battery storage as a starting point. A 10 kW system would ideally be paired with something like a Tesla Powerwall 3 (13.5 kWh usable), two LG RESU16H units, or a Franklin Electric aGate system. Battery technology moves fast, so don't let a contractor lock you into hardware decisions without showing you current specs and pricing.
+For sizing purposes, most NEM 3.0 analysis suggests pairing each 5 to 6 kW of solar capacity with roughly 10 kWh of usable battery storage as a starting point. A 10 kW system would ideally be paired with something like a Tesla Powerwall 3 (13.5 kWh usable), two LG RESU16H units, or a FranklinWH aPower 2. Battery technology moves fast, so don't let a contractor lock you into hardware decisions without showing you current specs and pricing.
 
 If you're sizing a new system from scratch, a home energy monitor can be invaluable for understanding your real consumption patterns before you commit to equipment. The [Emporia Vue 2](https://www.amazon.com/s?k=emporia+vue+home+energy+monitor&tag=contentportfo-20) is well-regarded, gives you circuit-level data, and costs under $100. (This site may earn a commission on purchases through this link.)
 
@@ -94,7 +94,7 @@ Here's a practical process for making a smart decision under NEM 3.0:
 
 **Step 3: Size for self-consumption, not production.** Under NEM 2.0, oversizing your system was fine because you'd export the surplus at retail rates. Under NEM 3.0, every excess kilowatt-hour you send to the grid at 5 cents is a missed opportunity. Right-size your system to cover your consumption with modest battery backup, not to maximize generation.
 
-**Step 4: Get multiple battery quotes and don't let one brand dominate the conversation.** Powerwall is excellent but it's not the only option. Compare Franklin Electric, Enphase IQ, SolarEdge, and LG RESU on usable capacity, warranty terms, and round-trip efficiency. These specs matter more under NEM 3.0 because your battery earns its keep every single day.
+**Step 4: Get multiple battery quotes and don't let one brand dominate the conversation.** Powerwall is excellent but it's not the only option. Compare FranklinWH, Enphase IQ, SolarEdge, and LG RESU on usable capacity, warranty terms, and round-trip efficiency. These specs matter more under NEM 3.0 because your battery earns its keep every single day.
 
 **Step 5: Check your interconnection application status carefully.** If you applied before April 14, 2023 and your project stalled, confirm in writing with your utility whether you're still grandfathered. Some homeowners in limbo have had to fight for their NEM 2.0 status. Get documentation.
 

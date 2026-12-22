@@ -63,27 +63,22 @@ Go to pvwatts.nrel.gov. You'll see a map and an address bar. Type in your exact 
 
 ## The Numbers That Actually Move the Needle
 
-Azimuth and tilt have more impact than most salespeople admit. NREL's own modeling data shows that a south-facing array at latitude tilt is roughly the optimum. Deviating 45° east or west (facing southeast or southwest) costs you 5-8% annual production. Deviating 90° (full east or west) costs 15-20%. A flat roof (0° tilt) in a northern climate like Chicago or Minneapolis loses 10-15% compared to the latitude-optimized tilt.
-
-<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Annual production loss by azimuth deviation (Chicago, IL, 10kW system)</div><div class="sc-row"><span class="sc-label">Due South (baseline)</span><span class="sc-track"><span class="sc-bar" style="width:4%"></span></span><span class="sc-val">0 kWh/year</span></div><div class="sc-row"><span class="sc-label">SE or SW (45° off)</span><span class="sc-track"><span class="sc-bar" style="width:31%"></span></span><span class="sc-val">1,050 kWh/year</span></div><div class="sc-row"><span class="sc-label">East or West (90° off)</span><span class="sc-track"><span class="sc-bar" style="width:62%"></span></span><span class="sc-val">2,100 kWh/year</span></div><div class="sc-row"><span class="sc-label">North-facing (180° off)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">3,400 kWh/year</span></div><div class="sc-src">Source: NREL PVWatts modeling, 2026</div></div>
+Azimuth and tilt have more impact than most salespeople admit. A south-facing array tilted near your latitude is usually close to the best yearly output in the US. Southeast or southwest costs a little, due east or west costs more, and a flat array loses more the farther north you are. The exact loss depends on your address, so run your own numbers instead of trusting a rule of thumb.
 
 The real surprise is how much temperature matters. High-efficiency panels like the REC Alpha 430W have a lower temperature coefficient (-0.26%/°C) than generic poly panels (-0.40%/°C). In Phoenix summers where rooftop temps regularly exceed 65°C, that difference adds up to 200-400 kWh annually on a mid-sized system, worth $40-80 at typical Arizona rates. PVWatts handles this automatically based on module type selection, which is why choosing "Premium" for high-efficiency panels isn't just flattery.
 
 ## Comparing Key Input Scenarios
 
-Here's a side-by-side look at how different installation choices affect estimated annual output for the same 10 kW system in Atlanta, GA (solar resource: approximately 5.1 kWh/m²/day):
+The quickest way to see what your roof is worth is to run the same address several times and change one input at a time. Keep the system size fixed and write down the yearly kWh from each run.
 
-{{< ib "ranges" >}}
-| Scenario | Tilt | Azimuth | System Losses | Est. Annual Output |
+| Run | Tilt | Azimuth | System losses | What it tells you |
 |---|---|---|---|---|
-| Optimal south-facing | 33° (latitude) | 180° (true south) | 14% | ~14,200 kWh |
-| SW-facing, slight shade | 22° | 225° | 18% | ~12,600 kWh |
-| East-facing, flat pitch | 15° | 90° | 14% | ~11,400 kWh |
-| South-facing, heavy shade | 33° | 180° | 25% | ~11,100 kWh |
-| West-facing, no shade | 22° | 270° | 14% | ~12,300 kWh |
-{{< /ib >}}
+| 1. Best case | Your latitude | 180° (south) | 14% | The most this system size can make at your address |
+| 2. Your roof | Your roof pitch | Your roof direction | 14% | What direction and pitch cost you |
+| 3. Your roof with shade | Your roof pitch | Your roof direction | 18% to 25% | What trees or a chimney cost you |
+| 4. Other roof face | That pitch | That direction | 14% | Whether splitting the array makes sense |
 
-That spread between best-case and worst-case is 3,100 kWh per year. At $0.14/kWh (close to the U.S. average), that's $434 annually, and over a 25-year system life, it's $10,000+ in foregone savings before accounting for rate increases. Contractors who don't discuss this spread aren't doing their job.
+Subtract run 2 from run 1 and multiply by your electric rate. That is the yearly cost of your roof's direction. Do the same with runs 2 and 3 to see what trimming a tree could be worth.
 
 ## The Derate Factor: Where Honest Math Gets Uncomfortable
 
@@ -101,7 +96,7 @@ Run PVWatts at your address with the exact system size, panel type, tilt, and az
 
 A made-up example shows how the check works. Say PVWatts returns 16,000 kWh a year for your address and the quote says 14,000. The quote is 12.5% lower. Ask which system-loss percentage the installer used, enter that number in PVWatts, and run it again. If the two now match, the gap was only a more cautious loss setting. If they still differ, ask about tilt, azimuth and shading next.
 
-Boston scenario: 7 kW system, 30° tilt, 195° azimuth (slightly SW-facing), Standard modules, 16% losses (modest shading from dormer) → PVWatts returns 7,640 kWh/year. Monthly breakdown shows December and January each below 300 kWh, which the installer hadn't disclosed when projecting year-round bill offsets.
+Check the monthly table too, not only the yearly total. In the northern US, December and January are the weakest months, and a quote that shows only the annual figure hides that.
 
 If you want to go deeper on the installation side of things, NREL's own [PVWatts documentation](https://pvwatts.nlr.gov/pvwatts.php) has the full technical methodology, and it's actually readable. A good solar DIY guide can walk you through translating those outputs into a full system design.
 

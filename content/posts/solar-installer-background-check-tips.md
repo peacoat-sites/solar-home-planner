@@ -58,7 +58,7 @@ The correct move is to ask the contractor to have their insurer send the COI dir
 
 What minimums to require, as of August 2026:
 
-| Coverage Type | Minimum I'd Require | Why |
+| Coverage Type | Minimum to Ask For | Why |
 |---|---|---|
 | General Liability | $1,000,000 per occurrence | Covers property damage, roof penetration errors, falling equipment |
 | Aggregate Liability | $2,000,000 | Total season/project cap; some small firms carry only $500K aggregate |

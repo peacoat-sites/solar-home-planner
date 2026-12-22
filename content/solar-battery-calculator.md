@@ -39,7 +39,7 @@ The load reference table in the calculator below lists common appliances with ty
 
 ## Choosing the Right Battery
 
-The calculator defaults to 13.5 kWh per unit, matching the Tesla Powerwall 3's usable capacity. But other batteries are worth comparing. The LG RESU10H offers 9.3 kWh of usable capacity and is often priced lower per kWh. The Enphase IQ Battery 5P provides 5 kWh and works especially well in Enphase solar systems. Franklin Electric's apower series offers 13.6 kWh and has been gaining market share in 2024 and 2025.
+The calculator defaults to 13.5 kWh per unit, matching the Tesla Powerwall 3's usable capacity. But other batteries are worth comparing. The LG RESU10H offers 9.3 kWh of usable capacity and is often priced lower per kWh. The Enphase IQ Battery 5P provides 5 kWh and works especially well in Enphase solar systems. The FranklinWH aPower 2 is listed at 15 kWh.
 
 Battery chemistry matters too. LFP (lithium iron phosphate) batteries tolerate more charge cycles before degrading and have a better safety profile. NMC batteries can achieve higher energy density but degrade faster at high temperatures. For homes in hot climates, LFP is generally the safer long-term choice.
 

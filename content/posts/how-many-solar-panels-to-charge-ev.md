@@ -94,7 +94,7 @@ If you have [time-of-use billing from your utility](/time-of-use-rates-solar-and
 
 Better yet, add a home energy monitor. A device like the [Emporia Vue or Sense Energy Monitor](https://www.amazon.com/s?k=home+energy+monitor&tag=contentportfo-20) (the site may earn a commission) lets you see real-time solar production versus consumption, so you can actually verify whether your solar panels are covering your car's energy use or whether you're just fooling yourself with net metering math.
 
-The best scenario is a battery storage system paired with solar. You store midday solar surplus in a home battery, a Tesla Powerwall, Enphase IQ, or Franklin WH, then dispatch it to your EV charger in the evening. No grid. No peak-rate exposure. You'll need to factor the battery capacity into your overall system design, but for EV owners, it's increasingly worth pricing out.
+The best scenario is a battery storage system paired with solar. You store midday solar surplus in a home battery, a Tesla Powerwall, Enphase IQ, or FranklinWH, then dispatch it to your EV charger in the evening. No grid. No peak-rate exposure. You'll need to factor the battery capacity into your overall system design, but for EV owners, it's increasingly worth pricing out.
 
 ## Buying an EV Charger That Works With Solar
 

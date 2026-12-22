@@ -94,7 +94,7 @@ Modern lithium battery management systems are designed to handle partial state-o
 
 Precise independent degradation data comparing identical vehicles used with and without V2H over a 10-year period is not available, so no hard number can be given. The honest answer is that marginal additional wear over a decade is a reasonable expectation, probably under 3 to 5% extra capacity loss, but that is an educated estimate, not a study result. The Ford and Hyundai engineering teams have both made public statements suggesting their cells are rated for this use case. Those statements are worth treating with appropriate skepticism, though they also offer some comfort.
 
-If this is a major concern for your situation, a dedicated home battery (LFP chemistry like a Powerwall or Franklin WH5000) has longer cycle life than most automotive NMC cells. Worth considering if you're running a medical device or a critical load you absolutely can't risk.
+If this is a major concern for your situation, a dedicated home battery (LFP chemistry like a Powerwall or FranklinWH aPower 2) has longer cycle life than most automotive NMC cells. Worth considering if you're running a medical device or a critical load you absolutely can't risk.
 
 ## Sources
 

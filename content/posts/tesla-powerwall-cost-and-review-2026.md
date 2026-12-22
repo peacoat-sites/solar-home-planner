@@ -81,7 +81,7 @@ The Powerwall 3 isn't alone anymore.
 
 **Enphase IQ Battery 5P:** $5,500 to $6,500 per unit with 5 kWh usable each. Modular, which sounds nice until you need three of them to match one Powerwall 3's capacity, putting you at $16,500 to $19,500 for equivalent storage. Installing three Enphase units is also more labor-intensive. Enphase wins on modularity and local control. Tesla wins on cost per kWh and peak power output.
 
-**Franklin Electric apower:** Strong specs, competitive pricing around $8,500 to $9,500 per unit with 13.6 kWh usable. Some installers prefer it for flexibility. The app is catching up but isn't at Tesla's level yet. Good option if Tesla's installer network is thin in your area.
+**FranklinWH aPower 2:** The [FranklinWH aPower 2](https://www.franklinwh.com/products/apower2-home-battery-backup) is listed at 15 kWh and 10 kW continuous, with a 15-year warranty capped at 60 MWh of throughput. That is a longer term than many rivals offer. It is worth a quote if Tesla's installer network is thin in your area.
 
 **Generac PWRcell:** Modular cabinet, 9 to 18 kWh depending on configuration, pairs with Generac's PWRgenerator for hybrid setups. If you're rural with long outages and already own a Generac generator, this ecosystem makes sense. Otherwise, the Powerwall 3 edges it out.
 

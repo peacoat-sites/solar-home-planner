@@ -45,7 +45,7 @@ Here's where the price data got interesting to me. Aurora Solar's 2026 Snapshot 
 |---|---|---|---|
 | Tesla Powerwall 3 | $11,500–$13,500 | 13.5 kWh | Daily cycling, backup |
 | Enphase IQ Battery 5P | $8,000–$10,500 | 5 kWh | Partial backup, solar pairing |
-| Franklin WH 10 | $9,500–$12,000 | 10 kWh | Peak shaving, NEM 3.0 homes |
+| FranklinWH aPower | $9,500–$12,000 | 10 kWh | Peak shaving, NEM 3.0 homes |
 | Generac PWRcell (10 kWh) | $10,000–$13,000 | 10 kWh | Whole-home backup |
 
 These are contractor-installed prices without any tax credit. That's the reality of 2026. The price drops are real but they don't fully offset the loss of a 30% federal credit. A homeowner who bought a Powerwall in late 2025 and claimed 25D got roughly $3,500 to $4,000 back from the IRS. That's a real gap now.

@@ -95,7 +95,7 @@ Your roof size matters most. The [U.S. Department of Energy](https://www.energy.
 
 You're in a hot climate. Temperature coefficient again. See above.
 
-You're pairing with a home battery. Adding a Tesla Powerwall 3, Enphase IQ Battery 5P, or Franklin Electric eFlex means you want to maximize charging hours. More efficient panels on the same roof area means more energy to store.
+You're pairing with a home battery. Adding a Tesla Powerwall 3, Enphase IQ Battery 5P, or FranklinWH aPower 2 means you want to maximize charging hours. More efficient panels on the same roof area means more energy to store.
 
 One scenario where I'd genuinely reconsider: ground-mount systems with no space constraints and a tight budget. If you're putting 40 panels on a half-acre in rural Texas and the poly option saves you $2,000 installed, that's real money. Use NREL's PVWatts to run a production estimate on both and see if the lifetime output difference covers the savings. Sometimes it doesn't.
 
