@@ -39,7 +39,7 @@ That reflected light is called albedo. Snow, white roofing membrane, light-color
 
 So when a sales rep tells you bifacial panels will produce 10-25% more energy, ask them what albedo coefficient they used in that projection. If they stare at you blankly, the projection is marketing math, not engineering math.
 
-The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has done rigorous bifacial modeling, and their data shows real-world rear-side gains anywhere from 5% (poor conditions) to over 30% (ideal conditions). That's a huge range. Where you fall in it depends almost entirely on your specific installation, not the panel spec sheet.
+The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has done rigorous bifacial modeling, and their data shows real-world rear-side gains anywhere from 5% (poor conditions) to over 30% (ideal conditions). That's a huge range. Where you fall in it depends almost entirely on your specific installation, not the panel spec sheet.
 
 ## Where Bifacial Panels Win
 
@@ -65,7 +65,7 @@ Here's the honest answer most installers won't give you: for a typical residenti
 
 In those conditions, you're paying for bifacial technology and getting monofacial performance.
 
-The panels themselves are still high quality. Most bifacial modules today use an [N-type cell architecture](/monocrystalline-vs-polycrystalline-panels/) (TOPCon or heterojunction) which carries real advantages: lower temperature coefficients, better low-light performance, longer useful cell life, and lower degradation rates (typically 0.25-0.4% per year versus 0.5-0.7% for older P-type panels). Those are legitimate reasons to buy certain bifacial panels. Just don't pay the premium expecting ground-mount-level rear gain from a roof-mount application.
+The panels themselves are still high quality. Most bifacial modules today use an [N-type cell architecture](/solar-panel-efficiency-ratings-explained/) (TOPCon or heterojunction) which carries real advantages: lower temperature coefficients, better low-light performance, longer useful cell life, and lower degradation rates (typically 0.25-0.4% per year versus 0.5-0.7% for older P-type panels). Those are legitimate reasons to buy certain bifacial panels. Just don't pay the premium expecting ground-mount-level rear gain from a roof-mount application.
 
 Watch for quotes that upsell bifacial panels for flush-mount roof jobs at $0.40/W more per panel, with rear-side gain already baked into projected savings. That's not an honest calculation. Push back on it.
 
@@ -79,7 +79,7 @@ The [Solar Energy Industries Association (SEIA)](https://www.seia.org/) tracks b
 
 ## Inverter and Monitoring Considerations
 
-A bifacial panel doesn't need a special inverter. It feeds the same DC output into whatever [string inverter or microinverter](/microinverter-vs-string-inverter-comparison/) you're using. Where it gets slightly more complicated: some bifacial panels in a ground-mount array can produce rear-side gains unevenly if partial shading affects the rear of some modules but not others. Microinverters or DC optimizers (like SolarEdge) handle that better than a plain string inverter. If you're doing a ground-mount bifacial system, that's worth factoring into your equipment choices.
+A bifacial panel doesn't need a special inverter. It feeds the same DC output into whatever [string inverter or microinverter](/enphase-vs-solaredge-inverter/) you're using. Where it gets slightly more complicated: some bifacial panels in a ground-mount array can produce rear-side gains unevenly if partial shading affects the rear of some modules but not others. Microinverters or DC optimizers (like SolarEdge) handle that better than a plain string inverter. If you're doing a ground-mount bifacial system, that's worth factoring into your equipment choices.
 
 For monitoring, a home energy monitor like the [Emporia Vue](https://www.amazon.com/s?k=emporia+vue+home+energy+monitor&tag=contentportfo-20) *(the site may earn a commission on purchases)* lets you track actual production at the circuit level, which is useful for comparing your real-world output against projections. Not bifacial-specific, but relevant if you want to verify that bifacial premium is actually showing up in your numbers.
 
@@ -87,5 +87,5 @@ For monitoring, a home energy monitor like the [Emporia Vue](https://www.amazon.
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/)

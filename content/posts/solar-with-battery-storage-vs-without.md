@@ -91,7 +91,7 @@ Rather than leaving you with a generic "it depends," here's how to actually work
 
 **Step 2: Check your utility's rate structure.** Log into your utility account and look for TOU rates. If peak rates are above 25 cents and off-peak is below 12 cents, you have real arbitrage potential. On a flat rate, the financial case for a battery weakens but doesn't disappear.
 
-**Step 3: Assess your outage risk and backup priorities.** How often does your area lose power? If you live in a wildfire zone, hurricane belt, or anywhere with multi-day outages, backup power has real value that's hard to quantify but easy to appreciate at 2am in August. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has published research on resilience value for home batteries, and the numbers get interesting in high-outage areas.
+**Step 3: Assess your outage risk and backup priorities.** How often does your area lose power? If you live in a wildfire zone, hurricane belt, or anywhere with multi-day outages, backup power has real value that's hard to quantify but easy to appreciate at 2am in August. The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has published research on resilience value for home batteries, and the numbers get interesting in high-outage areas.
 
 **Step 4: Calculate your self-consumption ratio without storage.** A good installer can model this. If your panels produce most of their energy while you're at work and the house is empty, you'll export a large percentage of your generation. In a weak net metering environment, those exports are worth very little. A battery changes that equation meaningfully.
 
@@ -121,5 +121,5 @@ The battery question doesn't have a universal answer, but it has a right answer 
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 - [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar)

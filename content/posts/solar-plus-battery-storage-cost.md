@@ -55,14 +55,6 @@ Time-of-use rates change the entire picture. California's TOU-C or Arizona's tim
 
 ## System Size and Battery Sizing: The Decisions That Move the Cost Most
 
-| System Configuration | Estimated Cost (Pre-Incentive) | Best For |
-|---|---|---|
-| 6 kW solar only | $18,000 to $24,000 | Budget-conscious, good net metering |
-| 6 kW solar + 1 battery (13.5 kWh) | $28,000 to $38,000 | Partial backup, TOU optimization |
-| 8 kW solar + 1 battery | $33,000 to $44,000 | Most common residential setup |
-| 10 kW solar + 2 batteries (27 kWh) | $50,000 to $65,000 | Whole-home backup, EV charging |
-| 10 kW solar + 3 batteries | $60,000 to $80,000 | High usage, multi-day outage resilience |
-
 Most people fixate on brand choice when system sizing actually drives the budget. Here's how sizing decisions reshape your total cost:
 
 | System Configuration | Estimated Cost (Pre-Incentive) | Best For |

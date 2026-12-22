@@ -84,7 +84,7 @@ Cross-check against shading. Use Google Sunroof or your installer's original sha
 
 If the panel is showing zero output, check the circuit breaker in your main panel that feeds the microinverter trunk cable. A tripped breaker takes the whole branch offline, not just one unit. That's the single most common "microinverter failure" that isn't actually a microinverter failure at all.
 
-If a single unit is failing intermittently and you want to confirm before filing a warranty claim, the [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has published guidance on module-level performance benchmarking that can help you establish what "normal" looks like for your specific panel model and climate. It's more technical than most homeowners need, but useful if you're building a case.
+If a single unit is failing intermittently and you want to confirm before filing a warranty claim, the [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has published guidance on module-level performance benchmarking that can help you establish what "normal" looks like for your specific panel model and climate. It's more technical than most homeowners need, but useful if you're building a case.
 
 A [home energy monitor like the Emporia Vue 3](https://www.amazon.com/s?k=home+energy+monitor+solar&tag=contentportfo-20) (the site may earn a commission on that link) can give you a second data stream on overall system output independent of the microinverter's own reporting, which is useful when you suspect the monitoring platform itself might be glitching rather than the hardware. They're around $70-$80 and take about an hour to install on your main panel.
 
@@ -93,7 +93,7 @@ The [U.S. Department of Energy's homeowner solar guide](https://www.energy.gov/e
 ## Sources
 
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Official DOE resource covering system monitoring, warranties, and homeowner rights.
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Module-level performance benchmarking data and climate-adjusted production standards.
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Module-level performance benchmarking data and climate-adjusted production standards.
 - [Lawrence Berkeley National Laboratory, Tracking the Sun](https://emp.lbl.gov/tracking-the-sun): LBNL annual report series on pricing and characteristics of U.S. distributed solar installations.
 - [APsystems Microinverter DS3 Series User Manual for APAC (Rev 1.5, 2025)](https://global.apsystems.com/wp-content/uploads/2025/04/4303019112_APsystems-Microinverter-DS3-series-for-APAC-User-manual_-Rev1.5_2025-03-04.pdf): User manual for the APsystems DS3 dual-module microinverter.
 

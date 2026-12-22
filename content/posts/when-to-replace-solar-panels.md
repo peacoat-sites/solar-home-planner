@@ -75,7 +75,7 @@ Adding panels also avoids the permitting complexity of a full system tear-down a
 
 ## Sources
 
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): NREL tool for estimating photovoltaic system energy production
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): NREL tool for estimating photovoltaic system energy production
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowner-s-guide-going-solar): Official DOE Solar Energy Technologies Office guide for homeowners
 - [IEC 61215:2005, Crystalline silicon terrestrial photovoltaic modules: Design qualification and type approval](https://webstore.iec.ch/en/publication/4928): IEC standard, superseded by the IEC 61215-1/-2 series.
 - [EnergySage](https://www.energysage.com/): Online marketplace for comparing residential solar and clean home energy options

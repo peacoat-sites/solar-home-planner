@@ -36,7 +36,7 @@ Here's what actually matters: your latitude, your roof pitch, and whether you're
 
 The shorthand that's been floating around the solar industry for decades is "set your panels at an angle equal to your latitude." Phoenix sits at 33.4° latitude? Tilt your panels 33°. Minneapolis at 44.9°? Go to 45°. It's clean, it's easy to remember, and it's slightly wrong.
 
-NREL's PVWatts Calculator, which the [National Renewable Energy Laboratory](https://www.nrel.gov/) has been refining since 2014, shows that the true optimal annual tilt angle runs about 1-3° lower than latitude for most U.S. locations. The reason is atmospheric: more solar radiation reaches panels at lower angles during summer's long days than the latitude rule assumes, which nudges the true optimum slightly downward. For someone in Denver (latitude 39.7°), the difference between 40° and 37° tilt might be 2-3% in annual production. Small, but real.
+NREL's PVWatts Calculator, which the [National Renewable Energy Laboratory](https://www.nlr.gov/) has been refining since 2014, shows that the true optimal annual tilt angle runs about 1-3° lower than latitude for most U.S. locations. The reason is atmospheric: more solar radiation reaches panels at lower angles during summer's long days than the latitude rule assumes, which nudges the true optimum slightly downward. For someone in Denver (latitude 39.7°), the difference between 40° and 37° tilt might be 2-3% in annual production. Small, but real.
 
 A common mistake is setting mounts at latitude to match a rule of thumb. For example, a 5.4kW system in a high-sun market like Albuquerque set at 35° latitude might capture about 1.8% less annual output than the optimal 32° angle. That's roughly 90 kWh per year, or about $13 at New Mexico's average residential rate. It's free money left on the table because of a rule of thumb.
 
@@ -108,8 +108,8 @@ The one exception is off-grid cabins and RV/tiny home installs where every kilow
 
 ## Sources
 
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): Free online tool providing location-specific optimal tilt, azimuth, and annual production estimates using Typical Meteorological Year data.
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Primary source for U.S. solar irradiance data, optimal tilt research, and TMY weather datasets used by professional installers.
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): Free online tool providing location-specific optimal tilt, azimuth, and annual production estimates using Typical Meteorological Year data.
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Primary source for U.S. solar irradiance data, optimal tilt research, and TMY weather datasets used by professional installers.
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): DOE resource covering panel orientation, tilt, and system sizing for residential installations.
 - [Global Solar Atlas](https://globalsolaratlas.info/): World Bank Group solar resource mapping tool, useful for cross-checking PVWatts outputs
 - [SEIA/Wood Mackenzie, U.S. Solar Market Insight 2025 Year in Review](https://seia.org/research-resources/solar-market-insight-report-2025-year-in-review/): SEIA report on U.S. solar market and installation data.

@@ -135,5 +135,5 @@ Production guarantees without a monitoring agreement. Guaranteeing 9,200 kWh/yea
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): State solar policy, permitting guides, and installation data by market.
 - [EnergySage Market Intelligence Report](https://news.energysage.com/): Ongoing data on panel pricing, system sizing trends, and installer quotes across U.S. markets.
 - [UL 61730 Standard, Underwriters Laboratories](https://www.ul.com/): The current safety certification standard for photovoltaic modules replacing UL 1703.
-- [National Renewable Energy Laboratory (NREL) PVWatts Calculator](https://pvwatts.nrel.gov/): Industry-standard tool for estimating solar production by location, tilt, and system size.
+- [National Renewable Energy Laboratory (NREL) PVWatts Calculator](https://pvwatts.nlr.gov/): Industry-standard tool for estimating solar production by location, tilt, and system size.
 - [Q CELLS Product Warranty Documentation](https://us.qcells.com/): Specific degradation warranty language referenced in panel comparison above.

@@ -119,9 +119,3 @@ To give buyers confidence in the system they're inheriting, consider investing i
 ---
 
 The good news is that thousands of solar-leased homes sell every year without major drama. The key difference between a smooth transfer and a transaction-threatening headache is almost always timing and transparency. Contact your leasing company before you list, put the lease details in your listing, and give buyers time to review the terms without pressure. Do those three things, and you've eliminated most of the risk before it ever becomes a problem.
-
----
-
-## Sources
-
-- [Roman Biernacki](https://www.pexels.com/@szafran)

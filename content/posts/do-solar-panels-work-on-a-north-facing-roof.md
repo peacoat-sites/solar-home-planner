@@ -65,14 +65,6 @@ Here's where I'll push back on the instinct to say "never."
 
 Let me put some actual figures on this so you can pressure-test any quote you receive.
 
-| Condition | Annual Production (10 kW system) | vs. South-Facing | Notes |
-|---|---|---|---|
-| South-facing, 30° tilt, no shade | ~14,000-16,000 kWh | Baseline | Optimal install |
-| East or West-facing, 30° tilt | ~10,500-12,500 kWh | -15% to -25% | Still viable |
-| North-facing, 30° tilt | ~6,500-9,000 kWh | -35% to -55% | Marginal; location-dependent |
-| North-facing, 10° tilt (nearly flat) | ~9,000-11,000 kWh | -20% to -30% | Shallower pitch recovers production |
-| North-facing, heavily shaded | ~4,000-6,000 kWh | -60% to -70% | Usually not worth it |
-
 These are estimated ranges based on industry modeling tools like PVWatts (NREL's free calculator) and my own experience sizing systems across the Southeast and Mid-Atlantic. Your actual numbers will vary by latitude, local weather, and equipment.
 
 A few worked examples from real projects:
@@ -87,7 +79,7 @@ A few worked examples from real projects:
 
 Don't trust your installer's word on this. Verify roof orientation yourself.
 
-First, plug your address into [NREL's PVWatts calculator](https://pvwatts.nrel.gov/). It's free, takes five minutes, and will let you model south-facing vs. north-facing on your specific roof pitch and latitude. Change the azimuth angle (180° is true south, 0° is true north) and compare the annual kWh outputs. That number tells you what you're actually buying.
+First, plug your address into [NREL's PVWatts calculator](https://pvwatts.nlr.gov/). It's free, takes five minutes, and will let you model south-facing vs. north-facing on your specific roof pitch and latitude. Change the azimuth angle (180° is true south, 0° is true north) and compare the annual kWh outputs. That number tells you what you're actually buying.
 
 Second, get a shading analysis done. SolarEdge's Designer tool, Aurora Solar, or a basic Solmetric SunEye reading will show you whether your south-facing option has a shade problem. A shading report can reveal issues that change orientation decisions.
 
@@ -103,7 +95,7 @@ The other one: installers who size the system large to compensate for poor orien
 
 ## Sources
 
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): NREL's free tool for estimating solar production by location, tilt, and azimuth. The most credible quick-modeling resource available to homeowners.
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): NREL's free tool for estimating solar production by location, tilt, and azimuth. The most credible quick-modeling resource available to homeowners.
 - [EnergySage Solar Market Intelligence](https://news.energysage.com/): Tracks installer pricing, net metering policy changes, and market trends. Current as of 2026.
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Federal resource covering system sizing, financing, and installer vetting basics.
-- [NREL, "Solar Resource Data" (Technical Reports)](https://www.nrel.gov/solar/solar-resource-assessment.html): Source for regional solar irradiance and peak sun hour data used in production estimates.
+- [NREL, "Solar Resource Data" (Technical Reports)](https://www.nlr.gov/solar): Source for regional solar irradiance and peak sun hour data used in production estimates.

@@ -51,7 +51,7 @@ What most people don't realize is that there are programs specifically designed 
 
 **State and utility programs.** This is where things get complicated and where you can find the most money. Some states have built serious low-income solar carve-outs into their broader incentive programs. Illinois has the Illinois Shines program, which includes an equity provision for low-income households that can cover 100% of system costs in some cases. New York's Con Edison and NYSERDA both run [community solar programs](/community-solar-how-it-works/) specifically targeted at income-qualified customers, with a 10% bill discount even if you're a renter. California's SASH (Single-family Affordable Solar Homes) program has provided free systems to qualifying Pacific Gas & Electric, Southern California Edison, and San Diego Gas & Electric customers. Massachusetts has the Solar Massachusetts Renewable Target (SMART) program, with adders for low-income participants.
 
-The [National Renewable Energy Laboratory](https://www.nrel.gov/) has published research showing that low-income households spend three times more of their income on energy bills than higher-income households, and that solar could disproportionately benefit them, but only if the programs are structured to reach them. The gap between potential and reality is real, and part of it is just that people don't know these programs exist.
+The [National Renewable Energy Laboratory](https://www.nlr.gov/) has published research showing that low-income households spend three times more of their income on energy bills than higher-income households, and that solar could disproportionately benefit them, but only if the programs are structured to reach them. The gap between potential and reality is real, and part of it is just that people don't know these programs exist.
 
 ## How to Find What's Available in Your State
 
@@ -107,4 +107,4 @@ There are real dollars available for people who need them most. The programs exi
 
 ## Sources
 
-- [National Renewable Energy Laboratory](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory](https://www.nlr.gov/)

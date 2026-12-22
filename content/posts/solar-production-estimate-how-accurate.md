@@ -87,10 +87,10 @@ Estimates based on your current electricity bill rather than your roof. Using yo
 
 ## Sources
 
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov): Free online tool from NREL for estimating solar system energy output by location, size, and orientation
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov): Free online tool from NREL for estimating solar system energy output by location, size, and orientation
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/cmei/systems/homeowners-guide-solar): Official DOE guide for homeowners considering solar
 - [Solar Energy Industries Association (SEIA)](https://seia.org/): Solar industry trade association with research and consumer resources
-- [National Solar Radiation Database (NSRDB)](https://nsrdb.nrel.gov): NREL solar irradiance dataset
+- [National Solar Radiation Database (NSRDB)](https://nsrdb.nlr.gov): NREL solar irradiance dataset
 - [Aurora Solar](https://aurorasolar.com/): Solar design and sales software used by installers, including shading analysis
 
 ---

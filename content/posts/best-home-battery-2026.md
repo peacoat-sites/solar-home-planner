@@ -39,7 +39,7 @@ But here's what matters: a battery isn't a magic box. It's an investment that ma
 
 Before any specific product is named, here are the specs that actually matter. Installers often gloss over these because the conversation sounds technical, but a much smarter decision is possible with an understanding of them.
 
-**Usable capacity (kWh).** This is how much energy the battery can actually store and use. The average American home uses about 30 kWh per day, according to [the National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/). A single 10 kWh battery covers roughly a third of that. If you want whole-home backup through a full night, you're looking at stacking multiple units.
+**Usable capacity (kWh).** This is how much energy the battery can actually store and use. The average American home uses about 30 kWh per day, according to [the National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/). A single 10 kWh battery covers roughly a third of that. If you want whole-home backup through a full night, you're looking at stacking multiple units.
 
 **Power output (kW continuous / peak).** This determines what appliances you can run simultaneously. A battery might store 13 kWh but only output 5 kW continuously. Your central air conditioner alone might pull 3-4 kW. Run the AC, the refrigerator, and a few lights and you're already at the limit.
 
@@ -53,7 +53,7 @@ Before any specific product is named, here are the specs that actually matter. I
 
 | Battery Model | Usable Capacity | Continuous Output | Typical Installed Cost | Chemistry | Best For |
 | --- | --- | --- | --- | --- | --- |
-| Tesla Powerwall 3 | 13.5 kWh | 11.5 kW | $12,000-$16,000 | NMC | High power demand, Tesla ecosystem |
+| Tesla Powerwall 3 | 13.5 kWh | 11.5 kW | $12,000-$16,000 | LFP | High power demand, Tesla ecosystem |
 | Enphase IQ Battery 5P | 5 kWh (per unit) | 3.84 kW | $5,000-$7,000 (per unit) | LFP | Modular scaling, Enphase systems |
 | Franklin WH5000 | 10 kWh | Not specified | Competitive | LFP | Cost-conscious, newer technology |
 | SolarEdge Home Battery | 9.7 kWh+ | Not specified | Not specified | LFP | SolarEdge inverter integration |
@@ -84,7 +84,7 @@ Generac brings generator-brand credibility to this space. Their modular system i
 
 | Battery | Usable Capacity | Continuous Output | Chemistry | Est. Installed Cost | Best For |
 |---|---|---|---|---|---|
-| Tesla Powerwall 3 | 13.5 kWh | 11.5 kW | NMC | $12,000-$16,000 | High-power homes, Tesla solar users |
+| Tesla Powerwall 3 | 13.5 kWh | 11.5 kW | LFP | $12,000-$16,000 | High-power homes, Tesla solar users |
 | Enphase IQ 5P | 5 kWh (stackable) | 3.84 kW | LFP | $5,000-$7,000 per unit | Enphase solar owners, modular builds |
 | Franklin WH5000 | 10 kWh | 5 kW | LFP | $8,000-$11,000 | Value-focused buyers, LFP preference |
 | SolarEdge Home Battery | 9.7 kWh | 5 kW | LFP | $9,000-$13,000 | SolarEdge inverter owners |
@@ -115,4 +115,4 @@ The home battery market in 2026 is strong: better hardware, more competitive pri
 ## Sources
 
 - [EnergySage's market data](https://news.energysage.com/)
-- [the National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [the National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)

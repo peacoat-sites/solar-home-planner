@@ -67,7 +67,7 @@ Pull your last 12 months of utility bills and add up your total kilowatt-hour co
 
 A 1,000 square foot double-wide in the Southeast with a heat pump might use 900 to 1,100 kWh per month in summer. A well-insulated single-wide in the Pacific Northwest with minimal AC might use 350 to 500 kWh. These require completely different system sizes.
 
-The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) publishes free solar irradiance data through their PVWatts Calculator, which lets you enter your exact address, your system size, panel tilt, and azimuth, and get a realistic annual production estimate. Use it. It's what your installer should be using, and you can verify their numbers yourself before signing anything.
+The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) publishes free solar irradiance data through their PVWatts Calculator, which lets you enter your exact address, your system size, panel tilt, and azimuth, and get a realistic annual production estimate. Use it. It's what your installer should be using, and you can verify their numbers yourself before signing anything.
 
 A rough sizing formula: take your monthly kWh usage, divide by 30, divide by your location's peak sun hours (4 to 6 for most of the continental U.S.), and that gives you approximate system wattage needed. A home using 900 kWh/month in a location with 5 peak sun hours needs about 6,000 watts, or 6kW, of panels.
 
@@ -117,7 +117,7 @@ Solar on a manufactured home isn't plug-and-play. But it's absolutely achievable
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 - [U.S. Department of Energy's homeowner guide to going solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar)
 
 *Photo: [Hoan Ngọc](https://www.pexels.com/@hoan-ng-c-510735) via Pexels*

@@ -32,7 +32,7 @@ A neighbor of mine got a $0-down solar quote that looked great on paper. The ins
 
 The residential solar industry has exploded. That's mostly good news for homeowners, but it also means the market is flooded with installers who have no business being on your roof. According to [EnergySage's market data](https://news.energysage.com/), the average homeowner gets quotes from three or more installers, yet most people don't know what they're actually comparing. They look at the monthly payment and the system size and call it a day.
 
-Here's the reality: solar is a 25-to-30-year investment. The company you hire may not be around in five years. The equipment they install will outlast two or three rounds of installer turnover. And the contract you sign on day one could lock you into terms that hurt your home's resale value or your monthly cash flow for decades. You need to [vet these companies](/red-flags-when-hiring-solar-installer/) like you're hiring a contractor for a $30,000 renovation, because you are.
+Here's the reality: solar is a 25-to-30-year investment. The company you hire may not be around in five years. The equipment they install will outlast two or three rounds of installer turnover. And the contract you sign on day one could lock you into terms that hurt your home's resale value or your monthly cash flow for decades. You need to [vet these companies](/solar-installer-background-check-tips/) like you're hiring a contractor for a $30,000 renovation, because you are.
 
 The good news is that weeding out the bad actors is not that complicated once you know what to look for.
 
@@ -54,7 +54,7 @@ One more thing: check how long they've been in business under their current name
 
 Most homeowners get a quote that says something like "6.4 kW system, 16 panels, $24,000 before incentives." That tells you almost nothing useful. Here's what a legitimate, detailed quote should include:
 
-**System sizing methodology.** How did they arrive at 6.4 kW? Ask them to show you the 12 months of utility bills they used for the load analysis. A reputable installer runs your usage through a tool like Aurora Solar or PVWatts (the latter is a free tool from the [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)) to model actual production for your roof's specific pitch, orientation, and shading conditions. If they sized your system based on a two-minute conversation, that's a problem.
+**System sizing methodology.** How did they arrive at 6.4 kW? Ask them to show you the 12 months of utility bills they used for the load analysis. A reputable installer runs your usage through a tool like Aurora Solar or PVWatts (the latter is a free tool from the [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)) to model actual production for your roof's specific pitch, orientation, and shading conditions. If they sized your system based on a two-minute conversation, that's a problem.
 
 **Equipment specifics.** The quote should name the exact panel model, inverter model, and racking system. Not "Tier 1 panels" or "premium inverters." Look up the panel's datasheet. Key specs: efficiency percentage, temperature coefficient (lower is better, typically around -0.3% to -0.4%/°C for good panels), and the manufacturer's product warranty (25 years is standard now) versus the power output warranty.
 
@@ -117,4 +117,4 @@ Choosing a solar company isn't glamorous work, but it's the part of going solar 
 ## Sources
 
 - [EnergySage's market data](https://news.energysage.com/)
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)

@@ -28,7 +28,7 @@ lastmod: 2026-11-24T12:00:00Z
 ---
 Picture this: it's July, a heat wave is rolling through, and a transformer two blocks over just blew. Your neighbor with solar panels is watching TV and running their AC while you're sweating in the dark wondering why your solar-powered house is also completely dead. This happens every single summer, and the confusion it causes is completely understandable. Most homeowners assume solar equals backup power. It almost never does, at least not without a specific additional component that most installers don't emphasize nearly enough during the sales process.
 
-Let me walk you through what I've learned, both from my electrical background and from talking with clients who've been burned by the gap between solar marketing and solar reality.
+Solar marketing and solar reality differ most during an outage, so it helps to know what each type of system really does.
 
 ## Why Your Solar Panels Go Dark When the Grid Does
 

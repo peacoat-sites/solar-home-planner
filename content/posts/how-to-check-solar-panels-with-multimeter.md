@@ -135,7 +135,7 @@ Check the cost of a service call against the cost of a mistake. Many installers 
 ## Sources
 
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): overview of system components and homeowner considerations.
-- [National Fire Protection Association, NFPA 70 (National Electrical Code), Article 690](https://www.nfpa.org/codes-and-standards/nfpa-70): the code article covering PV system wiring, disconnects, and rapid shutdown.
+- [National Fire Protection Association, NFPA 70 (National Electrical Code), Article 690](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70): the code article covering PV system wiring, disconnects, and rapid shutdown.
 - [NABCEP](https://www.nabcep.org/): certification body for PV installers, with a directory for finding qualified professionals.
 - [Fluke, solar PV testing application notes](https://www.fluke.com/): manufacturer guidance on PV measurement tools and safety categories.
 

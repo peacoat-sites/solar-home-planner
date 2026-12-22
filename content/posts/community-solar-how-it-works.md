@@ -64,7 +64,7 @@ Your credits cover only the supply and generation portion of your bill, not the 
 
 Community solar is available in roughly 22 states right now, with the strongest markets in New York, Massachusetts, Illinois, Minnesota, Colorado, Maryland, and New Jersey. If you're in a deregulated energy state, there's a decent chance a program exists near you. If you're in a rural co-op service territory or a state that hasn't passed community solar legislation, your options may be limited or nonexistent.
 
-To find programs, start with your utility's website (some utilities run their own), then check databases like EnergySage or your state's public utilities commission website. [NREL also maintains research](https://www.nrel.gov/) on community solar policy and availability if you want to understand which programs in your state have consumer protections baked in.
+To find programs, start with your utility's website (some utilities run their own), then check databases like EnergySage or your state's public utilities commission website. [NREL also maintains research](https://www.nlr.gov/) on community solar policy and availability if you want to understand which programs in your state have consumer protections baked in.
 
 Now, the contract piece. This is where subscribers most commonly run into problems.
 
@@ -78,7 +78,7 @@ Established names include Nexamp, Ampion, Arcadia, and EnergySage's own marketpl
 
 ## What It Doesn't Replace
 
-Community solar is not the same as rooftop solar, and it's worth being honest about the difference. With rooftop solar, you own an asset. Your home value increases. You can potentially go off-grid or add battery storage. [The National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has published research showing rooftop solar increases home resale values by an average of about $4/watt installed, which on a 7 kW system is roughly $28,000 in added value. Community solar gives you none of that equity.
+Community solar is not the same as rooftop solar, and it's worth being honest about the difference. With rooftop solar, you own an asset. Your home value increases. You can potentially go off-grid or add battery storage. [The National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has published research showing rooftop solar increases home resale values by an average of about $4/watt installed, which on a 7 kW system is roughly $28,000 in added value. Community solar gives you none of that equity.
 
 Community solar also won't help you during a grid outage unless you separately have battery backup. Some people think community solar means their lights stay on when the grid goes down. They don't.
 
@@ -91,7 +91,7 @@ The honest truth is that community solar flies under the radar in a lot of energ
 ## Sources
 
 - [EnergySage's market data](https://news.energysage.com/)
-- [NREL also maintains research](https://www.nrel.gov/)
-- [The National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [NREL also maintains research](https://www.nlr.gov/)
+- [The National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 
 *Photo: [Giant Asparagus](https://www.pexels.com/@giantasparagus) via Pexels*

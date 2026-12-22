@@ -26,7 +26,7 @@ faqs:
     a: "Yes, and it's actually easier than rooftop sizing because you can set tilt and azimuth to true optimal values. Enter your desired system size, set azimuth to 180°, tilt to your latitude, and use 14% losses as a starting point. Ground-mount systems often have lower losses than rooftop because of better airflow and no racking penetration issues."
 ---
 
-Most solar calculators are glorified guessing games dressed up with satellite imagery. PVWatts, built and maintained by the [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/), is different: it's the tool utilities, engineers, and state incentive programs actually use to verify production claims. And most homeowners either skip it entirely or punch in one number and trust whatever comes out.
+Most solar calculators are glorified guessing games dressed up with satellite imagery. PVWatts, built and maintained by the [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/), is different: it's the tool utilities, engineers, and state incentive programs actually use to verify production claims. And most homeowners either skip it entirely or punch in one number and trust whatever comes out.
 
 This mistake can cost money. A homeowner might be quoted a 9.6 kW system with a 14,200 kWh/year production estimate. Running PVWatts for the same address and [system size](/diy-solar-panel-system-sizing/) could show output at 16,800 kWh instead. The gap suggests the installer either misconfigured the tilt or padded the system size to hit a higher sale price. PVWatts can catch this discrepancy in about eight minutes.
 
@@ -99,21 +99,21 @@ Here's the workflow recommended before signing anything:
 
 Run PVWatts at your address with the exact system size, panel type, tilt, and azimuth your contractor specified. Compare their annual production estimate to PVWatts' output. A well-configured quote should be within 5-8% of PVWatts. Under-estimates suggest the contractor is sandbagging (setting low expectations so they look good), which is actually a minor red flag for system sizing integrity. Over-estimates above 10% deserve a direct question: "What are you inputting for system losses, and why is it different from NREL's default?"
 
-Phoenix homeowner scenario: 9.6 kW, 20° tilt, 185° azimuth, Premium module type, 14% losses → PVWatts returns 16,847 kWh/year. Contractor quoted 14,200 kWh/year → gap of 18.6%. After confronting the contractor, they admitted they'd used a 22% loss factor citing "local dust conditions." Adjusting to 19% (reasonable for dusty Phoenix without automated cleaning) brings the estimate to about 15,200 kWh. Still a 7% gap the contractor never explained satisfactorily.
+A made-up example shows how the check works. Say PVWatts returns 16,000 kWh a year for your address and the quote says 14,000. The quote is 12.5% lower. Ask which system-loss percentage the installer used, enter that number in PVWatts, and run it again. If the two now match, the gap was only a more cautious loss setting. If they still differ, ask about tilt, azimuth and shading next.
 
 Boston scenario: 7 kW system, 30° tilt, 195° azimuth (slightly SW-facing), Standard modules, 16% losses (modest shading from dormer) → PVWatts returns 7,640 kWh/year. Monthly breakdown shows December and January each below 300 kWh, which the installer hadn't disclosed when projecting year-round bill offsets.
 
-If you want to go deeper on the installation side of things, NREL's own [PVWatts documentation](https://pvwatts.nrel.gov/pvwatts.php) has the full technical methodology, and it's actually readable. A good solar DIY guide can walk you through translating those outputs into a full system design.
+If you want to go deeper on the installation side of things, NREL's own [PVWatts documentation](https://pvwatts.nlr.gov/pvwatts.php) has the full technical methodology, and it's actually readable. A good solar DIY guide can walk you through translating those outputs into a full system design.
 
 {{< ib "decide" />}}
 
 ## Sources
 
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): Official tool with TMY3/TMY4 weather data documentation and methodology notes
-- [NREL System Advisor Model (SAM)](https://sam.nrel.gov/): More detailed performance modeling for those who want to go beyond PVWatts' inputs
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): Official tool with TMY3/TMY4 weather data documentation and methodology notes
+- [NREL System Advisor Model (SAM)](https://sam.nlr.gov/): More detailed performance modeling for those who want to go beyond PVWatts' inputs
 - [Solar Energy Industries Association (SEIA), 2026 Solar Market Insight](https://www.seia.org/): Industry benchmark data including panel degradation rates and installation trends
-- [NREL/SunSpec/PNNL (2018), Best Practices for Operation and Maintenance of Photovoltaic and Energy Storage Systems, 3rd Ed.](https://docs.nrel.gov/docs/fy19osti/73822.pdf): NREL-hosted O&M best practices guide for PV and storage systems.
-- [NREL (2008), Users Manual for TMY3 Data Sets](https://docs.nrel.gov/docs/fy08osti/43156.pdf): Official documentation of Typical Meteorological Year data sets and how they are constructed
+- [NREL/SunSpec/PNNL (2018), Best Practices for Operation and Maintenance of Photovoltaic and Energy Storage Systems, 3rd Ed.](https://docs.nlr.gov/docs/fy19osti/73822.pdf): NREL-hosted O&M best practices guide for PV and storage systems.
+- [NREL (2008), Users Manual for TMY3 Data Sets](https://docs.nlr.gov/docs/fy08osti/43156.pdf): Official documentation of Typical Meteorological Year data sets and how they are constructed
 
 ---
 

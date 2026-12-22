@@ -50,7 +50,7 @@ Inverters come in three main flavors:
 
 Here's my honest take: if your roof is straightforward, south-facing, and clear, a string inverter works fine and saves you money. Enphase will tell you everyone needs microinverters. That's marketing. For complicated roofs with trees or multiple directions, microinverters genuinely earn their premium.
 
-The proposal should also note whether you're getting panel-level monitoring. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has published research showing homeowners with real-time monitoring catch performance drops much faster than those without it. A system dropping 15% efficiency that you don't notice for six months is money out of your pocket.
+The proposal should also note whether you're getting panel-level monitoring. The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has published research showing homeowners with real-time monitoring catch performance drops much faster than those without it. A system dropping 15% efficiency that you don't notice for six months is money out of your pocket.
 
 ## Production Estimates: Where the Optimism Lives
 
@@ -128,5 +128,5 @@ Take the proposal home. Give it two days. Run the PVWatts check, look up the pan
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/)

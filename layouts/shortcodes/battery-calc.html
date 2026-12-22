@@ -59,8 +59,8 @@
     <div class="ig">
       <label>Depth of Discharge (DoD)
         <select id="bc-dod" onchange="bcCalc()">
-          <option value="0.80" selected>80% — recommended for lithium (longer life)</option>
-          <option value="0.90">90% — maximum lithium (shorter cycle life)</option>
+          <option value="0.80" selected>80%, recommended for lithium (longer life)</option>
+          <option value="0.90">90%, maximum lithium (shorter cycle life)</option>
         </select>
       </label>
       <label>Battery Capacity per Unit (kWh)
@@ -71,7 +71,7 @@
 
     <div id="bc-results" class="rg"></div>
     <div id="bc-callout" class="callout" style="margin-top:16px"></div>
-    <p class="note">Battery cost estimates are rough installed averages (approx. $12,000/unit for a Powerwall-class battery including installation). Actual quotes vary significantly by installer, battery brand, and local labor costs. Battery pricing is separate from solar panel system cost.</p>
+    <p class="note">Cost is a rough estimate, scaled from about $12,000 installed for a 13.5 kWh battery. Small units usually cost more per kWh than this. Actual quotes vary significantly by installer, battery brand, and local labor costs. Battery pricing is separate from solar panel system cost.</p>
   </div>
 </div>
 
@@ -81,15 +81,15 @@ function fmtUSD(n){ return '$'+Math.round(n).toLocaleString('en-US'); }
 function fmtNum(n,d){ return n.toLocaleString('en-US',{maximumFractionDigits:d||1}); }
 
 window.bcCalc = function(){
-  var loads = parseFloat(document.getElementById('bc-loads').value)||15;
+  var loads = Math.max(0.5,parseFloat(document.getElementById('bc-loads').value)||15);
   var days  = parseFloat(document.getElementById('bc-days').value)||2;
   var dod   = parseFloat(document.getElementById('bc-dod').value)||0.80;
-  var cap   = parseFloat(document.getElementById('bc-cap').value)||13.5;
+  var cap   = Math.max(1,parseFloat(document.getElementById('bc-cap').value)||13.5);
 
   var totalNeeded = loads * days / dod;
   var numBat = Math.ceil(totalNeeded / cap);
   if(numBat < 1) numBat = 1;
-  var estCost = numBat * 12000;
+  var estCost = numBat * cap * 12000/13.5;
   var costPerKwh = estCost / (numBat * cap);
 
   var cards = [

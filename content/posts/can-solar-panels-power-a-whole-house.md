@@ -41,11 +41,11 @@ There's an important distinction nobody explains up front: *annual offset* versu
 
 A system that covers 100% of your annual energy consumption still won't power your house at 11pm on a cloudy December night without either battery storage or a grid connection. Most residential solar in the U.S. is grid-tied, meaning you pull from the grid when the sun's not shining and you export excess to the grid during peak production. [Net metering](/net-metering-explained-simply/) credits that export against your nighttime or winter draw. If your utility still offers full retail net metering, this works beautifully. If they've moved to a buyback rate (California's NEM 3.0 dropped export credits by roughly 75% in 2023, for example), the math changes substantially.
 
-So when I say a system can "power a whole house," I mean it can offset 100% of annual consumption on a grid-tied setup with net metering, or cover real-time demand with adequate [battery backup](/generator-vs-solar-battery-backup/). Both are real, but they require different designs and budgets.
+So when I say a system can "power a whole house," I mean it can offset 100% of annual consumption on a grid-tied setup with net metering, or cover real-time demand with adequate [battery backup](/solar-with-battery-storage-vs-without/). Both are real, but they require different designs and budgets.
 
 ## The sizing math, done honestly
 
-The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) puts U.S. average household consumption at about 10,500 kWh per year. Divide that by your location's peak sun hours (available in NREL's PVWatts calculator), account for a 15-20% system efficiency loss from inverter conversion, wiring, and temperature derating, and you get your required panel wattage.
+The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) puts U.S. average household consumption at about 10,500 kWh per year. Divide that by your location's peak sun hours (available in NREL's PVWatts calculator), account for a 15-20% system efficiency loss from inverter conversion, wiring, and temperature derating, and you get your required panel wattage.
 
 A rough formula: Annual kWh needed / (365 days × peak sun hours) × 1.2 efficiency factor = system size in kW.
 
@@ -86,7 +86,7 @@ For example, consider a 3-bedroom house in rural Vermont, no natural gas, all-el
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): PVWatts Calculator and U.S. average residential energy consumption data, accessed July 2026
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): PVWatts Calculator and U.S. average residential energy consumption data, accessed July 2026
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): U.S. solar market insight reports, 2025-2026 residential installation cost benchmarks
 - [Lawrence Berkeley National Laboratory, Tracking the Sun report](https://emp.lbl.gov/tracking-the-sun): Annual data on installed system prices and configurations
 - [California Public Utilities Commission, NEM 3.0 Decision](https://www.cpuc.ca.gov/): Net Energy Metering tariff structure change, effective April 2023

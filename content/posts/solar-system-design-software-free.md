@@ -105,8 +105,8 @@ If you're seriously entertaining a battery system, or you have a time-of-use rat
 
 ## Sources
 
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): NREL's free web tool for residential solar production estimates using TMY weather data
-- [NREL System Advisor Model (SAM)](https://sam.nrel.gov/): Free, downloadable software for detailed solar, storage, and financial modeling; used by researchers and professionals
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): NREL's free web tool for residential solar production estimates using TMY weather data
+- [NREL System Advisor Model (SAM)](https://sam.nlr.gov/): Free, downloadable software for detailed solar, storage, and financial modeling; used by researchers and professionals
 - [EnergySage Solar Marketplace](https://news.energysage.com/): Industry data on quote comparisons, pricing, and homeowner savings from competitive bids; EnergySage reports $5,000-$10,000 average savings from comparing quotes
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry association tracking installation data, policy, and market trends for residential and commercial solar
 - [Aurora Solar](https://www.aurorasolar.com/): Professional solar design platform with LiDAR-based 3D modeling; limited free tier available for homeowners as of July 2026

@@ -52,7 +52,7 @@ Here's a practical approach:
 
 **Step 5: Identify the worst offenders.** A single tall tree directly to the south is far more damaging than a dense hedge to the north. Priority for removal or trimming should go to anything on the south, southeast, or southwest that casts shadow during those peak hours.
 
-Any competent installer will do a shade analysis with professional tools before designing your system. If they skip this step, that's a red flag. You can read more about warning signs in this guide to [red flags when hiring a solar installer](/red-flags-when-hiring-solar-installer/).
+Any competent installer will do a shade analysis with professional tools before designing your system. If they skip this step, that's a red flag. You can read more about warning signs in this guide to [red flags when hiring a solar installer](/solar-installer-background-check-tips/).
 
 ## Tree Trimming vs. Tree Removal: Running the Numbers
 
@@ -79,7 +79,7 @@ East and west-facing arrays aren't ideal, but they're not worthless either. An e
 
 Ground-mounted systems are often completely overlooked on shaded properties. If you have open yard space (even 400 to 600 square feet of clear ground), a small ground mount can be positioned to avoid every tree on the property. Ground mounts cost more per watt to install because of the racking structure and trenching for conduit runs, typically $0.50 to $1.00 more per watt. But on a property where rooftop shading would cripple production, the premium often pays for itself quickly.
 
-Flat roofs offer another opportunity. You can tilt and orient panels at the ideal angle regardless of which direction your building faces, and position them to clear nearby obstructions. If your home has any flat sections, it's worth exploring. There's a practical breakdown of this specific situation in this guide to [solar for flat roof homes](/solar-for-flat-roof-homes/).
+Flat roofs offer another opportunity. You can tilt and orient panels at the ideal angle regardless of which direction your building faces, and position them to clear nearby obstructions. If your home has any flat sections, it's worth exploring. There's a practical breakdown of this specific situation in this guide to [solar for flat roof homes](/what-the-33-percent-solar-rule-means-for-your-roof/).
 
 According to the U.S. Department of Energy's homeowner solar guide, proper system orientation and avoiding shading are among the most critical factors in real-world performance, ahead of even panel brand or efficiency rating. That's worth internalizing before you get excited about premium panels that cost 20 percent more.
 
@@ -97,7 +97,7 @@ The Solar Energy Industries Association reports that over 4 million U.S. homes n
 
 ## Getting Quotes That Actually Reflect Your Site
 
-A shade-affected property requires more careful quoting than a clear-sky installation. When you're [comparing solar bids and what to look for](/how-to-get-solar-quotes/), there are specific things to demand from every proposal.
+A shade-affected property requires more careful quoting than a clear-sky installation. When you're [comparing solar bids and what to look for](/solar-quote-checklist/), there are specific things to demand from every proposal.
 
 Every quote should include a site-specific shade analysis, a production estimate from software like PVWatts, Aurora, or HelioScope (ask which tool they used), and a clear explanation of why they chose the panel placement they did. If two quotes show wildly different first-year production estimates for the same roof, the difference is usually shade modeling. One installer may have been optimistic; the other realistic. You want the realistic one.
 

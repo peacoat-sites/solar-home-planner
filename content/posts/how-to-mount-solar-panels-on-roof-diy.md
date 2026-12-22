@@ -102,7 +102,7 @@ Scenario 2: A 10kW array installed on a 3/12-pitch roof in central Ohio, using U
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Research on residential solar installation quality and failure modes in distributed generation systems.
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Research on residential solar installation quality and failure modes in distributed generation systems.
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): State-by-state permit requirement tracking and residential solar market data.
 - [IronRidge Design Assistant](https://www.ironridge.com/): Span tables, wind/snow load engineering, and system design documentation for XR100 racking.
 - [California SB 379 Expedited Solar Permit](https://leginfo.legislature.ca.gov/): State legislation establishing streamlined residential solar permit process.

@@ -97,7 +97,7 @@ For cabins that sit empty for weeks at a time, make sure your charge controller 
 ## Sources
 
 - [U.S. Department of Energy, Office of Energy Efficiency & Renewable Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Homeowner's Guide to Going Solar, covering system types, incentives, and financing
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): National Renewable Energy Laboratory tool for estimating solar resource and system output by location
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): National Renewable Energy Laboratory tool for estimating solar resource and system output by location
 - [NABCEP (North American Board of Certified Energy Practitioners)](https://www.nabcep.org/): Certification body for solar installers; searchable directory of certified professionals
 - [SEIA (Solar Energy Industries Association)](https://www.seia.org/): Industry research, installer resources, and policy updates on residential solar
 

@@ -80,7 +80,7 @@ Always ask for a copy of the proposed permit application before you sign a contr
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Long-term PV degradation tracking and cell technology performance studies
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Long-term PV degradation tracking and cell technology performance studies
 - [U.S. Department of Energy Homeowner's Guide to Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): System sizing guidance and installer vetting tools
 - [U.S. Energy Information Administration, Electric Power Monthly](https://www.eia.gov/electricity/monthly/): Monthly data on electricity, including average retail prices by sector
 

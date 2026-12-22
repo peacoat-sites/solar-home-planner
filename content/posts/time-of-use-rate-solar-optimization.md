@@ -91,6 +91,8 @@ Go to your utility's website and find the residential rate schedules page. You'r
 
 Many homeowners don't know what their current rate schedule is named or when peak window hours occur. Your installer should walk you through this. If they don't ask which rate plan you're on during the consultation, that's a red flag worth noting.
 
+The uncomfortable truth about TOU solar optimization is that it requires you to actually understand your utility bill, which the utility industry has never made easy. That's not cynicism, it's just how rate structures have been designed historically. But once you've got your peak window nailed down and your schedulable loads shifted, the ongoing effort is minimal. A home with a bill around $1,440 a year, for example, can see a large drop from just two steps: adding a small battery and setting the EV charger to run overnight. Start with the free scheduling changes, then add storage only if your rate plan justifies it. Sometimes the simple version actually works.
+
 ## Sources
 
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Baseline data on residential solar economics and rate structures.
@@ -100,7 +102,5 @@ Many homeowners don't know what their current rate schedule is named or when pea
 - [CPUC NEM 3.0 Decision (D.22-12-056)](https://docs.cpuc.ca.gov/): The California ruling that restructured export compensation and made battery storage economics far more important.
 
 ---
-
-The uncomfortable truth about TOU solar optimization is that it requires you to actually understand your utility bill, which the utility industry has never made easy. That's not cynicism, it's just how rate structures have been designed historically. But once you've got your peak window nailed down and your schedulable loads shifted, the ongoing effort is minimal. A home with a bill around $1,440 a year, for example, can see a large drop from just two steps: adding a small battery and setting the EV charger to run overnight. Start with the free scheduling changes, then add storage only if your rate plan justifies it. Sometimes the simple version actually works.
 
 *Photo: [Melike  B](https://www.pexels.com/@mlkbnl) via Pexels*

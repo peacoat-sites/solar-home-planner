@@ -39,7 +39,7 @@ A few specific factors drive the spread:
 
 - **Jurisdiction type.** Cities tend to move faster than unincorporated counties, partly because they've had more pressure from residents to streamline. Rural counties can be painfully slow, sometimes because the building department is handling everything from septic permits to seismic retrofits with a skeleton staff.
 - **Plan set quality.** An installer who submits a complete plan set with accurate site drawings, correct line diagrams, and all required structural documentation on the first try gets a first-pass approval. One who submits incomplete or non-compliant drawings triggers a correction notice, and the clock resets. Each resubmittal cycle typically costs 2 to 4 weeks.
-- **Local adoption of SolarAPP+.** The National Renewable Energy Laboratory (NREL) developed [SolarAPP+](https://www.nrel.gov/state-local-tribal/solarapp.html), an automated permitting platform that lets installers get instant or same-day permit approval for code-compliant residential systems. Jurisdictions that have adopted it are faster. If your city uses it, your installer should know.
+- **Local adoption of SolarAPP+.** The National Renewable Energy Laboratory (NREL) developed [SolarAPP+](https://www.nlr.gov/), an automated permitting platform that lets installers get instant or same-day permit approval for code-compliant residential systems. Jurisdictions that have adopted it are faster. If your city uses it, your installer should know.
 - **State-level streamlining laws.** California, for example, has had an expedited solar permitting statute (AB 2188 and its successor SB 379) that limits permit fees and prohibits excessive requirements for small residential systems. Other states have similar provisions. If you're in one of those states, your permit shouldn't be a months-long ordeal for a standard rooftop system.
 
 ## The full timeline, step by step
@@ -83,7 +83,7 @@ If you want to understand your permit pathway before you sign anything, look up 
 
 ## Sources
 
-- [NREL SolarAPP+](https://solarapp.nrel.gov/): NREL's Solar Automated Permit Processing Plus platform for automated solar permitting
+- [NREL SolarAPP+](https://solarapp.nlr.gov/): NREL's Solar Automated Permit Processing Plus platform for automated solar permitting
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry research and policy tracking on solar permitting and interconnection timelines, including utility queue reform.
 - [ICC (International Code Council)](https://www.iccsafe.org/): Publishes the model building codes that most AHJs adopt; relevant to understanding what's in a local permit review.
 

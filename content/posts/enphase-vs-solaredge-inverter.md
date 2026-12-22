@@ -91,7 +91,7 @@ A third worked example on the long-term math: A 10 kW SolarEdge system experienc
 ## Sources
 
 - [EnergySage Solar Marketplace Data (2026)](https://www.energysage.com/): National installed cost benchmarks by inverter type, 2026 reporting period
-- [NREL PVWatts and Shading Loss Research](https://pvwatts.nrel.gov/): Modeling data on microinverter vs. string inverter performance under partial shading
+- [NREL PVWatts and Shading Loss Research](https://pvwatts.nlr.gov/): Modeling data on microinverter vs. string inverter performance under partial shading
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Guidance on inverter types, backup power, and grid resilience for residential buyers
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Residential solar market data, consumer satisfaction, and installation trend reporting
 - [Oregon Public Utility Commission, Residential Electricity Rate Data (2026)](https://www.oregon.gov/puc): State-level retail electricity pricing used in cost-benefit modeling

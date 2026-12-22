@@ -91,14 +91,6 @@ Not all panels are equal. The type you choose matters for performance on a two-s
 | **Thin-Film** | 10-13% | $0.40-$0.65 | Flat or low-pitch roofs | Excellent |
 | **High-Efficiency Premium (e.g., SunPower)** | 22-24% | $1.00-$1.50 | Space-constrained roofs | Excellent |
 
-| Panel Type | Efficiency | Cost per Watt | Best For | Shade Tolerance |
-|---|---|---|---|---|
-| **Monocrystalline** | 19-23% | $0.70-$1.00 | Limited roof space, max output | Good (especially with microinverters) |
-| **Polycrystalline** | 15-17% | $0.50-$0.75 | Budget installs, ample space | Moderate |
-| **Bifacial Monocrystalline** | 20-24% | $0.90-$1.20 | Optimal roof angles, high output | Good |
-| **Thin-Film** | 10-13% | $0.40-$0.65 | Flat or low-pitch roofs | Excellent |
-| **High-Efficiency Premium (e.g., SunPower)** | 22-24% | $1.00-$1.50 | Space-constrained roofs | Excellent |
-
 For most two-story homes, **monocrystalline panels** are the best choice, especially premium models from LG, SunPower, REC, or Panasonic. Higher efficiency means more power per square foot, critical when your roof footprint is smaller than average.
 
 ### Microinverters vs. String Inverters

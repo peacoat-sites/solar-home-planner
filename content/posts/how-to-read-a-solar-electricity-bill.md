@@ -86,9 +86,3 @@ Most solar marketing leans hard into the promise of a $0 electric bill. This set
 Here's why: if you're consistently getting zero bills, it probably means your system was oversized for your current consumption. That's money you spent on panels that are producing credits that might expire unused (see above). A better-sized system that covers 90-95% of your annual consumption often delivers better financial returns than one chasing the headline of zeroing out your bill every month.
 
 The smarter target is minimizing your annual net cost after all fees, not zeroing out any individual month. Those are different goals and they lead to different system sizing decisions.
-
----
-
-## Sources
-
-- [Vladimir Srajber](https://www.pexels.com/@vladimirsrajber)

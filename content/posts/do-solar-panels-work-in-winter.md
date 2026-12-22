@@ -94,8 +94,8 @@ The SEIA recommends homeowners review their production data monthly for the firs
 
 ## Sources
 
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): National Renewable Energy Laboratory tool for estimating residential solar production by location, system size, and tilt
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): National Renewable Energy Laboratory tool for estimating residential solar production by location, system size, and tilt
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry data on net metering policies, installation rates, and market conditions as of 2026
 - [EnergySage Solar Marketplace Data](https://news.energysage.com/): Homeowner-reported cost and production data, payback period benchmarks, and regional installation pricing
-- [NREL Solar Resource Maps](https://www.nrel.gov/gis/solar-resource-maps.html): Peak sun hour data by geography used for winter/summer production comparisons
+- [NREL Solar Resource Maps](https://www.nlr.gov/gis): Peak sun hour data by geography used for winter/summer production comparisons
 - SunPower and manufacturer panel datasheets: Temperature coefficient and output rating data referenced for cold-weather performance

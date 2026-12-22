@@ -27,7 +27,7 @@ lastmod: 2026-07-08
 ---
 Most people wait too long to clean their solar panels. Then they finally do it wrong, scratching the glass or [voiding a warranty](/solar-panel-warranty-claim-process/) they didn't even know existed.
 
-You're probably here because your electric bill crept back up, or you noticed the panels look grimy, or someone told you cleaning them would bump up production. Maybe you're just being thorough. All solid reasons. Dirty panels aren't just ugly, they're a real performance drain. Depending on where you live, soiling losses can hit anywhere from 1.5% to over 25% of annual production, [according to the National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/). In dusty parts of California or the Southwest, that's not rounding error. That's actual money sitting on your roof.
+You're probably here because your electric bill crept back up, or you noticed the panels look grimy, or someone told you cleaning them would bump up production. Maybe you're just being thorough. All solid reasons. Dirty panels aren't just ugly, they're a real performance drain. Depending on where you live, soiling losses can hit anywhere from 1.5% to over 25% of annual production, [according to the National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/). In dusty parts of California or the Southwest, that's not rounding error. That's actual money sitting on your roof.
 
 Cleaning is simple, but a few specific things need to be known first. Skip them, and the risk includes cracking a panel, getting shocked, or getting into a warranty dispute that is best avoided.
 
@@ -112,5 +112,5 @@ There's something satisfying about checking your monitoring app the day after cl
 
 ## Sources
 
-- [according to the National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [according to the National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 - [EnergySage's data](https://news.energysage.com/)

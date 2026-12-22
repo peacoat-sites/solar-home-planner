@@ -88,7 +88,7 @@ Ten years, 70% capacity retention. Every major manufacturer offers essentially t
 ## Sources
 
 - [EnergySage Solar + Storage Marketplace Report](https://news.energysage.com/): Installed cost data, installer quote trends
-- [NREL: Solar Performance Monitoring](https://www.nrel.gov/): Research on microinverter-level monitoring and fault detection
+- [NREL: Solar Performance Monitoring](https://www.nlr.gov/): Research on microinverter-level monitoring and fault detection
 - [CPUC, Self-Generation Incentive Program (SGIP)](https://www.cpuc.ca.gov/sgip): California program page on incentives for battery storage
 
 ---

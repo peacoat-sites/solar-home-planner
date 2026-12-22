@@ -59,7 +59,7 @@ Here's the framework:
 
 **Step 1: Calculate daily energy use in watt-hours.**
 
-Multiply each appliance's wattage by how many hours it runs. A 60W fridge running 24 hours is 1,440Wh. A 1,500W water heater on a heat pump for 2 hours is 3,000Wh. Most full-time off-grid homes land between 3,000 and 10,000Wh per day. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has detailed load analysis resources if you want precision.
+Multiply each appliance's wattage by how many hours it runs. A 60W fridge running 24 hours is 1,440Wh. A 1,500W water heater on a heat pump for 2 hours is 3,000Wh. Most full-time off-grid homes land between 3,000 and 10,000Wh per day. The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has detailed load analysis resources if you want precision.
 
 **Step 2: Determine days of autonomy.**
 
@@ -114,4 +114,4 @@ No accessible BMS data or app integration. Can't see cell voltage and temperatur
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)

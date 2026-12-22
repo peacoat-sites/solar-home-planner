@@ -44,7 +44,7 @@ Real outright grants for residential solar exist primarily in three places: USDA
 
 The USDA Rural Energy for America Program (REAP) is technically aimed at agricultural producers and rural small businesses, not homeowners per se, but if you run any kind of home-based agricultural operation or small business from your property, it's worth investigating. REAP grants can cover up to 50% of eligible project costs. That's not a typo.
 
-State programs are where most residential grant money actually flows, and the variation is wild. Connecticut's Green Bank has offered zero-interest financing alongside outright rebates. New York's NY-Sun program has distributed over $1.6 billion in incentives through NYSERDA and continues today with a tiered block structure. California's SGIP program has historically offered rebates for battery storage attached to solar systems, which functions as a de facto grant. Meanwhile, a homeowner in Wyoming, for example, may have essentially nothing comparable available. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) maintains the DSIRE database (dsireusa.org), and it's the most complete map of what's available by state. Bookmark it.
+State programs are where most residential grant money actually flows, and the variation is wild. Connecticut's Green Bank has offered zero-interest financing alongside outright rebates. New York's NY-Sun program has distributed over $1.6 billion in incentives through NYSERDA and continues today with a tiered block structure. California's SGIP program has historically offered rebates for battery storage attached to solar systems, which functions as a de facto grant. Meanwhile, a homeowner in Wyoming, for example, may have essentially nothing comparable available. The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) maintains the DSIRE database (dsireusa.org), and it's the most complete map of what's available by state. Bookmark it.
 
 Low-income solar programs deserve a full section of their own, because there's often a significant gap between what people know and what's available.
 
@@ -96,7 +96,7 @@ A home energy monitor like the [Emporia Vue](https://www.amazon.com/dp/B084CWGHH
 ## Sources
 
 - [DSIRE (Database of State Incentives for Renewables & Efficiency)](https://www.dsireusa.org): The most comprehensive source for state and utility-level incentives, maintained by NREL.
-- [NREL Residential Solar Cost Benchmark](https://www.nrel.gov/solar/market-research-analysis/solar-installed-system-cost.html): Updated system cost data used for incentive calculation examples.
+- [NREL Residential Solar Cost Benchmark](https://www.nlr.gov/solar/market-research-analysis/solar-installed-system-cost.html): Updated system cost data used for incentive calculation examples.
 - [EnergySage Solar Marketplace](https://www.energysage.com): Real installer quote data; average system pricing referenced from their 2025-2026 market data.
 - [USDA Rural Development, REAP Renewable Energy Systems & Energy Efficiency Improvement Guaranteed Loans](https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-guaranteed-loans): Official USDA REAP page, lists grants up to 50% of eligible costs
 - [U.S. Department of Energy: Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): DOE's plain-language breakdown of incentives, credits, and financing options.

@@ -98,7 +98,7 @@ To track how your solar and the truck interact day-to-day, a home energy monitor
 ## Sources
 
 - [U.S. Energy Information Administration (EIA)](https://www.eia.gov/): Residential electricity consumption averages; average U.S. household daily use of ~29 kWh
-- [National Renewable Energy Laboratory (NREL) PVWatts Calculator](https://pvwatts.nrel.gov/): Regional solar production estimates used in system sizing table and chart
+- [National Renewable Energy Laboratory (NREL) PVWatts Calculator](https://pvwatts.nlr.gov/): Regional solar production estimates used in system sizing table and chart
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Backup system sizing recommendations; current U.S. solar market data
 - [Ford Motor Company F-150 Lightning Intelligent Backup Power documentation](https://www.ford.com/trucks/f150/f150-lightning/): IBP hardware requirements and specifications
 - [DSIRE (Database of State Incentives for Renewables & Efficiency)](https://www.dsireusa.org/): State-level solar incentive and rebate tracking, managed by NREL

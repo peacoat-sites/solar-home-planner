@@ -102,7 +102,7 @@ Don't let an installer talk you out of the permit. It protects you, not them.
 
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry data on permitting trends, state policy tracker, and installation statistics.
 - [EnergySage Market Data](https://news.energysage.com/): Installer survey data on permitting timelines, costs, and installer practices, updated quarterly.
-- [NREL SolarAPP+](https://solarapp.nrel.gov/): NREL's Solar Automated Permit Processing Plus platform for automated solar permitting
+- [NREL SolarAPP+](https://solarapp.nlr.gov/): NREL's Solar Automated Permit Processing Plus platform for automated solar permitting
 - [Arizona Revised Statutes 33-1816](https://www.azleg.gov/ars/33/01816.htm): Solar energy devices; reasonable restrictions, fees and costs under Arizona HOA law
 
 ---

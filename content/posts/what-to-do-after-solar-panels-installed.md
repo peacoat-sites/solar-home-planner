@@ -74,7 +74,7 @@ A separate whole-home energy monitor is useful for one reason: inverter apps sho
 
 **Example:** Say your installer estimated 9,600 kWh per year for a 7.5 kW array, which is roughly 800 kWh a month on average. In your first sunny 30 days you record 780 kWh in a month the model predicted at 850. That's about 8% under. Not alarming, since weather varies. A shortfall of 20% or more over several comparable weeks is a reason to check for shading, a tripped string, or a firmware fault.
 
-Compare against the production estimate in your contract, and keep in mind that [the National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) publishes PVWatts, the free model many installers use, so you can rerun your own system's numbers with the actual tilt, azimuth, and losses.
+Compare against the production estimate in your contract, and keep in mind that [the National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) publishes PVWatts, the free model many installers use, so you can rerun your own system's numbers with the actual tilt, azimuth, and losses.
 
 {{< ib "decide" />}}
 
@@ -120,7 +120,7 @@ Some warning signs show up only after the install. Be suspicious if the installe
 ## Sources
 
 - [National Fire Protection Association (NFPA), NFPA 70: National Electrical Code](https://www.nfpa.org/): Articles 690 and 705 govern solar PV systems and interconnected power sources.
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): Free production estimator for checking your system's expected output.
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): Free production estimator for checking your system's expected output.
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Consumer guidance on solar ownership, interconnection, and net metering policy.
 - [IRS, About Form 5695](https://www.irs.gov/forms-pubs/about-form-5695): Explains the residential energy credits and the rules for systems completed in earlier years.
 - [DSIRE, North Carolina Clean Energy Technology Center](https://www.dsireusa.org/): Searchable database of state and local solar incentives and net metering policies.

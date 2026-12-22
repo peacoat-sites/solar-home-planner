@@ -86,7 +86,7 @@ On roof warranties: this is the one most homeowners miss. Metal roof manufacture
 ## Sources
 
 - [S-5! Metal Roof Innovations](https://www.s-5.com): Load testing data and approved attachment products for standing seam metal roofs.
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov): Free, address-specific solar production modeling tool from the National Renewable Energy Laboratory.
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov): Free, address-specific solar production modeling tool from the National Renewable Energy Laboratory.
 - [National Electrical Code (NEC) Article 690](https://www.nfpa.org): NFPA 70, the governing electrical code for photovoltaic systems including grounding requirements.
 - [EnergySage Solar Marketplace](https://news.energysage.com): Market pricing data for installed residential solar systems across the U.S.
 - [Metal Construction Association (MCA)](https://www.metalconstruction.org): Technical resources on metal roof profiles, fastening systems, and weathertightness standards.

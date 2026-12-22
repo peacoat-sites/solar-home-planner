@@ -61,7 +61,7 @@ Here's what you should be doing in your monitoring app, at minimum once a week:
 
 Check your daily kWh production and compare it to the same day type from previous weeks. Look at your monthly total and compare it to your installer's original production estimates, which should be in your contract documents. Enable push alerts for system errors if your platform supports it. Enphase and SolarEdge both do.
 
-If you're not sure what your system should be producing, the [National Renewable Energy Laboratory's PVWatts calculator](https://www.nrel.gov/) will give you a monthly estimate based on your location, system size, tilt, and azimuth. Bookmark it. Run your actual numbers against PVWatts output every quarter. A 10-15% variance is normal. Sustained 25%+ underperformance means you need to investigate.
+If you're not sure what your system should be producing, the [National Renewable Energy Laboratory's PVWatts calculator](https://www.nlr.gov/) will give you a monthly estimate based on your location, system size, tilt, and azimuth. Bookmark it. Run your actual numbers against PVWatts output every quarter. A 10-15% variance is normal. Sustained 25%+ underperformance means you need to investigate.
 
 ---
 
@@ -120,5 +120,5 @@ A system you can see is a system you can trust. That's really the whole point. Y
 
 ## Sources
 
-- [National Renewable Energy Laboratory's PVWatts calculator](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory's PVWatts calculator](https://www.nlr.gov/)
 - [U.S. Department of Energy's homeowner solar guide](https://www.energy.gov/eere/solar/homeowners-guide-going-solar)

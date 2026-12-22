@@ -75,14 +75,6 @@ Efficiency: ~21.4%. Qcells is manufactured in Georgia, which matters if you care
 | Canadian Solar HiHero | 22.5% | -0.34%/°C | 0.50% | 25 years | Baseline |
 | Qcells Q.TRON BLK | 21.4% | -0.34%/°C | 0.40% | 25 years | Baseline |
 
-| Panel | Efficiency | Temp. Coefficient | Degradation/yr | Product Warranty | Est. $/Watt Premium |
-|---|---|---|---|---|---|
-| SunPower Maxeon 7 | 22.8% | -0.27%/°C | 0.25% | 40 years | +$0.40-0.50 |
-| REC Alpha Pure-R | 22.3% | -0.24%/°C | 0.25% | 25 years | +$0.20-0.35 |
-| Panasonic EverVolt HK | 22.2% | -0.26%/°C | 0.26% | 25 years | +$0.15-0.30 |
-| Canadian Solar HiHero | 22.5% | -0.34%/°C | 0.50% | 25 years | Baseline |
-| Qcells Q.TRON BLK | 21.4% | -0.34%/°C | 0.40% | 25 years | Baseline |
-
 Prices reflect installer-level costs, not retail. Your final number depends heavily on system size, location, and labor market. According to [EnergySage's market data](https://news.energysage.com/), the average installed cost for residential solar in 2024 was $2.95/watt before incentives, meaning a 10 kW system runs about $29,500.
 
 ## How to Actually Choose: A Step-by-Step Framework
@@ -96,7 +88,7 @@ South-facing, unshaded roof space is the asset. A steep north-facing roof can st
 Your target system size in kilowatts should cover 80-100% of your annual consumption. Over-sizing sounds smart but may not make financial sense if your utility has unfavorable net metering rates, which many are now changing. Check your specific state's net metering policy.
 
 **Step 3: Match panel type to your climate.**
-Hot, sunny climates: prioritize temperature coefficient. Low-light or cloudy climates (Pacific Northwest, New England): prioritize efficiency and low-light performance. [NREL's PVWatts calculator](https://www.nrel.gov/) lets you model actual expected production for your specific address, orientation, and panel type. Use it.
+Hot, sunny climates: prioritize temperature coefficient. Low-light or cloudy climates (Pacific Northwest, New England): prioritize efficiency and low-light performance. [NREL's PVWatts calculator](https://www.nlr.gov/) lets you model actual expected production for your specific address, orientation, and panel type. Use it.
 
 **Step 4: Get three installer quotes for the same panel.**
 Don't let installers mix and match the quote specs. Ask each to quote using identical panels and a comparable inverter. The price difference is usually $2,000-6,000 on a mid-size system, all for the same hardware.
@@ -124,4 +116,4 @@ Solar isn't right for every home or situation. Here are some cases where it's th
 ## Sources
 
 - [EnergySage's market data](https://news.energysage.com/)
-- [NREL's PVWatts calculator](https://www.nrel.gov/)
+- [NREL's PVWatts calculator](https://www.nlr.gov/)

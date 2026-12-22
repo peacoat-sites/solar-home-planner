@@ -130,7 +130,7 @@ The [U.S. Department of Energy's homeowner's guide to going solar](https://www.e
 
 ## Sources
 
-- [National Renewable Energy Laboratory, PVWatts Calculator](https://pvwatts.nrel.gov/): monthly solar production estimates by address.
+- [National Renewable Energy Laboratory, PVWatts Calculator](https://pvwatts.nlr.gov/): monthly solar production estimates by address.
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): overview of system types and considerations.
 - [NFPA 70, National Electrical Code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70): wiring, grounding, and shutdown requirements.
 - [UL Solutions, UL 9540 energy storage standard](https://www.ul.com/): safety listing for battery systems.

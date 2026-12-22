@@ -51,7 +51,7 @@ Asphalt shingles are on roughly 70% of American homes, and there's a reason inst
 
 The standard mounting process uses lag bolts driven into rafters, with flashed standoffs that sit under the shingle layer to create a watertight seal. It's a proven system. When done correctly by a competent crew, it doesn't leak, doesn't void the shingle warranty if you use code-approved flashing, and doesn't require any exotic tools. Most residential installs on asphalt shingle roofs move quickly, which keeps labor costs down.
 
-The catch is age and condition. Asphalt shingles have a lifespan of 20 to 30 years depending on quality (3-tab shingles sit at the lower end, architectural shingles at the higher). I've walked roofs where the shingles were brittle enough to crack under foot pressure. You do not want to mount a solar system on a roof like that. A good installer will flag this during site assessment. If they don't mention roof condition at all, that's worth paying attention to. You can find more on contractor warning signs in this guide to [red flags when hiring a solar installer](/red-flags-when-hiring-solar-installer/).
+The catch is age and condition. Asphalt shingles have a lifespan of 20 to 30 years depending on quality (3-tab shingles sit at the lower end, architectural shingles at the higher). I've walked roofs where the shingles were brittle enough to crack under foot pressure. You do not want to mount a solar system on a roof like that. A good installer will flag this during site assessment. If they don't mention roof condition at all, that's worth paying attention to. You can find more on contractor warning signs in this guide to [red flags when hiring a solar installer](/solar-installer-background-check-tips/).
 
 If your asphalt shingle roof is within 5 years of needing replacement, re-roof first. It's cheaper in the long run.
 
@@ -71,7 +71,7 @@ Concrete tile and clay tile roofs are gorgeous. They're also the material that c
 
 Tile is brittle. Walk the wrong way, apply pressure in the wrong spot, and you're looking at cracked tiles. A competent solar crew knows how to walk a tile roof using foam pads and specific step placement. An inexperienced one will leave you with a repair bill before the job is even done.
 
-The mounting process typically involves removing individual tiles, installing a flashed bracket to the underlying roof deck, and then replacing the tile (or using a purpose-built tile replacement bracket). This takes more time per mount point, and tile roof installs generally run $500 to $1,000 more per labor day compared to asphalt shingle jobs. NREL research on [installation cost components](https://www.nrel.gov/) has consistently shown that roofing complexity is one of the primary drivers of soft cost variation across residential projects.
+The mounting process typically involves removing individual tiles, installing a flashed bracket to the underlying roof deck, and then replacing the tile (or using a purpose-built tile replacement bracket). This takes more time per mount point, and tile roof installs generally run $500 to $1,000 more per labor day compared to asphalt shingle jobs. NREL research on [installation cost components](https://www.nlr.gov/) has consistently shown that roofing complexity is one of the primary drivers of soft cost variation across residential projects.
 
 Spanish tile (the curved S-profile) adds another layer of complexity because of the air gap between the tile and the deck. You need longer standoffs and specific flashing profiles. Not every installer carries that hardware in their standard kit. Ask directly before you hire anyone.
 
@@ -81,11 +81,11 @@ Clay tile is also more fragile than concrete tile. Factor that in if you're gett
 
 Flat roofs are common on commercial buildings and some residential styles, particularly in the Southwest and on modern architecture. If you have one, the solar approach is fundamentally different from a pitched roof install.
 
-On a [flat or low-slope roof](/solar-for-flat-roof-homes/), panels are typically mounted on ballasted racking systems. These use concrete blocks as weight to hold the racking in place without roof penetrations. The panels are tilted to a 10 to 15 degree angle to shed water and optimize production. It's a clean system when done well.
+On a [flat or low-slope roof](/what-the-33-percent-solar-rule-means-for-your-roof/), panels are typically mounted on ballasted racking systems. These use concrete blocks as weight to hold the racking in place without roof penetrations. The panels are tilted to a 10 to 15 degree angle to shed water and optimize production. It's a clean system when done well.
 
 The tradeoffs: ballasted systems add significant weight. You need a structural assessment to confirm your roof deck and framing can handle the load. A standard residential flat roof isn't always designed for that kind of distributed weight. Also, flat roofs (especially EPDM rubber or TPO membrane roofs) require careful work around any penetrations to preserve the membrane integrity.
 
-For a deeper look at the specific considerations on these roofs, the site has a solid breakdown on [solar for flat roof homes](/solar-for-flat-roof-homes/) that covers ballasted versus penetration mounts in more detail.
+For a deeper look at the specific considerations on these roofs, the site has a solid breakdown on [solar for flat roof homes](/what-the-33-percent-solar-rule-means-for-your-roof/) that covers ballasted versus penetration mounts in more detail.
 
 ## Roof Type Comparison: At a Glance
 
@@ -118,7 +118,7 @@ You can save yourself a lot of wasted time and awkward contractor conversations 
 
 **Step 4: Request a detailed line item for roofing-related work.** If there's a premium for your roof type, it should appear as a specific line item, not buried in a lump sum.
 
-**Step 5: Compare multiple bids with roof complexity in mind.** A low bid on a tile roof from a crew without tile experience is not a bargain. When you're [comparing solar bids](/how-to-get-solar-quotes/), roof-specific experience and hardware specifics should factor heavily into your decision.
+**Step 5: Compare multiple bids with roof complexity in mind.** A low bid on a tile roof from a crew without tile experience is not a bargain. When you're [comparing solar bids](/solar-quote-checklist/), roof-specific experience and hardware specifics should factor heavily into your decision.
 
 The roof under your panels is a long-term partnership with your solar system. Getting it right means honest assessment upfront, not optimism. If your roof is sound, the material is mostly a matter of cost and installer experience. If the roof is questionable, fix that first. The panels will still be there when you're ready, and they'll perform a lot better on a roof that's not failing underneath them.
 
@@ -126,5 +126,5 @@ The roof under your panels is a long-term partnership with your solar system. Ge
 
 ## Sources
 
-- [installation cost components](https://www.nrel.gov/)
+- [installation cost components](https://www.nlr.gov/)
 - [market data on installation quotes](https://news.energysage.com/)

@@ -103,5 +103,5 @@ The other thing worth saying plainly: solar isn't right for everyone, even if yo
 - [EnergySage Solar Marketplace Data](https://news.energysage.com/): Real-time quotes and market pricing data from verified solar installers across the U.S., useful for benchmarking financing offers.
 - [U.S. Department of Energy, Homeowners Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Official consumer guidance including explanation of financing types, tax credits, and questions to ask installers.
 - [SEIA (Solar Energy Industries Association)](https://www.seia.org/): Industry statistics on installation rates, financing trends, and policy updates including ITC extension timelines.
-- [NREL (National Renewable Energy Laboratory)](https://www.nrel.gov/): Research on solar loan default rates, PACE product performance, and low-income solar access programs.
+- [NREL (National Renewable Energy Laboratory)](https://www.nlr.gov/): Research on solar loan default rates, PACE product performance, and low-income solar access programs.
 - [Consumer Financial Protection Bureau, PACE Loan Resources](https://www.consumerfinance.gov/): Regulatory guidance and consumer warnings on PACE financing risks and lien structures.

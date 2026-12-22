@@ -64,7 +64,7 @@ For a shed, rigid monocrystalline panels in the 100 to 200W range give you the b
 
 **Batteries**
 
-This is the most important component decision you'll make. Lead-acid batteries (AGM or flooded) are cheaper upfront, but they're heavier, need to stay above 50% charge to protect lifespan, and lose capacity fast in cold weather. LiFePO4 batteries cost roughly twice as much per amp-hour but last three to four times longer, can be discharged to 20% without damage, and handle temperature swings much better. Clients who go with AGM to save money usually replace the bank within three or four years. Do the lifetime cost math before you decide.
+This is the most important component decision you'll make. Lead-acid batteries (AGM or flooded) are cheaper upfront, but they're heavier, need to stay above 50% charge to protect lifespan, and lose capacity fast in cold weather. LiFePO4 batteries cost roughly twice as much per amp-hour but last three to four times longer, can be discharged to 20% without damage, and handle temperature swings much better. AGM costs less up front, but you are likely to replace it sooner. Do the lifetime cost math before you decide.
 
 **Charge Controller**
 

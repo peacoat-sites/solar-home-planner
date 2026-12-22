@@ -76,7 +76,7 @@ If there's any chance you'll add battery storage in the next five years, it's wo
 
 **Enphase IQ8 + IQ Battery** is the microinverter path to storage. Their AC-coupled approach works differently but effectively. The IQ Battery 5P is a solid performer. Enphase offers the most coherent whole-home energy management story of any of these brands today.
 
-**Sol-Ark** is a brand that's gotten serious traction among the DIY and off-grid-adjacent crowd, particularly their 15K and 12K models. They're made in the U.S. (assembled in Texas), have extremely capable hybrid functionality, and the Sol-Ark 15K is a beast for larger homes or those with EV charging demands. [NREL](https://www.nrel.gov/) research on grid-tied storage systems consistently shows that inverter quality significantly affects round-trip efficiency, and Sol-Ark's numbers hold up well in third-party testing. The trade-off: they're more common in custom and DIY installs than in standard contractor quotes. Finding a local installer comfortable with them takes a bit more legwork.
+**Sol-Ark** is a brand that's gotten serious traction among the DIY and off-grid-adjacent crowd, particularly their 15K and 12K models. They're made in the U.S. (assembled in Texas), have extremely capable hybrid functionality, and the Sol-Ark 15K is a beast for larger homes or those with EV charging demands. [NREL](https://www.nlr.gov/) research on grid-tied storage systems consistently shows that inverter quality significantly affects round-trip efficiency, and Sol-Ark's numbers hold up well in third-party testing. The trade-off: they're more common in custom and DIY installs than in standard contractor quotes. Finding a local installer comfortable with them takes a bit more legwork.
 
 If you're doing your own monitoring and want visibility into your whole system, a [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=home+energy+monitor&tag=contentportfo-20) (affiliate link, site may earn a commission) works well alongside most of these inverter platforms to give you circuit-level detail that even the best inverter apps don't provide.
 
@@ -89,4 +89,4 @@ Growatt has become popular on the DIY import market and the hardware is often fi
 ## Sources
 
 - [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar)
-- [NREL](https://www.nrel.gov/)
+- [NREL](https://www.nlr.gov/)

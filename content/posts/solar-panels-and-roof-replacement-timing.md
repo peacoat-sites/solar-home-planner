@@ -101,7 +101,7 @@ For example, suppose a homeowner in Portland with a 2015 architectural shingle r
 
 ## Sources
 
-- [NREL Solar Panel Degradation Rates](https://www.nrel.gov/): National Renewable Energy Laboratory research on average 0.5%/year panel output degradation over system lifetime.
+- [NREL Solar Panel Degradation Rates](https://www.nlr.gov/): National Renewable Energy Laboratory research on average 0.5%/year panel output degradation over system lifetime.
 - [EnergySage Solar Marketplace Data](https://news.energysage.com/): Installer quotes, average system pricing, and remove-reinstall cost ranges as of 2026.
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Solar installation guidance.
 - [SEIA U.S. Solar Market Insight](https://www.seia.org/): Residential installation trends and system sizing benchmarks.

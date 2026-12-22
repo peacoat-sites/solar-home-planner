@@ -59,15 +59,9 @@ A few sizing realities to keep in mind:
 - If you're adding an EV or a heat pump in the next few years, size up now. It's cheaper than expanding later.
 - Check your main electrical panel. A 7 kW inverter system typically requires a 200-amp service panel at minimum, and your busbar needs enough space to accept the solar backfeed. An undersized or full panel means a service upgrade before you can even interconnect.
 
-Your [roof type matters too](/best-roof-type-for-solar-panels/). Composition shingle is the easiest to work with. Metal roofs require different mounting hardware. Flat roofs use ballasted or tilted racking systems. If you've got a flat roof, there are specific considerations worth understanding before you buy any hardware.
+Your [roof type matters too](/solar-for-metal-roof-installation/). Composition shingle is the easiest to work with. Metal roofs require different mounting hardware. Flat roofs use ballasted or tilted racking systems. If you've got a flat roof, there are specific considerations worth understanding before you buy any hardware.
 
 ## Equipment Selection: Panels, Inverters, and Racking
-
-| Inverter Type | Best For | Cost | Monitoring |
-|---|---|---|---|
-| String inverter | Simple roofs, no shading | Lowest | System-level |
-| Microinverters (e.g., Enphase IQ8) | Complex roofs, shading, phased expansion | Highest | Panel-level |
-| DC optimizers + string inverter (e.g., SolarEdge) | Moderate shading, some complexity | Mid-range | Panel-level |
 
 You have more good options today than ever before. You also have more ways to buy garbage from a random overseas supplier, so pay attention.
 
@@ -131,7 +125,7 @@ High-voltage DC electricity is unforgiving. A fully illuminated solar array prod
 
 Some jurisdictions won't allow homeowners to do their own interconnection wiring. If that's your situation, you can still DIY everything up to the inverter and hire a licensed electrician for the final grid connection. That still saves you thousands.
 
-If at some point you decide the project is beyond what you want to tackle, our guide on [how to choose a solar company](/how-to-choose-a-solar-company/) can help you vet installers intelligently, and our breakdown of [red flags when hiring a solar installer](/red-flags-when-hiring-solar-installer/) will keep you from getting burned by a bad contractor.
+If at some point you decide the project is beyond what you want to tackle, our guide on [how to choose a solar company](/how-to-choose-a-solar-company/) can help you vet installers intelligently, and our breakdown of [red flags when hiring a solar installer](/solar-installer-background-check-tips/) will keep you from getting burned by a bad contractor.
 
 ---
 

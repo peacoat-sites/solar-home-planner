@@ -101,7 +101,7 @@ EnergySage's market data suggests homeowners who understand their consumption pa
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Research on residential solar self-consumption optimization and economic value under net billing structures
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Research on residential solar self-consumption optimization and economic value under net billing structures
 - [EnergySage Market Data](https://news.energysage.com/): Annual solar marketplace reports including homeowner satisfaction, system sizing trends, and monitoring preferences
 - [California Public Utilities Commission, NEM 3.0 Decision](https://www.cpuc.ca.gov/): Official documentation of net billing tariff structure changes effective 2023
 - [Lawrence Berkeley National Laboratory, "Tracking the Sun" report](https://emp.lbl.gov/tracking-the-sun): Annual dataset on residential and small commercial PV system characteristics including monitoring adoption rates

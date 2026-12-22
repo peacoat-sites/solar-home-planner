@@ -38,7 +38,7 @@ But "top rated" doesn't automatically mean right for your roof, your budget, or 
 
 The Alpha line uses heterojunction technology, or HJT. You might be wondering what that means in practice. Picture a thin amorphous silicon layer sandwiched between two crystalline silicon layers. The result is a cell that captures more light across a broader spectrum, especially in low-light and diffuse-light conditions, and one that degrades significantly more slowly over time.
 
-REC claims a first-year degradation of just 2% and an annual degradation of 0.25% afterward. To put that in perspective, standard monocrystalline PERC panels typically degrade at 0.45-0.55% per year. According to data from the [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/), panel degradation rates have a compounding effect that can reduce a 25-year system's output by 12-15% more than the spec sheets imply. At 0.25%, the REC Alpha's degradation story is strong, not just marketing.
+REC claims a first-year degradation of just 2% and an annual degradation of 0.25% afterward. To put that in perspective, standard monocrystalline PERC panels typically degrade at 0.45-0.55% per year. According to data from the [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/), panel degradation rates have a compounding effect that can reduce a 25-year system's output by 12-15% more than the spec sheets imply. At 0.25%, the REC Alpha's degradation story is strong, not just marketing.
 
 The temperature coefficient is worth attention when comparing panels. The Alpha series comes in at -0.24%/°C, compared to -0.35% to -0.40% for most standard mono panels. On a hot Texas roof hitting 65°C in August, that difference is real money over 20 years.
 
@@ -90,7 +90,7 @@ Also: pay attention to whether they're pairing the Alpha panels with a microinve
 
 ## Sources
 
-- [NREL Photovoltaic Degradation Rates](https://www.nrel.gov/): Research on real-world panel degradation, used to contextualize the 0.25% annual rate claim
+- [NREL Photovoltaic Degradation Rates](https://www.nlr.gov/): Research on real-world panel degradation, used to contextualize the 0.25% annual rate claim
 - [EnergySage Solar Market Intel Report](https://news.energysage.com/): Installer ratings, installed cost per watt ranges, and consumer quote data as of 2026
 - [IEA-PVPS Research Tasks](https://iea-pvps.org/research-tasks/): Overview page of the IEA Photovoltaic Power Systems Programme research tasks.
 - [Lawrence Berkeley National Laboratory, Tracking the Sun](https://emp.lbl.gov/tracking-the-sun): Report on U.S. distributed solar pricing and system configuration trends

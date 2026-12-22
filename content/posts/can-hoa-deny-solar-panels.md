@@ -95,7 +95,7 @@ If your HOA says panels are visually objectionable on a south-facing roof, ask t
 
 Newer all-black panel designs have genuinely narrowed the aesthetic gap. Modern panels from REC, Panasonic, or Qcells in all-black format sitting flush on a dark roof are much less intrusive than aluminum-framed blue panels from fifteen years ago. Your installer can bring this to the HOA board meeting.
 
-Flat roof situations offer more flexibility since panels can often stay below the roofline entirely. If that applies to you, [solar for flat roof homes](/solar-for-flat-roof-homes/) breaks down your specific options before you head into an appeal meeting.
+Flat roof situations offer more flexibility since panels can often stay below the roofline entirely. If that applies to you, [solar for flat roof homes](/what-the-33-percent-solar-rule-means-for-your-roof/) breaks down your specific options before you head into an appeal meeting.
 
 ## Condo and Townhome Situations Are Different
 
@@ -113,7 +113,7 @@ A good installer provides a site plan, panel layout drawing, and product spec sh
 
 EnergySage's data consistently shows that homeowners collecting multiple quotes get better pricing and better service. Getting three to five bids is standard advice. In an HOA environment it's even more critical because you want an installer who knows how to work within constraints.
 
-Before you sign, know [what to look for when comparing solar bids](/how-to-get-solar-quotes/) so you're not just comparing sticker prices. And if you're unsure about a contractor's legitimacy, the checklist at is my solar installer legit walks you through what to verify.
+Before you sign, know [what to look for when comparing solar bids](/solar-quote-checklist/) so you're not just comparing sticker prices. And if you're unsure about a contractor's legitimacy, the checklist at is my solar installer legit walks you through what to verify.
 
 NREL research shows permitting and interconnection delays add real cost to solar projects, sometimes hundreds of dollars. HOA approval adds another layer. The smoother that process, the better for your timeline and budget.
 

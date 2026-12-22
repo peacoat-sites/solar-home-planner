@@ -82,7 +82,7 @@ Historic districts are a separate layer. If your 1950s neighborhood has been des
 
 ## Getting quotes that actually account for all of this
 
-The [National Renewable Energy Laboratory](https://www.nrel.gov/) publishes benchmarking data on solar installation costs across market segments, and one thing that data consistently shows is significant variance in installed cost per watt. Some of that variance is legitimate market differences. Some of it is installers who aren't quoting the full scope of work.
+The [National Renewable Energy Laboratory](https://www.nlr.gov/) publishes benchmarking data on solar installation costs across market segments, and one thing that data consistently shows is significant variance in installed cost per watt. Some of that variance is legitimate market differences. Some of it is installers who aren't quoting the full scope of work.
 
 When you're getting quotes for an older home, require each installer to put the following in writing: their assessment of your electrical panel and whether an upgrade is needed, their specific racking approach for your roof type, whether they've identified any roof work that needs to happen first, and their interconnection timeline with your utility. A quote that doesn't address these items isn't a real quote. It's a number that will change.
 
@@ -95,6 +95,6 @@ Consider a hypothetical example: a homeowner has a 1963 split-level in a local h
 ## Sources
 
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Official overview of solar incentives, ITC eligibility, and installation considerations for residential homeowners.
-- [National Renewable Energy Laboratory (NREL), U.S. Solar Photovoltaic System and Energy Storage Cost Benchmarks](https://www.nrel.gov/): Annual benchmarking data on installed solar costs by market segment and home type.
+- [National Renewable Energy Laboratory (NREL), U.S. Solar Photovoltaic System and Energy Storage Cost Benchmarks](https://www.nlr.gov/): Annual benchmarking data on installed solar costs by market segment and home type.
 - [CPSC, Safety Recommendations for Aluminum Wiring in Homes](https://www.cpsc.gov/content/cpsc-safety-recommendations-for-aluminum-wiring-in-homes): CPSC guidance on aluminum wiring hazards and repair recommendations
 - [Federal Pacific Electric / Stab-Lok Panel Documentation, ESFi (Electrical Safety Foundation International)](https://www.esfi.org/): Background on problematic panel brands common in mid-century homes.

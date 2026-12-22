@@ -120,5 +120,5 @@ If you are expanding an existing array, the new panels may need to match the out
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry data on U.S. residential solar adoption, homeowner tenure statistics, and market trends
 - [EnergySage Solar Marketplace Data](https://news.energysage.com/): Consumer pricing data, installer quotes, and panel comparison data from actual residential installations
 - [Panasonic EverVolt Technical Specifications (2026)](https://us.panasonic.com/solar): Official product datasheet for EverVolt H Series efficiency, temperature coefficient, and warranty terms
-- [NREL Photovoltaic Degradation Rates Report](https://www.nrel.gov/): National Renewable Energy Laboratory research on real-world solar panel degradation across panel types and climates
+- [NREL Photovoltaic Degradation Rates Report](https://www.nlr.gov/): National Renewable Energy Laboratory research on real-world solar panel degradation across panel types and climates
 - [Lawrence Berkeley National Laboratory "Tracking the Sun" Report](https://emp.lbl.gov/tracking-the-sun): Annual report on U.S. residential solar system pricing, equipment trends, and installer data

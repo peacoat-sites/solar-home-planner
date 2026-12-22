@@ -33,7 +33,7 @@ If you're here, you might be wondering what the bare minimum looks like. Maybe y
 
 ## You Have to Know Your Load Before Anything Else
 
-This sounds obvious, and yet it's the step everyone skips. I made this mistake myself on my first off-grid consultation. I focused on the solar array size and didn't spend nearly enough time on the load audit. The homeowner ended up undersizing their [battery bank](/how-much-battery-storage-for-off-grid-home/) by about 30% because we had underestimated their evening usage.
+This sounds obvious, and yet it's the step everyone skips. I made this mistake myself on my first off-grid consultation. I focused on the solar array size and didn't spend nearly enough time on the load audit. The homeowner ended up undersizing their [battery bank](/solar-battery-calculator/) by about 30% because we had underestimated their evening usage.
 
 Here's what I tell people: write down every appliance you plan to run, its wattage, and how many hours per day you'll actually use it. Then multiply wattage by hours to get watt-hours per day. Add it all up. That number is your daily energy budget, and everything else in the system is sized around it.
 
@@ -85,7 +85,7 @@ EnergySage's market data shows that professionally installed off-grid systems av
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL) PVWatts Calculator](https://pvwatts.nrel.gov/): Location-specific solar resource data and energy production estimates for the U.S.
+- [National Renewable Energy Laboratory (NREL) PVWatts Calculator](https://pvwatts.nlr.gov/): Location-specific solar resource data and energy production estimates for the U.S.
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry data on installation costs, market trends, and solar resource information
 - [EnergySage Market Data](https://news.energysage.com/): Real-time installer pricing and consumer cost benchmarks for residential solar
 - National Electrical Code (NEC) Article 690, 2023 edition: Governing standard for solar PV installations in the United States

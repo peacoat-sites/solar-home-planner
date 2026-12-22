@@ -120,7 +120,7 @@ A [home energy monitor](https://www.amazon.com/s?k=home+energy+monitor&tag=conte
 ## Sources
 
 - [U.S. Department of Health and Human Services, LIHEAP Program](https://www.acf.hhs.gov/ocs/programs/liheap): Official program documentation including weatherization eligibility guidance
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Research on low-income solar deployment and energy burden in LIHEAP-eligible households
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Research on low-income solar deployment and energy burden in LIHEAP-eligible households
 - [EnergySage Market Data](https://news.energysage.com/): Solar installation cost benchmarks and low-income adoption statistics
 - [California Public Utilities Commission, SASH Program documentation](https://www.cpuc.ca.gov/): SASH + LIHEAP weatherization pairing guidelines for California
 - HHS LIHEAP Clearinghouse State Program Reports (2025-2026): State-by-state benefit cap documentation and eligibility summaries

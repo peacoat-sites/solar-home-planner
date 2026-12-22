@@ -96,7 +96,7 @@ That range is real. A system can sit on the roof for five months waiting for Xce
 
 ## Sources
 
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): Solar irradiance and production estimates by location
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): Solar irradiance and production estimates by location
 - [EnergySage Market Data](https://news.energysage.com/): Installer pricing and consumer solar quotes, updated quarterly
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): State-level solar policy and capacity data
 - [Colorado PUC Net Metering Rules](https://puc.colorado.gov/): Utility-specific net metering policy documentation

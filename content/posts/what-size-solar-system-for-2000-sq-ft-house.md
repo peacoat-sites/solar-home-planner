@@ -89,7 +89,7 @@ The U.S. Department of Energy's homeowner solar guide reinforces this: local sol
 
 ## What Your Roof Can Realistically Support
 
-Even if the math says you need a 10 kW system, [your roof has to cooperate](/best-roof-type-for-solar-panels/). This is where I see a lot of homeowners get surprised.
+Even if the math says you need a 10 kW system, [your roof has to cooperate](/solar-for-metal-roof-installation/). This is where I see a lot of homeowners get surprised.
 
 A 2,000 sq ft house doesn't have 2,000 sq ft of usable roof. Chimneys, vents, HVAC equipment, and setback requirements (typically 3 feet from all edges per fire code) eat into available space. A standard 400-watt panel runs about 22 square feet. A 10 kW system with 25 panels needs roughly 550 square feet of unshaded, south or west-facing roof area.
 

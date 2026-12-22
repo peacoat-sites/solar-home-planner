@@ -27,7 +27,7 @@ Every article carries one byline: "Solar Home Planner Editorial Team". Articles 
 ## Sources we rely on
 
 - [U.S. Dept. of Energy: Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Homeowner solar guidance
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Solar research and data
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Solar research and data
 - [DSIRE: Incentives Database](https://www.dsireusa.org/): State solar incentives
 - [ENERGY STAR](https://www.energystar.gov/): Efficiency and rebates
 

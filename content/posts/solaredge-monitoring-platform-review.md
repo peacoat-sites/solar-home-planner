@@ -50,7 +50,7 @@ Where it gets more interesting is the energy flow diagram, which shows productio
 | East-facing panels (8am-11am) | 100% of expected output | 60% | -40% |
 | Post-cleaning performance | Design projection | Within 4% | -4% |
 
-The monitoring portal's reporting is more capable than the app lets on. You can pull historical production data going back to system commissioning, export it to CSV, and compare it against local weather data or your utility bill. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has published irradiance data tools that pair well with this kind of export if you want to validate whether your system is hitting expected production benchmarks.
+The monitoring portal's reporting is more capable than the app lets on. You can pull historical production data going back to system commissioning, export it to CSV, and compare it against local weather data or your utility bill. The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has published irradiance data tools that pair well with this kind of export if you want to validate whether your system is hitting expected production benchmarks.
 
 SolarEdge also provides alerts: low production, communication faults, inverter errors. Panel-level monitoring can catch shading issues that would otherwise show up as vague system underperformance. For example, a panel flagging 15-20% below its neighbors every sunny afternoon might reveal a new obstruction casting a shadow in the afternoon hours.
 
@@ -93,7 +93,7 @@ What SolarEdge has that some competitors don't is the ecosystem: if you add EV c
 ## Sources
 
 - [SolarEdge Monitoring Platform](https://www.solaredge.com/en/products/software-tools/monitoring-platform): Official SolarEdge page for the mySolarEdge app and web portal
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): Industry-standard tool for estimating expected solar production, useful for benchmarking against monitored output data.
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): Industry-standard tool for estimating expected solar production, useful for benchmarking against monitored output data.
 - [SEIA U.S. Solar Market Insight](https://www.seia.org/research-resources/solar-market-insight-report): Quarterly data on residential solar adoption, net metering policy, and system performance trends.
 - [SolarEdge Technologies Q1 2026 Investor Report](https://investors.solaredge.com/): Production figures, product roadmap updates, and monitoring platform deployment numbers.
 - [EPRI Residential Solar Metering Accuracy Study (2023)](https://www.epri.com/): Third-party analysis of metering discrepancies between inverter-reported and utility-grade meter production data.

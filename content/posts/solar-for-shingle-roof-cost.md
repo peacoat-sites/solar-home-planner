@@ -105,20 +105,18 @@ It pays to be direct here, because this is where people get burned.
 
 **Watch the inverter spec.** Some budget proposals swap in no-name microinverters to hit a lower price. Enphase and SMA are widely trusted names. APSystems is generally considered acceptable. If you don't recognize the brand, ask for the warranty terms and the company's U.S. support presence.
 
-**Production guarantees are marketing, not math.** An installer telling you "we guarantee $X in savings" is making assumptions about your usage patterns, utility rate escalation, and panel degradation that are educated guesses at best. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has done solid work on actual vs. projected solar output, and real-world performance typically comes in 5-12% below optimistic sales projections. Not a crisis, but plan for it.
+**Production guarantees are marketing, not math.** An installer telling you "we guarantee $X in savings" is making assumptions about your usage patterns, utility rate escalation, and panel degradation that are educated guesses at best. The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has done solid work on actual vs. projected solar output, and real-world performance typically comes in 5-12% below optimistic sales projections. Not a crisis, but plan for it.
 
 According to the [Solar Energy Industries Association (SEIA)](https://www.seia.org/), the residential solar market continues to see strong installation growth, with costs declining year over year as supply chains stabilize. That's a good backdrop for buyers.
 
 ---
 
+If you're still in the quote-gathering phase, the [EnergySage marketplace](https://www.energysage.com/) is useful for getting multiple bids on a standardized basis. And if you want to track your system's output once it's installed, a home energy monitor like the **Emporia Vue** (available on [Amazon](https://amzn.to/emporiavue), the site may earn a commission) pairs well with most inverter brands to give you real-time consumption data alongside your solar production. Knowing what you produce is only half the picture.
+
 ## Sources
 
 - [SEIA (Solar Energy Industries Association)](https://www.seia.org/): U.S. residential solar market data, installation statistics, and policy tracking
-- [NREL (National Renewable Energy Laboratory)](https://www.nrel.gov/): Research on solar system performance, PVWatts calculator, and real-world output studies
+- [NREL (National Renewable Energy Laboratory)](https://www.nlr.gov/): Research on solar system performance, PVWatts calculator, and real-world output studies
 - [EnergySage Market Data Report](https://news.energysage.com/): Consumer solar quote comparison data including average installed costs by region
 - [IronRidge Installation Resources](https://www.ironridge.com/): Technical specifications for roof mount systems on residential shingle applications
 - [Database of State Incentives for Renewables & Efficiency (DSIRE)](https://www.dsireusa.org/): Comprehensive state-by-state solar incentive and rebate programs
-
----
-
-If you're still in the quote-gathering phase, the [EnergySage marketplace](https://www.energysage.com/) is useful for getting multiple bids on a standardized basis. And if you want to track your system's output once it's installed, a home energy monitor like the **Emporia Vue** (available on [Amazon](https://amzn.to/emporiavue), the site may earn a commission) pairs well with most inverter brands to give you real-time consumption data alongside your solar production. Knowing what you produce is only half the picture.

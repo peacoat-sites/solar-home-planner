@@ -37,16 +37,12 @@ enableEmoji = true
   cloudflare_analytics = ""
 
   # Authority theme
-  monthly_readers = 29000
-  research_hours  = 260
-  satisfaction    = 95
   trust_extra     = "Sources linked in every guide"
   impact_verification = ""
   impact_tracking_id  = ""
   persona_name       = "Liz & Tom Greer"
   persona_title      = "Home Solar Writers"
   persona_bio        = "Liz and Tom Greer installed a 9.2kW rooftop solar system on their home in 2021. After going through the full process,  design, quotes, permitting, installation, and utility interconnection,  they started writing guides to help other homeowners plan their solar projects realistically, based on what they actually experienced."
-  persona_initials   = "LG"
   disclaimer         = "This site shares general research about residential solar, drafted with AI tools from published sources. System performance, costs, and incentives vary by location, home, and utility. This is not professional installation advice. Consult a licensed solar installer for a system design and quote specific to your home."
 
 logo_text_1 = "Solar"

@@ -97,7 +97,7 @@ Inverters deserve extra attention. A string inverter failure on a 10kW system ki
 
 - [U.S. Department of Energy, Homeowners Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Federal overview of incentives, net metering, and installation basics
 - [EnergySage Solar Market Intel Report](https://news.energysage.com/): Quarterly data on installed costs, system sizes, and equipment trends across U.S. markets
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): Free tool for estimating solar production by location and system configuration
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): Free tool for estimating solar production by location and system configuration
 - [DSIRE, Database of State Incentives for Renewables & Efficiency](https://dsireusa.org/): State-by-state database of incentives and policies for renewables and efficiency
 
 ---

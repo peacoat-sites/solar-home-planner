@@ -92,7 +92,7 @@ Get your electrical panel situation assessed early. If you need a panel upgrade,
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Soft costs and permitting timeline research, ongoing residential solar cost studies
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Soft costs and permitting timeline research, ongoing residential solar cost studies
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Regional installation data, interconnection policy tracking
 - [Lawrence Berkeley National Laboratory, Tracking the Sun](https://emp.lbl.gov/tracking-the-sun): Installed cost and project data for distributed solar
 

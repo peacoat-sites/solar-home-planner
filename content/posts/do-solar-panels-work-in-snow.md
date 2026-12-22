@@ -88,7 +88,7 @@ One exception worth mentioning: ground-mounted systems. If your system is mounte
 
 This is where I get frustrated with some solar sales pitches. A 10 kW system in Phoenix and a 10 kW system in Cleveland are not equivalent investments, even at the same installed cost per watt. Production assumptions matter.
 
-Ask any installer quoting you a system to show you the PVWatts output report for your specific address and system configuration. PVWatts is a free NREL tool; [you can run it yourself](https://pvwatts.nrel.gov/). It accounts for your location's solar irradiance, shading, tilt angle, and local weather patterns including snow. If the production estimate in the quote doesn't match PVWatts within about 10%, ask why.
+Ask any installer quoting you a system to show you the PVWatts output report for your specific address and system configuration. PVWatts is a free NREL tool; [you can run it yourself](https://pvwatts.nlr.gov/). It accounts for your location's solar irradiance, shading, tilt angle, and local weather patterns including snow. If the production estimate in the quote doesn't match PVWatts within about 10%, ask why.
 
 Real scenario breakdown:
 
@@ -100,8 +100,8 @@ The honest answer for a snow-climate homeowner as of July 2026: a well-designed 
 
 ## Sources
 
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): NREL's industry-standard tool for estimating solar production by location, tilt, and system configuration.
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): NREL's industry-standard tool for estimating solar production by location, tilt, and system configuration.
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Federal resource covering system design, installer selection, and performance expectations.
 - [EnergySage Solar Market Insights](https://news.energysage.com/): Aggregated quote and production data from real U.S. residential solar installations, updated quarterly.
-- [NREL Snow Losses Study (Townsend & Powers)](https://www.nrel.gov/): Industry-referenced research quantifying annual production losses from snow cover across U.S. climate zones.
+- [NREL Snow Losses Study (Townsend & Powers)](https://www.nlr.gov/): Industry-referenced research quantifying annual production losses from snow cover across U.S. climate zones.
 - Lawrence Berkeley National Laboratory, "Tracking the Sun" dataset: Annual report on residential solar system characteristics and performance across U.S. markets.

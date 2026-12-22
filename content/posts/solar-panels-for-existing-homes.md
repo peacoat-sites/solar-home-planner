@@ -71,16 +71,6 @@ If you're in an HOA, check the CC&Rs immediately. Federal law (the Solar Rights 
 
 ## Comparing Quotes: What to Look For and What's a Red Flag
 
-| What to Check | Good Sign | Red Flag |
-|---|---|---|
-| Production estimate | Based on actual shading analysis and PVWatts data | Round number with no methodology |
-| Equipment specs | Named panel brand, model, wattage, inverter type | "High-quality panels" with nothing specific |
-| Panel upgrade | Included or explicitly broken out | Not mentioned |
-| Warranty terms | 25-year product + 25-year production on panels | Only installation warranty |
-| Timeline | Realistic 2-4 month estimate to full operation | "Done in two weeks" |
-| Contract terms | Clear cancellation window (3+ days minimum) | High-pressure same-day signing bonus |
-| Financing | Explains loan terms, interest rate, true cost | Focuses only on monthly payment |
-
 EnergySage's data is consistent on this: homeowners who grab three or more quotes save an average of 20 percent versus those who go with the first installer. On a $25,000 to $40,000 system, that's real money.
 
 Here's what separates a solid quote from a concerning one:

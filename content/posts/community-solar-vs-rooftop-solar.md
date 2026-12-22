@@ -56,7 +56,7 @@ These are fundamentally different products, and comparing them requires being ho
 
 If you own your home, plan to stay there at least 7-10 years, have an unshaded south or west-facing roof, and can either pay cash or qualify for a low-interest solar loan, rooftop solar is almost certainly the better long-term financial move.
 
-Here's why: once you've paid off the system, you're generating electricity at close to zero marginal cost. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has done extensive levelized cost of energy (LCOE) modeling showing that residential rooftop systems, over their full lifetime, produce energy at roughly $0.06 to $0.10 per kWh once you account for net metering. Your utility is probably charging you $0.12 to $0.18 per kWh right now, and that number trends upward over time.
+Here's why: once you've paid off the system, you're generating electricity at close to zero marginal cost. The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has done extensive levelized cost of energy (LCOE) modeling showing that residential rooftop systems, over their full lifetime, produce energy at roughly $0.06 to $0.10 per kWh once you account for net metering. Your utility is probably charging you $0.12 to $0.18 per kWh right now, and that number trends upward over time.
 
 That spread compounds hard. A homeowner who installs a well-sized system today, uses net metering, and stays in the house for 20 years can realistically see $40,000 to $60,000 in cumulative utility bill savings, depending on their market and usage.
 
@@ -104,6 +104,6 @@ The honest answer is there's no universal winner. What surprised me most is how 
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 - [U.S. Department of Energy's homeowner solar guide](https://www.energy.gov/eere/solar/homeowners-guide-going-solar)
 - [Amazon](https://amzn.to/3example)

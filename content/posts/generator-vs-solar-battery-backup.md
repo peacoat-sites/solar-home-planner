@@ -52,17 +52,6 @@ Ongoing costs matter too. A natural gas standby generator needs annual servicing
 
 ## What Each System Actually Powers (and What It Won't)
 
-| Load | Typical Wattage | Generator (7,500W portable) | Single Powerwall 3 (13.5 kWh) |
-|---|---|---|---|
-| Refrigerator | 150W running | Yes | Yes, for days |
-| Sump pump | 800-1,200W | Yes | Yes, intermittent use fine |
-| CPAP (no heat) | 30-60W | Yes | Yes, for days |
-| Central AC (3-ton) | 3,500W running | Yes, tight on portable | 3-4 hours continuous |
-| EV charger (Level 2) | 7,200W | No (portable) / Yes (standby) | No, not recommended |
-| Well pump (1HP) | 1,500W | Yes | Yes, with caution |
-| Electric range | 5,000-8,000W | Partial/No | No |
-| Whole-home HVAC + fridge + lights | Combined 5-8kW | Yes (standby) | Partial or No |
-
 You might be wondering: can a battery backup run my central air conditioner? Sometimes, and it depends on the battery capacity and how long you need it to run.
 
 Here's a practical breakdown:

@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most people assume solar panels basically shut down on cloudy days. That assumption is wrong, and it's been costing homeowners real money in the form of undersized systems and misplaced skepticism about solar viability in places like Seattle, Portland, or pretty much anywhere north of the Mason-Dixon line.
 
-Here's what actually happens: solar panels generate electricity from diffuse light, not direct sunlight. Clouds scatter and filter photons, sure, but they don't block all of them. On a typical overcast day, a well-installed residential system might produce somewhere between 10% and 25% of its rated output. On a lightly overcast day, closer to 50%. Those figures are not original estimates, either. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has published detailed irradiance data going back decades, and the relationship between cloud cover and panel output is well-documented and, honestly, more forgiving than the solar skeptics will admit.
+Here's what actually happens: solar panels generate electricity from diffuse light, not direct sunlight. Clouds scatter and filter photons, sure, but they don't block all of them. On a typical overcast day, a well-installed residential system might produce somewhere between 10% and 25% of its rated output. On a lightly overcast day, closer to 50%. Those figures are not original estimates, either. The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has published detailed irradiance data going back decades, and the relationship between cloud cover and panel output is well-documented and, honestly, more forgiving than the solar skeptics will admit.
 
 One more surprise: sometimes panels produce *more* power during partial cloud cover than on a clear day. It's called the "edge of cloud" effect. When the sun is partially obscured and the edge of a cloud acts like a lens, concentrating and redirecting light, you can get a brief spike in irradiance beyond the standard 1000 W/m² used in panel ratings. If you have a live monitoring dashboard, watch it on a partly cloudy day. Short spikes above your usual clear-day peak are normal, not a sign of a faulty meter. They also matter for equipment: an inverter sized close to the array's rated output may clip these spikes.
 
@@ -92,5 +92,5 @@ Don't let a string of gray days convince you your system isn't doing its job. Wa
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/)

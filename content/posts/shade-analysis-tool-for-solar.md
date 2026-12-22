@@ -88,7 +88,7 @@ One point worth stating clearly: if an installer hands over a proposal without a
 
 ## Sources
 
-- [NREL PVWatts Calculator](https://pvwatts.nrel.gov/): National Renewable Energy Laboratory's free solar production modeling tool, used by installers and researchers nationwide
+- [NREL PVWatts Calculator](https://pvwatts.nlr.gov/): National Renewable Energy Laboratory's free solar production modeling tool, used by installers and researchers nationwide
 - [U.S. Department of Energy Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Official DOE guidance on site assessment, shade, and system sizing for residential installations
 - [EnergySage Market Data](https://news.energysage.com/): Solar marketplace data on installer pricing, system design trends, and consumer outcomes, updated regularly
 - [Solmetric SunEye 200 Series (210) User's Guide](https://www.solmetric.com/wp-content/uploads/2024/01/Solmetric-SunEye-200-Series-Users-Guide_en_2016.pdf): Official user guide for the SunEye 210 covering solar access calculations

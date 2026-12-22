@@ -93,6 +93,6 @@ Also: if someone is cold-calling you about community solar and creating urgency 
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Community solar market data and state program directory, 2025 update
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Community solar market data and state program directory, 2025 update
 - [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Program explainers and consumer protections overview
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): State community solar subscriber surveys, 2025 data

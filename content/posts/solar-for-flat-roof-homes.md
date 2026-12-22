@@ -75,7 +75,7 @@ Run through this layout process before signing any contract:
 
 A 2,000 square foot flat roof in Phoenix, after setbacks and proper row spacing at 15-degree tilt, might accommodate a 12 to 16 kW system. A sales pitch claiming that same roof is "big enough for 30 kW" is a red flag.
 
-The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) publishes PVWatts, a free online calculator that lets you plug in your address, system size, tilt angle, and orientation to get an estimated annual output. Use it to sanity-check any production estimate a contractor gives you.
+The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) publishes PVWatts, a free online calculator that lets you plug in your address, system size, tilt angle, and orientation to get an estimated annual output. Use it to sanity-check any production estimate a contractor gives you.
 
 ## Permits, HOA Rules, and the Inspection Hurdle
 
@@ -113,7 +113,7 @@ A flat roof isn't a compromise when it comes to solar. Done right, it's a genuin
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/)
 
 *Photo: [Trinh Trần](https://www.pexels.com/@trinh-tr-n-191284110) via Pexels*

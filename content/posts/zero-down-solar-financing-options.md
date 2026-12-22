@@ -54,7 +54,7 @@ There are four primary ways to go solar without putting money down: solar loans,
 
 For most homeowners, a solar loan is the best zero-down path.
 
-Ownership matters enormously. According to research from [the National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/), homes with owned solar systems sell for an average of $4 per watt more than comparable homes without solar. On a 7-kilowatt system, that's roughly $28,000 in added home value. Leased systems? They can actually complicate a home sale because the lease obligation transfers to the buyer, and some buyers won't take that on.
+Ownership matters enormously. According to research from [the National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/), homes with owned solar systems sell for an average of $4 per watt more than comparable homes without solar. On a 7-kilowatt system, that's roughly $28,000 in added home value. Leased systems? They can actually complicate a home sale because the lease obligation transfers to the buyer, and some buyers won't take that on.
 
 The loan market has gotten competitive. Rates through specialized solar lenders like Mosaic, Sunlight Financial, and GreenSky typically range from around 2.99% to 7.99% for well-qualified borrowers, though promotional rates can be as low as 1.49% with certain installers. Here's the catch: a suspiciously low rate usually means a "dealer fee" baked into the loan principal, which inflates your balance by 10 to 30%. A 1.49% loan with a 25% dealer fee on a $20,000 system means you're actually borrowing $25,000. Run those numbers before you sign.
 
@@ -125,7 +125,7 @@ The zero-down solar market is legitimately good news for homeowners who couldn't
 
 ## Sources
 
-- [the National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [the National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 - [The U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar)
 
 *Photo: [Hoan Ngọc](https://www.pexels.com/@hoan-ng-c-510735) via Pexels*

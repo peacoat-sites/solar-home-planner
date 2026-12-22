@@ -61,7 +61,7 @@ Many utilities, especially in states with strong net metering programs, use an a
 
 Each month, you get a statement showing your running credit or balance, but you don't pay or receive a check. The utility is keeping score. At the end of 12 months, you settle up. If you consumed more than you produced annually, you pay the net amount owed. If you produced more than you consumed, most utilities either give you a very small payment at that wholesale rate or simply zero out your account and you lose the excess credit.
 
-That last part is important. Almost no utility will write you a check for significant overproduction. The goal should be to size your system to roughly match your annual consumption, not dramatically exceed it, because over-generating doesn't pay proportionally. This is exactly why the [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) consistently emphasizes accurate load analysis before system sizing. You're not trying to maximize production. You're trying to match your load profile intelligently.
+That last part is important. Almost no utility will write you a check for significant overproduction. The goal should be to size your system to roughly match your annual consumption, not dramatically exceed it, because over-generating doesn't pay proportionally. This is exactly why the [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) consistently emphasizes accurate load analysis before system sizing. You're not trying to maximize production. You're trying to match your load profile intelligently.
 
 Go pull 12 months of utility bills right now. You want your annual kWh consumption number. That's your target. Your installer should be designing to that number, adjusted for local production factors.
 
@@ -108,5 +108,5 @@ Net metering is the piece of the solar equation that deserves as much attention 
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 - [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar)

@@ -31,7 +31,7 @@ Not all cracks are equal. This matters more than most people realize, and gettin
 
 There are three basic scenarios:
 
-**Microcracks** are tiny fractures within the silicon cells themselves. You usually can't see these with the naked eye. They're often caused by thermal cycling, installation stress, or manufacturing defects, and they're more common than the industry likes to admit. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) has documented microcracks as one of the leading causes of gradual panel degradation in residential systems. A single microcrack might not do much. A network of them, especially if they cross multiple cells, will reduce output measurably over time.
+**Microcracks** are tiny fractures within the silicon cells themselves. You usually can't see these with the naked eye. They're often caused by thermal cycling, installation stress, or manufacturing defects, and they're more common than the industry likes to admit. The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has documented microcracks as one of the leading causes of gradual panel degradation in residential systems. A single microcrack might not do much. A network of them, especially if they cross multiple cells, will reduce output measurably over time.
 
 **Visible cell cracks** are the ones homeowners actually call me about. You can see them: a line or spider-web pattern across one or more cells beneath the glass. The glass itself may still be intact. If that's the case, the panel might still be producing power, but it's compromised. Rain, thermal expansion, and UV exposure will make it worse.
 
@@ -77,16 +77,6 @@ Current panel pricing as of this year: a 400W residential panel runs roughly $20
 
 Worked example: A DIYer in Oregon sourced a replacement panel himself (saved $80) but had a licensed solar installer do the swap and pull the permit. Total cost: $510. His system output matched pre-crack levels within 3% once the new panel was installed.
 
-## Sources
-
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Research on microcrack prevalence and panel degradation mechanisms in residential PV systems
-- [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Official guidance on residential solar safety, installation, and maintenance
-- [NREL: Photovoltaic Module Reliability Workshop Proceedings](https://www.nrel.gov/): Industry documentation of common PV failure modes including delamination and cell fracture
-- Solar Energy Industries Association (SEIA): Data on residential panel pricing and installer market conditions, current as of 2026
-- Insurance Information Institute: Guidance on homeowner's insurance coverage for rooftop solar equipment
-
----
-
 ### FAQ
 
 #### Is a cracked solar panel dangerous?
@@ -108,3 +98,11 @@ Physical damage from external impact voids the manufacturer's product warranty o
 #### How do I know if my cracked panel is affecting my whole system's output?
 
 If you have microinverters or power optimizers with module-level monitoring, your app will show the underperforming panel directly. If you have a string inverter without per-panel monitoring, you'll need to compare your current system output to historical data for similar weather days, or have a technician do a string test. A drop of even one cracked panel can drag down an entire string by 15-25%.
+
+## Sources
+
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Research on microcrack prevalence and panel degradation mechanisms in residential PV systems
+- [U.S. Department of Energy, Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Official guidance on residential solar safety, installation, and maintenance
+- [NREL: Photovoltaic Module Reliability Workshop Proceedings](https://www.nlr.gov/): Industry documentation of common PV failure modes including delamination and cell fracture
+- Solar Energy Industries Association (SEIA): Data on residential panel pricing and installer market conditions, current as of 2026
+- Insurance Information Institute: Guidance on homeowner's insurance coverage for rooftop solar equipment

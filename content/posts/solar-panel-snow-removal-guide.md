@@ -97,7 +97,7 @@ Flat roofs and low-pitch installations (under 15 degrees) are the real problem c
 
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry data on residential solar performance, installation best practices, and climate-related production impacts.
 - [EnergySage Market Data](https://news.energysage.com/): Annual solar shopper surveys and installer pricing benchmarks, including regional production estimates.
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Research on photovoltaic system performance under various weather and soiling conditions.
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Research on photovoltaic system performance under various weather and soiling conditions.
 - [Interstate Renewable Energy Council (IREC)](https://irecusa.org/): Standards and installer training guidelines referenced in field best practices.
 
 ---

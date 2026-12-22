@@ -40,7 +40,7 @@ Your home's electricity use is the starting point for everything. The average U.
 
 Pull your last 12 months of utility bills before you do anything else. Get the actual kWh figures, not just the dollar amounts, because rates change and you want usage data. Add them up. That annual number, divided by the estimated production per watt in your region, tells you roughly how many kilowatts of panels you need.
 
-The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) publishes a free tool called PVWatts that lets you input your address and system size and get a realistic annual production estimate. Use it before you talk to any installer. Walk in knowing your numbers.
+The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) publishes a free tool called PVWatts that lets you input your address and system size and get a realistic annual production estimate. Use it before you talk to any installer. Walk in knowing your numbers.
 
 ## Sizing, Panels, and the Storage Question
 
@@ -96,4 +96,4 @@ Check the installer's track record on NABCEP certification and look up reviews s
 ## Sources
 
 - [SEIA](https://www.seia.org/)
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)

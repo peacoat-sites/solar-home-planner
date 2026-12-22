@@ -95,7 +95,7 @@ And if anyone suggests removing all the tile and re-roofing with shingles just t
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Research on rooftop solar system performance and structural load considerations
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Research on rooftop solar system performance and structural load considerations
 - [EnergySage Market Data](https://news.energysage.com/): Solar installation pricing trends, mid-2026 marketplace data
 - [IronRidge TileMount Installation Guide](https://www.ironridge.com/): Manufacturer documentation for tile-specific mounting hardware
 - [Florida Building Commission Solar Rooftop Standards](https://floridabuilding.org/): State-level inspection requirements updated through 2025

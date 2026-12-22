@@ -71,7 +71,7 @@ Every solar panel produces less power as it gets hotter. The temperature coeffic
 
 That sounds trivial. It isn't if you live in Phoenix, Tucson, Dallas, or anywhere with sustained 100°F+ summers. On a brutally hot July afternoon when your roof surface hits 140°F and the panels themselves are cooking at 70°C or more, that difference in temperature coefficient means mono panels are losing noticeably less output than poly panels at the exact moment you need power most for air conditioning.
 
-In mild climates, the Pacific Northwest, Oregon coast, much of New England, the temperature coefficient gap matters much less because the panels rarely get that hot. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) includes this variable in its PVWatts modeling tool, and if you're sizing a system for a hot region, it's worth plugging in actual numbers rather than assuming.
+In mild climates, the Pacific Northwest, Oregon coast, much of New England, the temperature coefficient gap matters much less because the panels rarely get that hot. The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) includes this variable in its PVWatts modeling tool, and if you're sizing a system for a hot region, it's worth plugging in actual numbers rather than assuming.
 
 ## The Price Picture in 2024
 
@@ -119,5 +119,5 @@ Buy the mono panels. Get the system sized right for your roof and your load. And
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/)
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)
 - [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar)

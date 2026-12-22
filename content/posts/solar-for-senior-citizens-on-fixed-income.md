@@ -101,7 +101,7 @@ A worked example of a bad deal caught early: A 77-year-old homeowner in Albuquer
 
 ## Sources
 
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): Benchmark reports on residential solar installation costs, 2025-2026 data
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): Benchmark reports on residential solar installation costs, 2025-2026 data
 - [EnergySage Solar Marketplace](https://news.energysage.com/): Market pricing data and consumer survey reports, current as of 2026
 - [U.S. Department of Energy, Weatherization Assistance Program](https://www.energy.gov/scep/wap/weatherization-assistance-program): Income eligibility and program scope for WAP
 - [Internal Revenue Service, Form 5695](https://www.irs.gov/forms-pubs/about-form-5695): Residential Energy Credits, including ITC eligibility rules

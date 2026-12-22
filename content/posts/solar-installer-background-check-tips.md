@@ -38,7 +38,7 @@ The North American Board of Certified Energy Practitioners (NABCEP) PV Installat
 
 To verify: go directly to NABCEP's website, click the "Verify a Certificate Holder" lookup, and type the installer's name or ID number. Takes 90 seconds. If a salesperson gives you a name that doesn't pull up, or says "our company is NABCEP certified" (companies aren't, individuals are), that's a tell. If a salesperson can't produce an individual's name to verify, that's a yellow flag.
 
-Some states layer additional requirements on top. California requires a C-46 Solar contractor license or a C-10 Electrical license. Florida requires a certified solar contractor (CMC or CVC specific to solar) *or* a licensed EC. Texas is one of the more permissive states: an TECL is required but solar-specific training is not. Know your state's rules. The [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/) publishes a state-by-state licensing requirements summary that's worth bookmarking.
+Some states layer additional requirements on top. California requires a C-46 Solar contractor license or a C-10 Electrical license. Florida requires a certified solar contractor (CMC or CVC specific to solar) *or* a licensed EC. Texas is one of the more permissive states: an TECL is required but solar-specific training is not. Know your state's rules. The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) publishes a state-by-state licensing requirements summary that's worth bookmarking.
 
 ## Pulling License and Permit Records Yourself
 
@@ -96,7 +96,7 @@ Scenario: Homeowner in Phoenix gets four bids ranging from $24,400 to $28,900 an
 ## Sources
 
 - [NABCEP (North American Board of Certified Energy Practitioners)](https://www.nabcep.org/): Official NABCEP credential lookup and PV Installation Professional requirements.
-- [National Renewable Energy Laboratory (NREL)](https://www.nrel.gov/): State-by-state solar contractor licensing summary and market research.
+- [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/): State-by-state solar contractor licensing summary and market research.
 - [EnergySage Market Data](https://news.energysage.com/): Solar installer pricing benchmarks, quote comparisons, and market trends.
 - [National Electrical Contractors Association (NECA)](https://www.necanet.org/): Electrical licensing standards by state relevant to solar work.
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry data on installer market trends, company closures, and consumer protections.

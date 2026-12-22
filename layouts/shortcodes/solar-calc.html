@@ -57,12 +57,12 @@
         </select>
       </label>
       <label>Electricity Rate (&#162;/kWh)
-        <input type="number" id="sc-rate" value="14" min="5" max="40" step="0.5" oninput="scCalc()">
+        <input type="number" id="sc-rate" value="" min="5" max="60" step="0.5" oninput="scCalc()">
       </label>
     </div>
     <div class="sect-label">System Cost &amp; Incentives</div>
     <div class="ig">
-      <label>Installer Quote ($ — leave blank to estimate)
+      <label>Installer Quote ($, leave blank to estimate)
         <input type="number" id="sc-quote" placeholder="Leave blank to auto-estimate" min="1000" oninput="scCalc()">
       </label>
       <label>State/Utility Rebate ($)
@@ -70,17 +70,21 @@
       </label>
     </div>
     <div class="ck-row">
-      <input type="checkbox" id="sc-itc" onchange="scCalc()">
+      <input type="checkbox" id="sc-itc" aria-label="Tax credit" onchange="scCalc()">
       <span>Apply 30% federal credit (only for systems installed by Dec 31, 2025; ended for later installs)</span>
     </div>
     <div id="sc-results" class="rg"></div>
     <div id="sc-itc-callout" class="callout" style="display:none"></div>
-    <p class="note">Estimates use average utility rates and production ratios. Actual results vary with shading, roof orientation, and local rates. Get multiple installer quotes before making any purchasing decision.</p>
+    <p class="note">Rates are state averages for 2026 from the U.S. Energy Information Administration (the national average is used for states not listed in our data). Type your own rate if you know it. Actual results vary with shading, roof orientation, and local rates. Get multiple installer quotes before making any purchasing decision.</p>
   </div>
 </div>
 
 <script>
 (function(){
+var RATES = { {{- with site.Data.solar_states }}{{ range .states }}{{ .state | jsonify | safeJS }}:{{ .cents }},{{ end }}US:{{ .us_cents }}{{ end -}} };
+var rateEl=document.getElementById('sc-rate'), typed=false;
+function stateRate(){ var o=document.getElementById('sc-state'); return RATES[o.options[o.selectedIndex].text.replace(/ \(..\)$/,'')]||RATES.US||18; }
+rateEl.addEventListener('input',function(){typed=rateEl.value!=='';});
 var PSH = {CA:5.5,TX:5.2,FL:5.0,AZ:6.0,NC:4.7,NY:4.0,GA:4.9,CO:5.5,NV:6.2,NJ:4.1,MA:3.9,WA:3.9,IL:4.2,OH:4.0,PA:4.0,VA:4.5,SC:4.8,MD:4.3,MN:4.5,MI:4.0,OTHER:4.5};
 
 function fmt(n,dec){
@@ -91,10 +95,11 @@ function fmt(n,dec){
 function fmtNum(n,dec){ return n.toLocaleString('en-US',{maximumFractionDigits:dec||0}); }
 
 window.scCalc = function(){
-  var bill = parseFloat(document.getElementById('sc-bill').value)||150;
+  var bill = Math.max(0,parseFloat(document.getElementById('sc-bill').value)||0);
   var kw   = parseFloat(document.getElementById('sc-kw').value)||6;
   var state= document.getElementById('sc-state').value||'OTHER';
-  var rate = parseFloat(document.getElementById('sc-rate').value)||14;
+  if(!typed) rateEl.value=stateRate();
+  var rate = parseFloat(rateEl.value)||stateRate();
   var itc  = document.getElementById('sc-itc').checked;
   var rebate= parseFloat(document.getElementById('sc-rebate').value)||0;
   var quoteEl= document.getElementById('sc-quote');
@@ -102,20 +107,22 @@ window.scCalc = function(){
 
   var psh = PSH[state]||4.5;
   var annualProd = kw * psh * 365 * 0.80;
-  var annualSav  = annualProd * (rate/100);
+  var fullSav    = annualProd * (rate/100);
+  var annualSav  = Math.min(fullSav, bill*12);
+  var capped     = fullSav > bill*12;
   var systemCost = quoteRaw || (kw * 2800);
   var afterItc   = systemCost * (itc ? 0.70 : 1.0) - rebate;
   if(afterItc < 0) afterItc = 0;
   var payback    = afterItc / annualSav;
-  var net25      = annualSav * 25 - systemCost;
+  var net25      = annualSav * 25 - afterItc;
   var co2        = annualProd * 0.92;
   var itcSavings = itc ? systemCost * 0.30 : 0;
 
   var cards = [
-    {label:'Annual Savings', val: fmt(annualSav), sub: fmtNum(annualProd)+ ' kWh produced/yr'},
+    {label:'Annual Savings', val: fmt(annualSav), sub: fmtNum(annualProd)+ ' kWh a year'+(capped?', capped at your bill':'')},
     {label:'System Cost After Incentives', val: fmt(afterItc), sub: 'Before: '+fmt(systemCost)},
-    {label:'Payback Period', val: payback.toFixed(1)+' yrs', sub: 'Break-even point'},
-    {label:'25-Year Net Savings', val: fmt(net25), sub: 'After full system cost'},
+    {label:'Payback Period', val: annualSav>0?payback.toFixed(1)+' yrs':'Never', sub: 'Break-even point'},
+    {label:'25-Year Net Savings', val: fmt(net25), sub: 'After system cost, today\'s rates'},
     {label:'Annual CO₂ Avoided', val: fmtNum(co2)+' lbs', sub: '≈'+fmtNum(co2/2204.6,1)+' metric tons'}
   ];
 
@@ -125,7 +132,10 @@ window.scCalc = function(){
   document.getElementById('sc-results').innerHTML = html;
 
   var callout = document.getElementById('sc-itc-callout');
-  if(itc){
+  if(capped && !itc){
+    callout.style.display='';
+    callout.innerHTML = '<b>This system makes more than you use.</b> Your bill is about '+fmt(bill*12)+' a year and the panels would produce about '+fmt(fullSav)+' worth of power at your rate. Savings are capped at your bill here, since many utilities pay little for the extra. Try a smaller system size.';
+  } else if(itc){
     callout.style.display='';
     callout.innerHTML = '✨ <b>Federal Tax Credit: 30% = saves '+fmt(itcSavings)+'</b> off your system cost. This only applies to systems whose installation was completed by December 31, 2025 (claimed on IRS Form 5695 for that tax year). The credit ended for installations completed after that date.';
   } else {
