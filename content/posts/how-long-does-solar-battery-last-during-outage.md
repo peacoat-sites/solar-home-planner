@@ -14,9 +14,6 @@ slug: "how-long-does-solar-battery-last-during-outage"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z
 ---
-My neighbor lost power for 11 days during a derecho storm last summer. She had solar panels. She still lost everything in her fridge by day two.
-
-Here's why: she had no battery. Her grid-tied system shut off automatically the moment the utility lines went down, which is exactly how it's supposed to work (a safety feature to protect line workers). But she didn't know that. Her installer had mentioned a "solar backup" in a vague, optimistic way, and she'd assumed that meant something it didn't.
 
 The question "how long does a solar battery last during an outage" is actually two questions hiding inside one. How big is your battery? And what are you running on it?
 
@@ -49,7 +46,7 @@ A battery in the dark is a finite resource. Once drained, it's done. But pair it
 
 It's not guaranteed. Cloudy weather ruins the math. Winter in Seattle beats summer in Phoenix. But the principle holds: solar input is the multiplier on your battery, and any installer who doesn't model this for your specific location and roof angle is selling you short.
 
-EnergySage's market data shows homeowners pairing batteries with 8-12 kW systems outperform in extended outages, while those with undersized arrays (under 5 kW) find their battery chronically undercharged by day one.
+Larger solar arrays generally give a battery more daily recharge during an extended outage, while small arrays often leave the battery undercharged.
 
 ## The real variables nobody puts on a spec sheet
 

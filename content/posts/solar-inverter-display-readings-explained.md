@@ -76,9 +76,7 @@ Microinverter systems (Enphase, primarily) and string inverters with optimizers 
 
 Here's a hypothetical scenario that shows how this plays out:
 
-Her Enphase system displayed 6.8 kWh at end of day when she expected 38+ kWh. The physical display looked fine, no fault lights. But logging into Enlighten showed 11 of 18 microinverters offline with a communication fault that had cascaded from one bad IQ7+ unit. Total production loss over the 10 days before she noticed: roughly $23 at her retail rate. Caught it faster after she bookmarked the Enlighten panel-level view and started checking it weekly.
-
-**String inverter, 10-panel array, one panel affected by new partial shading** → Daily kWh tracking shows a consistent 17 percent shortfall on sunny days → DC input voltage check finds string voltage 22V below expected MPPT range → Shading source identified and a power optimizer added to that panel → Production returns to within 3 percent of baseline.
+Suppose a system shows 6.8 kWh at the end of a sunny day when the owner expected about 38 kWh. The inverter display looks fine and there are no fault lights. Logging into the monitoring portal could show that several microinverters are offline because of a communication fault. Checking the panel-level view once a week would catch a problem like that much sooner.
 
 ---
 
@@ -99,8 +97,6 @@ You can't evaluate a single reading. You need a baseline.
 Log your daily kWh production every day for the first full year. Not obsessively, but consistently. A quick photo of the daily total each evening takes five seconds. After twelve months, you have actual performance data for every weather pattern your location produces. Then anomalies become obvious, because you know what a partly cloudy April Tuesday should produce on your specific roof.
 
 The [U.S. Department of Energy's homeowner guide to going solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) recommends tracking production against your installer's projected first-year output specifically for this reason. If you're 15 percent below projection at the six-month mark, that's a warranty conversation, not a weather excuse.
-
-**Year-one baseline building in practice:** A Phoenix homeowner with a 9.1 kW system logged daily kWh for 12 months, noting weather each day with a simple one-word tag (clear, hazy, overcast). At month 13, he noticed a 3-week stretch where "clear" days were producing 12 percent below his clear-day baseline from the same month the year prior. One cleaning session later (dust accumulation), production came back within 2 percent. He'd never have caught it without the comparison data.
 
 ---
 

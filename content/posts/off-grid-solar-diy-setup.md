@@ -71,7 +71,7 @@ Now size your components around that number.
 
 **Battery bank:** Off-grid systems should be sized for 2 to 4 days of autonomy, meaning you can run through cloudy days without sunshine. Using 3 days: 1,315 Wh x 3 = 3,945 Wh of storage needed. If you're using lead-acid batteries, you can only safely discharge to 50% before damaging them, so double that: 7,890 Wh of rated capacity. Lithium iron phosphate (LiFePO4) batteries can discharge to 80-90%, so the math improves considerably. A 100Ah 48V LiFePO4 battery stores 4,800 Wh, so two of them would cover this cabin comfortably.
 
-According to EnergySage's market data, LiFePO4 battery prices have dropped significantly over the past five years, making them increasingly competitive with lead-acid for off-grid applications when you factor in lifespan and usable capacity.
+LiFePO4 battery prices have dropped considerably in recent years, making them increasingly competitive with lead-acid for off-grid applications when you factor in lifespan and usable capacity.
 
 **Charge controller:** Choose between PWM (pulse width modulation) and MPPT (maximum power point tracking). Use MPPT for any serious system. It's more efficient, especially in cold weather and partial shading, and can recover 10-30% more energy from your panels. Size your MPPT controller to handle the short-circuit current of your panel array with a 25% safety margin.
 

@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-24T12:00:00Z
 ---
 
-A bad credit score doesn't automatically disqualify you from going solar. It makes things harder, yes. It costs you more, absolutely. But the path exists. Homeowners with scores in the low 600s have financed panels for less than they were paying in utility bills.
+A bad credit score doesn't automatically disqualify you from going solar. It makes things harder, yes. It costs you more, absolutely. But the path exists, and some homeowners with scores in the low 600s have found financing for panels.
 
 The market for solar financing among borrowers with damaged credit has developed considerably. Solar installers are motivated to close deals, and the economics of solar are strong enough that lenders have gotten creative with product offerings.
 
@@ -68,14 +68,6 @@ PACE loans carry real risks. Interest rates run 7-12% or higher, and if you sell
 
 ---
 
-## What the Numbers Actually Look Like
-
-**Scenario 1:** Homeowner in Phoenix, credit score 610, $1,800 in annual electricity costs, owns home free and clear with $180,000 in equity. Applies for and gets a HELOC at 9.5% to finance a $18,000 system. The 30% federal tax credit is no longer available for systems installed after December 31, 2025, so the full $18,000 system cost applies. Monthly HELOC payments run based on the full financed amount. Previous average electric bill: $150/month. Net savings: modest in year one, but the loan pays down and utility rates don't.
-
-**Scenario 2:** Renter-turned-homeowner in Georgia, credit score 585, has 20% equity but spotty payment history. Got declined by two solar-specific lenders. Found a Ygrene PACE loan at 10.9%, financed $16,500 system. PACE payments are $210/month via property tax. Pre-solar electric bill was $180/month. Paying more now, but locked into a fixed payment while neighbors watch their utility bills climb.
-
-**Scenario 3:** Homeowner in New Jersey, credit score 630, no equity (bought recently). Couldn't access PACE (not available in their county), couldn't qualify for standard solar loans. Signed a 20-year PPA at $0.11/kWh versus their utility rate of $0.19/kWh. Saved roughly $800/year without ownership, no tax credit. Not perfect, but better than doing nothing.
-
 ---
 
 ## What to Do Before You Apply for Anything
@@ -92,7 +84,7 @@ If you want to track your home energy usage more closely while you go through th
 
 ## The Honest Downside Assessment
 
-Research shows that borrowers with lower credit scores who access solar through higher-rate products (PACE, high-APR personal loans) do sometimes end up in situations where the monthly payment exceeds the utility savings, at least in the early years. The U.S. Department of Energy's consumer guidance on going solar specifically flags the importance of comparing total financing costs against projected savings, not just the monthly payment, and that advice is worth taking seriously.
+Some borrowers with lower credit scores who access solar through higher-rate products (PACE, high-APR personal loans) find that the monthly payment exceeds the utility savings, at least in the early years. The U.S. Department of Energy's consumer guidance on going solar specifically flags the importance of comparing total financing costs against projected savings, not just the monthly payment, and that advice is worth taking seriously.
 
 The other thing worth saying plainly: solar isn't right for everyone, even if you can find financing. If your roof needs replacement in the next five years, or if you're planning to sell and move in three years, stretching to finance solar with high-rate products may not make financial sense. The 30% federal tax credit for homeowner-owned systems is no longer available for installations completed after December 31, 2025. People with lower incomes who pay little federal tax often can't capture the full benefit.
 

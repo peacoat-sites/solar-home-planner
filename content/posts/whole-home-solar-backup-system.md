@@ -111,7 +111,7 @@ To monitor your system's real-time performance, a home energy monitor like the [
 
 ## Red Flags When Getting Contractor Quotes
 
-Reviewing proposals on behalf of homeowners reveals consistent patterns worth knowing. Here is what a careful review should look for:
+Proposals often show consistent patterns worth knowing. Here is what a careful review should look for:
 
 **No load calculation in the proposal.** If a contractor quotes you a system size without asking about your appliances, square footage, utility bills, or backup goals, they're selling you a number, not a solution.
 

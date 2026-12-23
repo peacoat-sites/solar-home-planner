@@ -76,7 +76,7 @@ Where batteries do make sense on small homes: if you're in a state like Californ
 
 Small home doesn't mean small bureaucracy. Every grid-tied system in the U.S. requires a permit, an inspection, and utility interconnection approval. The U.S. Department of Energy's homeowner solar guide lays out the general framework, but the real variation is local.
 
-Jurisdictions with online permit portals (most cities with populations over 100,000 now have these) typically run 2–4 weeks from application to approval. Rural counties can take 6–10 weeks, and a few still require paper applications submitted in person. Projects have stalled 11 weeks in rural counties because the assessor's office processed permits on one day per week and holidays reduced that further. Knowing local permit schedules ahead of time can significantly change the project timeline.
+Jurisdictions with online permit portals usually move faster than rural counties, where timelines can run considerably longer and a few still require paper applications submitted in person. Knowing local permit schedules ahead of time can significantly change the project timeline.
 
 HOA rules are their own thing. Since 2024, 26 states have solar access laws that limit (or outright prohibit) HOAs from blocking solar installations, though they can still regulate placement and aesthetics. If you're in one of the remaining states without protections, get HOA approval in writing before you spend a dollar with a contractor. Proceeding without written approval risks a mid-project denial that halts the installation.
 

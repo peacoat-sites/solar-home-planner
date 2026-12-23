@@ -75,7 +75,7 @@ The Storm Guard feature, where the system automatically charges to 100% when a s
 
 ## Real-World Performance Scenarios
 
-**Single-story home, 2,200 sq ft, Northern California, 1x IQ Battery 10T:** Runs essential loads (refrigerator, lights, TV, phone charging, one mini-split on low) for roughly 12–16 hours overnight with a full charge. Recharges from solar by early afternoon the following day. Grid outages up to 18 hours are essentially transparent. Longer outages require load discipline.
+**Essential-loads backup, one IQ Battery 10T:** For example, suppose a home runs essential loads such as a refrigerator, lights, a TV, phone charging, and one mini-split on low. A full charge could carry those loads overnight, and solar could recharge the battery by the following afternoon. Longer outages require load discipline.
 
 **Whole-home backup goal, 3,000 sq ft Texas home, central AC, 2x IQ Battery 10T:** Central AC is the killer. A 3-ton unit draws roughly 3.5 kW running. Two 10Ts give you 20 kWh usable. Run the AC 6 hours and you've burned 21 kWh before accounting for anything else. This scenario → requires backup generator integration or significant load shedding → works better as a hybrid system than pure battery backup.
 

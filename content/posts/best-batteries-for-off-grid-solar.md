@@ -45,7 +45,7 @@ Sealed. No maintenance. Handles temperature swings better than flooded cells. Go
 
 **Lithium Iron Phosphate (LiFePO4)**
 
-This is where serious off-grid talk happens now. LiFePO4 is thermally stable (won't catch fire like other lithium types), handles 80 to 100% depth of discharge, and delivers 2,000 to 6,000+ cycles depending on the brand and use. A solid built-in BMS handles over-discharge, cell balancing, and temperature cutoffs automatically. A 100Ah 12V LiFePO4 costs $250 to $600. When you math out cost per usable kilowatt-hour over a decade, it often beats lead-acid. EnergySage's data shows LiFePO4 dominating new residential storage, both grid-tied backup and off-grid, and that trend isn't slowing.
+This is where serious off-grid talk happens now. LiFePO4 is thermally stable (won't catch fire like other lithium types), handles 80 to 100% depth of discharge, and delivers 2,000 to 6,000+ cycles depending on the brand and use. A solid built-in BMS handles over-discharge, cell balancing, and temperature cutoffs automatically. A 100Ah 12V LiFePO4 costs $250 to $600. When you math out cost per usable kilowatt-hour over a decade, it often beats lead-acid.
 
 **Nickel Iron (NiFe)**
 

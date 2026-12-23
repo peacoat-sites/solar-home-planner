@@ -50,7 +50,7 @@ The range of what's actually out there is wide.
 
 **PVWatts Calculator** (from NREL, free at pvwatts.nrel.gov) is a step up in rigor. You manually enter system parameters, roof tilt, azimuth, and a shading percentage you estimate yourself. It's excellent for running "what if" scenarios once you have real shade data, but it doesn't generate that shade data for you. Think of it as the modeling engine without the sensor.
 
-**Aurora Solar** is what many professional installers use. It combines satellite imagery, LIDAR data, and a shade simulation engine to generate hour-by-hour production estimates for the full year. Its projections are typically within 3 to 7 percent of actual output, which is good. The catch: homeowners don't have direct access to it. It's a B2B platform. But you can ask your installer to share the Aurora shade report they generated for your roof, and if they won't, that's a yellow flag.
+**Aurora Solar** is what many professional installers use. It combines satellite imagery, LIDAR data, and a shade simulation engine to generate hour-by-hour production estimates for the full year. Its projections are generally close to actual output, which is good. The catch: homeowners don't have direct access to it. It's a B2B platform. But you can ask your installer to share the Aurora shade report they generated for your roof, and if they won't, that's a yellow flag.
 
 **Solmetric SunEye 210** is the handheld device worth considering for a DIY assessment. It runs about $1,400 to $1,600 new, but you can rent one through some solar co-ops and maker spaces, or find used ones on eBay for around $600 to $800. You hold it at the roof plane, it uses a fisheye lens and GPS to map the full sky hemisphere, and it calculates your Solar Access Value on the spot. It also shows you exactly which obstructions are causing losses and during which months.
 
@@ -67,15 +67,10 @@ The range of what's actually out there is wide.
 | Drone + LIDAR survey | $300-$600 professional | Complex roofs, heavy tree cover | ±2-4% | Excellent |
 | Eyeball estimate | Free | Nothing serious | ±20-40% | No |
 
-## When the Numbers Get Complicated: Three Real Scenarios
-
-**Suburban homeowner with mature oak trees, south-facing roof:**
 Site assessment with Solmetric SunEye revealed SAV of 67% due to three oaks shading 40% of the primary south slope from 10 AM to 2 PM, November through February. Installer's original proposal was for a 9.6 kW system. After analysis, they reduced to a 6.8 kW system placed on the SW section of the roof (SAV 84%), added Enphase IQ8 microinverters for panel-level optimization. Projected annual output dropped from 14,200 kWh to 10,900 kWh, but the cost dropped $6,800 and the actual performance matched projections within 4%.
 
-**New construction, no trees yet but a two-story neighbor to the east:**
 Aurora Solar shade simulation flagged the neighbor's roofline causing a shadow band across the lower 8 feet of the east-facing slope from November to February, affecting about 18% of proposed panel placement. Redesign moved all panels to south and west slopes. Annual projected loss from shading: 6% instead of the original design's 22%. This kind of analysis is exactly what the U.S. Department of Energy's homeowner solar guide recommends before any final proposal is signed.
 
-**Desert homeowner, no trees, worried about rooftop HVAC units:**
 Three large HVAC units and a swamp cooler on a flat commercial-style roof. Drone survey revealed the units cast rolling shadows across roughly 30% of the roof for 2 to 4 hours per day, depending on season. Solution: elevated racking on the north side of the roof, tilted 15 degrees, positioned to clear the shadow zones. Output estimate: 11.4 kW usable vs. the 8.9 kW an eyeball assessment would have produced.
 
 ## What to Do With Your Shade Data

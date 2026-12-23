@@ -55,13 +55,13 @@ Here's what you'll typically need:
 - A single-line electrical diagram
 - Sometimes a soil report, though this is less common on residential projects
 
-Setbacks vary enormously. My county requires ground mounts to be at least 5 feet from any property line, but some jurisdictions treat them like accessory structures and require 10–15 feet. Call your building department before you dig a single hole. Ask specifically: "Is a residential solar ground mount classified as an accessory structure or a utility installation?" The answer changes which code path applies.
+Setbacks vary enormously. Some jurisdictions require ground mounts to be at least 5 feet from any property line, while others treat them like accessory structures and require 10–15 feet. Call your building department before you dig a single hole. Ask specifically: "Is a residential solar ground mount classified as an accessory structure or a utility installation?" The answer changes which code path applies.
 
 HOA members: get written approval before you spend a dime on materials. Verbal approval from the HOA president means nothing.
 
 ## Sizing the System and Picking Your Posts
 
-A common mistake is treating a ground mount like a rooftop system and forgetting that it doesn't have to compromise on tilt angle. On a roof, you're locked into the roof pitch. On the ground, you can set your panels at whatever angle maximizes your annual production for your latitude. For most of the continental US, that's between 30 and 40 degrees. At 45 degrees north latitude (roughly Minneapolis), a 35-degree fixed tilt gets you within about 1–2% of optimal annual output.
+A common mistake is treating a ground mount like a rooftop system and forgetting that it doesn't have to compromise on tilt angle. On a roof, you're locked into the roof pitch. On the ground, you can set your panels at whatever angle maximizes your annual production for your latitude. For most of the continental US, that's between 30 and 40 degrees.
 
 Here's a realistic cost comparison for a 6kW DIY ground mount vs. a contractor-installed system in the Midwest as of 2026:
 
@@ -93,8 +93,6 @@ This is where specifics matter, because vague advice is useless.
 **Step 5: Panel mounting.** Set panels starting from one corner. Most racking systems use mid-clamps between panels and end-clamps at the row edges. Use a torque wrench. Panels should be snug but not deforming the frame.
 
 **Step 6: Electrical.** This is a full article on its own, but the short version is: panel strings run to a combiner box (or directly to microinverter trunk cables if you're using Enphase), then conduit runs to your inverter, then from the inverter to your main panel via a new breaker. For DIY, a [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=emporia+vue+energy+monitor&tag=contentportfo-20) installed at commissioning is strongly suggested so production can be verified from day one. (The site may earn a commission on purchases.)
-
-Scenario example: A reader in rural Ohio installed a 7.5kW ground mount in spring 2025 using IronRidge XR100 rails and Enphase IQ8 micros. He pulled his own permit (took 3 weeks, one revision to his site plan), rented an auger, and poured his own footings. Total out-of-pocket: $7,100. A local installer quoted him $18,400 for a similar system. His payback period dropped from 11 years to under 5.
 
 ## Don't Overlook the Wire Run
 

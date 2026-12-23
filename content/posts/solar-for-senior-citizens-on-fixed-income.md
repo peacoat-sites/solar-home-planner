@@ -54,7 +54,7 @@ Then there's the Inflation Reduction Act's Low-Income Communities Bonus Credit p
 
 A worked example of how these can layer:
 
-Retired teacher in Tucson, AZ, age 74, $22,000 annual income. Utility bill averaging $163/month → Applied for APS's Low Income Rate Rider program (reduces base charges), subscribed to a local community solar project, stacked a $500 state rebate → Net electricity cost dropped from $163/month to $89/month, saving $888/year with zero upfront cost and no system to maintain.
+For example, suppose a retired person on a low fixed income qualifies for a utility low-income rate rider that reduces base charges, subscribes to a local community solar project, and also receives a state rebate. Together these can lower the monthly electric bill, with no system to install or maintain.
 
 ## What a Realistic System Costs in 2026
 
@@ -81,13 +81,13 @@ As of July 2026, 26 states have solar access laws that limit or prohibit HOAs fr
 
 What actually happens in practice: the HOA will require you to submit an architectural review application. This typically costs nothing or a nominal $50-100 fee. You'll need to include a site diagram showing panel placement, a spec sheet for the panels themselves, and sometimes a letter from the installer. The review takes 30 to 60 days in most cases. The form the HOA reviewer will ask about most often is whether the panels are visible from the street. That's almost always the sticking point.
 
-My recommendation: get the installer to mock up a rendering before you submit. A visual showing clean, flush-mounted panels goes a long way in an architectural review board meeting of people who've never thought about this before.
+A useful step is to have the installer mock up a rendering before you submit. A visual showing clean, flush-mounted panels goes a long way in an architectural review board meeting of people who've never thought about this before.
 
 If you're in a state without solar access protection and your HOA blocks you, community solar is your fallback. No installation, no HOA approval needed.
 
 ## Contractor Red Flags When You're a Senior
 
-Seniors are disproportionately targeted by bad solar actors. This isn't opinion, it's documented in FTC complaint data and state AG actions.
+Seniors are often targeted by bad solar sellers, so it helps to know the warning signs.
 
 Watch out for these specific things:
 
@@ -97,7 +97,7 @@ Pressure to sign the same day. Legitimate installers will give you a written quo
 
 Contractors who can't produce a state electrical contractor license number when you ask. Any reputable installer can produce their license and insurance certificate within 24 hours of request. If they hesitate or deflect, stop the conversation.
 
-A worked example of a bad deal caught early: A 77-year-old homeowner in Albuquerque was quoted $34,000 for an 8 kW system with a "special senior program" financing rate of 9.99% over 25 years. Total repayment would have been over $79,000. Getting a competing quote from a NABCEP-certified installer on EnergySage brought the same system size down to $21,600 at 5.99% over 15 years, total repayment under $37,000. Same panels, completely different outcome.
+For example, suppose a homeowner is quoted a high price with a costly financing rate and a long loan term. A competing quote from a certified installer may show the same system at a lower price and a lower total repayment, so comparing quotes before signing is a useful habit.
 
 ## Sources
 

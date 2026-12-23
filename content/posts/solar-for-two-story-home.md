@@ -38,7 +38,7 @@ Most installers can work with 400-800 square feet of usable roof space. That's e
 
 ### Roof Orientation and Pitch
 
-South-facing roofs with a pitch between 15° and 40° are the sweet spot in the Northern Hemisphere. East and west-facing roofs still produce solid energy, typically 75-90% of what a south-facing array generates. North-facing sections are generally skipped unless you're badly constrained on space.
+South-facing roofs with a pitch between 15° and 40° are the sweet spot in the Northern Hemisphere. East and west-facing roofs still produce solid energy, though usually less than a south-facing array. North-facing sections are generally skipped unless you're badly constrained on space.
 
 [RELATED: best roof types for solar panels]
 

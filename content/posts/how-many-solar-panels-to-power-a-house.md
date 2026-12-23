@@ -80,7 +80,7 @@ A common mistake is sizing a system for today's usage, adding an EV six months a
 
 **Factor two: your net metering policy.** This one is complicated because it varies so much by state and even by individual utility. If your utility offers full retail net metering (you get credited at the same rate you pay for electricity), you can reasonably size your system to produce 100% or even 110% of your annual usage. You overproduce in summer, bank credits, and draw them down in winter. It works.
 
-But if you're in California and you got interconnected after April 2023, you're under NEM 3.0, which pays you roughly 75% less for exported electricity than the old rules did. That changes everything. Exporting power is now much less valuable, which means oversizing your system is a bad financial move. You'd want to size closer to your actual daytime consumption, not your total annual usage. EnergySage's market data shows how NEM 3.0 changed the payback period in California, pushing it from 6 years to closer to 9 years for many systems without battery storage.
+But if you're in California and you got interconnected after April 2023, you're under NEM 3.0, which pays you roughly 75% less for exported electricity than the old rules did. That changes everything. Exporting power is now much less valuable, which means oversizing your system is a bad financial move. You'd want to size closer to your actual daytime consumption, not your total annual usage. Payback periods for many systems without battery storage have often gotten longer as a result.
 
 Know your net metering rules before you finalize any system size.
 

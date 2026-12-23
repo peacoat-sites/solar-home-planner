@@ -48,7 +48,7 @@ Here's what most people don't realize: the Lightning doesn't have native bidirec
 
 Getting this right requires a solar inverter that supports "grid-forming" or "islanding" capability. Standard string inverters shut down during an outage as a safety measure. You need either a hybrid inverter with backup functionality (brands like SolarEdge, Enphase, SMA, or Victron are worth considering) or a battery-buffered system. The Lightning's IBP system and your solar system need to be coordinated so they're not fighting each other for control of your panel. This is a design problem, not just a gear-buying problem, and any installer who gives a quote without a load calculation and a single-line diagram deserves skepticism.
 
-10 kW solar array, SolarEdge StorEdge hybrid inverter, Ford IBP setup, and a 200A panel upgrade. Total project cost came in at $47,300 before incentives. The 30% federal Residential Clean Energy Credit for homeowner-owned solar systems ended for installations completed after December 31, 2025, so new installs no longer qualify. A Texas utility rebate may still apply; check with your utility for current availability. During a February ice storm (this particular family has dealt with two grid failures in recent winters), they ran for 6 days on solar plus truck power without touching grid electricity at all.
+The 30% federal Residential Clean Energy Credit for homeowner-owned solar systems ended for installations completed after December 31, 2025, so new installs no longer qualify. A Texas utility rebate may still apply; check with your utility for current availability.
 
 ## System Sizing: The Numbers That Actually Matter
 

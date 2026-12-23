@@ -61,7 +61,7 @@ These aren't paid placements. They're companies with track records worth examini
 
 **Palmetto Solar** has built a strong reputation in the mid-Atlantic and Southeast by combining a tech-forward customer experience with regional installation expertise. Their "Palmetto Protect" monitoring plan provides ongoing performance oversight, which is a genuine differentiator for homeowners who don't want to babysit their system.
 
-**Local and regional installers** deserve serious consideration and frequently get ignored in these lists. The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) consistently notes that installer quality is one of the most significant variables in system performance. A well-reviewed local company with 15 years in your market often outperforms a national brand staffed by subcontractors. Get at least one local quote alongside any national bid. EnergySage data shows that homeowners who get five or more quotes save an average of 20% compared to those who get just one.
+**Local and regional installers** deserve serious consideration and frequently get ignored in these lists. The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) consistently notes that installer quality is one of the most significant variables in system performance. A well-reviewed local company with 15 years in your market often outperforms a national brand staffed by subcontractors. Get at least one local quote alongside any national bid. Homeowners who compare several quotes often save money compared with those who get just one.
 
 ## How to Vet Any Solar Company: A Step-by-Step Process
 

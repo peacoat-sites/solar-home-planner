@@ -69,7 +69,7 @@ One real consideration: galvanic corrosion. Aluminum racking on a steel roof wit
 
 Metal roofs don't change the fundamental sizing math, but a few things are worth flagging.
 
-A common misconception is that metal roofs run hotter and therefore hurt panel production. The roof surface temperature does run high, but what matters is the temperature of the panels themselves, not the roof. Standard racking holds panels 3 to 4 inches off the surface, allowing airflow. Research on building-integrated and racking-mounted PV consistently shows that panel temperature depends much more on that air gap and local ambient conditions than on roof material below.
+A common misconception is that metal roofs run hotter and therefore hurt panel production. The roof surface temperature does run high, but what matters is the temperature of the panels themselves, not the roof. Standard racking holds panels 3 to 4 inches off the surface, allowing airflow. Panel temperature depends mostly on that air gap and local ambient conditions rather than on the roof material below.
 
 What metal roofs *can* affect is the acoustic environment during design-load wind events and hail. This isn't a production issue, but if you're in a hail-prone area, panel placement to avoid the most exposed ridgelines is worth discussing with your installer.
 

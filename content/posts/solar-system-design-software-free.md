@@ -32,7 +32,7 @@ Real [solar system design](/solar-system-design-considerations-list/) software d
 
 According to EnergySage's market data, homeowners who get three or more independent quotes save an average of $5,000 to $10,000 on a typical residential installation. The gap exists largely because most people can't evaluate what they're being sold. Understanding your own system design, even at a basic level, is what closes that gap.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">PVWatts (NREL) is free, government-backed, and accurate enough for a solid first estimate, use it before talking to any contractor.</li><li style="margin:5px 0">Aurora Solar and Helioscope both offer limited free tiers; full access costs $150-$250/month but may be unnecessary for a homeowner doing one system.</li><li style="margin:5px 0">A system modeled in quality design software should produce estimates within 5-10% of actual production, anything beyond 15% off is a red flag.</li><li style="margin:5px 0">Shading analysis is where free tools diverge most from paid ones; NREL's System Advisor Model (SAM) handles it better than most at zero cost.</li><li style="margin:5px 0">EnergySage reports homeowners who compare quotes save $5,000–$10,000 on average, software literacy is what makes that comparison possible.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">PVWatts (NREL) is free, government-backed, and accurate enough for a solid first estimate, use it before talking to any contractor.</li><li style="margin:5px 0">Aurora Solar and Helioscope both offer limited free tiers; full access costs $150-$250/month but may be unnecessary for a homeowner doing one system.</li><li style="margin:5px 0">A system modeled in quality design software should produce estimates reasonably close to actual production, and a large gap is worth questioning.</li><li style="margin:5px 0">Shading analysis is where free tools diverge most from paid ones; NREL's System Advisor Model (SAM) handles it better than most at zero cost.</li><li style="margin:5px 0">EnergySage reports homeowners who compare quotes save $5,000–$10,000 on average, software literacy is what makes that comparison possible.</li></ul></div>
 
 ## PVWatts: Start Here, Every Time
 
@@ -50,13 +50,9 @@ Expect a learning curve. The first time you open SAM, the interface may feel ove
 
 SAM handles detailed shading, time-of-use rate analysis, battery storage modeling, and financial projections including the federal Investment Tax Credit. Note that the 30% Residential Clean Energy Credit (Section 25D) is no longer available for homeowner-owned systems with installation completed after December 31, 2025. If you want to know whether adding a Powerwall 3 to your system actually pencils out financially in your specific utility territory, SAM will do that calculation.
 
-A worked example to make this concrete:
+For example, suppose a model shows that a nearby wall casts shade on part of the array, while a quote never mentions shading. Asking the installer to explain that gap is a reasonable next step.
 
-**Scenario:** Phoenix homeowner, 1,850 sq ft single-story, 8.4 kW proposed system, net metering at 9 cents/kWh export rate, $0.14/kWh blended import rate.
-**Action:** Ran SAM model with actual local shading from a 14-foot block wall on the south property line at 8 feet setback.
-**Result:** Model showed 14,200 kWh annual production with a 6.3% shading dearate. Contractor's quote had claimed 15,800 kWh with no shading mention. At a $0.14 rate, that's a $224/year overstatement of savings, or $5,600 over 25 years.
-
-That's the kind of number that makes the time investment worth it.
+Checking a model against a quote is often worth the time it takes.
 
 ## The Professional Tools and Their Free Tiers
 

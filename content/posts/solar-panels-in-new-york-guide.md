@@ -33,7 +33,7 @@ If you're a New York homeowner, you might be wondering whether solar actually ma
 
 The average retail electricity price in New York sits around 21 to 23 cents per kilowatt-hour, depending on your utility. Con Edison customers in New York City and Westchester routinely see 24 to 28 cents per kWh when you factor in delivery charges. The national average is about 16 cents. That gap matters enormously when you're running a solar savings calculation, because solar doesn't save you solar money. It saves you utility money. The more expensive your utility, the faster your system pays back.
 
-A typical 8 kW system in New York generates roughly 8,500 to 9,500 kWh per year, according to NREL's PVWatts calculator, which accounts for actual New York irradiance data. At 24 cents per kWh, that's over $2,000 in annual savings. At 16 cents, it's about $1,400. Same panels, same sun. The difference is your utility rate.
+A typical 8 kW system in New York produces a meaningful amount of electricity each year, and the output depends on roof orientation and shading. At a higher utility rate, the same panels save noticeably more. Same panels, same sun. The difference is your utility rate.
 
 The assumption that New York is cloudy and therefore bad for solar deserves some pushback. Buffalo gets 156 sunny days a year, which is lower than Phoenix. But Germany, the country that built the most solar per capita for a decade straight, gets less sun than Buffalo. Solar panels work on diffuse light too. Overcast days still generate power, just at a reduced rate. New York City gets about 4.1 peak sun hours per day on average. That's plenty.
 
@@ -47,13 +47,13 @@ On top of that, New York State offers its own solar tax credit: 25% of system co
 
 Then there's NY-Sun, the state's solar incentive program run through NYSERDA. It provides upfront incentives per watt of installed capacity, with amounts varying by your utility territory and whether you're on Con Edison, National Grid, NYSEG, or another provider. As of early 2025, the Con Edison territory incentive was around $0.20 per watt for residential systems, adding another $1,400 to $1,600 for a typical installation. Check the [NYSERDA NY-Sun dashboard](https://www.nyserda.ny.gov/) for current rates, because these step down as the program fills up.
 
-Finally, New York exempts solar systems from property tax increases for 15 years under the Solar Energy System Equipment Exemption. Your home value goes up when you install solar (a Lawrence Berkeley Lab study found an average premium of about $15,000), but your property tax assessment won't reflect that addition for a decade and a half. In Westchester or Nassau County, where property taxes are already significant, this is not a trivial benefit.
+Finally, New York exempts solar systems from property tax increases for 15 years under the Solar Energy System Equipment Exemption. Your home value may go up when you install solar, but your property tax assessment won't reflect that addition for a decade and a half. In Westchester or Nassau County, where property taxes are already significant, this is not a trivial benefit.
 
 ## Net Metering: Good Right Now, But Pay Attention
 
 New York switched to a modified net metering structure called "Value of Distributed Energy Resources" (VDER) for some customers, and it's been a subject of real debate. Here's the honest version: most residential customers on Con Edison and other major utilities are still grandfathered or newly enrolled under the traditional net metering framework, which credits you at the full retail rate for excess electricity you export to the grid.
 
-Under full retail net metering, when your system overproduces in May (and it will), those credits offset what you draw at night or in winter, roughly dollar for dollar. That's a significant financial benefit, and it's why New York systems can still achieve payback periods of 6 to 9 years on a cash purchase, according to data from EnergySage's New York market reports.
+Under full retail net metering, when your system overproduces in May (and it will), those credits offset what you draw at night or in winter, roughly dollar for dollar. That's a significant financial benefit, and it's why New York systems can still pay back their cost fairly quickly on a cash purchase.
 
 The thing to watch: VDER (sometimes called "net billing") has been expanding, and some new applicants in certain utility territories are now receiving it instead of traditional net metering. VDER typically values your exported energy at less than the retail rate, which stretches your payback period. Before you sign anything, ask your installer directly: will I receive full retail net metering or VDER? Get it in writing. This one question can change your 20-year financial model by thousands of dollars.
 
@@ -78,7 +78,7 @@ A lot of solar content is essentially sales material wearing an educational hat.
 
 If your roof is more than 15 years old and will need replacement within 5 years, install the roof first or plan to do both simultaneously. Removing and reinstalling solar panels costs $1,500 to $3,500, and that expense will eat into your payback significantly. Many homeowners find out about this mid-process and are blindsided.
 
-If you're in a co-op or condo in New York City, your path to rooftop solar is almost certainly community solar, not rooftop panels. About 40% of New York households rent or live in multi-family buildings, and community solar subscriptions (Arcadia, ConEdison Clean Energy, and others) let you subscribe to off-site solar and receive credits on your bill, typically saving 5 to 15% on your electricity costs. Not as dramatic as ownership, but meaningful and easy to access.
+If you're in a co-op or condo in New York City, your path to rooftop solar may be limited, so community solar is often the practical route. Community solar subscriptions (Arcadia, ConEdison Clean Energy, and others) let you subscribe to off-site solar and receive credits on your bill. The savings are usually smaller than with ownership, but they can be meaningful and easy to access.
 
 And if you're planning to sell your home within 3 to 4 years, the math gets more complicated. Solar does increase home value, but whether you'll recoup the full remaining cost in sale price depends heavily on your market and how solar-savvy buyers in your area are. The [U.S. Department of Energy's homeowner guide](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) has a clear breakdown of the ownership vs. lease considerations that's worth reading before you commit.
 

@@ -32,7 +32,7 @@ Here's the thing to know at this stage: the confusion usually isn't about solar 
 
 Good system design starts with your real electricity consumption, not your roof. It ends with a number that makes financial sense for your specific situation, not someone else's case study. Everything in between is tradeoffs.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Size your system to your actual 12-month kWh usage, not just last month's bill.</li><li style="margin:5px 0">South-facing roof at 15-40° tilt is ideal, but east/west splits can get you 80-85% of that output.</li><li style="margin:5px 0">A 7kW system in Phoenix costs roughly $21,000 before incentives; the same system in Seattle produces about 30% less power.</li><li style="margin:5px 0">The 30% federal tax credit (ITC) for homeowner-owned systems ended for installations completed after December 31, 2025 and is no longer available for new residential installations.</li><li style="margin:5px 0">Battery storage adds $10,000-$18,000 and only pencils out in specific grid/utility scenarios.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Size your system to your actual 12-month kWh usage, not just last month's bill.</li><li style="margin:5px 0">South-facing roof at 15-40° tilt is ideal, but east/west splits can still produce a useful share of that output.</li><li style="margin:5px 0">A 7kW system in Phoenix costs roughly $21,000 before incentives; the same system in Seattle produces about 30% less power.</li><li style="margin:5px 0">The 30% federal tax credit (ITC) for homeowner-owned systems ended for installations completed after December 31, 2025 and is no longer available for new residential installations.</li><li style="margin:5px 0">Battery storage adds $10,000-$18,000 and only pencils out in specific grid/utility scenarios.</li></ul></div>
 
 ## Start With Your Bills, Not Your Roof
 
@@ -67,13 +67,11 @@ Many states layer additional incentives on top. Massachusetts has the Solar Mass
 
 ## Battery Storage: Honest Assessment
 
-Everyone wants to know if they need a battery. My honest answer is: probably not, unless your utility has unfavorable net metering, you have frequent outages, or you're in a time-of-use rate structure with punishing peak rates.
+Everyone wants to know if they need a battery. The honest answer is: probably not, unless your utility has unfavorable net metering, you have frequent outages, or you're in a time-of-use rate structure with punishing peak rates.
 
 A Tesla Powerwall 3 runs about $11,500 installed as of this year. A Enphase IQ Battery 5P is around $10,000-$13,000 installed depending on configuration. Neither of these pencils out on pure economics in most markets with decent net metering. The payback math just doesn't work for the average grid-tied homeowner in a stable utility territory.
 
 Where it does make sense: California's NEM 3.0 rate structure, which dramatically cut solar export compensation starting in 2023, changes the battery calculus. Homeowners on NEM 3.0 get about $0.05/kWh for exported power but pay $0.35-$0.55/kWh to buy it back at peak times. In that scenario, self-consumption matters enormously, and a battery can shave real money. Same story in Hawaii, where grid exports have been curtailed heavily.
-
-Worked example: a San Diego homeowner with a 9kW system under NEM 3.0, adding one Powerwall 3, shifted enough consumption to cut her annual true-up bill from $1,840 to $340. That's about $1,500/year saved. At $11,500 installed, that's a ~7.7-year battery payback. Not great. Not terrible either, especially if she keeps the house 20+ years.
 
 ## Permits, HOA, and the Part Nobody Reads Until It's Too Late
 

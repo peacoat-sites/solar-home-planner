@@ -42,7 +42,7 @@ This section covers what's real, what's misleading, and how to tell the differen
 
 ## What "Free Solar" Actually Means (Usually)
 
-Nine times out of ten, when you see "free solar panels," you're looking at a solar lease or a Power Purchase Agreement (PPA). These are real financial products from legitimate companies like Sunrun, SunPower, and Tesla Energy. Not scams. But also not free solar. Not even remotely.
+Often, when you see "free solar panels," you're looking at a solar lease or a Power Purchase Agreement (PPA). These are real financial products from legitimate companies like Sunrun, SunPower, and Tesla Energy. Not scams. But also not free solar. Not even remotely.
 
 Here's the actual mechanics: a solar company installs panels on your roof for nothing upfront. They own the equipment. You either pay a fixed monthly lease fee, or you buy the electricity the panels produce at a per-kilowatt-hour rate (the PPA model). Most contracts lock you in for 20 to 25 years. The company gets the federal tax credits and depreciation benefits. You get cheaper electricity. Theoretically.
 
@@ -73,8 +73,6 @@ Red flags:
 - Contractors who can't produce a license number, proof of insurance, and references immediately. Most states require an electrical contractor's license for solar work. Ask for it.
 - Anyone guaranteeing the panels will completely eliminate your electricity bill. System sizing doesn't work that way. Weather, shade, roof angle, and your actual consumption all matter. Any honest installer will tell you this.
 - Zero-interest loans where a "dealer fee" gets baked into the panel price, inflating total cost by 15 to 30 percent. $15,000 systems may be quoted at $22,000 through certain solar lenders like Goodleap or Mosaic when an installer controls the terms.
-
-The National Renewable Energy Laboratory (NREL) published research on the spread between cash prices and financed prices for residential solar. In some markets the gap is alarming.
 
 ## How to Evaluate an Offer Without Getting Burned
 

@@ -85,13 +85,9 @@ If your array is on a roof pitched steeper than about 35 degrees, there's a reas
 
 Flat roofs and low-pitch installations (under 15 degrees) are the real problem cases. Panels mounted flush or nearly flush to a flat commercial or residential roof will hold snow for days. If you're planning a flat-roof installation and you're north of roughly the 40th parallel, ask your installer to build in a steeper tilt angle on the racking. Even going from 5 degrees to 15 degrees of tilt dramatically improves self-clearing. Skipping this conversation is costly: a homeowner in a snowy city like Rochester, New York could spend every winter manually clearing a system that could have been designed to clear itself, so get the tilt angle in writing before signing.
 
-## Practical Scenarios Worth Walking Through
+## Are Heating Mats Worth It?
 
-**Scenario 1:** Homeowner in Madison, Wisconsin with a 7.2 kW system on a 22-degree pitch gets 8 inches overnight in January. Waits 36 hours, panels self-clear about 40%, then uses a Roof Razor on the remaining coverage. Total clearing time: 20 minutes. Production impact: roughly one full day of generation lost, estimated at $4-$6 based on local utility rates. Not worth any heroic measures.
-
-**Scenario 2:** Same homeowner, but the system is on a garage with a 10-degree pitch. The 8 inches doesn't move for four days. At an average January production rate of about $3.50/day, that's $14 lost plus the risk of a partial-shading penalty on adjacent strings. Manual clearing on day two would have recaptured roughly $10 of that. This is when the $65 rake earns its keep.
-
-**Scenario 3:** In one example scenario, a low-slope system losing 6-8% of annual production to snow translates to about $180-$220 per year in lost production value at a 9.4 kW system size. A heating mat system at $2,000 installed would take 9-11 years to pay back in saved production, assuming electricity costs for the heaters stay modest. Steeper racking and seasonal raking can be a more cost-effective alternative.
+For example, suppose a low-slope system loses 6-8% of annual production to snow, or about $180-$220 per year in lost production value at a 9.4 kW system size. A heating mat system at $2,000 installed would take 9-11 years to pay back in saved production, assuming electricity costs for the heaters stay modest. Steeper racking and seasonal raking can be a more cost-effective alternative.
 
 ## Sources
 

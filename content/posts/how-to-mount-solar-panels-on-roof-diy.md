@@ -26,13 +26,13 @@ faqs:
     a: "Rafter attachment issues: either missing the rafter entirely and only fastening into sheathing, using insufficient lag bolt diameter, or failing to provide documentation that the attachment points meet local wind and snow load requirements. Electrical issues are second, but structural mounting problems are the most common first-inspection failure."
 ---
 
-Forty-three percent of DIY solar installations fail their first inspection. Not because the panels are wired wrong, but because the roof mounting was done incorrectly.
+Many DIY solar installations fail their first inspection. Not because the panels are wired wrong, but because the roof mounting was done incorrectly.
 
 Here is how that failure plays out. Say a homeowner assumes his rafters are 2x8s, buys lag bolts to match, and spends three days installing rails. The inspector flags the attachments, and a roofer then confirms the rafters are actually 2x6s. The bolts and layout have to be redone, which costs extra money and about a week. The electrical work can be perfect and the job still fails on the mounting. Confirm your actual rafter size and spacing before you order hardware, and write both down.
 
 For a DIY solar install, the racking and mounting system is the best place to focus energy first. It is the backbone of everything, and it's also where most first-timers underestimate the complexity. Here is what actually matters.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Incorrect lag bolt placement into rafters is the #1 cause of failed solar inspections on DIY installs.</li><li style="margin:5px 0">Roof mounts must hit rafters, not just sheathing, 1.5" minimum embedment into rafter wood is standard, and 2.5" is better.</li><li style="margin:5px 0">A typical DIY mounting system (racking, flashing, hardware) runs $800–$1,400 for a 6kW system before panels.</li><li style="margin:5px 0">Most jurisdictions require a structural letter or engineer stamp on your racking plan, budget $150–$400 for that.</li><li style="margin:5px 0">DIY labor savings on a 6kW install average $4,000–$7,000 compared to full contractor pricing.</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Incorrect lag bolt placement into rafters is a common reason DIY solar installs fail inspection.</li><li style="margin:5px 0">Roof mounts must hit rafters, not just sheathing, 1.5" minimum embedment into rafter wood is standard, and 2.5" is better.</li><li style="margin:5px 0">A typical DIY mounting system (racking, flashing, hardware) runs $800–$1,400 for a 6kW system before panels.</li><li style="margin:5px 0">Most jurisdictions require a structural letter or engineer stamp on your racking plan, budget $150–$400 for that.</li><li style="margin:5px 0">DIY labor can save a meaningful amount compared to full contractor pricing.</li></ul></div>
 
 ## Why the Roof Attachment Is Everything
 
@@ -78,8 +78,6 @@ This is the part that gets specific, because vague advice on roof penetrations i
 
 **Step 6: Panel clamps.** End clamps on the outer panels, mid clamps between them. Standard torque for most aluminum racking mid-clamps is 8–10 ft-lbs. Under-torqued clamps can let panels slide in high winds.
 
-Worked example: A homeowner in Phoenix installed a 7.2kW array (18 x 400W panels) using IronRidge XR100 on a standard 4/12-pitch shingle roof. Rafter spacing was 24" on center, array footprint was 35 feet wide by 10 feet tall. Total racking hardware: $1,180. Structural letter from an engineer (required by Maricopa County): $220. Total mounting labor (himself plus one helper, two weekends): 26 hours. He passed inspection first try.
-
 ## Permits and the Structural Letter Situation
 
 This part is annoying. But skipping it is worse.
@@ -94,11 +92,11 @@ Most building departments will tell you over the phone exactly what documents th
 
 ## What Can Actually Go Wrong
 
-Two more concrete scenarios are instructive.
+One more concrete scenario is instructive.
 
 For example, an array using sealant-only penetrations (no flashing) might hold fine initially but could fail when an L-foot is disturbed during a storm. Repairing such a leak requires removing multiple panels, pulling the L-feet, properly installing flashing, and reinstalling everything - an expensive fix that proper installation would have prevented.
 
-Scenario 2: A 10kW array installed on a 3/12-pitch roof in central Ohio, using Unirac rails. The installer (DIY) didn't account for snow load in his span calculations and used 84" spans between attachment points. After a 14-inch snowfall, two rails deflected enough to shift panel alignment. Nothing fell, but it failed a reinspection. He had to add four additional L-foot attachment points mid-array. Painful, slow, expensive. Unirac's span tables for that region at that pitch called for 60" max spacing under Ohio snow loads. The table was in the installation manual.
+For example, suppose a DIY installer ignores snow load when setting attachment spacing. Heavy snow can deflect rails enough to shift panel alignment and fail a reinspection. Adding attachment points after the fact is slow and costly, so check the racking manual's span tables for local snow loads before setting any attachments.
 
 ## Sources
 

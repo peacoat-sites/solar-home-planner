@@ -26,7 +26,7 @@ faqs:
     a: "The research here is mixed. Panel warranties are only as enforceable as the issuing company's ability to make good on them. The 40-year warranty is meaningfully differentiated if Maxeon Solar Technologies remains solvent, but no one can guarantee that. Some installers offer third-party warranty insurance products that can backstop manufacturer warranties. Ask about this specifically."
 ---
 
-Ninety percent of SunPower panels still performing above their rated output after 25 years is a striking claim, because most solar manufacturers promise 80% or less by that same milestone. If it holds up under scrutiny, it changes the math on every other panel comparison you've been doing.
+Long-term output claims are central to SunPower's pitch. If they hold up under scrutiny, they change the math on every other panel comparison you've been doing.
 
 SunPower's warranty documents and performance claims warrant careful review. Data from the National Renewable Energy Laboratory (NREL) provides context for evaluating how these systems perform against company marketing and industry criticism.
 
@@ -66,9 +66,7 @@ Pricing as of August 2026 varies considerably by region and installer, but here 
 
 A 10kW SunPower Maxeon system in the mid-Atlantic U.S. is running $38,000-$44,000. Compare that to a similar-output Q CELLS system at $28,000-$32,000.
 
-Worked example: A homeowner in Annapolis, Maryland, with a $220/month electric bill and a 1,800 sq ft roof. They got quotes for both options. The SunPower Maxeon 7 system (18 panels, 9.9kW) came in at $41,200. A Q CELLS system (22 panels, same output) came in at $30,500. The SunPower system generates an estimated $2,100 more electricity over 25 years. Net lifetime advantage of choosing SunPower: modest at best.
-
-Scenario two: A home in Phoenix, Arizona, averaging $310/month in summer electric bills, 2,400 sq ft of usable roof, and the homeowner planning to stay 30+ years. The higher efficiency panels mean the same roof footprint captures more energy in an already-favorable climate, and the longer warranty period actually carries value when you're looking at a three-decade horizon. Here the SunPower premium makes more intuitive sense, assuming the warranty remains enforceable.
+For example, suppose a homeowner in a sunny climate plans to stay in the same home for 30 years or more. Higher efficiency panels can capture more energy from the same roof footprint, and a longer warranty carries more value over a three-decade horizon. In that case, the SunPower premium may make more sense, as long as the warranty remains enforceable.
 
 ## The Installer Network Situation
 

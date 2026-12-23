@@ -31,7 +31,7 @@ It's the utility companies.
 
 ## Why Florida Is a Good-But-Complicated Solar State
 
-Florida ranks 3rd in the country for installed solar capacity, according to SEIA data, with over 12 gigawatts of residential and commercial solar installed as of 2024. But Florida's [net metering policy](/net-metering-changes-threatening-solar-roi/) is, politely speaking, a work in progress, and many homeowners discover this after signing a contract.
+Florida has a large and growing solar market, but Florida's [net metering policy](/net-metering-changes-threatening-solar-roi/) is, politely speaking, a work in progress, and many homeowners discover this after signing a contract.
 
 Here's the short version: Florida eliminated its original 1:1 net metering policy in 2022. The new framework, called "net metering 2.0," means that when your panels produce more electricity than you use and that excess goes back to the grid, you get credited at a lower rate than what you pay for electricity. FPL (Florida Power & Light), which serves about 5.8 million customers, pays avoided-cost rates for surplus power that are substantially below retail. Duke Energy Florida works the same way.
 
@@ -70,7 +70,7 @@ A battery changes that equation significantly. The Tesla Powerwall 3, currently 
 
 One thing Florida-specific to keep in mind: the battery incentive situation has changed. The federal 30% ITC for homeowner-owned systems is no longer available for installations completed after December 31, 2025, so a battery installed in 2026 or later would not qualify for that credit regardless of how it is charged.
 
-The NREL has published research showing that solar-plus-storage systems in high-irradiance climates like Florida can achieve better financial returns than solar-only when you account for time-of-use rates and avoided demand charges, which some Florida utilities are moving toward for residential customers. The resilience value during hurricane season is harder to put a dollar figure on, but it's real.
+Storage can improve the financial case for solar when time-of-use rates and demand charges are part of the picture, which some Florida utilities are moving toward for residential customers. The resilience value during hurricane season is harder to put a dollar figure on, but it's real.
 
 ## Roof Conditions, HOAs, and the Bureaucratic Reality
 
@@ -94,7 +94,7 @@ Ask for a production estimate in kWh, not just a dollar figure. The kWh estimate
 
 Check their license. Florida requires solar contractors to hold either a state Electrical Contractor license or a Building Contractor license with a solar specialty. You can verify this through the Florida DBPR (Department of Business and Professional Regulation) online lookup in about two minutes. Don't skip this.
 
-Get at least three quotes. EnergySage's marketplace is useful for this, not because every installer on the platform is perfect, but because it forces competition on price and makes it easy to compare equipment side by side. The average savings from comparing multiple quotes versus taking the first one is around $5,000 to $7,000, according to EnergySage's own data.
+Get at least three quotes. EnergySage's marketplace is useful for this, not because every installer on the platform is perfect, but because it forces competition on price and makes it easy to compare equipment side by side. Comparing several quotes often reveals meaningful price differences compared with taking the first one.
 
 ---
 

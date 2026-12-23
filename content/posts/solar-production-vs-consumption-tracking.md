@@ -60,15 +60,15 @@ Sense is the flashier product with machine-learning appliance detection. Emporia
 
 Here's a hypothetical scenario breakdown:
 
-**Scenario 1:** Homeowner has 7.2 kW system, no consumption monitoring. Monthly bill averages $47, down from $210. They assume the system is working perfectly. 
+For example, suppose a homeowner has a 7.2 kW system but no consumption monitoring. They assume the system is working perfectly.
 
-**Scenario 2:** Same homeowner adds Emporia Vue 2. Discovers HVAC unit is drawing 4.8 kW starting at 4:30 PM daily, well after production drops below 1 kW. Shifts programmable thermostat to pre-cool the house from 1-3 PM. 
+Now suppose the same homeowner adds a whole-home monitor. It might reveal an HVAC unit drawing power in the late afternoon, after solar production has dropped off. Pre-cooling the house with a programmable thermostat during peak solar hours could shift that load.
 
-**Result:** Grid import drops by roughly 180 kWh/month. At $0.18/kWh average rate, that's $32.40/month saved on top of existing solar savings. The $149 monitor paid for itself in under 5 months.
+**Result:** In a setup like this, moving that load to solar hours would reduce grid purchases, which helps offset the cost of the monitor.
 
-**Scenario 3:** Commercial-scale residential (10 kW+ system with battery backup), using SolarEdge Energy Hub with integrated consumption metering. Owner can see self-consumption ratio in real time, battery state of charge, and grid interaction all in one interface.
+As another example, suppose a 10 kW+ system with battery backup uses a SolarEdge Energy Hub with integrated consumption metering. The owner could see the self-consumption ratio in real time, battery state of charge, and grid interaction in one interface.
 
-**Result:** Owner identified that a pool pump was running on peak grid power 6 hours/day. Rescheduled to solar hours. Annual savings: approximately $640.
+**Result:** In a setup like this, a pool pump running on peak grid power could be rescheduled to solar hours, which lowers grid costs.
 
 ## Monitoring Tool Comparison
 

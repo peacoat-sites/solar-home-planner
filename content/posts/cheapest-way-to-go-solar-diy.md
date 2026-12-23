@@ -43,7 +43,7 @@ Here's what each actually looks like:
 
 **Plug-and-play / balcony solar:** Small systems, 400W-800W, that plug into a standard outlet through a microinverter. No permits needed in most places. No roof penetrations if you use a ground mount. Best for renters or homeowners testing the waters. Limited output, zero complexity.
 
-**Partial DIY:** You buy the equipment, do the physical work, hire a licensed electrician only for the final AC-side connection and inspection. This is where most homeowners should land. You keep 70-80% of the labor savings without taking on work that actually needs a license.
+**Partial DIY:** You buy the equipment, do the physical work, hire a licensed electrician only for the final AC-side connection and inspection. This is where most homeowners should land. You keep most of the labor savings without taking on work that actually needs a license.
 
 **Full DIY with permits:** You design it, pull permits, do everything, schedule inspections. Legal in many states if you own the home. Highest savings, highest complexity. You need to know your way around a multimeter and load calculations.
 

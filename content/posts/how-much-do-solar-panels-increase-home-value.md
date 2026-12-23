@@ -65,7 +65,7 @@ Owned systems? Completely different animal. According to [EnergySage's market da
 
 The geographic data tells an important story. The premium isn't evenly distributed across the country.
 
-A Fannie Mae analysis and work from [the National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) both found that high-electricity-rate states show the largest solar premiums. It's straightforward: a solar system in Massachusetts, where residential power costs around 25 cents per kilowatt-hour, saves more money annually than the identical system in Louisiana at 11 cents. Buyers understand this. Higher savings means higher value.
+Analysis from [the National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) points to high-electricity-rate states showing the largest solar premiums. It's straightforward: a solar system in Massachusetts, where residential power costs around 25 cents per kilowatt-hour, saves more money annually than the identical system in Louisiana at 11 cents. Buyers understand this. Higher savings means higher value.
 
 California has seen premiums hit $5 or $6 per watt in some markets. The Midwest and South often see $2 to $3 per watt. Sometimes less.
 

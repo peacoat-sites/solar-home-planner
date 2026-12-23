@@ -51,7 +51,7 @@ Texas is a useful counterexample. There's no statewide net metering mandate. Onc
 
 **California's NEM 3.0 is still the biggest cautionary tale.**
 
-The California Public Utilities Commission rolled out Net Billing Tariff (their rebranded NEM 3.0) in April 2023, and by 2026 the industry has fully absorbed the hit. Export rates dropped roughly 75% compared to NEM 2.0. What used to pencil out at an 8-year payback now stretches to 10-14 years without battery storage. The CPUC's intent was to push customers toward pairing solar with batteries (specifically evening-load shifting), and it's working: battery attachment rates in California jumped from around 30% to over 60% since the rule change, according to EnergySage's market data.
+The California Public Utilities Commission rolled out Net Billing Tariff (their rebranded NEM 3.0) in April 2023, and by 2026 the industry has fully absorbed the hit. Export rates fell sharply compared to NEM 2.0. What used to pencil out quickly now takes considerably longer to pay back without battery storage. The CPUC's intent was to push customers toward pairing solar with batteries (specifically evening-load shifting), and it's working: battery attachment rates in California have risen since the rule change.
 
 If you're in California now, a solar-only system is a significantly weaker investment than it was three years ago. Solar plus a Tesla Powerwall 3 or Enphase IQ Battery 5P changes the math considerably because you're consuming your own production instead of exporting it at $0.04/kWh.
 

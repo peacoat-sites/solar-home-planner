@@ -62,15 +62,13 @@ The installed cost per watt figures come from averaged [EnergySage market data](
 
 One thing that table doesn't show: SunPower's 40-year combined warranty is unusual in this industry, and if long-term warranty security is the primary concern, that's worth the premium. This point deserves attention rather than being glossed over.
 
-## Real-World Scenarios: What This Looks Like in Practice
+## Illustrative Scenarios: What This Could Look Like in Practice
 
 The following examples are illustrative scenarios of the kind of results and pitfalls buyers can run into:
 
 For example, suppose a homeowner in San Diego has 1,400 sq ft of south-facing roof area, shaded on one edge by a neighbor's pine tree, and installs 18x REC Alpha 430W panels (7.74 kW DC) paired with a SolarEdge optimized inverter system. First-year production might come in at 11,847 kWh, roughly 6% above the modeling estimate, primarily because the low-light performance in San Diego's marine layer mornings outperformed standard PERC projections.
 
-A Massachusetts homeowner replacing a failed 2011 system needed to match legacy production with fewer panels due to a second-floor addition that reduced roof space → swapped to 14x REC Alpha 430W from 22x older 250W panels → maintained equivalent annual production (approximately 9,200 kWh) while freeing up roof area for a small skylight addition the contractor had told them was otherwise impossible.
-
-A DIY-leaning homeowner in Colorado tried to source REC Alpha panels directly to save on contractor margin → discovered that REC's ProTrust warranty (the full 25-year product and output guarantee) requires installation by an REC-certified contractor → ended up having to go through a certified installer anyway to preserve the warranty. Important: this is a detail a lot of buyers miss. You can buy the panels uncertified, but you'll be sitting with a manufacturer's limited warranty instead of the full coverage. Verify installer certification before signing anything.
+Warranty terms can depend on who does the installation. Some manufacturers limit full product and output coverage to work done by a certified installer, so check installer certification before signing anything.
 
 ## What the Warranty Actually Says
 

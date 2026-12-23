@@ -75,11 +75,7 @@ One non-obvious thing: the Wall Connector and the Powerwall don't directly negot
 
 Costs here reflect pre-credit pricing, using EnergySage's current market data for installed system costs. Individual quotes vary by region, roof complexity, and panel brand. Don't let anyone quote you over $3.20/watt for a straightforward rooftop install in a competitive market without a good explanation.
 
-**Suburban Phoenix, 2 Powerwalls + 10 kW solar + Model Y** → Configured Time-Based Control with 25% reserve, Wall Connector set to charge midnight to 6 AM → Average monthly electricity bill dropped from $310 to $47, including all EV charging, over a 12-month period.
-
-**Portland homeowner, 1 Powerwall 3 + 7 kW solar + Model 3** → Set Self-Powered mode, 20% reserve, departure time 7 AM daily → Covers about 65% of home load from solar on average, but winter production (November through February) drops to 30–40%, the Powerwall runs out most evenings by 9 PM during those months. She supplements with a TOU rate overnight.
-
-**Florida coastal home, 2 Powerwall 2 + 8 kW solar + Wall Connector (no EV yet)** → Example setup: 50% reserve year-round, Time-Based Control → With 27 kWh of total storage and half held in reserve, a home like this can keep the refrigerator, lights, router, and a window AC unit running through a long outage, and with no EV competing for storage, the reserve stays intact. That is why higher reserves make sense for anyone in coastal areas.
+For example, suppose a home has two Powerwall 2 batteries with about 27 kWh of total storage, keeping half in reserve and no EV drawing on that energy. The reserve could help essential loads such as a refrigerator, lights, and a router keep running during a long outage, so a higher reserve may suit homes in areas prone to outages.
 
 ## What the Federal Incentives Actually Cover
 

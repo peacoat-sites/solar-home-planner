@@ -29,7 +29,7 @@ Most people ask their solar installer how many panels they need to run their hou
 
 ## Why Your EV Is Probably the Biggest Load on Your Roof
 
-Let's put real numbers on this. The average American home uses about 10,500 kWh per year according to the U.S. Energy Information Administration. Now add a midsize EV. A Tesla Model 3 Long Range needs roughly 25 kWh per 100 miles. If you drive the national average of about 13,500 miles per year, that's around 3,375 kWh annually just for your car. A Ford F-150 Lightning or a larger truck EV can push that closer to 5,000 to 6,000 kWh per year.
+Let's put real numbers on this. Most American homes use a large amount of electricity each year. Now add a midsize EV. A Tesla Model 3 Long Range needs roughly 25 kWh per 100 miles. If you drive the national average of about 13,500 miles per year, that's around 3,375 kWh annually just for your car. A Ford F-150 Lightning or a larger truck EV can push that closer to 5,000 to 6,000 kWh per year.
 
 So you're potentially adding the electricity consumption of a small apartment on top of your existing home load. Your installer's original system size had nothing built in for this. That's where the trouble starts.
 
@@ -84,7 +84,7 @@ Here's a rough regional guide for how many 400W panels you'd need to cover 12,00
 | Pacific Northwest (OR, WA) | 3.0 to 3.8 | 10 to 13 |
 | Northeast (NY, MA, ME) | 3.5 to 4.2 | 8 to 11 |
 
-These are ballpark figures assuming standard roof pitch and no major shading issues. Roof orientation matters too. South-facing at 30 to 40 degrees is optimal in most of the continental U.S. East or west-facing panels can lose 10 to 20 percent of production.
+These are ballpark figures assuming standard roof pitch and no major shading issues. Roof orientation matters too. South-facing at 30 to 40 degrees is optimal in most of the continental U.S. East or west-facing panels generally produce less than south-facing ones.
 
 ## Timing Your Charging to Maximize Solar
 

@@ -70,8 +70,6 @@ Here's a worked scenario that illustrates why this matters more than people expe
 
 Consider a hypothetical couple in rural New Mexico with a 2.4kW solar array, a 200Ah LiFePO4 bank, and a Victron Multiplus 2. They use their inverter's built-in app, which shows battery voltage and little else. Their batteries aren't lasting as long as they should through cloudy stretches. When they add a Cerbo GX and BMV-712, the VRM historical data shows their overnight load averaging 420W, not the 200W they'd estimated. A small chest freezer with a worn door seal is cycling constantly. They fix the seal, and overnight consumption drops to 210W. Over a 10-hour night, that is a savings of 2.1kWh (210W x 10 hours), which is a big share of what a 200Ah bank can deliver. The monitoring hardware pays for itself by telling them something they couldn't have guessed. These numbers are an example, but the check is real: compare your estimated overnight load to what a monitor actually logs.
 
-Second example: a guy building a cabin system in the Upper Peninsula of Michigan ran into a phantom charging problem. His BMV-712 showed positive net current even at night. Turned out a wire from his PV array had made intermittent contact with his battery positive bus through a conduit abrasion. Without a monitor tracking net current 24 hours a day, he never would have caught it before it caused a fire. The Victron VRM alert fired at 2 AM.
-
 ## Remote Monitoring When You're Not There
 
 If your off-grid property is a part-time cabin, remote rental, or seasonal residence, remote monitoring isn't a luxury. It's how you know whether your system survived that winter storm, whether someone left the heat on, or whether a charge controller failed in July while you were two states away.

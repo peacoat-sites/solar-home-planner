@@ -85,16 +85,6 @@ The permit and interconnection piece is something a lot of homeowners don't fact
 
 ---
 
-## Worked Examples
-
-A few real-world scenarios that illustrate how these variables play out:
-
-**Scenario 1:** A homeowner in the Atlanta suburbs with a 10-year-old 6/12 pitch shingle roof, modest shading, and 1,100 sq ft of usable south-facing space. Needed a 7.2 kW system. Went with LONGi panels and a SolarEdge string inverter with power optimizers. Total installed: $23,400. Payback estimated at 8.2 years based on $148/month average bill before solar.
-
-**Scenario 2:** Same-sized system, but steeper 10/12 pitch with a 22-year-old shingle roof. Installer flagged the roof; homeowner replaced it first (Owens Corning Duration, $9,800). Combined project: $33,200 gross, $23,240 after credit (only the solar portion is credit-eligible). Payback stretched to 11.4 years, but they're not staring down a roof replacement mid-solar-system-life.
-
-**Scenario 3:** A homeowner who skipped the re-roof, went with a budget installer, and had two flashing leak points develop 18 months later. Repair cost: $1,400. That's not a catastrophe, but it erased almost two years of electricity savings. The $200 difference between a careful installer and a rushed one is the worst trade you can make.
-
 ---
 
 ## Red Flags When Getting Quotes

@@ -104,7 +104,7 @@ Here's a practical process to follow before you get your first installer quote.
 
 **Step 4: Confirm your utility's current net metering rate and structure.** Call the utility directly or check their rate tariff filed with the state public utility commission. Don't take an installer's word for it.
 
-**Step 5: Get at least three quotes and ask each installer to itemize which incentives they've included in their savings projections.** EnergySage's market data shows that homeowners who compare multiple quotes save an average of 20% on system cost. That matters as much as any state rebate.
+**Step 5: Get at least three quotes and ask each installer to itemize which incentives they've included in their savings projections.** Homeowners who compare multiple quotes often save meaningfully on system cost. That matters as much as any state rebate.
 
 **Step 6: Run your own payback calculation.** Use the total net system cost after all incentives, your utility rate, and your annual production estimate to calculate payback. Our solar payback period calculator makes this straightforward.
 

@@ -86,15 +86,13 @@ Site plans need to be fully dimensioned with setback distances labeled explicitl
 
 Your HOA does not have permit authority, but it can delay your project significantly if you don't engage them early. Most states with strong solar markets have solar access laws that limit HOA restrictions. California's law prevents HOAs from prohibiting solar outright. Arizona is similar. But "can't prohibit" and "can't slow you down with review processes" are different things.
 
-Worked example: Say a homeowner in Scottsdale gets his city permit approved in 19 hours through SolarAPP+, but his HOA's architectural review board sits on his application for 47 days. The HOA is now the bottleneck. If Arizona law limits HOA review of solar applications to 45 days, as this article's sources describe under ARS 33-1816, he is technically within his rights to proceed. If he would rather avoid a fight with his neighbors, he can file a formal written notice citing ARS 33-1816, which often prompts a quick approval. Either way, submit your HOA application early, keep dated proof of when you filed, and read the statute before you act.
+For example, suppose a homeowner's city permit is approved quickly through SolarAPP+, but the HOA's architectural review board takes a long time to act on the application. The HOA is then the bottleneck. Arizona law limits how long an HOA can review solar applications, as described under ARS 33-1816, so the homeowner may be able to proceed once that limit has passed. If the homeowner would rather avoid a dispute with neighbors, a formal written notice citing ARS 33-1816 may prompt a quicker approval. Either way, submit your HOA application early, keep dated proof of when you filed, and read the statute before you act.
 
 HOA restriction on panel placement is the gray area. They generally cannot prohibit a system on aesthetic grounds, but they can require panels be placed on rear-facing slopes when feasible. This can affect your production numbers by 15-20% or more depending on your roof orientation. Know that tradeoff before you agree to it.
 
 ## Red Flags When Hiring an Installer
 
 Some contractors skip permits and claim they're not required. Verify this claim independently rather than taking their word for it. The Solar Energy Industries Association (SEIA) recommends asking your installer for the permit number before they energize the system. Ask even earlier, before installation begins. If they hem and haw, that's your answer.
-
-Worked example: A homeowner in suburban Chicago hired a small installer who said permits "take forever" in Cook County and they'd handle it after the fact. System went in. No permit pulled. Eighteen months later, the homeowner tried to sell the house. The buyer's inspector flagged the unpermitted system. The homeowner had to pay $3,400 to have an engineer retroactively certify the installation and pull a post-construction permit, with corrections required.
 
 Don't let an installer talk you out of the permit. It protects you, not them.
 

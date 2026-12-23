@@ -86,7 +86,7 @@ After the federal tax credit for homeowner-installed solar panels ended for syst
 
 This won't be the right panel for everyone, and it's worth being straightforward about that.
 
-Worked example: A family in San Diego (high utility rates, typically $0.30+/kWh from SDG&E) installs 9.6 kW of EverVolt H panels.
+Worked example: For example, suppose a household in San Diego (high utility rates, typically $0.30+/kWh from SDG&E) installs 9.6 kW of EverVolt H panels.
 - System cost premium over mid-tier: approximately $9,000 before tax credit
 - Extra annual production (temp coefficient + lower degradation): estimated 600-800 kWh/year average
 - At $0.32/kWh: $192 to $256 per year in additional savings

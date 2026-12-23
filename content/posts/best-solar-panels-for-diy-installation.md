@@ -62,7 +62,7 @@ UL 1703 or UL 61730 listed. If a panel doesn't have one of those marks, it won't
 
 As of July 2026, the 400-430W monocrystalline PERC format has basically won the residential market. You're not going to find a compelling reason to buy 380W panels anymore unless they're deeply discounted.
 
-**Rec Alpha Pure-R series.** My top pick for someone who wants premium and can afford it. These run around $280-320 per panel through authorized distributors. The frameless back-contact design sounds scary for DIY, but REC sells them with a dedicated mounting system that's actually easier to handle than traditional framed panels once you understand it. High efficiency (22.3%), and the 30-year product warranty is real, not marketing.
+**Rec Alpha Pure-R series.** A top pick for someone who wants premium and can afford it. These run around $280-320 per panel through authorized distributors. The frameless back-contact design sounds scary for DIY, but REC sells them with a dedicated mounting system that's actually easier to handle than traditional framed panels once you understand it. High efficiency (22.3%), and the 30-year product warranty is real, not marketing.
 
 **Q CELLS Q.PEAK DUO BLK ML-G10+.** This is a solid choice for homeowners not pursuing premium panels. Street price around $210-240 per panel. Weighs 46 lbs. The all-black aesthetic doesn't hurt with HOA types. Q CELLS' anti-LID (light-induced degradation) treatment is legitimately better than most at this price, and the degradation warranty is on the tighter end: 0.54% per year max, 86% retained at year 25. Confirm those figures against the warranty document for the exact model you buy.
 
@@ -96,7 +96,7 @@ EnergySage's market data consistently shows homeowners who got quotes from 3+ in
 
 For DIY sizing: pull 12 months of utility bills, average your kWh/day, multiply by 1.25 to account for system losses (inverter efficiency, temperature derating, wiring losses), divide by your location's peak sun hours. That gives you the DC array size you need.
 
-Worked example: Austin, TX homeowner, 32 kWh/day average consumption, 5.5 peak sun hours.
+For example, suppose a home uses 32 kWh per day on average and gets 5.5 peak sun hours.
 
 32 × 1.25 = 40 kWh needed from panels daily.
 40 ÷ 5.5 = 7.27 kW DC array.

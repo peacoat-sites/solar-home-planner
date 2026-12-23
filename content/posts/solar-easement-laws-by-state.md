@@ -68,7 +68,7 @@ That "Automatic Protection?" column being "No" across the board is the thing tha
 
 ## How to Actually Record a Solar Easement
 
-The process is more straightforward than most attorneys will lead you to believe, and some homeowners have paid $800 in legal fees for something their county recorder's office would have processed for $35.
+Attorneys often make the process sound more complicated than it is, but recording an easement at the county recorder's office is usually a routine filing.
 
 The general steps, current as of July 2026:
 
@@ -80,9 +80,7 @@ The general steps, current as of July 2026:
 
 **4. Draft and record the document.** Use your state's statutory requirements as a checklist. Get it notarized. Record it at the county recorder's office. Fees typically run $15–$75 depending on the county.
 
-**Worked example:** A homeowner in Fort Collins, Colorado installed a 9.6 kW system in spring 2025. Her neighbor's lot to the south had two mature evergreens that weren't yet tall enough to cause shading, but would be within eight years. She negotiated a solar easement covering a defined sky window, paid her neighbor $300, and recorded it for $42 at the Larimer County Clerk's office. Total cost: $342. The trees are now restricted from growing past 14 feet within that defined arc.
-
-**Worked example:** For example, a homeowner in metro Atlanta who assumes Georgia's solar easement statute protects them automatically would be mistaken. It does not. Without a recorded easement, a neighbor could plant a row of Leyland cypresses (which grow up to 3 feet per year, for the record) that begin shading the array within two seasons. Because no easement was recorded, there would be no legal remedy beyond a neighbor dispute. The estimated annual generation loss in such a scenario: 1,400 kWh, worth roughly $168/year at Georgia Power's current rate, and accumulating every year going forward.
+**Worked example:** For example, suppose a homeowner in Georgia assumes the state's solar easement statute protects them automatically. It does not. Without a recorded easement, a neighbor could plant fast-growing trees that begin shading the array within a few seasons, and there would be no legal remedy beyond a neighbor dispute.
 
 ## The HOA Problem Is Separate From the Easement Problem
 
@@ -97,8 +95,6 @@ What most people don't realize: even in strong-protection states, you usually ha
 Oregon pioneered this concept, and a few other states have followed in limited ways. Instead of individual easement negotiations, some municipalities designate solar shade control districts where local ordinances actively manage tree height and building height near established solar installations. Portland has used this framework since the early 1980s.
 
 The U.S. Department of Energy's [Homeowner's Guide to Going Solar](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) mentions solar access as a key consideration before installation, though it stops short of the state-by-state legal detail you actually need. For that, the National Renewable Energy Laboratory's state policy database is more useful, even if it requires a bit of digging.
-
-**Worked example:** A homeowner in Portland's Eastside Solar Shade Control District had a neighbor apply for a permit to build a second-story addition. Because the homeowner's solar installation was registered with the city, the permit review automatically flagged the shading conflict. The addition was redesigned to preserve the solar window. No attorney required, no separate easement negotiation. That's what a properly functioning solar shade ordinance looks like in practice.
 
 ## Sources
 

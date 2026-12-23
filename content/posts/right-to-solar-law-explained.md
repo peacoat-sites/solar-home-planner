@@ -115,7 +115,7 @@ They don't guarantee your system will be profitable. They guarantee you can inst
 
 They don't override building codes or utility interconnection rules. You still need permits. You still need to pass inspection. Your utility can still impose interconnection requirements and net metering caps that limit your return on investment.
 
-They don't protect you from poor contractor choices. A bad installer can give you a system that underperforms regardless of what the law says about your right to have one. According to EnergySage's market data, homeowners who get at least three quotes save an average of $5,000 to $10,000 on their installation. Getting multiple quotes isn't just about price, it's about vetting the installer. Before you sign anything, review the red flags to watch for when hiring a solar installer.
+They don't protect you from poor contractor choices. A bad installer can give you a system that underperforms regardless of what the law says about your right to have one. Getting several quotes often leads to meaningfully lower installation prices. Getting multiple quotes isn't just about price, it's about vetting the installer. Before you sign anything, review the red flags to watch for when hiring a solar installer.
 
 They don't apply uniformly to renters or condo owners. If you don't own the roof, the analysis changes completely. The [legal landscape for condo solar installations](/can-condos-get-solar-panels/) is its own complicated subject.
 

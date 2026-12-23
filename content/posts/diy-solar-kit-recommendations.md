@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-For example, a homeowner might save $14,000 by installing a 6kW solar kit himself over two weekends. His neighbor across the street, same neighborhood, same roof type, paid a contractor $28,000 for the equivalent system. The difference wasn't luck or skill level. It was research, the right kit, and knowing exactly what he was getting into before he bought anything.
+For example, suppose two neighbors on the same street have similar roofs and both want solar. The one who researches the kit and learns what the installation involves before buying is usually better placed to avoid costly surprises.
 
 DIY solar has come a long way. The kits available today are designed for skilled homeowners, not just electricians. But "designed for DIY" doesn't mean all kits are created equal, and the wrong choice can mean stranded equipment, failed inspections, or a system that underperforms for 25 years. Here is a specific look at what's actually worth buying.
 

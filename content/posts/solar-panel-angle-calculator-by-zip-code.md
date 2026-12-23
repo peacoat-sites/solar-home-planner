@@ -26,7 +26,7 @@ faqs:
     a: "For most grid-tied homeowners, no. NREL data shows seasonal adjustment adds roughly 4% annual output over a fixed optimal-tilt installation, which translates to a small dollar amount that rarely justifies manual labor twice a year. Off-grid installations are the real exception, where every additional kilowatt-hour directly affects battery autonomy."
 ---
 
-Most homeowners installing solar panels lose between 10% and 25% of potential energy production simply because nobody told them the right tilt angle for their roof. That's not a rounding error. On a 10-panel system averaging 4,000 watts, that's the difference between a $180/month electric bill disappearing entirely and a $45/month credit that never quite pays off.
+Many homeowners installing solar panels lose some potential energy production simply because nobody checked the right tilt angle for their roof. That's not a rounding error. For example, suppose a system loses a noticeable share of its output to a poor tilt. Over a year, that gap can mean a smaller bill credit than the owner expected.
 
 The pitch angle problem gets glossed over in almost every installer's sales presentation. They show you the shiny panels, the app with the cute sun graphic, the 25-year warranty. Nobody pulls out a protractor.
 
@@ -78,15 +78,7 @@ The table below compares production impact by deviation from optimal tilt for a 
 | Minneapolis, MN | 42° | 90.6% | 90.2% | ~9.8% |
 | Seattle, WA | 39° | 89.3% | 88.9% | ~11.1% |
 
-The Chicago and Minneapolis numbers are the strongest case for taking tilt mounts seriously instead of dismissing them as overkill. A 4:12 roof pitch (18°) in Minneapolis leaves roughly 10% production on the table annually. On a 6kW system with net metering at $0.14/kWh, that's around $120/year. Tilt mounting racking adds maybe $400-600 to a typical install. You're looking at a 4-5 year payback on the racking alone, within a 25-year panel warranty window.
-
-Three worked examples illustrating the range of outcomes:
-
-**Denver homeowner, 8kW system, 4:12 roof pitch** → Ran PVWatts at 18° and again at 37° → Found 7.1% production gap, roughly 480 kWh/year; added flush tilt legs to three rows, boosted effective angle to 34°, recovered about 5% → System now projects 9,850 kWh/year versus 9,200 kWh at flush mount.
-
-**Miami condo owner, 4kW system, low-slope roof** → Ran the same comparison → Found only 2% gap between 20° and 25° optimal; wind uplift concerns on the low-slope roof made tilt mounts a liability given local hurricane codes → Went flush. Correct call.
-
-**Minneapolis garage, off-grid 3kW system** → Optimal tilt 42°, existing roof pitch 15° → 10.3% gap meant about 280 kWh/year difference on an already constrained off-grid setup; installed adjustable [ground-mount racking](https://www.amazon.com/s?k=adjustable+solar+panel+ground+mount+racking&tag=contentportfo-20) (site may earn a commission) set to 45° → Hit winter charging targets that flush mount couldn't reach.
+The Chicago and Minneapolis numbers are the strongest case for taking tilt mounts seriously instead of dismissing them as overkill. A 4:12 roof pitch (18°) in Minneapolis leaves roughly 10% production on the table annually. On a 6kW system with net metering at $0.14/kWh, that's around $120/year. [Tilt mounting racking](https://www.amazon.com/s?k=adjustable+solar+panel+ground+mount+racking&tag=contentportfo-20) (site may earn a commission) adds maybe $400-600 to a typical install. You're looking at a 4-5 year payback on the racking alone, within a 25-year panel warranty window.
 
 ## Azimuth: The Angle Most People Forget to Check
 

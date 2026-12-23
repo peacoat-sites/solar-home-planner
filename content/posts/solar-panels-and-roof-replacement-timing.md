@@ -26,9 +26,9 @@ faqs:
     a: "Most residential jobs take one to two days for removal and another half-day to a day for reinstallation after the roofing work is complete. The bigger delay is scheduling: getting a solar crew back out can take two to six weeks depending on installer backlog, and that window often lands right in the middle of roofing season when everyone's busy."
 ---
 
-Roughly 30% of homeowners who get solar panels installed on an aging roof end up paying to remove and reinstall those panels within five years. That number comes from installer surveys, not manufacturer warranties, and most sales reps won't volunteer it during your quote appointment.
+Many homeowners who install solar panels on an aging roof later pay to remove and reinstall those panels, and the cost can be significant.
 
-Here's what typically happens: a homeowner gets a great deal on solar, signs the contract, the panels go up, and then two years later the roof starts leaking around a flashing point or the shingles finally give out and the roofer says, "We can't touch this without removing the array first." Removal and reinstallation runs $1,500 to $6,000 depending on system size, according to EnergySage's market data, and it's almost never covered by the solar warranty or your homeowner's policy. So now you're paying for the roof you should have replaced first, plus a few thousand dollars of do-over costs on the solar work.
+For example, suppose a homeowner signs a solar contract and two years later the roof starts leaking around a flashing point, and the roofer says the array must come off before the work can be done. Removal and reinstallation runs $1,500 to $6,000 depending on system size, according to EnergySage's market data, and it is often not covered by the solar warranty or a homeowner's policy. In that case, the owner pays for the roof work and a second round of solar labor.
 
 The timing question between roof replacement and solar installation is one of the most financially consequential decisions a homeowner makes, and the industry mostly buries it.
 

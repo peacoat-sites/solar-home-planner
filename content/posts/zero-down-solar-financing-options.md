@@ -71,7 +71,7 @@ Leases and PPAs make sense if:
 - Your roof needs replacing in the next 5 years and you're not ready to commit
 - Your credit score doesn't qualify you for a competitive loan rate
 
-Installers sometimes push leases on customers who would clearly benefit more from a loan. One reason is that third-party ownership arrangements have historically been more profitable for installers and their financing partners. Data from SEIA shows that while loans now dominate the residential market at roughly 55% of new installations, [leases and PPAs](/solar-agreement-types-ppa-vs-loan-vs-lease/) still account for about 25%, a share that likely includes many customers who did not fully understand their alternatives. Before accepting a lease offer, ask the installer for a loan quote on the same system so you can compare the two directly.
+Installers sometimes push leases on customers who would clearly benefit more from a loan. One reason is that third-party ownership arrangements have historically been more profitable for installers and their financing partners. Loans now make up most residential installations, while [leases and PPAs](/solar-agreement-types-ppa-vs-loan-vs-lease/) still account for a smaller but real share. Before accepting a lease offer, ask the installer for a loan quote on the same system so you can compare the two directly.
 
 The escalator clause is the detail most people miss. Many leases include annual rate increases of 1 to 3% per year. If your lease payment starts at $120/month and escalates at 2.9% annually, you'll be paying around $190/month by year 20. That's still potentially below utility rates if electricity prices rise similarly, but it's not the "locked in savings" story you heard.
 

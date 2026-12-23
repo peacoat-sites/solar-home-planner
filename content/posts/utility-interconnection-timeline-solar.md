@@ -26,8 +26,6 @@ faqs:
     a: "In almost all residential installations, your installer submits it on your behalf. You should confirm this explicitly in your contract and ask for a copy of the submitted application and the utility tracking number. If your installer can't produce a tracking number within a week of your physical installation completing, that's worth a direct conversation."
 ---
 
-Six months. That's how long a homeowner in a mid-Atlantic suburb waited between the day her panels were physically installed and the day her utility finally flipped the permission-to-operate switch. The system sat on her roof, fully wired, doing absolutely nothing for 183 days. She's not an outlier. She's closer to the median than most solar salespeople will ever admit.
-
 Interconnection delays look like a paperwork problem, but the cause is more structural, and more frustrating. According to Lawrence Berkeley National Laboratory's 2025 "Tracking the Sun" report, soft costs (permitting, inspection, interconnection) account for roughly 35% of the total installed cost of a residential solar system in the U.S. A meaningful chunk of that is just waiting. Waiting on utilities. Waiting on reviewers. Waiting on queues that utilities are not legally required to move quickly through.
 
 EnergySage's market data shows median interconnection timelines ranging from under 30 days in installer-friendly markets to well over 150 days in congested utility territories. That variance is enormous, and it's the single biggest scheduling risk that almost no one talks about during the sales process. You sign a contract, you expect panels on your roof in 6-8 weeks. The part nobody mentions is what happens after the physical installation.
@@ -87,9 +85,7 @@ Common errors that trigger rejections: wrong equipment specification sheets (the
 
 The fix is straightforward, if tedious: use the utility's own checklist and call their interconnection department before submitting to confirm which version of the application form is current. Forms change, and submitting an outdated version can trigger rejection.
 
-**Real example:** A reader in Virginia, Marco, submitted his interconnection application in August 2025 with an inverter spec sheet that listed the model family rather than the specific model number. Dominion kicked it back 18 days later. He resubmitted with the correct sheet. Approved in 22 more days. Total delay from that one error: 40 days, nearly six weeks of his system sitting idle.
-
-**Another example:** Say a contractor installs a 9.6 kW system with a 10 kWh battery in a rural co-op territory. The co-op has never processed a battery-plus-solar interconnection application before, so it sends the file to its engineering department. Engineering takes 11 weeks to complete an impact study, which is 77 days. Add a few weeks of intake and revisions, and total Phase 4 time reaches 94 days. The lesson: before signing a battery contract in a co-op or small utility territory, have your installer call the utility's engineering contact and ask whether they have handled storage applications and how long the study stage takes.
+**For example, suppose** a contractor installs a 9.6 kW system with a 10 kWh battery in a rural co-op territory. The co-op has never processed a battery-plus-solar interconnection application before, so it sends the file to its engineering department. Engineering could take 11 weeks to complete an impact study, which is 77 days. Add a few weeks of intake and revisions, and total Phase 4 time could reach 94 days. The lesson: before signing a battery contract in a co-op or small utility territory, have your installer call the utility's engineering contact and ask whether they have handled storage applications and how long the study stage takes.
 
 ## What You Can Actually Do to Speed This Up
 

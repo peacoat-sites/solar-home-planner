@@ -28,9 +28,9 @@ faqs:
 
 Installing solar takes only one to three days on the roof, but going from signed contract to a live system averages **two to four months**, depending mostly on local permitting and utility approval. Slow markets such as California and New York can run past six months, while Texas and Florida often move faster. A needed electrical panel upgrade, an HOA review, or a backed-up utility queue can add more time.
 
-The rest of this article walks through each stage in order, from site assessment and permits to installation and utility interconnection. It covers typical durations, state differences, three worked examples, and the steps a homeowner can take to avoid delays.
+The rest of this article walks through each stage in order, from site assessment and permits to installation and utility interconnection. It covers typical durations, state differences, and the steps a homeowner can take to avoid delays.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Full timeline from contract to live system: 2-4 months on average, up to 6+ months in slow markets</li><li style="margin:5px 0">Physical rooftop installation takes 1-3 days for most residential systems</li><li style="margin:5px 0">Permitting and utility interconnection approval account for 80-90% of total project time</li><li style="margin:5px 0">California and New York tend to run slower; Texas and Florida often move faster</li><li style="margin:5px 0">Choosing an installer who handles permitting in-house can trim 2-4 weeks off your timeline</li></ul></div>
+<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Full timeline from contract to live system: 2-4 months on average, up to 6+ months in slow markets</li><li style="margin:5px 0">Physical rooftop installation takes 1-3 days for most residential systems</li><li style="margin:5px 0">Permitting and utility interconnection approval often account for most of total project time</li><li style="margin:5px 0">California and New York tend to run slower; Texas and Florida often move faster</li><li style="margin:5px 0">Choosing an installer who handles permitting in-house can shorten your timeline</li></ul></div>
 
 ## The Two Days You Actually See vs. the Months You Don't
 
@@ -71,14 +71,6 @@ This is a variable that deserves more attention than it usually gets. The Solar 
 These numbers are consistent with what NREL's soft cost research has shown for years. California and New York aren't slow because installers there are lazy. They're slow because they have more layers of local jurisdiction review, stricter utility interconnection rules, and in California specifically, the CPUC's processes add compliance steps that simply don't exist in faster states.
 
 Con Edison's interconnection queue has been notoriously backed up, and unless your installer knows how to navigate their specific process and submits complete applications the first time, resubmissions add weeks each time.
-
-## Worked Examples From Real Projects
-
-**Small system, cooperative utility, rural Ohio:** 6.4 kW system on a simple south-facing ranch roof. Installer submitted a complete permit package on day one, local township turned it around in 12 days, installation took 7 hours, and the rural electric co-op had the interconnection approved in 11 days. Total time: contract to live system in 34 days. This is the best-case scenario, and it requires everything to go right.
-
-**Medium system, investor-owned utility, suburban New Jersey:** 10.2 kW system, split between a south and west face, required a 200-amp panel upgrade. Permit for the panel upgrade came back in three weeks, solar permit took another six weeks from that point, installation was two days, PSE&G interconnection approval took five weeks. Total: 4.5 months. Frustrating but completely normal for that territory.
-
-**Large system, HOA involvement, suburban Arizona:** 14 kW system requiring HOA architectural review before permit submission. HOA took 30 days (standard for that community), permit came back in eight days (Maricopa County is legitimately fast), installation took two and a half days, APS interconnection approved in 19 days. Total: 68 days. The HOA review was the longest single stage.
 
 ## What Slows It Down (and What You Can Actually Control)
 

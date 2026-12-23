@@ -87,7 +87,7 @@ Panel mounting matters more than people think. If your roof isn't oriented well 
 
 Here's what good planning looks like in practice. Say a one-room Ozarks-style cabin with a screened porch is used every few weeks from May through October. Sizing a 600W array, a 200Ah lithium bank, and a Victron MPPT controller together takes about an hour of math at a kitchen table. In this example, total equipment cost lands around $2,400, and a capable DIYer with a helper can install it over a long weekend.
 
-Three years later, she's never once dealt with a dead battery bank during a visit. That's what good sizing buys you. Not the fanciest equipment. Just a system that matches the life you actually want to live out there.
+For example, suppose a well-sized system runs through several seasons of visits without a dead battery bank. That's what good sizing buys you. Not the fanciest equipment. Just a system that matches the life you actually want to live out there.
 
 ## Sources
 

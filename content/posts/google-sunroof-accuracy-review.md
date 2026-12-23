@@ -40,7 +40,7 @@ That's impressive for a free tool. And for a lot of roofs, it's in the right bal
 
 Here's what most people don't realize though: Sunroof's accuracy is heavily dependent on the age and resolution of the imagery in your area. Google updates its aerial data on no fixed schedule. In fast-growing suburbs or rural counties, imagery can be three or four years old. A tree that got taken down in 2023, a new addition on the west side of your house, or a neighbor's second story that now shades your array in the afternoon won't show up if the satellite photo predates it.
 
-The 3D modeling is also a generalization. It works better on standard gable roofs than on complex hip-and-valley configurations. Simple two-pitch roofs typically see usable square footage estimates within 8% of what design software calculates. Complex roofs with multiple pitches, hips, valleys, and dormers can be off by 20% or more, which translates to meaningfully different panel counts and projected output.
+The 3D modeling is also a generalization. It works better on standard gable roofs than on complex hip-and-valley configurations. Complex roofs with multiple pitches, hips, valleys, and dormers are often harder to model, which can change estimated panel counts and projected output.
 
 ---
 
@@ -48,8 +48,6 @@ The 3D modeling is also a generalization. It works better on standard gable roof
 
 | Scenario | Sunroof Estimate | Actual Installer Quotes | Difference | Payback Period Gap |
 | --- | --- | --- | --- | --- |
-| Homeowner case study | $1,400/year | ~$800/year | $600/year (43% overestimate) | 8 years vs. 14 years |
-| Nevada client (pre-PUCN change) | 7.5 years payback | 11 years payback | 3.5 year difference | Net metering policy change |
 | Simple ranch roof | Within 8% accuracy | Baseline | ±8% | Minimal impact |
 | Complex hip-and-valley roof | 20% overestimate usable area | Baseline | -20% | Significant panel count/output variance |
 
@@ -59,7 +57,7 @@ Sunroof pulls electricity rate data, but it's often working with state or region
 
 The net metering assumption is the bigger problem. Sunroof tends to assume relatively favorable net metering (selling excess power back at or near retail rates). But net metering policies have been changing fast. Several states have moved to "net billing" at wholesale rates, which cuts the effective value of your excess generation by 50% or more. If your state made that change recently and Sunroof's model hasn't caught up, your savings estimate could be overstated by thousands of dollars over the life of the system.
 
-A common mistake is using Sunroof projections as a sanity check on quotes without verifying the net metering assumption. For example, a projection based on old rate structures before the PUCN modified net metering rules in Nevada could suggest a 7.5-year payback when the real-world payback period is closer to 11 years. Always confirm that Sunroof's rate assumptions match your current utility's actual net metering policy.
+A common mistake is using Sunroof projections as a sanity check on quotes without verifying the net metering assumption. For example, suppose a projection is based on rate structures from before a state changed its net metering rules. That projection could show a payback period several years shorter than the system would really deliver. Always confirm that Sunroof's rate assumptions match your current utility's actual net metering policy.
 
 ---
 
@@ -85,11 +83,11 @@ Get at least two quotes from installers who will produce a detailed shade analys
 
 **Three hypothetical examples of how Sunroof results can differ from a professional design:**
 
-Seattle homeowner, north-facing primary roof with a south-facing garage → Sunroof flagged it as low potential → Professional assessment confirmed the garage roof alone could support a 4.2 kW system, enough to cover 70% of usage. Sunroof was right to be cautious, but the real installer saw an option the tool missed.
+For example, suppose a home has a north-facing primary roof and a south-facing garage. A rough online tool might flag the property as low potential, while a professional assessment could find that the garage roof alone supports a system large enough to cover a meaningful share of the home's usage. The tool is cautious for good reason, but a site visit can catch options it misses.
 
-For a simple south-facing roof in suburban Phoenix with SRP as the utility, Sunroof projected $1,100 in annual savings while the actual first-year savings from a correctly sized 8.5 kW system came to $1,050. Arizona's consistent solar resource and SRP's straightforward rate structure allowed the model to perform well.
+For example, suppose a simple south-facing roof in a sunny region with a straightforward utility rate structure. An online projection may come close to a professionally sized system, since consistent sun and simple rates make the model easier to get right.
 
-New Jersey homeowner, complex Victorian roofline → Sunroof projected 14 panels and $900/year → Professional design identified only 9 usable panels due to shading and roof configuration → Real projected savings: $560/year. That's a 37% gap. Big enough to change the whole financial case.
+For example, suppose a home has a complex roofline with dormers and partial shading. An online tool might project more panels and higher savings than a professional design finds usable. That gap can be large enough to change the financial case for the project.
 
 ---
 

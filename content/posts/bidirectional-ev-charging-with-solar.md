@@ -60,10 +60,6 @@ Add solar to the picture and the logic changes completely.
 
 Your panels produce excess power during the day. Instead of exporting that at a low net metering rate (sometimes as low as $0.04/kWh in states that have moved to avoided-cost compensation), you store it in your EV battery. Then in the evening peak window, when grid electricity might cost $0.35/kWh or more in a time-of-use rate structure, you pull from the car. The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) has documented this kind of solar self-consumption strategy as one of the higher-return approaches for homeowners in states with unfavorable export rates.
 
-Here is a worked example. The numbers are a hypothetical illustration for a San Diego home, not a measured project:
-
-Single-family home, 9.6 kW solar array, SDG&E TOU-DR1 rate plan. Net metering export rate was $0.05/kWh. On-peak buy rate was $0.58/kWh in summer. Ford F-150 Lightning with Ford Charge Station Pro. Daily solar overage of approximately 18-22 kWh in June. Routing that overage into the Lightning instead of exporting it, then using V2H power from 4-9pm, saved roughly $8.50 to $11 per day during peak summer months. Over a 90-day summer: approximately $855 in avoided grid purchases at premium rates, versus about $27 they would have received exporting that same energy. The system paid for itself in about 4 years on the V2H equipment alone. That's a real number, not a brochure estimate.
-
 ## Costs and Payback by Setup Type
 
 | Setup | Equipment Cost | Install Cost | Total Approx. | Payback Est. | Best For |
@@ -92,7 +88,7 @@ A natural concern: if you cycle your EV battery as a home storage device every d
 
 Modern lithium battery management systems are designed to handle partial state-of-charge cycling pretty well. The degradation culprit in EV batteries is primarily high temperatures, fast DC charging at high states of charge, and deep discharges. A well-designed V2H system keeps the battery operating in the 20 to 80% range, which is actually gentler on cells than a lot of regular driving charge patterns. Ford's warranty language specifically covers the Lightning's bidirectional use, which is telling.
 
-Precise independent degradation data comparing identical vehicles used with and without V2H over a 10-year period is not available, so no hard number can be given. The honest answer is that marginal additional wear over a decade is a reasonable expectation, probably under 3 to 5% extra capacity loss, but that is an educated estimate, not a study result. The Ford and Hyundai engineering teams have both made public statements suggesting their cells are rated for this use case. Those statements are worth treating with appropriate skepticism, though they also offer some comfort.
+Precise independent degradation data comparing identical vehicles used with and without V2H over a 10-year period is not available, so no hard number can be given. The honest answer is that some additional wear over a decade is a reasonable expectation, but the amount is an educated estimate, not a study result. Automakers have said their cells are rated for this use case. Those statements are worth treating with appropriate skepticism, though they also offer some comfort.
 
 If this is a major concern for your situation, a dedicated home battery (LFP chemistry like a Powerwall or FranklinWH aPower 2) has longer cycle life than most automotive NMC cells. Worth considering if you're running a medical device or a critical load you absolutely can't risk.
 

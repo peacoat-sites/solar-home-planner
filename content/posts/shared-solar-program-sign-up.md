@@ -26,7 +26,7 @@ faqs:
     a: "Expect 30–90 days from signing before your first credit appears. The utility needs to link your account to the project's generation data, and if the project is still under construction, it could be longer. Ask the developer for an estimated 'commercial operation date' and factor that into your expectations."
 ---
 
-Forty-three percent of American households can't put solar panels on their roof. That's not a rounding error. That's nearly half the country locked out of the most accessible residential energy technology in a generation, because they rent, live under a restrictive HOA, have too much shade, or own a roof that structurally won't support a rack system. It's easy to write community solar off as a consolation prize for people who can't do the "real" thing. The numbers say otherwise: for these households, it is often the only way to get solar savings at all.
+Many households can't put solar panels on their roof. They may rent, live under a restrictive HOA, have too much shade, or own a roof that structurally won't support a rack system. It's easy to write community solar off as a consolation prize for people who can't do the "real" thing. For these households, it is often the only practical way to get solar savings.
 
 Shared solar, also called community solar, lets you subscribe to a share of an off-site solar array and receive credits on your utility bill for your portion of the power it generates. No panels. No roof work. No $25,000 upfront. And as of July 2026, the U.S. Department of Energy reports that community solar programs are now available in 43 states, up from just 19 states in 2018. That's a massive shift in access, and most people signing up for electricity service have no idea these programs exist.
 
@@ -76,10 +76,6 @@ This is where specifics matter, because the process varies by state and it trips
 **Step four: Submit your utility account number and recent bills.** Most developers want 12 months of billing history to size your subscription correctly. Over-subscribing (buying more capacity than you use) is a problem in states that don't allow credit banking or rollover. You'll generate credits you can't use. A good developer will flag this for you. If they're pushing you toward the largest subscription without asking about your usage, that's a red flag.
 
 **Step five: Wait for the interconnection and first credit.** After you sign, there's typically a 30–90 day gap before you see your first bill credit. This is normal. The utility has to link your account to the project's output data. Don't panic if month one looks the same as always.
-
-Scenario: A Chicago renter, single-family apartment, $140/month electric bill in summer, $80 in winter. Subscribes to a 4 kW share through an Illinois CREA LMI block. Credits average $18/month, paid at a 20% discount. Net savings: roughly $216 annually. Not retirement money, but real. And she can cancel with 30 days' notice under Illinois LMI terms.
-
-Scenario: A homeowner in suburban Boston with a north-facing roof that made traditional solar impractical. Subscribed to a 6 kW share through Nexamp. Annual credits: $380. Annual cost of subscription: $325. Net gain: $55 the first year, expected to improve as her utility rate (currently $0.28/kWh with Eversource) continues climbing. Over a 20-year transferable contract, that spread is likely to widen.
 
 ## Red flags worth taking seriously
 

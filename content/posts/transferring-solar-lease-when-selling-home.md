@@ -96,7 +96,7 @@ Buyers can also simply walk. The lease situation can be a legitimate contingency
 
 This is the question sellers always ask, and the honest answer is: it depends entirely on how the lease is structured and how it's presented.
 
-The National Renewable Energy Laboratory (NREL) has found that owned solar systems can add a meaningful premium to home sale prices, with studies citing roughly $4 per watt of installed capacity added to home value in some markets. But leased systems are different. The value to a buyer is tied to whether the lease payments are lower than what they'd pay for grid electricity, and whether the terms are favorable enough to bother.
+Studies of owned solar systems have found that they can add a premium to home sale prices in some markets. But leased systems are different. The value to a buyer is tied to whether the lease payments are lower than what they'd pay for grid electricity, and whether the terms are favorable enough to bother.
 
 A leased system with low monthly payments, a short remaining term, and no escalator can be attractive. A leased system with eight years left, a 2.9% annual escalator, and a $22,000 buyout is a harder sell.
 

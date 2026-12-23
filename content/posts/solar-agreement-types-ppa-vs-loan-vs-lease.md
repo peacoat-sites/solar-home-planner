@@ -46,8 +46,6 @@ There are three structures you'll encounter: a Power Purchase Agreement (PPA), a
 
 ## Why the Tax Credit Change Matters for Leases and Loans
 
-Here's where most people make a $9,000 mistake.
-
 With a PPA or lease, you do not get the federal ITC. The company that owns the panels does. They'll often use that credit to offer you a lower rate, which is how they pitch it as a benefit to you. It is, partially. But the credit is worth 30% of the system cost, and you're getting pennies on the dollar of that value passed through in a slightly reduced monthly rate.
 
 If you cannot use the federal tax credit for a new solar installation (because the 30% Residential Clean Energy Credit no longer applies to systems installed after December 31, 2025), a PPA or lease may start looking more competitive with a loan. This is the single most important variable in the decision and most solar salespeople either explain it badly or skip it entirely.
@@ -60,7 +58,7 @@ Many homeowners only discover the lease transfer issue once they are already und
 
 If you have a PPA or lease and you sell your house, the agreement has to either be transferred to the buyer or paid off (bought out). Transfer sounds easy. In practice, the buyer needs to qualify for the agreement and agree to take it on. Many buyers won't, especially in a competitive market where they have options. Buyout costs are real: leases often have early termination fees that can run $2,000 to $5,000 in the first several years. Some contracts calculate buyout as net present value of remaining payments, which can be brutal.
 
-Owned systems (loan or cash) don't have this problem. You transfer ownership of the panels with the house, typically increase the home's value (NREL research suggests somewhere around $4 per watt of added value on average, though this varies significantly by region and market), and the buyer knows exactly what they're getting.
+Owned systems (loan or cash) don't have this problem. You transfer ownership of the panels with the house, which often increases the home's value, and the buyer knows exactly what they're getting.
 
 Not every lease situation is a disaster at resale. If you have a short remaining term, a competitive rate, and a buyer who's solar-savvy, it can transfer fine. But this is a real risk to price into your decision.
 

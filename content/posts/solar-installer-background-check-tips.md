@@ -91,8 +91,6 @@ High-pressure close tactics ("this pricing is only good until Friday," "we only 
 
 Extremely low bids deserve scrutiny, not celebration. A full 8 kW system installed in a competitive market currently runs $22,000 to $30,000 before incentives, depending on equipment tier, roof complexity, and labor costs. A bid at $16,000 for the same scope isn't a great deal unless you understand specifically why: lower-tier panels, smaller inverter, non-NABCEP labor, or some combination. Ask. Don't assume generosity.
 
-Scenario: Homeowner in Phoenix gets four bids ranging from $24,400 to $28,900 and one outlier at $17,200. She asks the outlier to walk her through the equipment spec. The inverter was a lesser-known string inverter brand with no U.S. service center. The panels were Tier 3. The labor warranty was 1 year. The other bids were using Enphase IQ8 microinverters and Qcells Q.PEAK DUO panels with 10-year workmanship warranties. The outlier bid wasn't fraud, it was a different product. She chose a mid-range bid at $25,800 and the math penciled out correctly over a 12-year payback window.
-
 ## Sources
 
 - [NABCEP (North American Board of Certified Energy Practitioners)](https://www.nabcep.org/): Official NABCEP credential lookup and PV Installation Professional requirements.

@@ -47,7 +47,7 @@ Here's where the common assumption deserves pushback, though: the fact that a na
 | Aspect | National Companies | Local Installers |
 | --- | --- | --- |
 | Training & Standardization | Standardized programs, consistent procedures | Owner-operated, reputation-driven quality |
-| Permitting Speed | 10 days (example: Phoenix, 500+ prior submissions) | 3 weeks (example: 40th install in jurisdiction) |
+| Permitting Speed | Varies by jurisdiction and paperwork volume | Varies by jurisdiction and paperwork volume |
 | Financing Options | Own loan products, leases, PPAs | Typically rely on third-party lenders |
 | Installation Team | Subcontracted crews, sales/install separation | Direct owner involvement, same team |
 | Equipment Selection | Preferred vendor relationships | Flexibility to choose best equipment per job |
@@ -60,7 +60,7 @@ The installer who actually gets on your roof is almost never the salesperson who
 
 Local installers typically do their own installs. The owner of a 10-person shop in your city has a direct reputation stake in every job. They know your utility's interconnection quirks, they've dealt with your roof type before, and when something goes wrong, you can walk into their office. That accountability is worth something you can't price-compare on a quote sheet.
 
-Local installers may catch issues national reps miss: a roof that needs reinforcement before racking installation, a shading issue from a neighbor's tree that would reduce production, or a main panel that needs a breaker space before interconnect. Missing the roof reinforcement issue, for example, can mean your install gets flagged at final inspection and delayed by weeks.
+Local installers may catch issues national reps miss: a roof that needs reinforcement before racking installation, a shading issue from a neighbor's tree that would reduce production, or a main panel that needs a breaker space before interconnect. Missing a roof reinforcement issue can lead to a failed final inspection and a delay.
 
 Local companies also tend to use better equipment per dollar. They're not locked into a preferred vendor relationship the way national installers often are. A good local shop will put REC, Panasonic, or Q CELLS modules on your roof because those are the right modules for your situation, not because corporate negotiated a volume deal on a tier-two brand.
 

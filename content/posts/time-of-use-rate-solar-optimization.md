@@ -46,19 +46,15 @@ It's easy to assume a well-sized solar system will more or less handle TOU autom
 
 A battery doesn't just give you backup power. In a TOU context, it's a financial arbitrage tool. You charge it when electricity is cheap (or free, from your panels), and you discharge it when electricity is expensive. Done right, this is worth real money.
 
-For example, suppose a homeowner in Phoenix is on APS's Saver Choice Max plan. Peak rate: $0.499/kWh from 4 to 9 p.m. weekdays. Off-peak rate: $0.103/kWh. If they have a 13.5 kWh Tesla Powerwall 3 and use 10 kWh during that peak window from stored solar energy instead of grid power, that's a daily savings of about $3.96 during summer months. Across a 120-day Arizona summer peak season, that's roughly $475 from that window alone. Add spring and fall partial seasons, and you're looking at $600 to $800 per year in direct TOU arbitrage value from a single battery.
+For example, suppose a homeowner in Phoenix is on APS's Saver Choice Max plan. Peak rate: $0.499/kWh from 4 to 9 p.m. weekdays. Off-peak rate: $0.103/kWh. If they have a 13.5 kWh Tesla Powerwall 3 and use 10 kWh during that peak window from stored solar energy instead of grid power, the savings would be about $3.96 per day, or roughly $475 over a 120-day summer peak season.
 
-**Scenario 1:** San Diego homeowner on SDG&E's TOU-DR1 plan, 10kW solar, no battery. Midday exports credited at $0.09/kWh. Peak import rate at $0.58/kWh. Annual net bill: $1,870. Added a single Powerwall 3 ($11,500 installed), configured to reserve charge for the 4–9 p.m. window. Annual net bill dropped to $310. Payback period on the battery: approximately 9 years at current rates, but shorter if rates keep climbing (they historically have, averaging about 3.5% annually per EIA data).
-
-**Scenario 2:** Homeowner in Austin on Austin Energy's Value of Solar TOU tariff, 7kW system, no storage. TOU peak is 2–7 p.m. This is actually closer alignment with solar production than California's schedule, so the mismatch is smaller. Annual bill savings from solar alone: $1,640. Adding a battery here had a payback of 14+ years. My honest take: skip the battery if you're in Austin. Your rate structure is friendlier to solar-only setups.
-
-That second example matters. The answer to "should I add a battery for TOU optimization?" is utility-specific. Don't let any installer give a generic yes.
+Whether a battery pays off for TOU optimization depends on the utility. Don't let any installer give a generic yes.
 
 ## The Free Optimization That Most People Skip
 
 Before spending $10,000 on a battery, spend 45 minutes on appliance scheduling. This is not an exaggeration.
 
-The average U.S. household's dishwasher, clothes washer, clothes dryer, and EV charger represent roughly 30–35% of daily electricity consumption according to the U.S. Department of Energy's residential energy use data. Every one of those loads is schedulable. You don't have to run the dishwasher at 6 p.m. when peak rates are running. Run it at 10 a.m. when your panels are cranking and your rate is at its lowest.
+Dishwashers, clothes washers, clothes dryers, and EV chargers often account for a large share of household electricity use. Every one of those loads is schedulable. You don't have to run the dishwasher at 6 p.m. when peak rates are running. Run it at 10 a.m. when your panels are cranking and your rate is at its lowest.
 
 Most modern dishwashers (Bosch, Miele, even mid-range LG models) have delay-start built in. EV chargers like the ChargePoint Home Flex or the JuiceBox 48 (available on Amazon, and yes, the site may earn a commission) let you set scheduled charging windows from an app. Set it to charge between midnight and 6 a.m. and you're consistently using your cheapest grid electricity for your highest-draw device.
 

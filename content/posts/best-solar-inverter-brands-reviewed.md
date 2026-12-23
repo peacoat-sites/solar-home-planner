@@ -25,7 +25,7 @@ faqs:
     a: "In most jurisdictions, connecting a grid-tied inverter requires a licensed electrician and a utility interconnection permit. The installation itself isn't technically exotic for someone with electrical background, but skipping the permit means your system won't qualify for net metering or tax incentives, and your homeowner's insurance likely won't cover it. Some hybrid and off-grid inverters in a battery-only configuration have more flexibility, but anything grid-tied: get the permit."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Your inverter will outlast most of the other decisions you make on your solar project, and most people spend about four minutes researching it. Many homeowners spend weeks choosing a panel brand, then accept whatever inverter the installer recommends without much scrutiny. That's backwards. Panels are commodities at this point. Inverters are where the real differences live.
+Your inverter will outlast most of the other decisions you make on your solar project. Many homeowners spend weeks choosing a panel brand, then accept whatever inverter the installer recommends without much scrutiny. That's backwards. Panels are commodities at this point. Inverters are where the real differences live.
 
 A decent 400W panel from Jinko or Canadian Solar will perform within a few percentage points of a premium panel from a tier-one manufacturer. But the gap between a well-engineered inverter and a cheap one shows up in monitoring quality, shade tolerance, grid interaction, and especially what happens five years from now when something needs diagnosing remotely. Some inverter brands have been abandoned by their U.S. distributors, leaving homeowners with apps that no longer work and warranties that become impossible to use.
 

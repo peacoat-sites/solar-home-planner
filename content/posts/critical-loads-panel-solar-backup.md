@@ -58,12 +58,6 @@ Take that continuous load estimate and multiply by how many hours you want backu
 
 If you're only funding one battery for now, keep your critical loads panel ruthlessly lean. Refrigerator, one bathroom outlet, three or four lights, router, phone charging. That's it. You can always add circuits to the subpanel later, so start with the essentials and expand once you've seen how the battery performs.
 
-**Worked example 1:** A client in Phoenix wanted to run her refrigerator, two ceiling fans, a CPAP machine, and four LED circuits during monsoon outages. Calculated load: ~900W continuous. One 10 kWh battery. Duration estimate at 900W average: roughly 10-11 hours, accounting for inverter efficiency losses (usually 93-95%). She added a second battery six months later and now has 22+ hours of realistic coverage.
-
-**Worked example 2:** Family in Austin, post-2021 winter storm trauma. They wanted to keep the gas furnace blower, refrigerator, a few lights, and the garage door (for an EV that doubles as emergency vehicle). Continuous draw came to about 1,800W. With one 13.5 kWh Powerwall 3: about 7.5 hours. Not enough. They went with two Powerwalls and now have 15 hours of winter night coverage without any solar recharge. With daytime solar recharging factored in, they're effectively indefinite during a non-cloudy outage.
-
-**Worked example 3:** Reader in rural Vermont. Well pump added complexity because pump startup surge hit 3,500W for about two seconds. His original installer said one battery couldn't handle it. The Powerwall 3 and the Enphase IQ Battery 5P both specify surge handling above 7,000W, so actually they can. He switched installers, got the system right, and the well pump now runs on backup without issue.
-
 ## The Permit and Install Reality
 
 This is not a DIY project for most homeowners, even capable ones. Modifying your electrical panel requires a permit in virtually every jurisdiction, and your utility has to sign off on the grid-disconnect arrangement. The U.S. Department of Energy's homeowner solar guide spells out that battery storage systems connected to the grid require compliance with IEEE 1547 and UL 9540 standards. Those aren't suggestions.

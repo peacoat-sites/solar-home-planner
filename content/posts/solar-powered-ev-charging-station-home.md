@@ -96,7 +96,7 @@ This is where the fun ends for a lot of people. Be direct.
 
 **Permits required.** Both the solar installation and the EVSE installation require permits in virtually every U.S. jurisdiction. The solar permit involves a structural review and an electrical inspection. The EVSE permit is a standard electrical permit. Anyone telling you permits aren't needed is either misinformed or hoping you don't ask questions. The U.S. Department of Energy's homeowner solar guide explicitly lists the permitting process as a required step, not an optional one.
 
-**HOA rules.** Most states have solar access laws that restrict HOAs from prohibiting solar panels outright, but HOAs can still impose aesthetic restrictions on placement, racking type, and visible conduit runs. Read your CC&Rs before you design the system. An HOA-required repositioning of your array can cost you 15 to 25% of your production. Get HOA approval in writing before permits are pulled.
+**HOA rules.** Most states have solar access laws that restrict HOAs from prohibiting solar panels outright, but HOAs can still impose aesthetic restrictions on placement, racking type, and visible conduit runs. Read your CC&Rs before you design the system. An HOA-required repositioning of your array can reduce your production. Get HOA approval in writing before permits are pulled.
 
 **Utility interconnection.** Your utility has to approve the grid connection for solar. This takes two to eight weeks depending on the utility. Some utilities are straightforward. Others aren't. Ask your installer for their average interconnection timeline with your specific utility before you count on a go-live date.
 

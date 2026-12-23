@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
-You finally get your first electric bill after going solar. You were expecting something close to zero. Instead, it's $94. You call your installer confused, and they explain that yes, your panels are producing power, but you're still drawing from the grid every evening when the sun goes down. You didn't add a battery. And now, six months in, you're wondering if you made the right call.
+Suppose you go solar and expect your first electric bill to be close to zero. Then you learn that your panels produce power during the day but do not cover the evening, so you still draw from the grid after sunset. Without a battery, that is how the system works.
 
 Battery storage is one of the most misunderstood parts of going solar, and many installers either oversell it or barely mention it. The honest answer is: a battery isn't always worth it, but sometimes it absolutely is. Here's how to evaluate whether a battery makes sense for your situation.
 
@@ -35,7 +35,7 @@ Battery storage is one of the most misunderstood parts of going solar, and many 
 
 A standard grid-tied solar system without storage is simpler than most people realize. Your panels produce DC electricity, an inverter converts it to AC, and your home uses it in real time. If your panels produce more than you need at that moment, the excess gets pushed back to the grid. If you need more than your panels are producing (like at 8pm), you pull from the grid. That's it.
 
-This setup works well. Around 4.5 million U.S. homes have solar without batteries, according to SEIA data, and for good reason. The economics are often solid, especially in states with generous net metering policies. Net metering lets you earn credits on your bill for the power you export, then draw on those credits at night. In a full retail net metering state like New Jersey or Oregon, you're effectively using the grid as your battery for free.
+This setup works well. Many U.S. homes have solar without batteries, and for good reason. The economics are often solid, especially in states with generous net metering policies. Net metering lets you earn credits on your bill for the power you export, then draw on those credits at night. In a full retail net metering state like New Jersey or Oregon, you're effectively using the grid as your battery for free.
 
 But here's what's happening: net metering rules are changing. Fast. California's NEM 3.0, which took effect in 2023, cut export compensation rates by roughly 75% compared to the old policy. That single policy change made batteries dramatically more attractive in California almost overnight. Other states are watching and following suit.
 

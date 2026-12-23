@@ -52,7 +52,7 @@ Current pricing (July 2026), based on EnergySage's national installer marketplac
 | Enphase IQ8 microinverters | $3.00–$3.40 | $22,500–$25,500 | Enlighten | Yes (Enphase IQ Battery) |
 | Standard string inverter (no optimizers) | $2.40–$2.70 | $18,000–$20,250 | Varies | Limited |
 
-That $1,500 to $2,250 gap between SolarEdge and Enphase often surprises people. It seems wide until you factor in that Enphase's microinverters have a published MTBF (mean time between failures) of over 300 years per unit, according to the company's own engineering documentation, and that the system's modularity means repair costs are lower when something does eventually go wrong. That statistic alone does not necessarily justify the premium. But it's worth knowing it exists.
+That $1,500 to $2,250 gap between SolarEdge and Enphase often surprises people. Some buyers weigh the premium against repair costs, since a microinverter system is modular and a single failed unit is usually simpler to replace. That benefit alone does not necessarily justify the premium.
 
 <style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Avg Installed Cost per Watt (7.5 kW system, July 2026)</div><div class="sc-row"><span class="sc-label">Enphase IQ8</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$3.2</span></div><div class="sc-row"><span class="sc-label">SolarEdge + Optimizers</span><span class="sc-track"><span class="sc-bar" style="width:92%"></span></span><span class="sc-val">$3</span></div><div class="sc-row"><span class="sc-label">Basic String Inverter</span><span class="sc-track"><span class="sc-bar" style="width:80%"></span></span><span class="sc-val">$2.5</span></div><div class="sc-src">Source: EnergySage 2026 marketplace data</div></div>
 
@@ -64,8 +64,6 @@ The monitoring is also quite good. The mySolarEdge app gives panel-level data vi
 
 SolarEdge is also the cleaner choice for large, uniform roofs, think a 10-13 kW system on a ranch-style home with full southern exposure. In that scenario, the cost savings over Enphase can be $2,500 or more, and the performance difference is minimal.
 
-One worked example: A homeowner in Tucson, Arizona, 12 kW system, completely unshaded, oriented due south at 20-degree tilt. SolarEdge installed at $2.90/W came in at $34,800. Enphase would have been an estimated $37,200 for the same array. Over a 25-year system life with roughly equivalent production, SolarEdge was the financially smarter call by a wide margin.
-
 ## Where Enphase Wins
 
 Shading changes the math fast. That is meant literally: even a single panel producing at 50% can pull down an entire SolarEdge string's output in certain configurations, despite what the optimizer marketing might suggest. NREL's research on partial shading impact on DC-optimized systems versus microinverter systems shows that microinverters maintain higher energy harvest under complex shading scenarios, particularly when multiple shade sources affect different parts of the array at different times of day.
@@ -76,8 +74,6 @@ For roofs with dormers, chimneys, vent pipes, or nearby trees, Enphase is usuall
 
 Enphase's IQ8 series (currently the standard offering) also has a useful trick: the IQ8 can sustain a "sunlight backup" function during a grid outage without any battery storage. The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) has highlighted grid resilience as an increasing concern for residential solar buyers, and this feature addresses that directly. SolarEdge requires a battery to provide any backup power whatsoever.
 
-Another worked example: A homeowner in Portland, Oregon, 8 kW system with a chimney shading three panels on the east side of the roof every morning from roughly 7 to 10 a.m. Installer originally quoted SolarEdge. After shading modeling with Aurora Solar software, projected annual production with SolarEdge was 9,870 kWh vs. 10,640 kWh with Enphase, a difference of about 770 kWh per year. At Portland's average electricity rate of $0.135/kWh (per Oregon PUC data), that's $104 per year. Over 25 years, that gap covers about $2,000 of Enphase's cost premium.
-
 ## The Warranty Reality Check
 
 Both companies offer 25-year warranties on their equipment. That's the headline. Here's what's underneath it.
@@ -85,8 +81,6 @@ Both companies offer 25-year warranties on their equipment. That's the headline.
 SolarEdge's 25-year inverter warranty is an extended warranty that typically requires registration and, in some cases, a monitoring subscription to remain valid. The base warranty is 12 years, extendable to 25. The optimizers carry 25 years standard. If SolarEdge as a company changes its support policies, that warranty can become complicated to enforce, a point worth noting given that SolarEdge has had some public financial turbulence in recent years, including significant layoffs in 2024.
 
 Enphase microinverters carry a true 25-year product warranty, and Enphase has, so far, maintained a reputation for honoring claims without excessive friction. The [Solar Energy Industries Association (SEIA)](https://www.seia.org/) data on residential solar consumer satisfaction generally reflects higher Enphase satisfaction ratings on warranty service. Don't overstate this, because the research here is limited and self-reported. Before you sign, ask each installer who handles warranty claims, whether labor is covered, and what registration steps keep the coverage valid.
-
-A third worked example on the long-term math: A 10 kW SolarEdge system experiences a central inverter failure in year 11. Out-of-warranty replacement cost for a SolarEdge HD-Wave inverter (the current standard residential model): approximately $1,800–$2,200 for the unit plus $400–$600 in labor. Total cost at risk: $2,800. With Enphase, a failed IQ8 microinverter replacement runs about $180–$220 per unit plus an hour of labor. You'll almost never need to replace more than one or two microinverters at a time.
 
 ## Sources
 

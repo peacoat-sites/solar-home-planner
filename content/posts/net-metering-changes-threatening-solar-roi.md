@@ -48,7 +48,7 @@ Other states have been quick to treat California as a template rather than a cau
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Scenario 1 | Sacramento, CA | 8 kW | 2,700 kWh | $0.28/kWh | $756 | $0.05/kWh | $135 | $621 | $15,525 |
 | Scenario 2 | Phoenix, AZ | Unknown | Unknown | Retail rate | 9-year payback | Demand charges | 14-year payback (no battery) | Extended timeline | +5 years |
-| Scenario 3 | North Carolina | Unknown | Unknown | Retail rate (quote) | Better | Lower export rate (actual) | Reduced | $4,200 over 10 years | $4,200 |
+| Scenario 3 | North Carolina | Unknown | Unknown | Retail rate | Better | Lower export rate | Reduced | Varies | Varies |
 
 **Scenario 1:** Suppose a homeowner in Sacramento installed 8 kW of panels in early 2022, under NEM 2.0. Annual production is roughly 11,200 kWh. The household uses about 8,500 kWh and exports around 2,700 kWh. At the old retail export rate of ~$0.28/kWh, those exports were worth about $756 per year. Under NEM 3.0 rates, that same export earns maybe $135. That's a $620/year swing. On a 25-year system, that's over $15,000 in expected return just gone.
 

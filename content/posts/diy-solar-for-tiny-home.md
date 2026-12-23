@@ -33,7 +33,7 @@ Most solar salespeople focus on larger installations, but the smaller your load,
 
 That smaller load translates directly to a smaller, cheaper system. You're not looking at a 20-panel, 8 kW rooftop array with a $30,000 price tag. A typical off-grid tiny home setup runs somewhere between 800W and 2,400W of solar panels paired with 100 to 300 amp-hours of lithium battery storage. [DIY, the whole thing costs](/cheapest-way-to-go-solar-diy/) $3,000 to $7,000 depending on battery chemistry and panel brand.
 
-The National Renewable Energy Laboratory has published extensive data showing that small-load off-grid systems have some of the fastest payback periods in residential solar, especially when you factor in avoided grid connection costs. For rural tiny home owners, that math is almost always a slam dunk.
+Small-load off-grid systems often have shorter payback periods than larger residential solar, especially when avoided grid connection costs are counted. For rural tiny home owners, that math often works out well.
 
 The roof situation on a tiny home does create some constraints. Most tiny homes on wheels have metal roofs, which are actually excellent for solar, both structurally and thermally. If your home is on a foundation, you've got more flexibility, including ground-mount options that let you track the sun more effectively.
 
@@ -110,7 +110,7 @@ This is where tiny home solar gets messy. If your tiny home is on wheels (titled
 
 If your tiny home is on a foundation, you're subject to the same permit requirements as any residential structure. That means a proper permit, possibly an electrical inspection, and compliance with your local version of the National Electrical Code. Don't skip permits on foundation-mounted installs. Unpermitted electrical work can void your homeowner's insurance and create problems when you sell.
 
-If you're in an HOA community, the rules get thornier. The Solar Energy Industries Association notes that over 20 states have solar access laws that limit HOA authority to ban solar, but those laws vary significantly in scope and enforcement. Some HOAs can still dictate panel placement, aesthetics, and installation standards even where bans are prohibited. Before you buy anything, review your HOA's CC&Rs and understand your state's solar rights statute. The full breakdown of [HOA solar panel rules](/hoa-solar-panel-rules/) covers this state by state.
+If you're in an HOA community, the rules get thornier. Many states have solar access laws that limit HOA authority to ban solar, but those laws vary significantly in scope and enforcement. Some HOAs can still dictate panel placement, aesthetics, and installation standards even where bans are prohibited. Before you buy anything, review your HOA's CC&Rs and understand your state's solar rights statute. The full breakdown of [HOA solar panel rules](/hoa-solar-panel-rules/) covers this state by state.
 
 ---
 

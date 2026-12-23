@@ -44,7 +44,7 @@ Colorado itself doesn't offer a state solar income tax credit anymore (it expire
 
 Utility rebates vary. Black Hills Energy customers can access modest rebates. Xcel Energy periodically runs programs through its Renewable*Connect and Solar*Rewards offerings, but availability changes. Check directly with your utility before an installer quotes you an incentive, since rebate programs can hit their caps mid-year.
 
-Here's a realistic cost-and-payback comparison for a Denver homeowner versus two other Colorado profiles:
+Here's an illustrative cost comparison for three Colorado profiles, using rough inputs:
 
 | Scenario | System Size | Gross Cost | Est. Annual Savings | Payback Period |
 |---|---|---|---|---|

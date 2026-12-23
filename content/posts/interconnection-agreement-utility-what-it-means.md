@@ -68,7 +68,7 @@ The document looks different depending on your state and utility, but a handful 
 
 ## The Approval Timeline (Where Projects Actually Stall)
 
-Most interconnection applications for residential systems under 25 kW take two to eight weeks. The Solar Energy Industries Association has documented persistent backlogs at utilities in fast-growth markets, and the gap between application submission and Permission to Operate (PTO) is one of the biggest sources of installer complaints. Your installer submits the application, not you, so you're dependent on them to do it correctly and follow up.
+Interconnection applications for residential systems often take several weeks, and utilities in fast-growth markets sometimes build up backlogs. The gap between application submission and Permission to Operate (PTO) is a common source of frustration. Your installer submits the application, not you, so you're dependent on them to do it correctly and follow up.
 
 Permission to Operate is the document you're actually waiting for. You cannot legally energize your solar system before it arrives. Homeowners who flip the breaker early are voiding their interconnection agreement and potentially creating insurance and warranty complications. Don't do it, no matter how impatient you get.
 

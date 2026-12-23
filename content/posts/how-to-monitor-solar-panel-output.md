@@ -96,7 +96,7 @@ Numbers without context are just numbers. Here's a framework that turns them int
 
 **The peak hours check.** Solar panels should hit their maximum output between roughly 10 AM and 2 PM on clear days. If your production curve peaks early and drops sharply before noon, look at shading from the west side of your roof or a structure casting shadows mid-morning. If it flatlines earlier than expected, same investigation. The shape of your production curve is diagnostic data.
 
-**The year-over-year comparison.** This is the one most homeowners ignore and shouldn't. Your production in July 2025 should be very close to July 2024 if your system is healthy. Panels do degrade, typically 0.5% to 0.8% per year according to manufacturer warranties, so a slight annual decline is expected. A 5% drop in a single year is not normal. Pull your monthly totals from your app, build a simple spreadsheet, and compare.
+**The year-over-year comparison.** This is the one most homeowners ignore and shouldn't. Your production in July 2025 should be very close to July 2024 if your system is healthy. Panels degrade slightly over time, so a small annual decline is expected. A 5% drop in a single year is not normal. Pull your monthly totals from your app, build a simple spreadsheet, and compare.
 
 **Inverter error codes.** Both Enphase and SolarEdge will generate alerts and error codes when something's wrong. Don't ignore them because the system seems to still be running. A grid frequency fault, a ground fault, an arc fault detection event. These have meaning. Look up the specific code in your installer's documentation or the manufacturer's support site before calling anyone, because half the time it's a transient issue that self-cleared.
 

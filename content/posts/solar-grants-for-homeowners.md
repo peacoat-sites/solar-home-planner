@@ -26,7 +26,7 @@ faqs:
     a: "No, not as reliably as before, because the federal tax credit for homeowner-installed solar is no longer available for systems installed after December 31, 2025. A homeowner in Texas with no state grants but a decent utility net metering policy may still see reasonable payback periods on a well-sized system, depending on state incentives, utility rebates, and local net metering terms. Run the numbers on your specific roof and utility rate before letting the absence of grants be a dealbreaker."
 ---
 
-Only 4% of U.S. homeowners who go solar receive any form of direct grant funding. Most homeowners expect a grants landscape full of free money, but what's available tends to be messier, more fragmented, and harder to access than many installers acknowledge upfront.
+Few homeowners who go solar receive any form of direct grant funding. Most homeowners expect a grants landscape full of free money, but what's available tends to be messier, more fragmented, and harder to access than many installers acknowledge upfront.
 
 That doesn't mean grants don't exist. They absolutely do. But the way they're structured, who actually qualifies, and where the real money is hiding? That story is almost always buried.
 
@@ -73,13 +73,13 @@ The chart above reflects the approximate maximum direct grant or rebate a typica
 | USDA REAP grant | Up to 50% of project | Rural ag/small biz operators | Yes | Yes |
 | Utility rebates (varies) | $250 to $1,500 typical | Varies by utility | Yes | Yes |
 
-Three scenarios worth walking through, because the numbers mean different things depending on your situation:
+Three hypothetical scenarios worth walking through, because the numbers mean different things depending on your situation:
 
-**Scenario 1:** Say a homeowner in suburban Albany, NY, installs an 8 kW system at $24,000. Applies for NY-Sun rebate ($5,000). Net cost after the state rebate: roughly $19,000. → That's a reduction from list price, achieved without any grant-hunting beyond a standard NYSERDA application.
+**Scenario 1:** For example, suppose a homeowner in New York installs an 8 kW system at $24,000 and applies for a $5,000 NY-Sun rebate. Net cost after the state rebate would be roughly $19,000. → That's a reduction from list price, achieved without any grant-hunting beyond a standard NYSERDA application.
 
-**Scenario 2:** Low-income homeowner in a qualifying census tract in Hartford, CT. Same system. Qualifies for CT rebate ($6,000). The federal ITC (30%) and IRA low-income adder (20% bonus) are no longer available for homeowner-owned systems installed after December 31, 2025. Total incentive stack and net cost: Varies. → This is the scenario where stacking transforms the math.
+**Scenario 2:** For example, suppose a low-income homeowner in a qualifying census tract in Connecticut installs the same system and qualifies for a $6,000 CT rebate. The federal ITC (30%) and IRA low-income adder (20% bonus) are no longer available for homeowner-owned systems installed after December 31, 2025. Total incentive stack and net cost: Varies. → This is the scenario where stacking transforms the math.
 
-**Scenario 3:** Rural homeowner in western Kansas running a small market garden. Qualifies for USDA REAP at 40% of a $20,000 system. Grant covers $8,000. The federal residential solar tax credit is no longer available for systems installed after December 31, 2025. Net out-of-pocket: Varies. → Most people don't realize REAP even exists as an option here.
+**Scenario 3:** For example, suppose a rural homeowner runs a small market garden and qualifies for USDA REAP at 40% of a $20,000 system. The grant would cover $8,000. The federal residential solar tax credit is no longer available for systems installed after December 31, 2025. Net out-of-pocket: Varies. → Most people don't realize REAP even exists as an option here.
 
 ## How to actually find and apply for grants
 

@@ -88,8 +88,6 @@ Current pricing (July 2026) for the RESU10H runs $7,000-$9,500 installed in most
 
 But here's the comparison that actually matters for most homeowners: the RESU16H Prime at ~$11,500 installed versus a Powerwall 3 at ~$13,500 installed, both giving you usable backup capacity in a similar range. The RESU wins on price. The Powerwall 3 wins on integrated software and the Tesla app experience if that matters to you. The federal residential battery storage credit is no longer available for homeowner-owned systems installed after December 31, 2025. [The National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has published analysis showing that ITC-eligible storage paired with solar has an average simple payback of 8-12 years in high-rate utility markets, and the RESU's lower acquisition cost pulls toward the shorter end of that range.
 
-Worked example: Homeowner in San Diego on SDG&E time-of-use rates averaging $0.48/kWh peak and $0.18/kWh off-peak. Installed a RESU16H Prime for $12,200 after contractor discount. Charges off-peak via solar, exports or self-consumes during peak. Estimated annual bill reduction: $1,400-$1,700 depending on summer usage. Simple payback at $1,550/year average: 7.9 years.
-
 ---
 
 ## Red Flags to Watch For From Installers

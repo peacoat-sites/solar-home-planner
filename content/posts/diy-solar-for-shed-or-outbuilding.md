@@ -136,7 +136,7 @@ Here's a realistic component list for a reliable 400W shed system. Prices fluctu
 | Wire, fuses, connectors | Various | $40 to $80 |
 | **Total** | | **~$860 to $1,280** |
 
-Most of these components are available on Amazon, and some of the panel and battery kits come bundled together. The site may earn a small commission on purchases through these links, but the recommendations above are based on what actually works. [EnergySage's market data](https://news.energysage.com/) consistently shows that component prices have dropped significantly over the past five years, so this is more affordable than it was in 2020.
+Most of these components are available on Amazon, and some of the panel and battery kits come bundled together. The site may earn a small commission on purchases through these links, but the picks above are general examples rather than tested recommendations. [EnergySage's market data](https://news.energysage.com/) consistently shows that component prices have dropped significantly over the past five years, so this is more affordable than it was in 2020.
 
 For a more capable standalone setup that could power a full off-grid cabin or larger outbuilding, the [off-grid solar DIY setup guide](/off-grid-solar-diy-setup/) covers larger system design in detail.
 

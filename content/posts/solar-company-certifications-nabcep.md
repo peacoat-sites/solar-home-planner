@@ -39,7 +39,7 @@ Here's where it gets tricky. The organization offers several different credentia
 
 **NABCEP Accredited Company:** Company-level designation. To keep it, the company must employ enough NABCEP-certified individuals relative to their installation volume, follow quality standards, and stay in compliance. This is the one to look for when you're vetting the solar company itself, not just one person on the crew.
 
-The Solar Energy Industries Association (SEIA) consistently points to NABCEP as the benchmark for professional quality in residential installation. That tells you it's not some niche insider thing. It's what the industry uses as a baseline.
+Many in the solar industry treat NABCEP as the benchmark for professional quality in residential installation. That tells you it's not some niche insider thing. It's what many people in the industry use as a baseline.
 
 ## Why This Matters More Than a State License Alone
 
