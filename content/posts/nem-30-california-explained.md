@@ -120,4 +120,8 @@ An installer who can't clearly explain the difference between your retail TOU ra
 
 NEM 3.0 is a real shift, not a minor tweak, and the homeowners who do well under it are the ones who treat it as a fundamentally different product than what their neighbors bought in 2020. The good news is that smart system design, the right battery pairing, and a solid grasp of your TOU rates can still produce a strong return on investment. It takes going in with eyes open, asking harder questions, and refusing to accept proposals that were built for a policy that no longer exists.
 
+## Further reading
+
+- [Self-Generation Incentive Program (California Public Utilities Commission)](https://www.cpuc.ca.gov/sgip)
+
 *Photo: [Jan van der Wolf](https://www.pexels.com/@jan-van-der-wolf-11680885) via Pexels*

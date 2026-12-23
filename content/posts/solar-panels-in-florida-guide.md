@@ -100,4 +100,9 @@ Get at least three quotes. EnergySage's marketplace is useful for this, not beca
 
 The sun in Florida is exceptional. Nearly 5.5 peak sun hours per day in most of the state, year-round. What separates a good solar investment from a mediocre one here is mostly execution: getting the system sized right, choosing equipment that performs on a real Florida roof with real shading conditions, understanding the net metering rules before signing anything, and, increasingly, pairing panels with storage so a home is actually insulated from grid dependence when the next storm rolls through. The solar math works. It just has to be run correctly.
 
+## Further reading
+
+- [Tracking the Sun: Solar Prices and Trends (Berkeley Lab)](https://emp.lbl.gov/tracking-the-sun)
+- [Power Outages (Ready.gov)](https://www.ready.gov/power-outages)
+
 *Photo: [Florida Solar Fix](https://www.pexels.com/@florida-solar-fix-2154752009) via Pexels*

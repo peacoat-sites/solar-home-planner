@@ -108,4 +108,8 @@ Here's a practical process to follow before you get your first installer quote.
 
 **Step 6: Run your own payback calculation.** Use the total net system cost after all incentives, your utility rate, and your annual production estimate to calculate payback. Our solar payback period calculator makes this straightforward.
 
+## Further reading
+
+- [FAQs on Changes to Home and Clean Energy Tax Credits (IRS)](https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb)
+
 *Photo: [Florida Solar Fix](https://www.pexels.com/@florida-solar-fix-2154752009) via Pexels*

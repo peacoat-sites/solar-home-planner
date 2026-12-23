@@ -204,3 +204,8 @@ Storms cause several issues simultaneously: tripped breakers from power surges, 
 ## Sources
 
 - [home battery backup system like the Tesla Powerwall or Enphase IQ Battery](https://amzn.to/solar-battery-backup)
+
+## Further reading
+
+- [Solar Photovoltaic System Design Basics (U.S. Department of Energy)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics)
+- [Power Outages (Ready.gov)](https://www.ready.gov/power-outages)

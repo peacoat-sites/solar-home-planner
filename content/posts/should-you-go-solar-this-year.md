@@ -19,3 +19,7 @@ This quick 7-question quiz looks at where you are *right now*, your roof, your e
 {{< quiz >}}
 
 However you scored, remember there's no rush to be perfect. Readiness is something you can build over a few months. If this year isn't the one, pull your last 12 electric bills or get your roof inspected. Either of those puts you in a great spot for next season. Browse our beginner guides to keep learning at your own pace.
+
+## Further reading
+
+- [FAQs on Changes to Home and Clean Energy Tax Credits (IRS)](https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb)

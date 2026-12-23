@@ -120,4 +120,10 @@ Going solar in a tiny home is one of the few situations where the DIY path compe
 
 - [monitoring your actual usage](https://amzn.to/emporia-vue)
 
+## Further reading
+
+- [Solar Photovoltaic System Design Basics (U.S. Department of Energy)](https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics)
+- [Homeowner's Guide to Solar (U.S. Department of Energy)](https://www.energy.gov/cmei/systems/homeowners-guide-solar)
+- [NFPA 70, National Electrical Code (National Fire Protection Association)](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70)
+
 *Photo: [Michael Pointner](https://www.pexels.com/@michael-pointner-134459625) via Pexels*

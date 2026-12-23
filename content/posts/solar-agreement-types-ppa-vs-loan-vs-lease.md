@@ -88,4 +88,9 @@ A [home energy monitor like the Emporia Vue](https://www.amazon.com/s?k=emporia+
 
 The decision isn't which structure is universally best. It's which structure fits your tax situation, your time horizon in the house, your tolerance for contract complexity, and your honest assessment of the company you're signing with for the next two decades. Get three quotes. Read the escalator clause. Ask for the cash price. That's most of the battle right there.
 
+## Further reading
+
+- [FAQs on Changes to Home and Clean Energy Tax Credits (IRS)](https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-act-obbb)
+- [Clean Energy Provisions in the 2025 Tax Law (Solar Energy Industries Association)](https://seia.org/research-resources/clean-energy-provisions-big-beautiful-bill/)
+
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*
