@@ -1,5 +1,5 @@
 ---
-title: "PVWatts Calculator: Use 9.6 kW Systems to Estimate Solar Output"
+title: "PVWatts Calculator: How to Estimate Your Solar Output"
 date: 2026-07-20T23:30:17.811970+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false

@@ -59,7 +59,7 @@ That example system needs roughly 5 kWh per day. If you're in a location with an
 
 For battery sizing, the standard off-grid recommendation is 2 to 3 days of autonomy. At 5 kWh a day, that's 10 to 15 kWh of usable storage. With lithium iron phosphate (LiFePO4) batteries, which can be discharged to 80 to 100 percent depth, you'd want 12.5 to 19 kWh of rated capacity. That's a meaningful investment. If budget is tight, start with one day of autonomy and a generator for backup.
 
-A home energy monitor like the Emporia Vue or Sense will give you real consumption data from day one. If you're already living in the space with grid or generator power, [monitoring your actual usage](https://amzn.to/emporia-vue) for two to four weeks before buying anything will save you from oversizing or undersizing. It's the difference between buying components based on guesses versus buying based on real numbers.
+A home energy monitor like the Emporia Vue or Sense will give you real consumption data from day one. If you're already living in the space with grid or generator power, monitoring your actual usage for two to four weeks before buying anything will save you from oversizing or undersizing. It's the difference between buying components based on guesses versus buying based on real numbers.
 
 ## Choosing Your Components: Panels, Batteries, and Inverters
 
@@ -115,10 +115,6 @@ If you're in an HOA community, the rules get thornier. Many states have solar ac
 ---
 
 Going solar in a tiny home is one of the few situations where the DIY path competes with, and often beats, professional installation in both cost and outcome. You can buy better components for the same money, and you'll understand your system well enough to troubleshoot it when something goes wrong at mile marker 400 on a cross-country move. The key is doing the load math honestly, choosing components that work together, and not cutting corners on wire sizing and connections. Do that, and you've built something that'll serve you reliably for 20 years.
-
-## Sources
-
-- [monitoring your actual usage](https://amzn.to/emporia-vue)
 
 ## Further reading
 

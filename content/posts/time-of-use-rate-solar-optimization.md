@@ -1,9 +1,9 @@
 ---
-title: "Save $1,200 Yearly: Time of Use Rates With Solar"
+title: "Time of Use Rates With Solar: How to Cut Peak-Hour Costs"
 date: 2026-08-02T23:28:39.745268+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
-description: "Optimize your solar system for time of use electricity rates. Learn how to maximize savings during peak pricing hours."
+description: "Solar output peaks at midday, but power often costs most in the evening. See how batteries and shifting your usage help on a time of use rate."
 image: "/img/heroes/20433881.jpg"
 categories: ["Solar Policy & Utility Issues"]
 tags: ["utility policy", "battery storage"]

@@ -1,9 +1,9 @@
 ---
-title: "Solar Panels and Roof Replacement: $6,000 Timing Strategy"
+title: "Solar Panels and Roof Replacement: Which Should Come First?"
 date: 2026-07-26T09:22:43.354623+00:00
 lastmod: 2026-11-24T12:00:00Z
 draft: false
-description: "Learn when to replace your roof before installing solar panels. Avoid costly mistakes and maximize your energy investment with expert timing."
+description: "Replace the roof first if it has less than about 12 years left. See what removing and reinstalling solar panels costs, and how to time both jobs."
 image: "/img/heroes/9875679.jpg"
 categories: ["Solar for Home Types"]
 tags: ["roof types", "solar costs"]

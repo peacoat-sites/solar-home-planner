@@ -1,9 +1,9 @@
 ---
-title: "Free Solar System Design Software: Save $5,000+ on Planning"
+title: "Free Solar System Design Software: Which Tools to Use"
 date: 2026-07-24T23:34:32.153877+00:00
 lastmod: 2026-11-24T12:00:00Z
 draft: false
-description: "Discover free solar design tools that eliminate expensive software costs. Compare features, ease of use, and accuracy for your residential or commercial project"
+description: "Compare free solar design tools such as PVWatts and NREL's System Advisor Model, what each one does well, and how to use them to check an installer's quote."
 image: "/img/heroes/38021376.jpg"
 categories: ["Solar Planning Tools"]
 tags: ["system sizing", "solar costs"]

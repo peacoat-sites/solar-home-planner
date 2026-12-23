@@ -77,7 +77,7 @@ Here's something many homeowners don't realize: **most grid-tied solar systems s
 
 If your neighborhood has lost grid power, your solar system will also go offline, even on a perfectly sunny day. Unless you have a battery storage system, this is expected and normal behavior.
 
-**What to do:** Check whether your neighbors have power. If the grid is down, your system will resume operation automatically once power is restored. If you want power during outages, consider adding a [home battery backup system like the Tesla Powerwall or Enphase IQ Battery](https://amzn.to/solar-battery-backup).
+**What to do:** Check whether your neighbors have power. If the grid is down, your system will resume operation automatically once power is restored. If you want power during outages, consider adding a home battery backup system like the Tesla Powerwall or Enphase IQ Battery.
 
 ### Dirty or Obstructed Panels
 
@@ -200,10 +200,6 @@ Storms cause several issues simultaneously: tripped breakers from power surges, 
 *Photo by [Kindel Media](https://www.pexels.com/@kindelmedia) on Pexels*
 
 ---
-
-## Sources
-
-- [home battery backup system like the Tesla Powerwall or Enphase IQ Battery](https://amzn.to/solar-battery-backup)
 
 ## Further reading
 

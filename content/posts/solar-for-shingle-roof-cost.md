@@ -101,7 +101,7 @@ According to the [Solar Energy Industries Association (SEIA)](https://www.seia.o
 
 ---
 
-If you're still in the quote-gathering phase, the [EnergySage marketplace](https://www.energysage.com/) is useful for getting multiple bids on a standardized basis. And if you want to track your system's output once it's installed, a home energy monitor like the **Emporia Vue** (available on [Amazon](https://amzn.to/emporiavue), the site may earn a commission) pairs well with most inverter brands to give you real-time consumption data alongside your solar production. Knowing what you produce is only half the picture.
+If you're still in the quote-gathering phase, the [EnergySage marketplace](https://www.energysage.com/) is useful for getting multiple bids on a standardized basis. And if you want to track your system's output once it's installed, a home energy monitor like the **Emporia Vue** pairs well with most inverter brands to give you real-time consumption data alongside your solar production. Knowing what you produce is only half the picture.
 
 ## Sources
 
