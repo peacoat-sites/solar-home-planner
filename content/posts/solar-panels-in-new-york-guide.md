@@ -2,7 +2,7 @@
 title: "New York Solar Panels: Installation Guide and Incentives"
 date: 2026-06-13T10:11:04.092277+00:00
 draft: false
-description: "Discover everything you need to know about installing solar panels in New York, including costs, incentives, top providers, and how to maximize your savings tod"
+description: "Discover everything you need to know about installing solar panels in New York, including costs, incentives, and top providers."
 image: "/img/heroes/6961215.jpg"
 categories: ["Solar Planning Tools"]
 tags: ["state policies", "incentives"]

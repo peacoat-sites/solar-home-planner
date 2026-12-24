@@ -3,7 +3,7 @@ title: "SolarEdge Nexis Is Now Available in the US: What Homeowners Should Know"
 date: 2026-07-13T23:28:21.194448+00:00
 lastmod: 2026-11-24T12:00:00Z
 draft: false
-description: "SolarEdge Nexis hybrid inverter is now available in the US. Learn how this advanced technology can maximize your solar energy storage and home power independenc"
+description: "SolarEdge Nexis hybrid inverter is now available in the US. Learn how this technology can maximize your solar energy storage and home power independence."
 image: "/img/heroes/4792512.jpg"
 categories: ["trending"]
 tags: ["inverters", "battery storage", "home backup"]

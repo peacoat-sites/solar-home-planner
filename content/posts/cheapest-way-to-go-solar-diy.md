@@ -2,7 +2,7 @@
 title: "The Cheapest Way to Go Solar DIY Without Cutting Corners"
 date: 2026-05-22T13:04:55.518735+00:00
 draft: false
-description: "Save money going solar with DIY installation tips. Discover the cheapest methods, best budget panels, and step-by-step guidance to cut energy costs and boost sa"
+description: "Save money going solar with DIY installation tips. Discover the cheapest methods and budget panels to cut energy costs."
 image: "/img/heroes/14384697.jpg"
 categories: ["DIY Solar"]
 tags: ["diy installation", "solar costs"]

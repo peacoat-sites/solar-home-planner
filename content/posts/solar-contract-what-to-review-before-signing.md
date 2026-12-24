@@ -2,7 +2,7 @@
 title: "Solar Contract Review: Clauses to Check Before Signing"
 date: 2026-05-25T13:11:06.766562+00:00
 draft: false
-description: "Learn what to review in a solar contract before signing, including pricing, warranties, installation terms, and cancellation policies to protect your investment"
+description: "Learn what to review in a solar contract before signing, including pricing, warranties, installation terms, and cancellation policies."
 image: "/img/heroes/7693199.jpg"
 categories: ["Solar Contractor Selection"]
 tags: ["contracts", "warranty"]

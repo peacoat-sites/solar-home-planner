@@ -2,7 +2,7 @@
 title: "Top Solar Panels That Actually Save You Money"
 date: 2026-05-28T08:27:50.919809+00:00
 draft: false
-description: "Discover the best solar panels for home in 2026. Compare top-rated brands, efficiency ratings, costs, and warranties to find the perfect fit for your energy nee"
+description: "Discover the best solar panels for home in 2026. Compare top-rated brands, efficiency ratings, costs, and warranties to find your fit."
 image: "/img/heroes/9875411.jpg"
 categories: ["Solar Equipment Deep Dives"]
 tags: ["panel types", "solar costs", "warranty"]

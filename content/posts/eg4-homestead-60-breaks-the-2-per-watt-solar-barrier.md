@@ -1,8 +1,8 @@
 ---
-title: "EG4 Homestead 60 Breaks the $2-Per-Watt Solar Barrier"
+title: "EG4 Homestead 60: What the $37,697 Solar and Battery Kit Includes"
 date: 2026-11-18T03:48:14.215649+00:00
 draft: false
-description: "EG4 Homestead 60 solar system achieves breakthrough pricing under $2 per watt. Learn how this affordable solar solution is revolutionizing home energy independe"
+description: "EG4 lists the Homestead 60 at $37,697 for 14.4 kW of solar and 60 kWh of storage. What is in the kit, and the permits and wiring it leaves to you."
 image: "/img/heroes/11645013.jpg"
 categories: ["trending"]
 tags: ["solar costs", "off-grid"]

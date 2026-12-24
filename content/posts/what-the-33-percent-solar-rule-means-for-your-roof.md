@@ -2,7 +2,7 @@
 title: "What the 33 Percent Solar Rule Means for Your Roof"
 date: 2026-12-03T21:42:37.553566+00:00
 draft: false
-description: "Discover what the 33 percent solar rule means for your roof. Learn how this regulation affects solar panel installation, eligibility, and your home's energy pot"
+description: "Discover what the 33 percent solar rule means for your roof. Learn how this regulation affects solar panel installation and eligibility."
 image: "/img/heroes/29206495.jpg"
 categories: ["trending"]
 tags: ["roof types", "state policies"]

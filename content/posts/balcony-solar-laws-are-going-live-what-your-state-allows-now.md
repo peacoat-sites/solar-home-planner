@@ -2,7 +2,7 @@
 title: "Balcony Solar Laws Are Going Live: What Your State Allows Now"
 date: 2026-07-03T23:34:10.931794+00:00
 draft: false
-description: "Discover what balcony solar laws allow in your state right now. Learn the latest rules, restrictions, and opportunities for installing plug-in solar panels wher"
+description: "Discover what balcony solar laws allow in your state right now. Learn the latest rules, restrictions, and opportunities for installing plug-in solar panels."
 image: "/img/heroes/34147750.jpg"
 categories: ["trending"]
 tags: ["balcony solar", "state policies", "renters and condos"]

@@ -2,7 +2,7 @@
 title: "Is Battery Backup Worth It? Solar Storage Pros and Cons"
 date: 2026-05-24T08:01:34.447972+00:00
 draft: false
-description: "Discover the key differences between solar with battery storage and without. Compare costs, energy independence, and savings to find the best solar setup for yo"
+description: "Discover the key differences between solar with battery storage and without."
 image: "/img/heroes/9799706.jpg"
 categories: ["Off-Grid & Backup Power"]
 tags: ["battery storage", "home backup"]

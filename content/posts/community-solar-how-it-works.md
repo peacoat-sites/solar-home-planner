@@ -2,7 +2,7 @@
 title: "How Community Solar Projects Generate Power for Your Home"
 date: 2026-06-13T00:01:39.760677+00:00
 draft: false
-description: "Discover how community solar works, letting renters and homeowners access clean, affordable solar energy without rooftop panels and save money on electricity bi"
+description: "Discover how community solar works, letting renters and homeowners access clean, affordable solar energy without rooftop panels."
 image: "/img/heroes/35425765.jpg"
 categories: ["Solar Access & Community"]
 tags: ["community solar", "renters and condos"]

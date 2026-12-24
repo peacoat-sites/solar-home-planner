@@ -2,7 +2,7 @@
 title: "The Best Home Batteries for Solar Systems"
 date: 2026-05-21T05:40:01.516728+00:00
 draft: false
-description: "Discover the best home batteries of 2026 for reliable backup power and energy savings. Compare top-rated systems by capacity, cost, and performance to find your"
+description: "Discover the best home batteries of 2026 for reliable backup power and energy savings."
 image: "/img/heroes/30444797.jpg"
 categories: ["Solar Equipment Deep Dives"]
 tags: ["battery storage", "home backup"]

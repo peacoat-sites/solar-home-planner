@@ -2,7 +2,7 @@
 title: "How to Add a Battery to Your Existing Solar System"
 date: 2026-06-21T23:51:18.925104+00:00
 draft: false
-description: "Discover how to add a battery to your existing solar system with our step-by-step guide. Store excess energy, reduce bills, and boost your energy independence t"
+description: "Discover how to add a battery to your existing solar system with our step-by-step guide."
 image: "/img/heroes/19980221.jpg"
 categories: ["trending"]
 tags: ["battery storage", "inverters"]

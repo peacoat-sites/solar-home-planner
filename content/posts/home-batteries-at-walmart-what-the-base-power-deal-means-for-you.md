@@ -2,7 +2,7 @@
 title: "Home Batteries at Walmart: What the Base Power Deal Means for You"
 date: 2026-11-16T16:00:22.113885+00:00
 draft: false
-description: "Home Batteries at Walmart: What the Base Power Deal Means for You - Learn how Walmart's new battery partnership impacts home energy storage costs and availabili"
+description: "Learn how Walmart's new battery partnership impacts home energy storage costs and availability."
 image: "/img/heroes/32863135.jpg"
 categories: ["trending"]
 tags: ["battery storage", "solar costs"]

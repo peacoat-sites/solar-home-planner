@@ -2,7 +2,7 @@
 title: "Go Solar as a Renter: Your Real Options Explained"
 date: 2026-06-08T23:45:33.595609+00:00
 draft: false
-description: "Discover practical solar energy options for renters, including community solar, portable panels, and lease agreements, to save money and reduce your carbon foot"
+description: "Discover solar energy options for renters, including community solar, portable panels, and lease agreements, to save money and reduce your carbon footprint."
 image: "/img/heroes/8962342.jpg"
 categories: ["Solar Access & Community"]
 tags: ["renters and condos", "community solar"]

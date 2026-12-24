@@ -2,7 +2,7 @@
 title: "NABCEP Certification: Your Solar Installer's Real Credential"
 date: 2026-05-26T03:22:51.981353+00:00
 draft: false
-description: "Learn why NABCEP certifications matter when choosing a solar company. Discover how certified installers ensure quality, safety, and reliable solar energy system"
+description: "Learn why NABCEP certifications matter when choosing a solar company. Discover how certified installers ensure quality and safety."
 image: "/img/heroes/7679565.jpg"
 categories: ["Solar Contractor Selection"]
 tags: ["installer selection", "warranty"]

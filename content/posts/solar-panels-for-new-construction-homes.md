@@ -2,7 +2,7 @@
 title: "Build Solar Into New Homes From the Ground Up"
 date: 2026-05-28T14:30:08.829654+00:00
 draft: false
-description: "Discover the benefits of installing solar panels in new construction homes. Learn about costs, incentives, energy savings, and how to integrate solar from the s"
+description: "Discover the benefits of installing solar panels in new construction homes."
 image: "/img/heroes/7693740.jpg"
 categories: ["Solar for Home Types"]
 tags: ["incentives", "solar costs"]

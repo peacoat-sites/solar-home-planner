@@ -2,7 +2,7 @@
 title: "Whole Home Solar Backup System: What It Takes"
 date: 2026-05-22T21:48:15.992351+00:00
 draft: false
-description: "Discover how a whole home solar backup system keeps your power on during outages, saves money on energy bills, and provides clean, reliable electricity year-rou"
+description: "Discover how a whole home solar backup system keeps your power on during outages and saves money on energy bills year-round."
 image: "/img/heroes/9799767.jpg"
 categories: ["Off-Grid & Backup Power"]
 tags: ["home backup", "battery storage"]

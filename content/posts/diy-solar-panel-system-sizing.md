@@ -2,7 +2,7 @@
 title: "DIY Solar Panel System Sizing Done Right"
 date: 2026-05-29T00:51:20.921747+00:00
 draft: false
-description: "Learn how to size a DIY solar panel system correctly. Calculate your energy needs, choose the right panels, batteries, and inverter for a reliable off-grid or g"
+description: "Learn how to size a DIY solar panel system correctly by calculating your energy needs and choosing the right panels, batteries, and inverter."
 image: "/img/heroes/35425767.jpg"
 categories: ["DIY Solar"]
 tags: ["system sizing", "diy installation"]

@@ -2,7 +2,7 @@
 title: "Get Paid by the Grid: How Solar Batteries Join Virtual Power Plants"
 date: 2026-11-22T21:55:04.321057+00:00
 draft: false
-description: "Get Paid by the Grid: How Solar Batteries Join Virtual Power Plants Discover how solar battery owners earn money through virtual power plants. Learn energy tra"
+description: "Get Paid by the Grid: How Solar Batteries Join Virtual Power Plants Discover how solar battery owners earn money through virtual power plants."
 image: "/img/heroes/9875423.jpg"
 categories: ["trending"]
 tags: ["battery storage", "incentives"]

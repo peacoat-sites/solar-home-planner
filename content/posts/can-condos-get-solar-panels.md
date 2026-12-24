@@ -2,7 +2,7 @@
 title: "Can Condo Owners Install Solar Panels?"
 date: 2026-05-25T08:17:43.504050+00:00
 draft: false
-description: "Discover if your condo can go solar. Learn about HOA rules, shared solar programs, rooftop options, and how condo owners can save on energy bills with solar pow"
+description: "Discover if your condo can go solar. Learn about HOA rules, shared solar programs, and rooftop options for saving on energy bills."
 image: "/img/heroes/7108469.jpg"
 categories: ["Solar for Home Types"]
 tags: ["renters and condos", "solar rights"]

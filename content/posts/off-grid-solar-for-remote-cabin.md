@@ -2,7 +2,7 @@
 title: "Power Your Remote Cabin Without the Grid"
 date: 2026-06-08T23:47:58.050750+00:00
 draft: false
-description: "Discover how to power your remote cabin with off grid solar energy. Learn system sizing, battery storage, and top components for reliable, sustainable electrici"
+description: "Discover how to power your remote cabin with off-grid solar energy. Learn system sizing, battery storage, and top components for reliable electricity."
 image: "/img/heroes/35486171.jpg"
 categories: ["Off-Grid & Backup Power"]
 tags: ["off-grid", "system sizing", "battery storage"]
