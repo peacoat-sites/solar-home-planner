@@ -14,7 +14,7 @@ slug: "how-to-go-fully-off-grid"
 affiliate_disclosure: true
 faqs:
   - q: "How many solar panels do I need to go off grid?"
-    a: "It depends on daily kWh use and your worst-month sun. A 12 kWh/day home with 2.5 winter sun hours needs roughly 6 to 7 kW of panels"
+    a: "It depends on daily kWh use and your worst-month sun."
 ---
 
 Going fully off grid means sizing for your worst week of the year, not your average day. That single fact drives the cost, the battery bank, the generator question, and whether it's a good idea at all. For most homes that can connect to the utility, a grid-tied system with a battery is cheaper, simpler, and more reliable. For a remote lot where the utility wants tens of thousands of dollars to run a line, off grid can be the sensible choice.

@@ -18,7 +18,7 @@ faqs:
  - q: "Are SREC markets available in my state?"
    a: "Active SREC markets as of 2025 exist primarily in New Jersey, Maryland, Pennsylvania, Massachusetts (which uses a similar structure via SMART), Ohio, and Washington D.C. Illinois has the Adjustable Block Program (also called Illinois Shines) which functions similarly. If you're in one of these markets, factoring SREC income into your solar panel ROI calculation can meaningfully improve your projected returns."
  - q: "Do incentive programs run out of money?"
-   a: "They do. NY-Sun has closed specific tranches when funding caps were hit. California's SGIP battery rebate regularly runs waitlists. The Massachusetts SMART program sets incentive rates by capacity block, and rates drop as blocks fill. Waiting six months to get a better quote could mean missing a current incentive block entirely. The federal 30% credit for homeowners ended for installations completed after December 31, 2025, but state programs can change with much less notice. The gap between the best and worst states"
+   a: "They do. NY-Sun has closed specific tranches when funding caps were hit. California's SGIP battery rebate regularly runs waitlists. The Massachusetts SMART program sets incentive rates by capacity block, and rates drop as blocks fill. Waiting six months to get a better quote could mean missing a current incentive block entirely. The federal 30% credit for homeowners ended for installations completed after December 31, 2025, but state programs can change with much less notice."
 author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"

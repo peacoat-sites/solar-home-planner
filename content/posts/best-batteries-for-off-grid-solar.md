@@ -18,7 +18,7 @@ faqs:
  - q: "Is a generator still necessary with a battery bank?"
    a: "For most full-time off-grid homes, yes. A generator is your backup for extended low-solar periods. The goal is to run it rarely, not constantly. A well-sized battery bank and solar array in a decent solar climate might mean running a generator only 5 to 10 times per year. A common approach is sizing the battery bank for 3 days of autonomy and treating the generator as a fourth-day failsafe rather than a daily crutch."
  - q: "Do I need a permit to install an off-grid battery system?"
-   a: "In most U.S. jurisdictions, yes. Even off-grid systems typically require an electrical permit, and many areas require the installation to meet NEC Article 706 (for energy storage) and Article 690 (for solar). Some rural counties have minimal enforcement, but skipping permits creates problems with homeowner's insurance and property resale. If you're DIYing the install, check with your local building department before you start. The honest truth about off-grid battery selection is that there's no perfect battery for every situation, only the right battery for your specific loads, climate, budget"
+   a: "In most U.S. jurisdictions, yes. Even off-grid systems typically require an electrical permit, and many areas require the installation to meet NEC Article 706 (for energy storage) and Article 690 (for solar). Some rural counties have minimal enforcement, but skipping permits creates problems with homeowner's insurance and property resale. If you're DIYing the install, check with your local building department before you start."
 author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
