@@ -1,0 +1,58 @@
+{
+ "decide": {
+  "title": "Which path fits your situation",
+  "intro": "Pick the answers that match your plan.",
+  "start": "own_or_lease",
+  "nodes": {
+   "own_or_lease": {
+    "q": "Are you buying the system or leasing it?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Buying it",
+      "next": "payback_test"
+     },
+     {
+      "label": "Leasing it or a power purchase deal",
+      "next": "lease_tax"
+     }
+    ]
+   },
+   "payback_test": {
+    "q": "Does the project still pay back with a higher tax scenario?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, even in the higher case",
+      "next": "go_ahead"
+     },
+     {
+      "label": "No, only in the best case",
+      "next": "thin_margin"
+     }
+    ]
+   },
+   "go_ahead": {
+    "tone": "ok",
+    "tag": "Proceed with checks",
+    "title": "Margin holds up",
+    "text": "The project still works across all three scenarios. Verify the completion date, permits, and warranty in writing before you sign.",
+    "cost": ""
+   },
+   "thin_margin": {
+    "tone": "warn",
+    "tag": "Thin margin",
+    "title": "Margin is thin",
+    "text": "If the project only pencils out in the best case, the margin is thin. Price in a cushion, or avoid deals that only work if the tax turns out to be zero.",
+    "cost": ""
+   },
+   "lease_tax": {
+    "tone": "warn",
+    "tag": "Ask about tax",
+    "title": "Confirm who pays the tax",
+    "text": "Lease and power purchase pricing may change as federal incentives for owners shrink. Ask who bears any property tax on a system you don't own.",
+    "cost": ""
+   }
+  }
+ }
+}
