@@ -1,0 +1,74 @@
+{
+ "steps": {
+  "title": "Plan and install a DIY system",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "5": "Permit reviewers reject incomplete single-line diagrams constantly",
+   "6": "Panel strings produce high DC voltage in daylight, and you can't switch the sun off."
+  }
+ },
+ "decide": {
+  "title": "Which parts can you do yourself?",
+  "intro": "Answer two questions about the riskiest parts of the job.",
+  "start": "roof_check",
+  "nodes": {
+   "roof_check": {
+    "q": "Are you comfortable on a pitched roof with proper fall protection?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "panel_check"
+     },
+     {
+      "label": "No",
+      "next": "roof_no"
+     }
+    ]
+   },
+   "panel_check": {
+    "q": "Are you comfortable working at your main service panel?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "full_diy"
+     },
+     {
+      "label": "No",
+      "next": "hybrid"
+     }
+    ]
+   },
+   "roof_no": {
+    "tone": "stop",
+    "tag": "Hire out the roof",
+    "title": "Ground mount or hire the roof",
+    "text": "If you're not comfortable on a pitched roof with proper fall protection, a ground mount or hiring out the roof portion is the sane call.",
+    "cost": ""
+   },
+   "hybrid": {
+    "tone": "warn",
+    "tag": "Hybrid approach",
+    "title": "Hire an electrician for the tie-in",
+    "text": "If you're not comfortable at the main panel, hire a licensed electrician for just this part. A hybrid approach, where you mount the racking and panels and an electrician does the tie-in, is a legitimate way to save labor while handing off the riskiest piece.",
+    "cost": ""
+   },
+   "full_diy": {
+    "tone": "warn",
+    "tag": "Go carefully",
+    "title": "DIY with care at the panel",
+    "text": "Connecting to your service panel means working near live busbars. Backfeed breaker placement and busbar loading limits are common failure points.",
+    "cost": ""
+   }
+  }
+ }
+}
