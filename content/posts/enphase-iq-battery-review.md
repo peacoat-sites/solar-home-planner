@@ -63,7 +63,7 @@ Enphase's approach is modular and stackable. You can start with one 10T and add 
 
 When retrofitting storage onto an existing solar system that uses string inverters from, say, 2018, AC coupling is cleaner than a full DC-coupled rip-and-replace. You won't need to touch the existing inverter or re-run DC home runs. If you're keeping an older string inverter, a Powerwall is AC-coupled too, so you're not giving anything up on efficiency. Enphase's ecosystem management is tighter, though.
 
-The IQ System Controller 3 handles whole-home backup isolation. When grid goes down, it disconnects your home from the utility in roughly 200 milliseconds, then the batteries take over. Fast enough that most electronics don't notice. My one nitpick: if you have a well pump or an air compressor, check the startup surge requirements before assuming you'll run them on battery backup. The 10T's 7.68 kW continuous output doesn't mean it can absorb a 12 kW motor startup surge cleanly.
+The IQ System Controller 3 handles whole-home backup isolation. When grid goes down, it disconnects your home from the utility in roughly 200 milliseconds, then the batteries take over. Fast enough that most electronics don't notice. One nitpick: if you have a well pump or an air compressor, check the startup surge requirements before assuming you'll run them on battery backup. The 10T's 7.68 kW continuous output doesn't mean it can absorb a 12 kW motor startup surge cleanly.
 
 ## Monitoring: This Is Where Enphase Wins, Clearly
 

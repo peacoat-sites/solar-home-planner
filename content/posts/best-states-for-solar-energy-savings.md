@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-24T12:00:00Z
 ---
-My favorite myth to bust: the sunniest state is automatically the best state for solar savings. Homeowners in Phoenix can actually get worse returns on their panels than homeowners in Massachusetts, a difference most installers gloss over during the sales pitch.
+A common myth: the sunniest state is automatically the best state for solar savings. Homeowners in Phoenix can actually get worse returns on their panels than homeowners in Massachusetts, a difference most installers gloss over during the sales pitch.
 
 Sunlight matters. But utility rates, net metering policies, state rebates, and your roof's situation matter just as much, if not more. This article covers which states are worth it right now, and why a few obvious candidates might disappoint.
 

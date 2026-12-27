@@ -59,7 +59,7 @@ First, the first-year guarantee. Many warranties allow a separate, steeper drop 
 
 Second, actually enforcing a degradation warranty is difficult. To make a claim, you'd need to have your system's production independently verified under standard test conditions, which requires professional equipment and a process that's cumbersome. The Solar Energy Industries Association (SEIA) has guidance on what to look for in panel warranties, and if you read it carefully, you'll notice that the enforcement mechanism is often vague. The warranty is a signal of manufacturer confidence, not a reliable financial backstop.
 
-My honest take: buy a panel where the degradation warranty is almost irrelevant because you trust the manufacturer to still exist and perform well in 15 years. REC, Panasonic, Qcells, and SunPower (under whatever ownership entity is current) have long track records. That matters more than the exact warranty language.
+Buy a panel where the degradation warranty is almost irrelevant because you trust the manufacturer to still exist and perform well in 15 years. REC, Panasonic, Qcells, and SunPower (under whatever ownership entity is current) have long track records. That matters more than the exact warranty language.
 
 ## The Installation Variables Nobody Talks About
 

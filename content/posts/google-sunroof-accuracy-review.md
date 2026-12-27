@@ -2,7 +2,7 @@
 title: "Google Sunroof Accuracy: Does It Overestimate Your Savings?"
 date: 2026-07-05T23:35:06.541291+00:00
 draft: false
-description: "We tested Google Project Sunroof against real solar quotes and satellite data to see how accurate its roof solar estimates really are in 2024."
+description: "How Google Project Sunroof estimates your roof's solar potential, where its savings figures can go wrong, and how to check them against installer quotes."
 image: "/img/heroes/9875447.jpg"
 categories: ["Solar Planning Tools"]
 tags: ["production estimates", "shade and orientation"]

@@ -61,7 +61,7 @@ SolarEdge has had a rough few years. The company lost roughly 90% of its stock v
 
 The 30-minute install claim also deserves scrutiny. That's likely for experienced installers doing a clean, straightforward job with no electrical panel upgrades needed. If your panel needs work, add hours and cost. If your utility interconnection is complex, add weeks.
 
-SolarEdge hosted a public U.S. launch livestream on July 15, 2026, and the detailed technical specs from that event are still being digested by the installer community. Pricing through distribution channels is still shaking out. My honest advice: wait at least 60 days before signing a contract that specifies Nexis, just to let the first wave of U.S. installer feedback surface.
+SolarEdge hosted a public U.S. launch livestream on July 15, 2026, and the detailed technical specs from that event are still being digested by the installer community. Pricing through distribution channels is still shaking out. Wait at least 60 days before signing a contract that specifies Nexis, just to let the first wave of U.S. installer feedback surface.
 
 If you're shopping for storage right now, Nexis belongs on your shortlist. Just don't let the product excitement outrun the due diligence.
 
