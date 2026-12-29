@@ -10,12 +10,12 @@
    "Divide net cost by first-year savings"
   ],
   "watch": {
-   "4": "If you're buying in 2026 or later, none of the paybacks above should be reduced by it, and the EnergySage figures are before incentives for exactly that reason.",
+   "4": "The 30% federal credit is gone for systems installed in 2026 or later, so leave it out.",
    "5": "This simple division assumes flat savings. Real savings shift with rate changes and panel degradation, so treat it as a first pass."
   }
  },
  "ranges": {
-  "title": "Payback ranges from 5.3 to 22.92 years across states",
+  "title": "Payback ranges from 5.3 to 22.97 years across states",
   "cols": [
    1
   ]
