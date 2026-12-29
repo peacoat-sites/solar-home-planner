@@ -1,0 +1,90 @@
+{
+ "steps": {
+  "title": "Calculate your own payback",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Total 12 months of bills",
+   "",
+   "Compare quotes by cost per watt",
+   "Subtract verified 2026 incentives",
+   "Divide net cost by first-year savings"
+  ],
+  "watch": {
+   "4": "If you're buying in 2026 or later, none of the paybacks above should be reduced by it, and the EnergySage figures are before incentives for exactly that reason.",
+   "5": "This simple division assumes flat savings. Real savings shift with rate changes and panel degradation, so treat it as a first pass."
+  }
+ },
+ "ranges": {
+  "title": "Payback ranges from 5.3 to 22.92 years across states",
+  "cols": [
+   1
+  ]
+ },
+ "decide": {
+  "title": "Is solar worth it for you?",
+  "intro": "Check your estimated payback to see which path fits.",
+  "start": "payback_known",
+  "nodes": {
+   "payback_known": {
+    "q": "What is your estimated payback?",
+    "hint": "Net cost divided by first-year savings.",
+    "options": [
+     {
+      "label": "Under about 10 years",
+      "next": "strong"
+     },
+     {
+      "label": "Beyond roughly 15 years",
+      "next": "might_move"
+     },
+     {
+      "label": "Not calculated yet",
+      "next": "get_number"
+     }
+    ]
+   },
+   "might_move": {
+    "q": "Might you move soon?",
+    "hint": "Resale value gains are uncertain and vary by market.",
+    "options": [
+     {
+      "label": "Yes, possibly",
+      "next": "moving"
+     },
+     {
+      "label": "No, I plan to stay",
+      "next": "wait_rates"
+     }
+    ]
+   },
+   "strong": {
+    "tone": "ok",
+    "tag": "Strong territory",
+    "title": "Get quotes soon",
+    "text": "You're in strong territory. Get quotes soon, but don't let a salesperson's urgency rush you.",
+    "cost": ""
+   },
+   "moving": {
+    "tone": "warn",
+    "tag": "Risky if you move",
+    "title": "Weigh resale uncertainty",
+    "text": "Resale value gains are uncertain and vary by market. A long payback is a hard sell on money alone if you might move.",
+    "cost": ""
+   },
+   "wait_rates": {
+    "tone": "warn",
+    "tag": "Wait or skip",
+    "title": "Consider efficiency first",
+    "text": "If your payback comes out beyond roughly 15 years, solar becomes a hard sell on money alone. Insulation, heat pump water heaters and air sealing often return faster. Come back when quotes drop or your utility raises rates.",
+    "cost": ""
+   },
+   "get_number": {
+    "tone": "ok",
+    "tag": "Run the numbers",
+    "title": "Calculate your own number",
+    "text": "Pull 12 months of bills, find your export policy, compare quotes by cost per watt, then divide net cost by first-year savings.",
+    "cost": ""
+   }
+  }
+ }
+}
