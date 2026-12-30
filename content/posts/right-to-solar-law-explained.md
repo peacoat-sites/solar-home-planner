@@ -39,23 +39,20 @@ They're legally separate. You might have strong HOA protections in your state bu
 
 ## Which States Have the Strongest Protections
 
-| State | Solar Rights Law | HOA Restrictions Allowed | Solar Easement Mechanism |
-| --- | --- | --- | --- |
-| California | California Solar Rights Act | Aesthetic changes only (max $1,000 cost or 10% output reduction) | Yes, recorded easements available |
-| Florida | Florida Solar Rights Act (constitutional) | Prohibited via constitution | Not specified in article |
-| Texas | Senate Bill 1938 (2021) | Aesthetic guidelines only | Not specified in article |
-| Arizona | Similar to CA/TX | Varies | Not specified in article |
-| Colorado | Similar to CA/TX | Varies | Not specified in article |
-| New Jersey | Similar to CA/TX | Varies | Not specified in article |
-| Wisconsin | State solar rights | Varies | Yes, recorded easements available |
-| Oregon | State solar rights | Varies | Yes, recorded easements available |
-| New Mexico | State solar rights | Varies | Yes, recorded easements available |
+| State | The law | What an HOA can still do |
+| --- | --- | --- |
+| California | [Civil Code 714](https://codes.findlaw.com/ca/civil-code/civ-sect-714/) | Set reasonable limits that don't add much cost or cut much output |
+| Florida | [Statute 163.04](https://www.flsenate.gov/Laws/Statutes/2025/163.04) | Pick the spot on the roof, if the panels still work well there |
+| Texas | [Property Code 202.010](https://codes.findlaw.com/tx/property-code/prop-sect-202-010/) | Refuse panels in listed cases, such as on common property |
+| Arizona | [Statute 33-1816](https://www.azleg.gov/ars/33/01816.htm) | Set placement rules that don't hurt cost or performance |
+| Colorado | [Statute 38-30-168](https://codes.findlaw.com/co/title-38-property-real-and-personal/co-rev-st-sect-38-30-168/) | Not ban panels; a rule that does is void |
+| New Jersey | [Statute 45:22A-48.2](https://codes.findlaw.com/nj/title-45-professions-and-occupations/nj-st-sect-45-22a-48-2/) | Set rules on installers, placement and color |
 
 California has the most aggressive solar rights framework in the country. Under the California Solar Rights Act, HOAs cannot prohibit solar systems, period. They can request that you modify placement or appearance, but only if those changes don't cost more than $1,000 extra or reduce system output by more than 10 percent. Florida, Texas, Arizona, Colorado, and New Jersey all have similar but not identical statutes.
 
-Florida's law is particularly interesting because it's written directly into the state constitution, meaning the legislature can't quietly gut it through a budget bill. The Florida Solar Rights Act says any covenant that effectively prohibits solar "is void and unenforceable."
+Florida's protection is a [state statute](https://www.flsenate.gov/Laws/Statutes/2025/163.04). Deed restrictions and association rules can't prohibit solar collectors, or have the effect of prohibiting them. The association can choose where on the roof they go, facing south or within 45 degrees of south, as long as they still work well there.
 
-Texas passed Senate Bill 1938 in 2021, which made solar restrictions by HOAs unenforceable with some narrow exceptions for aesthetic guidelines. But "aesthetic guidelines" is where the fights actually happen. An HOA can't tell you no, but it can tell you the panels have to be flush-mounted, dark-framed, or set back from the roof edge. Sometimes that's fine. Sometimes those requirements add thousands to your project cost.
+Texas also [voids HOA bans on solar](https://codes.findlaw.com/tx/property-code/prop-sect-202-010/), but it lists the exceptions. An HOA can refuse panels that rise above the roofline, don't follow the slope of the roof, or use frames that aren't silver, bronze or black. It can also pick the area of the roof, unless another spot would raise yearly output by more than 10 percent. Get approval first, because panels installed without it aren't protected.
 
 States with weaker protections? They simply allow HOAs to "reasonably regulate" solar without defining what reasonable means. That ambiguity is a lawyer's playground.
 

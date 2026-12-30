@@ -40,8 +40,6 @@ Most installers can work with 400-800 square feet of usable roof space. That's e
 
 South-facing roofs with a pitch between 15° and 40° are the sweet spot in the Northern Hemisphere. East and west-facing roofs still produce solid energy, though usually less than a south-facing array. North-facing sections are generally skipped unless you're badly constrained on space.
 
-[RELATED: best roof types for solar panels]
-
 ### Age and Condition of Your Roof
 
 If your roof is more than 10-15 years old and showing wear, replace it before installing solar. Panels last 25-30 years, and removing them midway through to re-roof costs $2,000-$5,000 in unnecessary labor.
@@ -72,8 +70,6 @@ This assumes roughly 4-5 peak sun hours daily in most of the continental U.S. Yo
 ### Accounting for Future Energy Needs
 
 Planning an **EV charger** soon? Size up now. An electric vehicle adds roughly 3,000-4,500 kWh annually. Installing a Level 2 EV charger with your solar system is one of the smartest financial moves you can make, your panels essentially fuel your car for free.
-
-RELATED: home [EV charger installation guide]
 
 ---
 
@@ -149,8 +145,6 @@ For a typical two-story home needing 10-14 kW:
 - **Federal Tax Credit (ITC):** No federal tax credit is available for solar installations completed after December 31, 2025.
 - **State/local incentives:** Another $1,000-$5,000 in many states
 
-[RELATED: solar tax credit guide for homeowners]
-
 ### Payback Period
 
 With electricity costs around $0.13-$0.17/kWh and climbing, most two-story homeowners hit payback in **7-10 years**. After that, the system produces essentially free electricity for the remaining 25-30 years.
@@ -179,8 +173,6 @@ Dirty panels lose efficiency, sometimes 15-25% in dusty or pollen-heavy areas. O
 - **Extendable solar panel cleaning kits** that let you clean from ground level
 
 *(A telescoping solar panel cleaning brush kit, like ones on [Amazon](https://www.amazon.com), handles two-story heights safely without you climbing the roof. Our site may earn a commission on qualifying purchases.)*
-
-[RELATED: how and when to clean your solar panels]
 
 ### Monitoring Performance
 

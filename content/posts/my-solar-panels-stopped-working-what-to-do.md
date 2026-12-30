@@ -69,8 +69,6 @@ Your inverter is the heart of your solar system. It converts the DC electricity 
 
 Modern inverters often display specific fault codes that correspond to known issues. Pull up your inverter brand's manual or website and look up any codes displayed. SolarEdge, Enphase, SMA, and Fronius all have extensive online support databases.
 
-[RELATED: how long do solar inverters last and when to replace them]
-
 ### Grid Outage or Utility Disconnect
 
 Here's something many homeowners don't realize: **most grid-tied solar systems shut down automatically during a power outage.** This is a safety feature called "anti-islanding protection." It prevents your system from back-feeding electricity into utility lines while workers are trying to repair them.
@@ -88,8 +86,6 @@ A sudden drop to zero production is unlikely from soiling alone unless the panel
 **What to do:** Visually inspect your panels from the ground or a safe vantage point. Look for obvious debris, thick dust, or bird droppings. If cleaning is needed, use a [solar panel cleaning kit](https://www.amazon.com/s?k=solar+panel+cleaning+kit&tag=contentportfo-20) designed specifically for PV modules. These typically include a soft brush, squeegee, and non-abrasive cleaning solution that won't leave streaks or damage anti-reflective coatings.
 
 > *This site may earn a commission from qualifying Amazon purchases at no extra cost to you.*
-
-[RELATED: how to safely clean your solar panels]
 
 ### Shading Issues
 
@@ -171,8 +167,6 @@ Some issues require a licensed professional, not just because they're complicate
 
 Many homeowners benefit from investing in a [whole-home energy monitor like Sense or Emporia](https://www.amazon.com/s?k=home+energy+monitor&tag=contentportfo-20) that provides circuit-level data independent of your solar monitoring system. This makes it much easier to detect when production has dropped and by how much.
 
-[RELATED: best home energy monitors for solar households]
-
 ---
 
 ## Protecting Your System to Prevent Future Outages
@@ -187,7 +181,7 @@ Once you've resolved your current issue, it's worth taking steps to reduce the l
 
 **Protect wiring from wildlife:** Ask your installer about critter guards, wire mesh barriers that prevent squirrels, birds, and other animals from accessing the underside of your panels and chewing wiring.
 
-**Consider battery storage:** If outages are a recurring frustration, whether from grid events or panel issues, pairing your solar system with a home battery means you maintain power even when the system is interrupted. [RELATED: is a home battery backup worth it for your solar system]
+**Consider battery storage:** If outages are a recurring frustration, whether from grid events or panel issues, pairing your solar system with a home battery means you maintain power even when the system is interrupted.
 
 ---
 
