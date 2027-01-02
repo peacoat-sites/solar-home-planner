@@ -40,7 +40,7 @@ Grid-tied monitoring is mostly about production tracking. Off-grid monitoring is
 
 The core metrics that matter for off-grid systems are: battery state of charge (not voltage, more on that in a second), net power flow (are you charging or discharging right now, and by how much), PV array output, and load consumption. If your monitoring solution doesn't show all four of those simultaneously, it's incomplete for off-grid purposes. Full stop.
 
-One thing that trips up almost everyone: voltage is not the same as state of charge, especially under load. A 12V LiFePO4 battery sitting at 12.8V might be at 80% SOC or 30% SOC depending on whether it's been resting or actively discharging. A proper shunt-based coulomb counter actually tracks electrons in and out, which gives you real SOC data. The Victron BMV-712 Smart (currently around $109 on Amazon, (affiliate)) does this, connects to Bluetooth, and integrates with almost every major monitoring platform. For a battery-only monitor, it is the one to start with.
+One thing that trips up almost everyone: voltage is not the same as state of charge, especially under load. A 12V LiFePO4 battery sitting at 12.8V might be at 80% SOC or 30% SOC depending on whether it's been resting or actively discharging. A proper shunt-based coulomb counter actually tracks electrons in and out, which gives you real SOC data. The Victron BMV-712 Smart (currently around $109 on Amazon) does this, connects to Bluetooth, and integrates with almost every major monitoring platform. For a battery-only monitor, it is the one to start with.
 
 ## The Main Platforms, Compared Honestly
 
