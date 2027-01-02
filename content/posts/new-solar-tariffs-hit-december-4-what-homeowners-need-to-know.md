@@ -26,7 +26,7 @@ The last realistic contracting window is now. Permit-to-install timelines in mos
 
 This isn't a tariff aimed at a single country. The $0.38/W minimum import price applies regardless of the panel's country of origin, including U.S.-assembled panels that use imported cells. That detail kills the common workaround of sourcing "American-made" panels from domestic assembly facilities if those facilities import their cells, which most of them do. Unbound Solar notes that the cell-level minimum of $0.22/W hits the upstream supply chain in a way that ripples through nearly every product category, including budget-tier panels that previously competed on cost.
 
-The 15% tariff on polysilicon derivatives compounds this. Polysilicon is the base material for virtually all crystalline silicon panels, so there's no product tier that escapes the new cost structure. Premium panels from manufacturers like Maxeon or REC that were already priced above the floor will see the tariff expressed differently, but budget panels from Southeast Asian manufacturers that were priced below $0.38/W face hard price floors that eliminate their previous cost advantage entirely.
+The 15% tariff on polysilicon derivatives compounds this. Polysilicon is the base material for virtually all crystalline silicon panels, so there's no product tier that escapes the new cost structure. Premium panels from manufacturers like REC that were already priced above the floor will see the tariff expressed differently, but budget panels from Southeast Asian manufacturers that were priced below $0.38/W face hard price floors that eliminate their previous cost advantage entirely.
 
 ## Sizing Your System Before Prices Move
 

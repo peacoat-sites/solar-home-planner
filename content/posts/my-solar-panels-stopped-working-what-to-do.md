@@ -175,7 +175,7 @@ Once you've resolved your current issue, it's worth taking steps to reduce the l
 
 **Schedule annual inspections:** Most solar warranties and performance guarantees include or recommend periodic professional inspections. An annual check-up can catch loose connections, early inverter issues, and panel degradation before they become full outages.
 
-**Set up production alerts:** Most monitoring platforms (Enphase Enlighten, SolarEdge, SunPower mySunPower) allow you to configure email or push notification alerts if production drops below a threshold. Turn these on. They're your early warning system.
+**Set up production alerts:** Most monitoring platforms (such as Enphase Enlighten and SolarEdge) allow you to configure email or push notification alerts if production drops below a threshold. Turn these on. They're your early warning system.
 
 **Keep panels clean:** In dusty or high-pollen areas, consider cleaning your panels two to four times per year. A quality [solar panel cleaning brush kit](https://www.amazon.com/s?k=solar+panel+brush+cleaning+kit&tag=contentportfo-20) with an extendable handle lets you clean most panels from the ground safely.
 

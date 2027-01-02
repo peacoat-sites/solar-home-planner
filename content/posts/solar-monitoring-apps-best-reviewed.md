@@ -23,7 +23,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 ---
 Most solar monitoring app reviews are glorified spec sheets written by people who've never actually watched their system underperform on a cloudy February morning and tried to figure out why. They compare logos and screenshot counts. That's not useful.
 
@@ -65,7 +65,7 @@ One real limitation: Enlighten's alert system requires you to dig into notificat
 
 Here's where most coverage drops the ball entirely. Your inverter manufacturer's app is great for warranty support and inverter-specific diagnostics. But for whole-home energy visibility, tracking utility net metering accuracy, or monitoring a system with mixed equipment, a third-party energy monitor adds real value.
 
-The [Emporia Vue Gen 2](https://www.amazon.com/s?k=Emporia+Vue+energy+monitor&tag=contentportfo-20) sits around $120-150 and pairs with a free app that's well regarded. It clips onto your breaker panel wires, reports circuit-level consumption in real time, and integrates with solar production data so you can see actual self-consumption ratios. It suits most households that want whole-home visibility without a large spend. The Sense Home Energy Monitor runs around $299 and does more sophisticated device detection through machine learning, but the detection reliability is mixed and the price premium is hard to justify for most households.
+The [Emporia Vue Gen 2](https://www.amazon.com/s?k=Emporia+Vue+energy+monitor&tag=contentportfo-20) sits around $120-150 and pairs with a free app that's well regarded. It clips onto your breaker panel wires, reports circuit-level consumption in real time, and integrates with solar production data so you can see actual self-consumption ratios. It suits most households that want whole-home visibility without a large spend. The Sense Home Energy Monitor, once the main alternative, [is no longer sold](https://help.sense.com/hc/en-us/articles/46109574810131-Support-For-Sense-Home-Energy-Monitors).
 
 Connecting your inverter's production data with a whole-home consumption monitor gives you a number your inverter app can't: how much of your solar production you're actually using versus exporting. If you're on a net metering agreement where exported power gets credited at a lower rate than retail (which is increasingly common, especially in California post-NEM 3.0), this number directly affects your payback period. The [EnergySage market data](https://news.energysage.com/) consistently shows homeowners underestimating export rates and overestimating self-consumption, so this layer is worth the $120.
 

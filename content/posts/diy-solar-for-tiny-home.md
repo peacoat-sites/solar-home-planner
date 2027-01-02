@@ -59,7 +59,7 @@ That example system needs roughly 5 kWh per day. If you're in a location with an
 
 For battery sizing, the standard off-grid recommendation is 2 to 3 days of autonomy. At 5 kWh a day, that's 10 to 15 kWh of usable storage. With lithium iron phosphate (LiFePO4) batteries, which can be discharged to 80 to 100 percent depth, you'd want 12.5 to 19 kWh of rated capacity. That's a meaningful investment. If budget is tight, start with one day of autonomy and a generator for backup.
 
-A home energy monitor like the Emporia Vue or Sense will give you real consumption data from day one. If you're already living in the space with grid or generator power, monitoring your actual usage for two to four weeks before buying anything will save you from oversizing or undersizing. It's the difference between buying components based on guesses versus buying based on real numbers.
+A home energy monitor like the Emporia Vue will give you real consumption data from day one. If you're already living in the space with grid or generator power, monitoring your actual usage for two to four weeks before buying anything will save you from oversizing or undersizing. It's the difference between buying components based on guesses versus buying based on real numbers.
 
 ## Choosing Your Components: Panels, Batteries, and Inverters
 

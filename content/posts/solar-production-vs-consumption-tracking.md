@@ -1,7 +1,7 @@
 ---
 title: "Solar Production vs Consumption: Track Your Energy Balance"
 date: 2026-07-19T23:26:58.021367+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 draft: false
 description: "Monitor your solar energy generation and household consumption in real time. Learn how to track production vs usage for maximum efficiency."
 image: "/img/heroes/30879395.jpg"
@@ -17,7 +17,7 @@ faqs:
   - q: "Is the monitoring that comes with my inverter enough?"
     a: "For tracking panel health and production totals, yes. For understanding your actual energy costs and savings, no. Inverter monitoring is production-only unless you've specifically added consumption CT clamps, which most installs don't include by default."
   - q: "Can I add consumption monitoring after the system is already installed?"
-    a: "Absolutely. A standalone monitor like the Emporia Vue 2 or Sense installs at your main service panel independently of your inverter. You don't need to touch your solar equipment at all. If you're comfortable working in a breaker panel, it's a DIY job. If not, any licensed electrician can do it in under an hour."
+    a: "Absolutely. A standalone monitor like the Emporia Vue 2 installs at your main service panel independently of your inverter. You don't need to touch your solar equipment at all. If you're comfortable working in a breaker panel, it's a DIY job. If not, any licensed electrician can do it in under an hour."
   - q: "What's self-consumption ratio and why does it matter?"
     a: "Self-consumption ratio is the percentage of your solar production that your home uses directly, rather than exporting to the grid. Under favorable net metering, a low ratio was fine. Under net billing (like California's current structure), a higher self-consumption ratio is worth real money because exported power gets credited at a lower rate than what you pay to import it."
   - q: "How do I know if my monitoring app shows consumption or just production?"
@@ -54,9 +54,9 @@ This is exactly why knowing your consumption curve matters. If you can shift you
 
 ## What Good Monitoring Actually Looks Like
 
-The gold standard for a 200A residential service in 2026 looks something like this: your inverter handles production monitoring, and a dedicated whole-home monitor like the Emporia Vue 2 (around $149.99 on [Amazon](https://www.amazon.com/s?k=emporia+vue+2+home+energy+monitor&tag=contentportfo-20), noting this site may earn a commission) or the Sense Home Energy Monitor (around $299) handles consumption. Both use non-invasive CT clamps that clip onto your main service wires inside the panel. No rewiring required. The install takes about 45 minutes if you're comfortable in a breaker panel, or about $150 in electrician time if you're not.
+The gold standard for a 200A residential service in 2026 looks something like this: your inverter handles production monitoring, and a dedicated whole-home monitor like the Emporia Vue 2 (around $149.99 on [Amazon](https://www.amazon.com/s?k=emporia+vue+2+home+energy+monitor&tag=contentportfo-20), noting this site may earn a commission) handles consumption. It uses non-invasive CT clamps that clip onto your main service wires inside the panel. No rewiring required. The install takes about 45 minutes if you're comfortable in a breaker panel, or about $150 in electrician time if you're not.
 
-Sense is the flashier product with machine-learning appliance detection. Emporia Vue is more straightforward and cheaper, and works well for homeowners who want clean data without appliance-level breakdown.
+You may still see the Sense Home Energy Monitor recommended for its appliance detection. [Sense stopped selling it at the end of 2025](https://help.sense.com/hc/en-us/articles/46109574810131-Support-For-Sense-Home-Energy-Monitors), though existing units still work.
 
 Here's a hypothetical scenario breakdown:
 
@@ -77,8 +77,6 @@ As another example, suppose a 10 kW+ system with battery backup uses a SolarEdge
 | Enphase Enlighten (Envoy-S Metered) | Inverter gateway | Included with install | Yes (with CT add-on) | No | Enphase microinverter systems |
 | SolarEdge mySolarEdge | Inverter monitoring | Included with install | Yes (with meter add-on) | No | SolarEdge string inverter systems |
 | Emporia Vue 2 | Standalone monitor | ~$149 | Yes | Partial (circuit-level) | Budget-conscious whole-home tracking |
-| Sense Home Energy Monitor | Standalone monitor | ~$299 | Yes | Yes (ML-based) | Homeowners who want appliance ID |
-| Ecoflow PowerStream | Balcony/portable | ~$399 | Limited | No | Small/balcony solar setups |
 | Enphase IQ System Controller 3 | Full system | ~$1,200+ installed | Yes | No | Battery + solar + consumption integration |
 
 ## What to Ask Your Installer (Before You Sign Anything)

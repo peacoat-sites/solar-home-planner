@@ -57,17 +57,18 @@
       </label>
     </div>
     <div class="ig">
-      <label>Depth of Discharge (DoD)
+      <label>Battery Capacity per Unit (kWh)
+        <input type="number" id="bc-cap" value="13.5" min="1" max="50" step="0.1" oninput="bcCalc()">
+      </label>
+      <label>That Capacity Figure Is
         <select id="bc-dod" onchange="bcCalc()">
-          <option value="0.80" selected>80%, recommended for lithium (longer life)</option>
-          <option value="0.90">90%, maximum lithium (shorter cycle life)</option>
+          <option value="1" selected>Usable capacity (most home batteries)</option>
+          <option value="0.90">Total capacity, 90% usable</option>
+          <option value="0.80">Total capacity, 80% usable</option>
         </select>
       </label>
-      <label>Battery Capacity per Unit (kWh)
-        <input type="number" id="bc-cap" value="13.5" min="1" max="50" step="0.5" oninput="bcCalc()">
-      </label>
     </div>
-    <p class="hint">Default 13.5 kWh = Tesla Powerwall 3 usable capacity. LG Resu10H = 9.3 kWh, Enphase IQ Battery 5P = 5 kWh, Franklin Apower = 13.6 kWh.</p>
+    <p class="hint">Default 13.5 kWh = Tesla Powerwall 3. Enphase IQ Battery 5P = 5 kWh, Enphase IQ Battery 10C = 10 kWh, FranklinWH aPower 2 = 15 kWh. These are usable figures, so nothing more is taken off for depth of discharge. Choose a total capacity option only if the spec sheet lists total capacity.</p>
 
     <div id="bc-results" class="rg"></div>
     <div id="bc-callout" class="callout" style="margin-top:16px"></div>
@@ -81,32 +82,36 @@ function fmtUSD(n){ return '$'+Math.round(n).toLocaleString('en-US'); }
 function fmtNum(n,d){ return n.toLocaleString('en-US',{maximumFractionDigits:d||1}); }
 
 window.bcCalc = function(){
-  var loads = Math.max(0.5,parseFloat(document.getElementById('bc-loads').value)||15);
-  var days  = parseFloat(document.getElementById('bc-days').value)||2;
-  var dod   = parseFloat(document.getElementById('bc-dod').value)||0.80;
-  var cap   = Math.max(1,parseFloat(document.getElementById('bc-cap').value)||13.5);
+  var loads = parseFloat(document.getElementById('bc-loads').value);
+  var days  = parseFloat(document.getElementById('bc-days').value);
+  var dod   = parseFloat(document.getElementById('bc-dod').value);
+  var cap   = parseFloat(document.getElementById('bc-cap').value);
+  var results = document.getElementById('bc-results'), callout = document.getElementById('bc-callout');
+  if(!(loads > 0 && loads <= 200) || !(cap >= 1 && cap <= 50)){
+    results.innerHTML = '';
+    callout.textContent = 'Enter critical loads above 0 and up to 200 kWh per day, and a battery capacity from 1 to 50 kWh, to see a result.';
+    return;
+  }
 
-  var totalNeeded = loads * days / dod;
-  var numBat = Math.ceil(totalNeeded / cap);
-  if(numBat < 1) numBat = 1;
+  var totalNeeded = loads * days;
+  var usable = cap * dod;
+  var numBat = Math.ceil(totalNeeded / usable - 1e-9);
   var estCost = numBat * cap * 12000/13.5;
   var costPerKwh = estCost / (numBat * cap);
 
   var cards = [
-    {label:'Total Storage Needed', val: fmtNum(totalNeeded,1)+' kWh', sub: loads+' kWh/day \xd7 '+days+' day(s) \xf7 '+Math.round(dod*100)+'% DoD'},
-    {label:'Number of Batteries', val: numBat+' unit'+(numBat>1?'s':''), sub: cap+' kWh each'},
+    {label:'Usable Storage Needed', val: fmtNum(totalNeeded,1)+' kWh', sub: loads+' kWh/day \xd7 '+days+' day'+(days>1?'s':'')},
+    {label:'Number of Batteries', val: numBat+' unit'+(numBat>1?'s':''), sub: fmtNum(usable,2)+' usable kWh each'},
     {label:'Estimated Installed Cost', val: fmtUSD(estCost), sub: 'Rough estimate only'},
-    {label:'Cost per kWh Stored', val: fmtUSD(costPerKwh)+'/kWh', sub: 'Based on '+numBat+' \xd7 '+cap+' kWh'}
+    {label:'Assumed Cost per kWh', val: fmtUSD(costPerKwh)+'/kWh', sub: 'Based on '+numBat+' \xd7 '+cap+' kWh'}
   ];
 
   var html = cards.map(function(c){
     return '<div class="rc"><span class="rl">'+c.label+'</span><span class="rv">'+c.val+'</span><span class="rs">'+c.sub+'</span></div>';
   }).join('');
-  document.getElementById('bc-results').innerHTML = html;
+  results.innerHTML = html;
 
-  var callout = document.getElementById('bc-callout');
-  var dodPct = Math.round(dod*100);
-  callout.innerHTML = '<b>Sizing summary:</b> To power <b>'+loads+' kWh/day</b> of critical loads for <b>'+days+' day(s)</b> at <b>'+dodPct+'% DoD</b>, you need at least <b>'+fmtNum(totalNeeded,1)+' kWh</b> of usable battery capacity &mdash; that\'s <b>'+numBat+' battery unit'+(numBat>1?'s':'')+' </b> at '+cap+' kWh each.';
+  callout.innerHTML = '<b>Sizing summary:</b> To power <b>'+loads+' kWh/day</b> of critical loads for <b>'+days+' day'+(days>1?'s':'')+'</b> with no solar recharging, you need at least <b>'+fmtNum(totalNeeded,1)+' kWh</b> of usable battery capacity. That is <b>'+numBat+' battery unit'+(numBat>1?'s':'')+'</b> at '+fmtNum(usable,2)+' usable kWh each.';
 };
 
 bcCalc();

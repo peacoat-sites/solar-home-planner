@@ -23,7 +23,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 ---
 A common myth: the sunniest state is automatically the best state for solar savings. Homeowners in Phoenix can actually get worse returns on their panels than homeowners in Massachusetts, a difference most installers gloss over during the sales pitch.
 
@@ -83,7 +83,7 @@ Arizona is similar to Texas in that the sun is incredible and rates in Phoenix-a
 
 Louisiana, Mississippi, and most of the Gulf Coast face a harder math problem. Low electricity rates from cheap natural gas undermine the bill offset equation. It's tough to build a strong business case for residential solar in states where electricity averages 9 to 10 cents per kWh.
 
-Hawaii is technically incredible for solar. Rates exceed 40 cents per kWh in some cases. But grid saturation has led to export restrictions that require battery storage to make a system truly valuable. If you're willing to add an LG RESU or a Tesla Powerwall, Hawaii makes sense. Without storage, the value proposition gets murkier.
+Hawaii is technically incredible for solar. Rates exceed 40 cents per kWh in some cases. But grid saturation has led to export restrictions that require battery storage to make a system truly valuable. If you're willing to add a home battery, Hawaii makes sense. Without storage, the value proposition gets murkier.
 
 If you're thinking about monitoring your system's output yourself, a home energy monitor like the [Emporia Vue](https://www.amazon.com/dp/B084CZWGCZ?tag=contentportfo-20) (around $70 on Amazon) can give you real-time circuit-level data and help you verify that your system performs as promised. It's one of the cheaper ways to stay on top of production without relying entirely on your installer's app. *(Disclosure: this site may earn a commission on purchases.)*
 

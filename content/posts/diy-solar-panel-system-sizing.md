@@ -70,7 +70,7 @@ Roof orientation matters significantly. A south-facing roof at a 30-degree pitch
 
 Once you have your target system size in kilowatts, converting that to panel count is straightforward. You just need to know what wattage panels you're working with.
 
-Consumer-grade residential panels in 2024 typically run 370 to 440 watts. Premium panels from manufacturers like Maxeon or REC Alpha push past 430W on a standard 60 or 66-cell format. For our 9 kW example:
+Consumer-grade residential panels in 2024 typically run 370 to 440 watts. Premium panels from manufacturers like REC and Qcells push past 430W on a standard 60 or 66-cell format. For our 9 kW example:
 
 - Using 400W panels: 9,000W divided by 400W = 22.5, so 23 panels
 - Using 430W panels: 9,000W divided by 430W = 20.9, so 21 panels

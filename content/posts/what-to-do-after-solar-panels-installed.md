@@ -1,6 +1,7 @@
 ---
 title: "What to Do After Solar Panels Are Installed"
 date: 2026-12-17T02:39:07.780113+00:00
+lastmod: 2027-01-01T23:54:10+00:00
 draft: false
 description: "Essential steps to take after your solar panel installation is complete, from monitoring to maintenance and maximizing your system's performance."
 image: "/img/heroes/14384695.jpg"
@@ -14,7 +15,7 @@ slug: "what-to-do-after-solar-panels-installed"
 affiliate_disclosure: true
 faqs:
   - q: "How long does each step take?"
-    a: "| Step | Typical range | Common delay | | --- | --- | --- | | Commissioning | Same day | Inverter firmware or monitoring setup | | AHJ final inspection | Days to a few weeks to schedule | Inspector backlog, failed first pass | | Utility PTO | A few days to several weeks | Incomplete paperwork, meter swap queue | | Net metering enrollment | Often bundled with PTO | Separate application at some utilities | These are ranges, not promises. Your utility's published interconnection timeline is the real number, and it's worth reading before you sign a contract."
+    a: "It varies by step. Commissioning is usually done the same day, unless there is an inverter firmware or monitoring problem. The local building department's final inspection can take days to a few weeks to schedule, and a failed first pass adds time. Utility permission to operate takes a few days to several weeks, and incomplete paperwork or a meter swap can slow it down. Net metering enrollment often comes with that permission, but some utilities need a separate application. These are typical ranges, not promises, so check your utility's published interconnection timeline before you sign a contract."
 ---
 
 The install crew leaving your driveway doesn't mean the project is done. Between the last panel going up and the day you're legally allowed to flip the switch, there's a sequence of inspections, paperwork, and verification steps, and skipping or fumbling any of them can cost you months of production or, worse, your warranty. Here's the order they happen in, what can go wrong at each, and what to do once the system is running.

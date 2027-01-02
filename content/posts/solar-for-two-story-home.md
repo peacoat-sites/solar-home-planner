@@ -11,7 +11,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:54:26+00:00
 ---
 There's something satisfying about looking up at a two-story home and knowing those rooftop panels are quietly powering the dishwasher, the air conditioner, the kids' gaming setups, everything. Two-story homes are actually some of the best candidates for solar, and if you've been hesitant, this guide walks you through roof suitability, system sizing, installation realities, and what you'll realistically save.
 
@@ -54,7 +54,7 @@ System sizing is one of your biggest decisions. Too small, and you're still writ
 
 Pull 12 months of electricity bills to calculate your annual **kilowatt-hour (kWh) usage**. The average American home uses about 10,500 kWh per year. A two-story home with central HVAC, electric appliances, and four people might run 12,000 to 18,000 kWh annually.
 
-A home energy monitor like the **Emporia Vue** or **Sense** breaks down consumption by appliance and circuit, giving you a precise target. *(The [Emporia Vue Energy Monitor on Amazon](https://www.amazon.com) is a smart tool that helps right-size your system and maximize savings. Our site may earn a commission on purchases.)*
+A home energy monitor like the **Emporia Vue** breaks down consumption by appliance and circuit, giving you a precise target. *(The Emporia Vue Energy Monitor on Amazon is a smart tool that helps right-size your system and maximize savings. Our site may earn a commission on purchases.)*
 
 ### The Basic Sizing Formula
 
@@ -85,9 +85,9 @@ Not all panels are equal. The type you choose matters for performance on a two-s
 | **Polycrystalline** | 15-17% | $0.50-$0.75 | Budget installs, ample space | Moderate |
 | **Bifacial Monocrystalline** | 20-24% | $0.90-$1.20 | Optimal roof angles, high output | Good |
 | **Thin-Film** | 10-13% | $0.40-$0.65 | Flat or low-pitch roofs | Excellent |
-| **High-Efficiency Premium (e.g., SunPower)** | 22-24% | $1.00-$1.50 | Space-constrained roofs | Excellent |
+| **High-Efficiency Premium (e.g., REC Alpha)** | 22-22.5% | $1.00-$1.50 | Space-constrained roofs | Excellent |
 
-For most two-story homes, **monocrystalline panels** are the best choice, especially premium models from LG, SunPower, REC, or Panasonic. Higher efficiency means more power per square foot, critical when your roof footprint is smaller than average.
+For most two-story homes, **monocrystalline panels** are the best choice, especially premium models from REC or Qcells. Higher efficiency means more power per square foot, critical when your roof footprint is smaller than average.
 
 ### Microinverters vs. String Inverters
 
@@ -172,7 +172,7 @@ Dirty panels lose efficiency, sometimes 15-25% in dusty or pollen-heavy areas. O
 - **Professional cleaning services** ($150-$300 per visit), the safest and most thorough approach
 - **Extendable solar panel cleaning kits** that let you clean from ground level
 
-*(A telescoping solar panel cleaning brush kit, like ones on [Amazon](https://www.amazon.com), handles two-story heights safely without you climbing the roof. Our site may earn a commission on qualifying purchases.)*
+*(A telescoping solar panel cleaning brush kit, like ones on Amazon, handles two-story heights safely without you climbing the roof. Our site may earn a commission on qualifying purchases.)*
 
 ### Monitoring Performance
 

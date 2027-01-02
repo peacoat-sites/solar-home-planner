@@ -23,7 +23,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 ---
 Most homeowners assume adding a battery will roughly double the cost of a solar quote. This misconception often derails projects. The reality is more complex: upfront costs may be higher than expected, but the actual value can exceed simple math. Battery payback depends heavily on local rates and usage patterns.
 
@@ -31,7 +31,7 @@ Most homeowners assume adding a battery will roughly double the cost of a solar 
 
 A standard residential solar system without storage runs between $15,000 and $30,000 before incentives, depending on size. According to [EnergySage's market data](https://news.energysage.com/), the average solar-only installation in 2023 came in around $31,558 before the federal tax credit.
 
-Then you add a battery. A Tesla Powerwall 3 stores 13.5 kWh and costs about $9,200 to $11,500 for the hardware, plus $1,500 to $3,000 in installation labor. The LG RESU Prime 16H lands in roughly the same ballpark. Want whole-home backup that can actually last through a multi-day outage? Most installers recommend two batteries. That's $20,000+ just for storage hardware before labor even enters the picture.
+Then you add a battery. A Tesla Powerwall 3 stores 13.5 kWh and costs about $9,200 to $11,500 for the hardware, plus $1,500 to $3,000 in installation labor. Want whole-home backup that can actually last through a multi-day outage? Most installers recommend two batteries. That's $20,000+ just for storage hardware before labor even enters the picture.
 
 Here's what realistic budgets looked like in 2024: an 8 kW solar array paired with one 13.5 kWh battery cost about $35,000 to $50,000 before incentives. After the 30% federal tax credit, you're looking at $25,000 to $35,000. That's the honest number most installers dance around.
 

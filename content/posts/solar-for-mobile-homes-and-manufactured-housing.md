@@ -111,7 +111,7 @@ Use this sequence before you talk to a single contractor. It'll save you time an
 
 **Step 6: Review the interconnection agreement.** Your utility will require you to sign an interconnection agreement before you can go live. Read it. Understand net metering terms, export limits, and any fees for grid-tied systems.
 
-**Step 7: Consider adding a home energy monitor.** Before or shortly after installation, install a [whole-home energy monitor](https://www.amazon.com/s?k=home+energy+monitor) (affiliate link, site may earn a commission) like the Emporia Vue or Sense. Knowing exactly where your electricity goes helps you make better decisions about battery storage, appliance upgrades, and load management.
+**Step 7: Consider adding a home energy monitor.** Before or shortly after installation, install a [whole-home energy monitor](https://www.amazon.com/s?k=home+energy+monitor) (affiliate link, site may earn a commission) like the Emporia Vue. Knowing exactly where your electricity goes helps you make better decisions about battery storage, appliance upgrades, and load management.
 
 Solar on a manufactured home isn't plug-and-play. But it's absolutely achievable, and the economics can be just as compelling as they are for any other homeowner. The key is going in informed: know your roof specs, understand your permitting path, and don't let a salesperson who's never pulled a HUD-code permit make decisions for you. You've already done the hard work of owning your home. Adding solar is just the next smart step.
 

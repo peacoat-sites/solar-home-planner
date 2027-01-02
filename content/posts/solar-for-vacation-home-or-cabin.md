@@ -56,7 +56,7 @@ Use a tool like the [Battery Calc](/solar-battery-calculator/) to sanity-check y
 
 | Component | Budget Option | Mid-Range | Premium |
 |---|---|---|---|
-| Panels (400W array) | $200–$350 (generic poly) | $350–$500 (Jinko, Canadian Solar) | $500–$700 (SunPower, REC) |
+| Panels (400W array) | $200–$350 (generic poly) | $350–$500 (Jinko, Canadian Solar) | $500–$700 (REC Alpha) |
 | Charge Controller (MPPT) | $60–$120 (generic) | $150–$250 (Victron SmartSolar 100/30) | $300–$500 (Outback FlexMax) |
 | Battery Bank (5 kWh LiFePO4) | $1,200–$1,800 (Ampere Time, Chins) | $2,500–$4,000 (Renogy, Battle Born) | $5,000–$8,000 (Victron, Sol-Ark integrated) |
 | Inverter/Charger | $150–$300 (pure sine, basic) | $600–$1,200 (Victron MultiPlus 24/3000) | $1,800–$3,500 (Schneider XW+, Sol-Ark 15k) |

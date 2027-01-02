@@ -76,7 +76,7 @@ MPPT (maximum power point tracking) charge controllers are non-negotiable for a 
 
 **5. Balance of System: $3,000-$12,000**
 
-This covers wiring, conduit, disconnects, overcurrent protection, mounting hardware, grounding, monitoring equipment, and the critical battery enclosure. Skimping here is where fires start. A home energy monitor like the Emporia Vue or Sense is worth adding for ongoing load management.
+This covers wiring, conduit, disconnects, overcurrent protection, mounting hardware, grounding, monitoring equipment, and the critical battery enclosure. Skimping here is where fires start. A home energy monitor like the Emporia Vue is worth adding for ongoing load management.
 
 **6. Installation Labor: $8,000-$20,000**
 

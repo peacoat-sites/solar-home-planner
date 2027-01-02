@@ -23,7 +23,7 @@ faqs:
     a: "SolarEdge optimizers do per-panel DC power optimization but still feed a single central inverter. Microinverters convert DC to AC at each panel individually. Both handle shading better than a basic string inverter, but microinverters eliminate a single point of failure for the whole array. Optimizers cost less and are easier to service; microinverters offer slightly more redundancy."
   - q: "Can I install a solar inverter myself?"
     a: "In most jurisdictions, connecting a grid-tied inverter requires a licensed electrician and a utility interconnection permit. The installation itself isn't technically exotic for someone with electrical background, but skipping the permit means your system won't qualify for net metering or tax incentives, and your homeowner's insurance likely won't cover it. Some hybrid and off-grid inverters in a battery-only configuration have more flexibility, but anything grid-tied: get the permit."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 ---
 Your inverter will outlast most of the other decisions you make on your solar project. Many homeowners spend weeks choosing a panel brand, then accept whatever inverter the installer recommends without much scrutiny. That's backwards. Panels are commodities at this point. Inverters are where the real differences live.
 
@@ -72,7 +72,7 @@ Enphase microinverters are mounted on the roof under your panels, so replacing o
 
 If there's any chance you'll add battery storage in the next five years, it's worth spending more now to get a hybrid inverter (also called a battery-ready or storage-ready inverter). These handle both your solar conversion and battery charge/discharge management in one box, which is cleaner and cheaper than retrofitting later.
 
-**SolarEdge StorEdge** and the newer SolarEdge Energy Hub are the go-to here for homeowners on the fence about batteries. They pair cleanly with LG Chem RESU and SolarEdge's own battery options. If you're already sold on SolarEdge for the optimizer ecosystem, the Energy Hub is the logical next step.
+**SolarEdge StorEdge** and the newer SolarEdge Energy Hub are the go-to here for homeowners on the fence about batteries. They pair cleanly with SolarEdge's own battery. If you're already sold on SolarEdge for the optimizer ecosystem, the Energy Hub is the logical next step.
 
 **Enphase IQ8 + IQ Battery** is the microinverter path to storage. Their AC-coupled approach works differently but effectively. The IQ Battery 5P is a solid performer. Enphase offers the most coherent whole-home energy management story of any of these brands today.
 

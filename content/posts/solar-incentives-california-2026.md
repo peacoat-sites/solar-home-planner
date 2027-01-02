@@ -80,7 +80,7 @@ That arbitrage is real. A 10 kWh battery you cycle daily could save $1,500 to $2
 
 Layer on SGIP rebates if you qualify, and the battery often pays for itself faster than you'd think. Homeowners in PG&E territory with qualifying SGIP status can get significant savings on their battery through available incentives.
 
-If you want to track your system's performance and ensure the battery cycles optimally, an energy monitor like the Emporia Vue or Sense Home Energy Monitor (available on [Amazon](https://www.amazon.com/s?k=home+energy+monitor), where this site may earn a commission) shows you exactly when you're importing, exporting, and how efficiently your battery runs.
+If you want to track your system's performance and ensure the battery cycles optimally, an energy monitor like the Emporia Vue (available on [Amazon](https://www.amazon.com/s?k=home+energy+monitor), where this site may earn a commission) shows you exactly when you're importing, exporting, and how efficiently your battery runs.
 
 ## How to Actually Calculate Your Savings in 2026
 

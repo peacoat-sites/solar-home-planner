@@ -2,8 +2,9 @@
 title: "Solar Battery Sizing Calculator: How Many Batteries Do You Need?"
 hide_title: true
 date: 2026-06-10
+lastmod: 2027-01-01T23:46:32+00:00
 draft: false
-description: "Calculate exactly how many solar batteries you need to power your home during an outage. Enter your critical loads, days of backup, and battery specs to get an instant estimate."
+description: "Estimate how many solar batteries you need to power your home during an outage. Enter your critical loads, days of backup, and battery specs to get an instant estimate."
 slug: "solar-battery-calculator"
 author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
@@ -19,13 +20,15 @@ The answer is not always intuitive. A single 13.5 kWh Powerwall sounds like a lo
 
 ## How Battery Sizing Works
 
-Battery capacity is measured in kilowatt-hours (kWh). But usable capacity is not the same as rated capacity. Lithium iron phosphate (LFP) and lithium nickel manganese cobalt (NMC) batteries are typically rated at 80 to 90% depth of discharge (DoD), meaning you should not drain them completely if you want a long battery life.
+Battery capacity is measured in kilowatt-hours (kWh). What matters for backup is **usable capacity**: the energy the battery can actually deliver. Most home battery makers advertise this figure. The [Powerwall 3 datasheet](https://digitalassets.tesla.com/tesla-contents/image/upload/powerwall-3-datasheet-na-en.pdf) lists 13.5 kWh, and that is what you can plan around. Depth of discharge (DoD) is the share of a battery's total capacity you can use. If a spec sheet gives total capacity instead, multiply it by the DoD to get the usable figure. Do not take DoD off a number that is already usable, or you will buy too much battery.
 
 The sizing formula is straightforward:
 
-**Total storage needed = Daily load (kWh) &times; Backup days &divide; Depth of discharge**
+**Usable storage needed = Daily load (kWh) &times; Backup days**
 
-If you need 15 kWh per day for two days at 80% DoD, you need 37.5 kWh of installed capacity. At 13.5 kWh per Powerwall, that is three units. Rounding up is always the right call for critical backup applications.
+**Number of batteries = Usable storage needed &divide; Usable capacity per battery, rounded up**
+
+If you need 15 kWh per day for two days, you need 30 kWh of usable storage. At 13.5 usable kWh per Powerwall 3, that is 2.2 batteries, so three units. Round up for critical backup. The math assumes the batteries start full and the panels add nothing during the outage.
 
 ## What Counts as a Critical Load?
 
@@ -39,7 +42,7 @@ The load reference table in the calculator below lists common appliances with ty
 
 ## Choosing the Right Battery
 
-The calculator defaults to 13.5 kWh per unit, matching the Tesla Powerwall 3's usable capacity. But other batteries are worth comparing. The LG RESU10H offers 9.3 kWh of usable capacity and is often priced lower per kWh. The Enphase IQ Battery 5P provides 5 kWh and works especially well in Enphase solar systems. The FranklinWH aPower 2 is listed at 15 kWh.
+The calculator defaults to 13.5 kWh per unit, matching the Tesla Powerwall 3's usable capacity. But other batteries are worth comparing. The Enphase IQ Battery 5P provides 5 kWh, and the newer IQ Battery 10C provides 10 kWh. Both are built for Enphase solar systems. The FranklinWH aPower 2 is [listed at 15 kWh](https://www.energysage.com/energy-storage/best-home-batteries/). If you are offered a used or leftover LG RESU10H, check it against the [federal recall](https://www.cpsc.gov/Recalls/2021/LG-Energy-Solution-Michigan-Recalls-Home-Energy-Storage-Batteries-Due-to-Fire-Hazard-0) first.
 
 Battery chemistry matters too. LFP (lithium iron phosphate) batteries tolerate more charge cycles before degrading and have a better safety profile. NMC batteries can achieve higher energy density but degrade faster at high temperatures. For homes in hot climates, LFP is generally the safer long-term choice.
 

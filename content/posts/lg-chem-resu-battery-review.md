@@ -2,7 +2,7 @@
 title: "LG Chem RESU: Does This Battery Deliver for Solar?"
 date: 2026-07-01T23:51:35.311723+00:00
 draft: false
-description: "Discover how the LG Chem RESU battery performs for home energy storage. We review capacity, efficiency, cost, and compatibility with solar systems."
+description: "LG RESU home batteries were recalled in the U.S. for a fire hazard. See which units are affected, plus capacity, power limits and compatibility."
 image: "/img/heroes/9875423.jpg"
 categories: ["Off-Grid & Backup Power"]
 tags: ["battery storage", "home backup"]
@@ -18,17 +18,17 @@ faqs:
  - q: "Can I use an LG Chem RESU without solar panels?"
    a: "No. The 30% federal tax credit for residential battery storage ended for installations completed after December 31, 2025, so a homeowner installing an RESU in 2026 or later receives no federal tax credit. Without solar the economics are purely about arbitrage or backup, and payback periods stretch significantly in most utility markets."
  - q: "How does the LG Chem RESU compare to the Tesla Powerwall 3?"
-   a: "The RESU16H Prime is slightly larger capacity (16 kWh vs. 13.5 kWh), generally less expensive installed, and has a more open inverter ecosystem if you're not already in the Tesla/SolarEdge world. The Powerwall 3 has a better integrated app experience and handles higher continuous power (11.5 kW vs. 7 kW for the Prime). For most homeowners prioritizing value per kWh, the RESU wins on paper."
+   a: "The RESU16H Prime is slightly larger capacity (16 kWh vs. 13.5 kWh), generally less expensive installed, and has a more open inverter ecosystem if you're not already in the Tesla/SolarEdge world. The Powerwall 3 has a better integrated app experience and handles higher continuous power (11.5 kW vs. 7 kW for the Prime). The Powerwall 3 also uses LFP cells and has not been part of the RESU 10H fire-hazard recalls, which matters more than a small price gap."
  - q: "What happens to the RESU in very hot or cold climates?"
    a: "LG Chem specifies an operating range of 14°F to 113°F. In extreme heat, you need to ensure the battery is installed in a shaded, ventilated location. It also won't charge below 32°F, which matters in cold climates where the battery might be in an unheated space. The RESU does have a self-heating function for discharge in cold temps, but charging stops until the internal temperature rises."
  - q: "Is the LG Chem RESU still a good buy in 2026?"
-   a: "It's a solid buy, with some caveats. The NMC chemistry is maturing and LFP competitors have closed much of the cost gap. If you're prioritizing raw backup power output, newer LFP options may edge it out. But the RESU's track record, widespread installer familiarity, and current pricing still make it a legitimate choice, particularly the 16H Prime for homes in the 1,500-2,500 sq ft range with modest backup load expectations."
-lastmod: 2026-11-24T12:00:00Z
+   a: "It would not be our first choice. RESU 10H batteries were recalled for a fire hazard in the U.S., and newer batteries with LFP cells are easy to find. If you are offered a RESU, ask for the serial number and check it against the recall before you agree to anything."
+lastmod: 2027-01-01T23:53:36+00:00
 ---
 
-LG Chem makes a good battery. That's not a popular opener for a review, but homeowners are often burned by overhyped storage systems that can't deliver in a real grid outage, so a reliable workhorse beats a flashy underperformer every time.
+**Check for a recall first.** LG's RESU 10H home batteries were recalled in the U.S. because they can overheat and catch fire. The Consumer Product Safety Commission announced a [recall in August 2021](https://www.cpsc.gov/Recalls/2021/LG-Energy-Solution-Michigan-Recalls-Home-Energy-Storage-Batteries-Due-to-Fire-Hazard-0) covering about 10,000 units, after a smaller one in December 2020. A later [recall alert](https://www.cpsc.gov/Recalls/2023/LG-Energy-Solution-Michigan-Recalls-Home-Energy-Storage-Batteries-Due-to-Fire-Hazard-Recall-Alert) covered about 11,500 units and offered a software update that watches for failing cells and shuts the battery down.
 
-The RESU (Residential Energy Storage Unit) line has been around long enough that we have real-world performance data now, not just manufacturer spec sheets. And that's where things get interesting.
+If you own a RESU 10H, find the serial number behind the access door and follow the steps on the recall page, even if the battery seems fine. If you are buying, a battery with LFP cells, such as a Powerwall 3 or FranklinWH aPower 2, is the easier choice. The rest of this review covers how the RESU line (Residential Energy Storage Unit) works, for people who already have one or have been offered one.
 
 ---
 
@@ -68,8 +68,6 @@ The RESU16H Prime, released more recently, is a notable upgrade. 16 kWh usable, 
 
 ---
 
-{{< ib "decide" />}}
-
 ## Compatibility and Installation: The Part Nobody Talks About Upfront
 
 The high-voltage RESU units require a compatible hybrid inverter. This isn't optional or flexible. LG Chem publishes a compatibility list, and as of July 2026, the main partners are SolarEdge (the StorEdge inverter), Sungrow (the SH series), and Solax. Fronius Symo hybrids worked with earlier RESU units but compatibility has been inconsistent with firmware updates, so verify before committing.
@@ -84,9 +82,9 @@ LG Chem requires the RESU to be installed in a location between -10°C and 45°C
 
 ## Pricing and Value, Honestly Assessed
 
-Current pricing (July 2026) for the RESU10H runs $7,000-$9,500 installed in most markets, depending heavily on your region and whether an inverter swap is needed. The RESU16H Prime lands in the $11,000-$14,000 range installed. Compare that to a Tesla Powerwall 3 at roughly $12,000-$15,000 installed for 13.5 kWh, and the RESU10H looks like a bargain on a per-kWh basis.
+Current pricing (July 2026) for the RESU10H runs $7,000-$9,500 installed in most markets, depending heavily on your region and whether an inverter swap is needed. The RESU16H Prime lands in the $11,000-$14,000 range installed. Compare that to a Tesla Powerwall 3 at roughly $12,000-$15,000 installed for 13.5 kWh, and the RESU10H can look cheaper up front. The recall history belongs in that comparison too.
 
-But here's the comparison that actually matters for most homeowners: the RESU16H Prime at ~$11,500 installed versus a Powerwall 3 at ~$13,500 installed, both giving you usable backup capacity in a similar range. The RESU wins on price. The Powerwall 3 wins on integrated software and the Tesla app experience if that matters to you. The federal residential battery storage credit is no longer available for homeowner-owned systems installed after December 31, 2025. [The National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has published analysis showing that ITC-eligible storage paired with solar has an average simple payback of 8-12 years in high-rate utility markets, and the RESU's lower acquisition cost pulls toward the shorter end of that range.
+But here's the comparison that actually matters for most homeowners: the RESU16H Prime at ~$11,500 installed versus a Powerwall 3 at ~$13,500 installed, both giving you usable backup capacity in a similar range. The RESU may cost less. The Powerwall 3 has more continuous power, LFP cells and a simpler app. The federal residential battery storage credit is no longer available for homeowner-owned systems installed after December 31, 2025. [The National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) has published analysis showing that ITC-eligible storage paired with solar has an average simple payback of 8-12 years in high-rate utility markets, and the RESU's lower acquisition cost pulls toward the shorter end of that range.
 
 ---
 
@@ -106,6 +104,7 @@ Vague answers about commissioning. The RESU requires proper commissioning with t
 
 ## Sources
 
+- [CPSC recall, August 2021](https://www.cpsc.gov/Recalls/2021/LG-Energy-Solution-Michigan-Recalls-Home-Energy-Storage-Batteries-Due-to-Fire-Hazard-0) and [recall alert 23-705](https://www.cpsc.gov/Recalls/2023/LG-Energy-Solution-Michigan-Recalls-Home-Energy-Storage-Batteries-Due-to-Fire-Hazard-Recall-Alert): RESU 10H fire-hazard recalls
 - [LG Energy Solution RESU Product Specifications](https://www.lgessbattery.com/us/): Official spec sheets for RESU10H, RESU16H Prime, cycle life data, and compatibility documentation.
 - [National Renewable Energy Laboratory (NREL) Battery Storage Report](https://www.nlr.gov/): Analysis of residential battery economics, payback periods, and ITC impact in U.S. utility markets.
 - [EnergySage Solar + Storage Marketplace Data](https://news.energysage.com/): Aggregated installer quotes and pricing trends for residential battery storage, including RESU-specific data.

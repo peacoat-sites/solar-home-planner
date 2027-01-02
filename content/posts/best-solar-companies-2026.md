@@ -2,7 +2,7 @@
 title: "Top Solar Companies Ranked by Customer Reviews"
 date: 2026-06-01T15:37:42.695254+00:00
 draft: false
-description: "Discover the best solar companies of 2026. Compare top-rated installers by cost, efficiency, warranties, and customer reviews to find your perfect solar match."
+description: "Discover the best solar companies of 2026. Compare installers by warranty, financing and service, and learn how to vet any company before you sign."
 image: "/img/heroes/13199323.jpg"
 categories: ["Solar Contractor Selection"]
 tags: ["installer selection", "warranty"]
@@ -16,14 +16,14 @@ faqs:
  - q: "How do I know if my roof is suitable for solar?"
    a: "Age and condition matter most. A roof with less than 10 years of life remaining should be replaced before solar goes on it; removing and reinstalling panels adds $1,500 to $3,000 to the cost of a future roof job. South-facing slopes with minimal shading between 9am and 3pm produce the most energy, but east- and west-facing roofs are often viable. You can get a preliminary shade assessment using Google's Project Sunroof or by asking an installer to run a Solargraf or Aurora analysis on your address before any site visit."
  - q: "What solar monitoring equipment should I have?"
-   a: "Your inverter manufacturer (SolarEdge, Enphase, SMA) will provide a monitoring portal as standard. Enphase's microinverter platform is particularly good for panel-level visibility. For whole-home energy tracking, a clamp-based energy monitor like the Sense Home Energy Monitor (this site may earn a commission) pairs well with solar to show you generation versus consumption in real time. Panel-level monitoring isn't just a nice-to-have: it lets you identify a failing microinverter or shaded panel that might otherwise quietly cost you 10-15% of your annual output."
+   a: "Your inverter manufacturer (SolarEdge, Enphase, SMA) will provide a monitoring portal as standard. Enphase's microinverter platform is particularly good for panel-level visibility. For whole-home energy tracking, a clamp-based energy monitor pairs well with solar to show you generation versus consumption in real time. Panel-level monitoring isn't just a nice-to-have: it lets you identify a failing microinverter or shaded panel that might otherwise quietly cost you 10-15% of your annual output."
  - q: "What happens to my solar system if the installer goes out of business?"
    a: "This is more common than people expect. The solar industry has seen significant consolidation and company failures. Your panel manufacturer's warranty is separate from your installer's workmanship warranty, so panel coverage typically survives an installer's closure. Workmanship warranties backed by a third-party insurer also survive. Always ask: 'Is your workmanship warranty backed by an insurance policy, or is it backed solely by your company?' The former survives bankruptcy; the latter does not."
 author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:55:06+00:00
 ---
 Most homeowners spend more time picking a Netflix show than vetting their solar installer. That's a problem, because a bad panel choice fades in a few years, but a bad installer can cost you $5,000 in warranty disputes, roof damage claims, or a system that underperforms for two decades. The solar industry installed over 25 gigawatts of residential capacity in recent years according to the [Solar Energy Industries Association (SEIA)](https://www.seia.org/), and the market is crowded with companies ranging from excellent to predatory. Knowing which names actually deserve your business in 2026 takes more than reading a sponsored "best of" list.
 
@@ -33,7 +33,7 @@ Here's what most roundups get wrong: they rank companies by brand recognition, n
 
 Before any company names, you need a framework. Otherwise you're just comparing logos.
 
-**Equipment quality** is table stakes at this point. Tier 1 panels from manufacturers like REC, Qcells, or Panasonic all perform within a narrow band. The difference between a 400W panel and a 420W panel on your roof is real but not dramatic. What matters more is the degradation warranty: top panels guarantee no more than 0.5% annual output loss, which means 90% output after 25 years. Some budget panels promise only 80%.
+**Equipment quality** is table stakes at this point. Panels from manufacturers like REC, Qcells, or Canadian Solar all perform within a narrow band. The difference between a 400W panel and a 420W panel on your roof is real but not dramatic. What matters more is the degradation warranty: top panels guarantee no more than 0.5% annual output loss, which means 90% output after 25 years. Some budget panels promise only 80%.
 
 **Workmanship warranty** is where companies really separate. The industry standard is 10 years. The best offer 25 years. That gap matters enormously if your roof develops a leak at year 12 and the installer is arguing about whose fault it is.
 
@@ -43,23 +43,22 @@ Before any company names, you need a framework. Otherwise you're just comparing 
 
 ## The Top Solar Companies to Consider in 2026
 
-| Company | Panel Efficiency | Workmanship Warranty | Key Strength | Best For |
-| --- | --- | --- | --- | --- |
-| SunPower/Maxeon | 0.25% annual degradation | 40 years | Highest efficiency, longest warranty | Small or shaded roofs |
-| Sunrun | Industry standard | Industry standard | Scale, battery integration | Stability, BrightBox storage |
-| Tesla Energy | Competitive | Industry standard | Integrated Solar Roof option | Roof replacements, tech-forward users |
-| Palmetto Solar | Industry standard | Industry standard | Regional expertise, monitoring plan | Mid-Atlantic and Southeast homeowners |
-| Local/Regional | Varies | Varies | Installer quality, local knowledge | Any region with established local installers |
+| Company | Workmanship Warranty | Key Strength | Best For |
+| --- | --- | --- | --- |
+| Sunrun | Varies by plan; get it in writing | Scale, leases and PPAs, battery add-ons | Homeowners who want little or no money down |
+| Tesla Energy | [10 years, whole system](https://tesla.com/support/energy/solar-panels/learn/warranty) | Solar Roof option, Powerwall, one app | Roof replacements, Powerwall buyers |
+| Palmetto | [10 years](https://palmetto.com/products/palmetto-protect-service-monitoring) | Monitoring and service plans | Homeowners who want ongoing support |
+| Local/Regional | Varies | Installer quality, local knowledge | Any region with established local installers |
 
-These aren't paid placements. They're companies with track records worth examining.
+These aren't paid placements. They're starting points, so check each one with the steps below.
 
-**SunPower (now Maxeon in some markets)** remains the gold standard for panel efficiency and warranty coverage. Their Maxeon cells degrade at roughly 0.25% per year, which is half the industry average. The 40-year combined warranty on panels and installation is rare. The tradeoff: SunPower is expensive, often 20-30% above the market average per watt. If you have a small or shaded roof where efficiency per square foot matters, the premium pays off. If you have plenty of unshaded space, cheaper panels may deliver equal returns.
+**What about SunPower?** The company many people remember is gone. SunPower Corporation [filed for bankruptcy in August 2024 and wound down](https://www.energysage.com/solar/sunpower-is-bankrupt-what-now/). Complete Solaria bought parts of it and now trades as SunPower Inc., a separate company that installs solar. It is a young business under an old name, so vet it like any new installer. Maxeon, which made the panels, is another company with its own troubles. Our [SunPower and Maxeon guide](/sunpower-solar-panels-review/) explains who handles what.
 
-**Sunrun** is the largest residential solar company in the U.S. by installed volume. Scale brings legitimacy and stability, which matters for a 25-year warranty. Their BrightBox battery storage integration is competitively priced. The honest caveat: Sunrun's lease and PPA products lock you into long contracts (typically 20-25 years) that can complicate a home sale. If you're planning to move within 10 years, read that contract language carefully before signing.
+**Sunrun** is the largest residential solar company in the U.S. by installed volume. Scale helps, but it is not a guarantee for a 25-year contract. Sunrun offers [home batteries from Tesla and Lunar Energy](https://www.sunrun.com/solar-battery-storage). The honest caveat: Sunrun's lease and PPA products lock you into long contracts (typically 20-25 years) that can complicate a home sale. If you're planning to move within 10 years, read that contract language carefully before signing.
 
 **Tesla Energy** continues to be divisive. The Solar Roof (integrated shingles) is beautiful and worth considering on a roof that needs replacement anyway. For standard panel systems, Tesla's pricing is competitive and the app-based monitoring is polished. A commonly reported concern is that customer service responsiveness has been inconsistent. Tesla's business model treats solar as one product line among many, and that shows in how support calls get handled.
 
-**Palmetto Solar** has built a strong reputation in the mid-Atlantic and Southeast by combining a tech-forward customer experience with regional installation expertise. Their "Palmetto Protect" monitoring plan provides ongoing performance oversight, which is a genuine differentiator for homeowners who don't want to babysit their system.
+**Palmetto** sells its own energy plans and uses a network of technicians. Its [Palmetto Protect plans](https://palmetto.com/products/palmetto-protect-service-monitoring) add monitoring and service, and the higher tier adds a performance guarantee and labor coverage. That suits homeowners who don't want to babysit their system.
 
 **Local and regional installers** deserve serious consideration and frequently get ignored in these lists. The [U.S. Department of Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar) consistently notes that installer quality is one of the most significant variables in system performance. A well-reviewed local company with 15 years in your market often outperforms a national brand staffed by subcontractors. Get at least one local quote alongside any national bid. Homeowners who compare several quotes often save money compared with those who get just one.
 

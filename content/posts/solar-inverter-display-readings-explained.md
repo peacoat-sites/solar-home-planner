@@ -86,7 +86,7 @@ As of July 2026, virtually every inverter sold for residential use ships with so
 
 The physical display is still worth knowing. It's your backup when the Wi-Fi module fails (and it will fail eventually), it's the first thing a tech looks at during a service call, and it works when the cloud platform is having an outage. [EnergySage's market data](https://news.energysage.com/) shows that monitoring system failures are one of the top unnoticed causes of prolonged production loss, because homeowners assume the app would have told them.
 
-If you want to go deeper on real-time monitoring without relying entirely on the manufacturer's portal, a home energy monitor like the Emporia Vue or the Sense Energy Monitor (both available on [Amazon, and the site may earn a commission](https://www.amazon.com/s?k=home+energy+monitor)) gives you whole-home context that inverter displays don't: you can see whether you're actually consuming your solar production or exporting it, in real time, regardless of what your inverter app shows.
+If you want to go deeper on real-time monitoring without relying entirely on the manufacturer's portal, a home energy monitor like the Emporia Vue (available on [Amazon, and the site may earn a commission](https://www.amazon.com/s?k=home+energy+monitor)) gives you whole-home context that inverter displays don't: you can see whether you're actually consuming your solar production or exporting it, in real time, regardless of what your inverter app shows.
 
 ---
 

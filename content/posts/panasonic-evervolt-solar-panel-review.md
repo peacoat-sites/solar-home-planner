@@ -2,7 +2,7 @@
 title: "Panasonic EverVolt Solar Panels: Performance & Value"
 date: 2026-07-06T23:40:25.695824+00:00
 draft: false
-description: "Discover if Panasonic EverVolt solar panels are worth it. We review efficiency, cost, warranty, and performance to help you decide for your home."
+description: "Panasonic left the solar business in 2025. See what that means for EverVolt warranties, leftover stock, and how the panels performed on paper."
 image: "/img/heroes/16427010.jpg"
 categories: ["Solar Equipment Deep Dives"]
 tags: ["panel types", "warranty"]
@@ -14,29 +14,29 @@ slug: "panasonic-evervolt-solar-panel-review"
 affiliate_disclosure: true
 faqs:
   - q: "Are Panasonic EverVolt panels still made with HIT technology?"
-    a: "Panasonic's HIT (Heterojunction with Intrinsic Thin layer) technology remains the basis of the EverVolt H Series design, but as of 2023 Panasonic exited direct cell manufacturing and now sources cells from third-party suppliers. The panel architecture and efficiency ratings have been maintained, but it's a meaningful change from the days when Panasonic produced everything in-house."
+    a: "Panasonic's HIT (Heterojunction with Intrinsic Thin layer) technology was the basis of the EverVolt H Series. Panasonic stopped making the panels itself in the early 2020s and had another company build them. In April 2025 it announced it was leaving the solar and battery business altogether, so no new EverVolt panels are planned."
   - q: "How do EverVolt panels compare to SunPower Maxeon?"
-    a: "Both are premium HJT-based panels with excellent temperature coefficients and long degradation warranties. SunPower's Maxeon 6 and 7 series hit slightly higher efficiencies (up to 22.8%) and have a stronger track record of warranty service in North America. EverVolt panels typically come in slightly lower in cost and are more widely available through independent installers who aren't locked into SunPower's dealer network."
+    a: "Neither is an easy choice for a new system today. Panasonic has left the solar business, and Maxeon is restructuring. They were also built differently: EverVolt used heterojunction (HJT) cells, while Maxeon puts its contacts on the back of the cell. See our SunPower and Maxeon guide."
   - q: "What inverter works best with EverVolt panels?"
-    a: "EverVolt panels are compatible with any standard string inverter or microinverter. Panasonic has historically bundled them with Enphase IQ microinverters in their 'AC Module' configurations, and that's still a solid pairing. If you're doing a string system, SolarEdge HD-Wave or Fronius Primo are both well-matched for high-efficiency panels like these. For whole-home backup, the Enphase IQ Battery 5P or Tesla Powerwall 3 both pair cleanly."
+    a: "If you already have EverVolt panels, they are compatible with any standard string inverter or microinverter. Panasonic has historically bundled them with Enphase IQ microinverters in their 'AC Module' configurations, and that's still a solid pairing. If you're doing a string system, SolarEdge HD-Wave or Fronius Primo are both well-matched for high-efficiency panels like these. For whole-home backup, the Enphase IQ Battery 5P or Tesla Powerwall 3 both pair cleanly."
   - q: "Is the 25-year EverVolt warranty transferable if I sell my house?"
-    a: "Yes, Panasonic's EverVolt warranty is transferable to subsequent homeowners, which adds real value if you sell before the warranty expires. Make sure your installer registers the panels with Panasonic at installation (not all do this automatically) and keep the documentation. A transferable 25-year warranty is a legitimate selling point on a home."
-  - q: "What's the realistic payback period for EverVolt panels?"
+    a: "Yes, Panasonic's EverVolt warranty is transferable to subsequent homeowners, which adds real value if you sell before the warranty expires. Panasonic says it will still honor warranties after leaving the business. Keep the registration, serial numbers and paperwork, and pass them to the buyer."
+  - q: "What was the realistic payback period for EverVolt panels?"
     a: "It depends heavily on your electricity rate, local sun hours, and whether you're comparing against a budget panel or a mid-tier Tier 1. In high-rate markets (California, Massachusetts, Hawaii), total system payback including installation typically runs 7 to 10 years. The premium you pay for EverVolt over a mid-tier alternative may take 15 to 25 years to recover through extra production alone, so the financial case strengthens when you factor in the full warranty period and plan to stay in the home."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 ---
 
-Panasonic makes really good solar panels. That's not the whole story, but it's a reasonable starting point for anyone considering options.
+**Panasonic has left the solar business.** In April 2025 it [announced it was closing its solar and battery storage line](https://www.solarpowerworldonline.com/2025/04/panasonic-quits-solar-and-energy-storage-business/). It said it will honor all warranties, including on products not yet installed. So EverVolt is no longer a sensible first choice for a new system. Any panels still for sale are leftover stock.
 
-Panasonic's EverVolt line is frequently discussed among installers and homeowners evaluating premium panel options. Buyers often want to know whether the higher cost delivers on its promises, especially after a few years of real-world use. Here's a detailed look at what matters.
+This review is for people who already own EverVolt panels, or who have been offered leftover ones. If you are starting from scratch, see our guide to the [best solar panels for home](/best-solar-panels-for-home/).
 
 ---
 
 ## What the EverVolt Actually Is (and Where Panasonic Stands Right Now)
 
-The EverVolt is Panasonic's flagship residential solar panel line. As of July 2026, the current lineup includes the EverVolt H Series (heterojunction HIT technology, or HJT) and the EverVolt Black, which is the all-black aesthetic version. Power output ranges roughly from 380W to 410W depending on the specific model and configuration. Efficiency sits between 21.2% and 22.2% on the higher-end H models, which puts them in direct competition with SunPower's Maxeon line and REC's Alpha series.
+The EverVolt was Panasonic's flagship residential solar panel line. Its last lineup included the EverVolt H Series (heterojunction HIT technology, or HJT) and the EverVolt Black, which is the all-black aesthetic version. Power output ranged roughly from 380W to 410W depending on the specific model and configuration. Efficiency sat between 21.2% and 22.2% on the higher-end H models, in the same range as SunPower's Maxeon line and REC's Alpha series.
 
-One thing you need to know upfront: Panasonic no longer manufactures solar cells themselves. They exited solar cell production in 2023 and now source cells from other manufacturers while handling module assembly and quality control. That is a real shift, because HIT (Heterojunction with Intrinsic Thin layer) technology was Panasonic's proprietary innovation, and outsourcing it raises fair questions. The panels coming out since that transition have largely maintained their efficiency ratings, and the company has leaned hard into third-party quality certification to compensate for the perception hit. If this matters to you, ask your installer which factory made the specific modules on your quote and check the datasheet for the current ratings.
+Panasonic had already stopped making the panels itself. It closed its own solar factories in the early 2020s and had another company build EverVolt panels to its design. If you are offered leftover panels, ask which factory made them and check the datasheet for the exact model.
 
 You're probably wondering: does it matter? For the warranty and long-term performance, it might. Keep reading.
 
@@ -72,15 +72,15 @@ That's not nothing. That's essentially a free year of power.
 
 ## The Warranty: Good, but Read the Fine Print
 
-The EverVolt H Series carries a 25-year product warranty and a 25-year performance warranty. That's class-leading alongside SunPower and REC Alpha. Most Tier 1 panels carry 12-year product warranties.
+The EverVolt H Series carries a 25-year product warranty and a 25-year performance warranty. That matched other premium panels such as REC Alpha. Most Tier 1 panels carry 12-year product warranties.
 
-But here's where you should slow down. A warranty is only as good as the company standing behind it. Panasonic is a massive multinational corporation, so corporate stability is not the main concern. The concern is this: Panasonic exited direct solar module sales in North America at various points and has restructured its solar business more than once. The current EverVolt products are sold through a dealer network, and warranty service goes through that channel. Before you sign anything, ask your installer directly: how are warranty claims handled, and has their Panasonic rep explained the claims process? Ask for the claims process in writing on any proposal with premium panels, because the gap between "25-year warranty" and "25-year warranty you can actually use" is real.
+But here's where you should slow down. A warranty is only as good as the company standing behind it. Panasonic is a large company and [says it will honor every EverVolt warranty](https://www.solarpowerworldonline.com/2025/04/panasonic-quits-solar-and-energy-storage-business/), with support by email. But it no longer sells panels, so a matching replacement may not exist if one fails in year 15. Ask what you would get instead: a different panel, a repair or a refund. Get the answer in writing, because the gap between "25-year warranty" and "25-year warranty you can actually use" is real.
 
 ---
 
 ## Cost and the Honest ROI Conversation
 
-EverVolt panels typically price out at $0.85 to $1.10 per watt more than mid-tier Tier 1 alternatives at the module level. On a 10 kW system, that's roughly $8,500 to $11,000 more before installation labor (which doesn't change much based on panel brand).
+When they were on sale, EverVolt panels typically priced out at $0.85 to $1.10 per watt more than mid-tier Tier 1 alternatives at the module level. On a 10 kW system, that's roughly $8,500 to $11,000 more before installation labor (which doesn't change much based on panel brand).
 
 After the federal tax credit for homeowner-installed solar panels ended for systems installed after December 31, 2025, the premium figures cited no longer reflect a reduced net cost. EnergySage's market data consistently shows premium panel buyers citing long-term performance guarantees as their primary justification, and that is a defensible position for high-electricity-use households or people in hot climates. For a household in Minnesota using 800 kWh per month and paying 14 cents per kWh, the ROI math is tighter. Pointing them toward a solid Tier 1 like Jinko Tiger Neo or Canadian Solar's HiHero series and spending the savings on a better inverter or battery backup remains a reasonable approach.
 
@@ -107,9 +107,7 @@ The lesson: your utility rate structure matters as much as the panel brand. Nobo
 
 ## What's Actually Worth Putting on Your Roof
 
-Whether EverVolt makes sense comes down to your situation, and expanding an existing system is a case worth thinking through separately. Say you installed a 7.2 kW system a few years ago and now want to add storage and another 3 kW of panels. That is a different decision from starting from scratch.
-
-For a house a homeowner plans to stay in for 20+ years, in a warm climate, with a utility that offers decent net metering, EverVolt H panels deserve serious consideration. The temperature coefficient and degradation warranty are differentiated, not just marketing copy. According to the Solar Energy Industries Association (SEIA), the average U.S. homeowner stays in a home about 13 years, which does weaken the long-term warranty argument for many buyers. But for those who know they're in it for the long haul, premium specs have real compounding value.
+For a new system, pick a panel whose maker still sells in the U.S. Leftover EverVolt panels only make sense at a real discount, with the warranty terms in writing. Expanding an existing system is a case worth thinking through separately. Say you installed a 7.2 kW system a few years ago and now want to add storage and another 3 kW of panels. That is a different decision from starting from scratch.
 
 If you are expanding an existing array, the new panels may need to match the output characteristics of the old ones, which can mean choosing a different panel than you would on a new build. Check the voltage and current specs of the existing panels against the new ones, and ask your installer whether mixing models will work with your inverter or require a separate string or microinverters. That compatibility question rarely comes up in reviews but matters a lot when you're adding onto an existing array.
 
@@ -119,6 +117,6 @@ If you are expanding an existing array, the new panels may need to match the out
 
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): Industry data on U.S. residential solar adoption, homeowner tenure statistics, and market trends
 - [EnergySage Solar Marketplace Data](https://news.energysage.com/): Consumer pricing data, installer quotes, and panel comparison data from actual residential installations
-- [Panasonic EverVolt Technical Specifications (2026)](https://us.panasonic.com/solar): Official product datasheet for EverVolt H Series efficiency, temperature coefficient, and warranty terms
+- [Solar Power World, April 2025](https://www.solarpowerworldonline.com/2025/04/panasonic-quits-solar-and-energy-storage-business/): Panasonic's exit from solar and its warranty statement
 - [NREL Photovoltaic Degradation Rates Report](https://www.nlr.gov/): National Renewable Energy Laboratory research on real-world solar panel degradation across panel types and climates
 - [Lawrence Berkeley National Laboratory "Tracking the Sun" Report](https://emp.lbl.gov/tracking-the-sun): Annual report on U.S. residential solar system pricing, equipment trends, and installer data

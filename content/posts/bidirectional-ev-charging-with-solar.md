@@ -1,7 +1,7 @@
 ---
 title: "Bidirectional EV Charging With Solar: Power Your Home Both Ways"
 date: 2026-07-14T23:27:07.095500+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 draft: false
 description: "Learn how bidirectional EV charging combined with solar panels lets you store energy, reduce grid dependency, and power your home during outages."
 image: "/img/heroes/27355835.jpg"
@@ -15,7 +15,7 @@ slug: "bidirectional-ev-charging-with-solar"
 affiliate_disclosure: true
 faqs:
   - q: "Will bidirectional charging void my EV warranty?"
-    a: "It depends entirely on the manufacturer. Ford explicitly covers bidirectional use for the F-150 Lightning. Hyundai and Kia do as well for the Ioniq 5, EV6, and GV60 on approved equipment. Most other manufacturers either haven't addressed it or have language that could be interpreted either way. Get it in writing from the dealer before you invest in equipment."
+    a: "It depends entirely on the manufacturer. Rules differ by brand, by model and by which charger you use. Some warranties allow home backup only with approved equipment. Get it in writing from the dealer before you invest in equipment."
   - q: "Can I use bidirectional charging during a grid outage?"
     a: "Yes, that's actually one of its best use cases. In V2H mode with a proper transfer switch, your car can power your home as an island when the grid is down. You'll want to work with your installer to make sure the transfer happens automatically and safely, and that your solar panels also island correctly if you want to continue charging the car during the outage."
   - q: "Does my solar inverter need to be replaced to support V2H?"
@@ -46,11 +46,11 @@ For a solar home setup, V2H is where most people end up. It's practical today.
 
 A common misconception is that any EV + any charger can handle bidirectional charging. That's completely false. Both the vehicle and the charging equipment have to support the bidirectional standard, and they have to match.
 
-Currently, the vehicles with real, deployable V2H or V2G capability (not just a "coming soon" firmware update) include the Ford F-150 Lightning, Ford Escape Plug-In Hybrid (limited), Nissan Leaf (older CHAdeMO models only, which is increasingly awkward), Hyundai Ioniq 5 and 6, Kia EV6, and the Genesis GV60. The Rivian R1T and R1S have Camp & Kitchen mode but that's V2L only. Tesla still doesn't support V2H or V2G as of this writing, despite having the most popular home battery product on the market, which is frustrating for many owners.
+Currently, the vehicles with V2H you can actually buy equipment for include the [Kia EV9 with Wallbox's Quasar 2](https://wallbox.com/en_us/quasar-2-v2h-bidirectional-ev-charger), [V2H-capable GM EVs with GM Energy equipment](https://gmenergy.gm.com/for-home/products/ev-chargers/powershift-charger), and Tesla vehicles that support [Powershare Home Backup](https://energylibrary.tesla.com/docs/Public/More/Powershare/Warranty/en-us/Powershare-Home-Backup-Warranty-USA-EN.pdf). The Ford F-150 Lightning supports it too, but [Ford ended production in December 2025](https://www.npr.org/2025/12/15/nx-s1-5645147/ford-discontinues-all-electric-f-150-lightning). Older Nissan Leafs with a CHAdeMO port can work with a few chargers, which is increasingly awkward. Many other EVs offer V2L only. Confirm the exact model year and charger pairing in writing.
 
-The charger side is equally specific. The Ford Charge Station Pro (made by Sunrun, sold through Ford dealers, around $1,310 installed) works with the F-150 Lightning. The Wallbox Quasar 2 supports CCS (the more common North American DC standard) and costs roughly $3,500 before installation. Fermata Energy's FE-15 is another CCS option aimed more at commercial installs but showing up in residential projects. SolarEdge and Enphase are both working on bidirectional integration at the inverter level, though the Enphase IQ EV Charger Bidirectional is one to watch if you're already on an Enphase system.
+The charger side is equally specific. The F-150 Lightning needs the Ford Charge Station Pro, which Ford says is [no longer available for sale](https://www.ford.com/support/how-tos/electric-vehicles/home-charging/f-150-lightning-home-power-management-frequently-asked-questions). The Wallbox Quasar 2 uses a CCS connector and launched at [$6,440 before taxes and installation](https://chargedevs.com/newswire/wallbox-opens-pre-orders-for-quasar-2-bidirectional-charger/), including the Power Recovery Unit needed for outage backup. Wallbox offers it to Kia EV9 owners and lessees. Fermata Energy's FE-15 is another CCS option aimed more at commercial installs but showing up in residential projects. SolarEdge and Enphase are both working on bidirectional integration at the inverter level, though the Enphase IQ EV Charger Bidirectional is one to watch if you're already on an Enphase system.
 
-Installation cost for a proper V2H setup runs $3,000 to $8,000 total depending on whether you need a new electrical panel, transfer switch, and how far the charger is from your panel. Costs can run higher in older homes with 100-amp services that need upgrading to 200-amp first.
+Installation is a separate cost. It depends on whether you need a new electrical panel, transfer switch, and how far the charger is from your panel. Costs can run higher in older homes with 100-amp services that need upgrading to 200-amp first.
 
 ## Pairing It With Solar: Where It Gets Interesting
 
@@ -65,8 +65,8 @@ Your panels produce excess power during the day. Instead of exporting that at a 
 | Setup | Equipment Cost | Install Cost | Total Approx. | Payback Est. | Best For |
 |---|---|---|---|---|---|
 | V2L only (no install) | $0 to $400 (adapter) | $0 | $400 | Immediate | Emergency/job site use |
-| V2H with Ford F-150 Lightning + Charge Station Pro | $1,310 charger | $500-$1,200 | $1,800-$2,500 | 2-5 years (with solar) | F-150 owners, solar homes |
-| V2H with Wallbox Quasar 2 (CCS) | $3,500 charger | $1,000-$2,500 | $4,500-$6,000 | 4-7 years (with solar) | Ioniq 5, EV6, others |
+| V2H with Ford F-150 Lightning + Charge Station Pro | Charger no longer sold by Ford | Get a quote | Get a quote | Not estimated | Lightning owners who already have the charger |
+| V2H with Wallbox Quasar 2 (CCS) | $6,440 at launch, with Power Recovery Unit | Get a quote | $6,440 plus tax and installation | Not estimated | Kia EV9 owners |
 | V2G with utility program enrollment | $4,000-$7,000 | $1,500-$3,000 | $5,500-$10,000 | 3-6 years | Areas with active V2G programs |
 | Full solar + V2H integration (new install) | $18,000-$28,000 | Included | $18,000-$28,000 | 6-10 years | New construction or full upgrades |
 
@@ -86,7 +86,7 @@ One thing that catches people: some utility tariffs have clauses about exporting
 
 A natural concern: if you cycle your EV battery as a home storage device every day, won't you wear it out faster? This is a fair concern and the answer is "somewhat, yes, but probably less than you fear."
 
-Modern lithium battery management systems are designed to handle partial state-of-charge cycling pretty well. The degradation culprit in EV batteries is primarily high temperatures, fast DC charging at high states of charge, and deep discharges. A well-designed V2H system keeps the battery operating in the 20 to 80% range, which is actually gentler on cells than a lot of regular driving charge patterns. Ford's warranty language specifically covers the Lightning's bidirectional use, which is telling.
+Modern lithium battery management systems are designed to handle partial state-of-charge cycling pretty well. The degradation culprit in EV batteries is primarily high temperatures, fast DC charging at high states of charge, and deep discharges. A well-designed V2H system keeps the battery operating in the 20 to 80% range, which is actually gentler on cells than a lot of regular driving charge patterns. Check what your own EV's battery warranty says about home backup.
 
 Precise independent degradation data comparing identical vehicles used with and without V2H over a 10-year period is not available, so no hard number can be given. The honest answer is that some additional wear over a decade is a reasonable expectation, but the amount is an educated estimate, not a study result. Automakers have said their cells are rated for this use case. Those statements are worth treating with appropriate skepticism, though they also offer some comfort.
 
@@ -97,5 +97,6 @@ If this is a major concern for your situation, a dedicated home battery (LFP che
 - [U.S. Department of Energy, Office of Energy Efficiency & Renewable Energy](https://www.energy.gov/eere/solar/homeowners-guide-going-solar): Homeowner's guide to going solar, including self-consumption and storage strategies.
 - [Solar Energy Industries Association (SEIA)](https://www.seia.org/): State-by-state interconnection data, V2G policy tracking, and residential solar market reports.
 - [Idaho National Laboratory, "Vehicle-to-Grid and Vehicle-to-Home Technology Assessment"](https://www.inl.gov/): Technical analysis of V2G/V2H hardware performance, efficiency losses, and battery impacts.
-- [Ford Motor Company, F-150 Lightning Product Documentation (2025-2026)](https://www.ford.com/trucks/f150/f150-lightning/): Official specs and warranty terms for bidirectional charging capability.
-- [Wallbox, Quasar 2 Technical Specifications](https://wallbox.com/): Installer and homeowner documentation for CCS bidirectional charger.
+- [Ford support: Lightning Home Power Management questions](https://www.ford.com/support/how-tos/electric-vehicles/home-charging/f-150-lightning-home-power-management-frequently-asked-questions): Hardware and availability.
+- [Wallbox Quasar 2](https://wallbox.com/en_us/quasar-2-v2h-bidirectional-ev-charger): Compatible vehicles and backup requirements.
+- [Charged EVs](https://chargedevs.com/newswire/wallbox-opens-pre-orders-for-quasar-2-bidirectional-charger/): Quasar 2 launch price.

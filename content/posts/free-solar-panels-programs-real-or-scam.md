@@ -42,7 +42,7 @@ This section covers what's real, what's misleading, and how to tell the differen
 
 ## What "Free Solar" Actually Means (Usually)
 
-Often, when you see "free solar panels," you're looking at a solar lease or a Power Purchase Agreement (PPA). These are real financial products from legitimate companies like Sunrun, SunPower, and Tesla Energy. Not scams. But also not free solar. Not even remotely.
+Often, when you see "free solar panels," you're looking at a solar lease or a Power Purchase Agreement (PPA). These are real financial products from legitimate companies like Sunrun and Tesla Energy. Not scams. But also not free solar. Not even remotely.
 
 Here's the actual mechanics: a solar company installs panels on your roof for nothing upfront. They own the equipment. You either pay a fixed monthly lease fee, or you buy the electricity the panels produce at a per-kilowatt-hour rate (the PPA model). Most contracts lock you in for 20 to 25 years. The company gets the federal tax credits and depreciation benefits. You get cheaper electricity. Theoretically.
 
@@ -86,7 +86,7 @@ When someone mentions a government program, ask for the program name and governm
 
 If you're seriously considering solar and want to understand the basics before talking to any contractor, grab a good DIY guide [like this one on Amazon](https://www.amazon.com/s?k=solar+installation+guide+homeowners) (the site may earn a commission). You'll be much harder to mislead once you know what a string inverter is before a salesperson opens their mouth.
 
-Energy monitors like the Sense Energy Monitor or Emporia Vue are worth considering before or alongside a solar installation. Understanding exactly where your electricity goes helps you right-size a system and catch inflated production numbers.
+Energy monitors like the Emporia Vue are worth considering before or alongside a solar installation. Understanding exactly where your electricity goes helps you right-size a system and catch inflated production numbers.
 
 If you take one thing from this, let it be this: skepticism is not cynicism. Asking hard questions before you sign a 25-year contract isn't difficult. It's responsible. The right solar installer will welcome every single question.
 

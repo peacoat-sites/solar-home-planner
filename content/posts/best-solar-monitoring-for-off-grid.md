@@ -1,7 +1,7 @@
 ---
 title: "Best Solar Monitoring Systems for Off-Grid Living"
 date: 2026-08-13T23:12:12.831920+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 draft: false
 description: "Compare top solar monitoring solutions designed for off-grid systems. Track battery health, power generation, and consumption in real time."
 image: "/img/heroes/8853509.jpg"
@@ -54,7 +54,7 @@ Here is the realistic field view, because the marketing materials for all of the
 
 **Simarine PICO** is worth mentioning for boat and RV off-grid systems specifically. It's a beautiful tank and battery monitor that handles up to four battery banks. About $249. If you're monitoring a complex liveaboard or overlander build with multiple battery banks and freshwater tanks, it fills a niche nothing else does as cleanly.
 
-<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Approximate retail price of common off-grid monitors (Aug 2026)</div><div class="sc-row"><span class="sc-label">Victron BMV-712</span><span class="sc-track"><span class="sc-bar" style="width:33%"></span></span><span class="sc-val">$109</span></div><div class="sc-row"><span class="sc-label">Victron Cerbo GX</span><span class="sc-track"><span class="sc-bar" style="width:57%"></span></span><span class="sc-val">$189</span></div><div class="sc-row"><span class="sc-label">Renogy ONE Core</span><span class="sc-track"><span class="sc-bar" style="width:45%"></span></span><span class="sc-val">$149</span></div><div class="sc-row"><span class="sc-label">Simarine PICO</span><span class="sc-track"><span class="sc-bar" style="width:76%"></span></span><span class="sc-val">$249</span></div><div class="sc-row"><span class="sc-label">Victron Color Control GX</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$329</span></div><div class="sc-src">Source: Amazon and manufacturer websites, August 2026</div></div>
+<style>.stat-chart{margin:28px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}.stat-chart .sc-title{font-weight:700;margin-bottom:12px;color:var(--heading,#1e293b)}.stat-chart .sc-row{display:flex;align-items:center;gap:10px;margin:7px 0}.stat-chart .sc-label{flex:0 0 34%;font-size:.85rem;color:var(--muted,#475569);text-align:right;overflow-wrap:anywhere}.stat-chart .sc-track{flex:1;background:var(--border,#e7e5e4);border-radius:6px;height:14px;overflow:hidden}.stat-chart .sc-bar{display:block;height:100%;background:var(--accent,#4338ca);border-radius:6px}.stat-chart .sc-val{flex:0 0 auto;font-size:.82rem;font-weight:600;color:var(--heading,#1e293b);min-width:56px}.stat-chart .sc-src{margin-top:10px;font-size:.75rem;color:var(--muted,#64748b)}@media(max-width:560px){.stat-chart .sc-label{flex-basis:42%}}</style><div class="stat-chart"><div class="sc-title">Approximate retail price of common off-grid monitors (Aug 2026)</div><div class="sc-row"><span class="sc-label">Victron BMV-712</span><span class="sc-track"><span class="sc-bar" style="width:33%"></span></span><span class="sc-val">$109</span></div><div class="sc-row"><span class="sc-label">Victron Cerbo GX</span><span class="sc-track"><span class="sc-bar" style="width:57%"></span></span><span class="sc-val">$189</span></div><div class="sc-row"><span class="sc-label">Renogy ONE Core</span><span class="sc-track"><span class="sc-bar" style="width:45%"></span></span><span class="sc-val">$149</span></div><div class="sc-row"><span class="sc-label">Simarine PICO</span><span class="sc-track"><span class="sc-bar" style="width:76%"></span></span><span class="sc-val">$249</span></div><div class="sc-src">Source: Amazon and manufacturer websites, August 2026</div></div>
 
 | Monitor | Best For | Connectivity | Cloud Access | Approx. Price |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Here is the realistic field view, because the marketing materials for all of the
 | Victron Cerbo GX | Full system hub | Ethernet, WiFi, BT | VRM (free) | ~$189 |
 | Renogy ONE Core | Renogy-only systems | WiFi + BT | Renogy app (free) | ~$149 |
 | Simarine PICO | Multi-bank marine/RV | BT, optional WiFi | Limited | ~$249 |
-| Victron Color Control GX | All-in-one with screen | Ethernet, WiFi | VRM (free) | ~$329 |
+| [Victron Ekrano GX](https://www.victronenergy.com/communication-centres/ekrano-gx) (replaces the Color Control GX) | All-in-one with screen | Ethernet, WiFi | VRM (free) | Check current price |
 
 ## What Good Monitoring Actually Tells You
 
@@ -76,7 +76,7 @@ If your off-grid property is a part-time cabin, remote rental, or seasonal resid
 
 The Victron VRM platform (free for any Cerbo GX owner) handles this well. You can set alerts for low battery SOC, high temperature, inverter faults, and more, and have them push to your phone. Remote monitoring is among the features worth prioritizing if you are away from the site for long stretches, since it lets you catch problems while there is still time to act.
 
-The honest limitation: this all requires internet connectivity at the site. WiFi via hotspot, cellular router, or satellite (Starlink has made this dramatically more accessible for remote properties). If you have zero connectivity, you're looking at local-only options like the Color Control GX with its onboard screen, or a simple data logger with SD card export. Not ideal, but workable.
+The honest limitation: this all requires internet connectivity at the site. WiFi via hotspot, cellular router, or satellite (Starlink has made this dramatically more accessible for remote properties). If you have zero connectivity, you're looking at local-only options like the Ekrano GX with its built-in touchscreen, or a simple data logger with SD card export. Not ideal, but workable.
 
 For sites with cell service, a 4G router like the GL.iNet GL-X3000 (~$129) paired with a low-data SIM plan is a common and inexpensive solution. VRM monitoring typically runs fine on 1-2 GB/month of data.
 

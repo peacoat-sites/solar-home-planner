@@ -40,7 +40,7 @@ PVWatts Version 8, the current iteration as of July 2026, models hourly solar ir
 
 What it doesn't do: [shade analysis](/shade-analysis-tool-for-solar/) from actual trees and structures on your specific property. That requires a site-specific tool like Solmetric SunEye or Aurora Solar's shade import feature. PVWatts lets you input a shading derate, but you have to calculate or estimate that separately. The steps below show how.
 
-It also doesn't model battery storage. If you're sizing a system for self-consumption with a Tesla Powerwall 3 or a Panasonic EverVolt, PVWatts gives you the generation side only.
+It also doesn't model battery storage. If you're sizing a system for self-consumption with a Tesla Powerwall 3 or an Enphase IQ Battery, PVWatts gives you the generation side only.
 
 ## The Step-by-Step Walkthrough
 
@@ -51,7 +51,7 @@ Go to pvwatts.nrel.gov. You'll see a map and an address bar. Type in your exact 
 **Step 2: System info.** This is where most people get it wrong.
 
 - *DC System Size (kW):* This is your panel array's total rated output in kilowatts under standard test conditions (STC). If you're getting quotes for a 10 kW system, enter 10. Don't confuse this with AC output.
-- *Module Type:* Choose Standard (monocrystalline or polycrystalline silicon), Premium (high-efficiency mono like Panasonic HIT or REC Alpha), or Thin Film. Most residential installs in 2026 use Standard or Premium. Choose Premium if your quote lists high-efficiency panels such as Maxeon or REC, and check the module spec sheet if you are unsure which category applies.
+- *Module Type:* Choose Standard (monocrystalline or polycrystalline silicon), Premium (high-efficiency mono like REC Alpha), or Thin Film. Most residential installs in 2026 use Standard or Premium. Choose Premium if your quote lists high-efficiency panels such as REC Alpha, and check the module spec sheet if you are unsure which category applies.
 - *Array Type:* Fixed (roof-mounted), 1-axis tracking, 2-axis tracking. Residential is almost always Fixed.
 - *System Losses (%):* Default is 14.08%. This is the composite of wiring, connections, light-induced degradation, nameplate errors, age, availability, and shading. More on this in a minute.
 - *Tilt (degrees):* Your roof pitch. A 5/12 pitch is 22.6 degrees. A 6/12 is 26.6. A 7/12 is 30.3. If you don't know yours, measure it or look at your home inspection report.

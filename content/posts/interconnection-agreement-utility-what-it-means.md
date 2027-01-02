@@ -92,7 +92,7 @@ Controversial opinion: read this thing. The whole thing. It's usually four to tw
 
 Pay specific attention to: the system size listed (confirm it matches your actual design), the interconnection point location, and any fees for application, inspection, or meter upgrades. Some utilities charge nothing; others charge $50 to $500 in application fees. It's in the agreement.
 
-If you have a home energy monitor (something like the Emporia Vue or Sense), the interconnection agreement technically governs what equipment connects to your metered service. Worth knowing if you're also planning EV charging integration. (The site may earn a commission on Amazon purchases if you [shop home energy monitors here](https://www.amazon.com/s?k=home+energy+monitor).)
+If you have a home energy monitor (something like the Emporia Vue), the interconnection agreement technically governs what equipment connects to your metered service. Worth knowing if you're also planning EV charging integration. (The site may earn a commission on Amazon purchases if you [shop home energy monitors here](https://www.amazon.com/s?k=home+energy+monitor).)
 
 ---
 

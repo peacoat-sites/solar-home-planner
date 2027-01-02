@@ -23,7 +23,7 @@ faqs:
    a: "The physical installation usually takes one to three days. Permitting, utility interconnection approval, and inspection scheduling can stretch the total timeline to six to twelve weeks from signed contract to system activation. That's the part that's frustrating, and it varies a lot by municipality."
  - q: "What happens to my solar system if I sell my house?"
    a: "Generally, a fully paid-off solar system adds to your home's value. A 2023 Zillow analysis found solar homes sold for roughly 4% more than comparable non-solar homes. If you have a solar loan, it either transfers with the house or gets paid off at closing. Leased systems are more complicated and can sometimes complicate a sale, which is one more reason ownership is generally the better fit for most households."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:54:10+00:00
 ---
 
 Picture a 2,400-square-foot house in Phoenix with two teenagers and a central AC unit running almost continuously. In August, the electric bill could easily reach $340 without anyone being wasteful. Now say the owners spend three years "looking into solar" while paying bills like that. If the yearly average were $4,000 (an example figure), they would spend $12,000 on electricity while they waited. The savings pitch rarely moves people to act, but that waiting cost often does. Add up what your own bills cost per year, and you can see what each year of delay costs you.
@@ -49,13 +49,13 @@ The [National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/) publishe
 | System Size | 8-15 kW | Most residential whole home systems |
 | Gross Cost (before incentives) | $20,000-$52,000 | At $2.50-$3.50 per watt installed |
 | Battery Units (if used) | 1-2 units | One for backup; two for daily cycling |
-| Panel Efficiency (premium tier) | 22%+ | REC Alpha Pure, Panasonic EverVolt |
+| Panel Efficiency (premium tier) | 22%+ | REC Alpha Pure, Qcells Q.TRON |
 | Roof Age Threshold for Inspection | 15+ years | Recommended before solar installation |
 | Typical Roof Lifespan | 25-30 years | Matches solar panel lifespan (25+ years) |
 
 A system designed to cover your whole home typically runs between 8 kW and 15 kW for most residential installations. At current pricing (roughly $2.50 to $3.50 per watt installed before incentives), that's a $20,000 to $52,000 gross cost. The federal 30% Residential Clean Energy Credit is no longer available for systems installed after December 31, 2025, so homeowners installing in 2026 or later receive no federal tax credit to offset this cost.
 
-On panels: the premium tier right now is pretty clearly REC Alpha Pure or Panasonic EverVolt for efficiency and warranty terms. Both push 22%+ panel efficiency. If your roof space is limited, efficiency matters a lot. If you've got a big south-facing roof with no shading, you can use slightly less efficient panels and make it up in quantity. SunPower's Maxeon line is excellent but tends to come with a price premium that's hard to justify unless space is constrained.
+On panels: REC Alpha Pure and Qcells Q.TRON are two premium options with [22% or higher efficiency](https://www.energysage.com/solar/best-solar-panels-complete-ranking/). If your roof space is limited, efficiency matters a lot. If you've got a big south-facing roof with no shading, you can use slightly less efficient panels and make it up in quantity.
 
 Battery storage is where buyers run into the most confusion, and it is also where overselling is most common.
 

@@ -23,7 +23,7 @@ faqs:
    a: "Compare your annual production totals year over year using your inverter monitoring data. A drop of more than 1.5% per year, after accounting for weather variation, is worth flagging with your installer or a third-party inspector."
  - q: "Can I slow degradation with any maintenance steps?"
    a: "You can't change the physics, but keeping panels clean, ensuring good airflow underneath, and trimming any trees causing new shade will all help you stay closer to the manufacturer's rated performance curve. The rest is panel quality and climate."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:54:10+00:00
 ---
 
 Most homeowners buying solar get handed a production estimate built around a 0.5% annual degradation rate and told not to worry about it. Real field data is a fair bit messier than that number suggests, and the difference between a good panel and a mediocre one over 25 years is worth understanding before you sign anything. Ask the installer which degradation rate the estimate assumes and whether it comes from the panel's warranty or from field data.
@@ -59,7 +59,7 @@ First, the first-year guarantee. Many warranties allow a separate, steeper drop 
 
 Second, actually enforcing a degradation warranty is difficult. To make a claim, you'd need to have your system's production independently verified under standard test conditions, which requires professional equipment and a process that's cumbersome. The Solar Energy Industries Association (SEIA) has guidance on what to look for in panel warranties, and if you read it carefully, you'll notice that the enforcement mechanism is often vague. The warranty is a signal of manufacturer confidence, not a reliable financial backstop.
 
-Buy a panel where the degradation warranty is almost irrelevant because you trust the manufacturer to still exist and perform well in 15 years. REC, Panasonic, Qcells, and SunPower (under whatever ownership entity is current) have long track records. That matters more than the exact warranty language.
+Buy a panel where the degradation warranty is almost irrelevant because you trust the manufacturer to still exist and perform well in 15 years. REC, Qcells, and Canadian Solar have long track records. That matters more than the exact warranty language.
 
 ## The Installation Variables Nobody Talks About
 

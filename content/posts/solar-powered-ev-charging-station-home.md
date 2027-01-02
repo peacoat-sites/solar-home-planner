@@ -14,7 +14,7 @@ faqs:
   - q: "How many solar panels does it take to charge an EV?"
     a: "For an average driver covering 37 miles per day, expect to add 6 to 10 panels (400W each) specifically to offset EV charging. That's 2.4 to 4 kW of additional capacity. Variables include your location, roof orientation, panel efficiency, and whether you're targeting 100% offset or just a significant reduction."
   - q: "Does solar charging work with any EV?"
-    a: "Any EV with a standard J1772 port works with a Level 2 EVSE, which is what you'd connect to a solar system at home. Teslas use a different connector natively but ship with adapters. Bidirectional charging (vehicle-to-home) is a different question: only specific vehicles (Nissan Leaf with CHAdeMO port, Ford F-150 Lightning, Hyundai Ioniq 5 and 6) currently support it with the right hardware."
+    a: "Any EV with a standard J1772 port works with a Level 2 EVSE, which is what you'd connect to a solar system at home. Teslas use a different connector natively but ship with adapters. Bidirectional charging (vehicle-to-home) is a different question: only certain vehicles (such as the Kia EV9, or a Ford F-150 Lightning, which is no longer made) support it, and only with matching hardware."
   - q: "What's the payback period for solar plus EV charging?"
     a: "It depends heavily on your electricity rate, driving miles, solar resource, and whether you qualify for any available tax credits or incentives. A rough estimate for a combined solar-plus-EV-charging system in a high-rate state like California or Massachusetts: 6 to 9 years. In a low-rate state like Louisiana or Idaho, closer to 10 to 14 years."
   - q: "Is a dedicated circuit required for an EV charger?"
@@ -23,7 +23,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:51:53+00:00
 ---
 You bought an EV and a solar array in the same year, feeling pretty clever about the whole thing. Then your installer hands you a commissioning report showing your panels produce most of their power between 10 a.m. and 3 p.m., and your car sits in the garage charging overnight. You're buying grid electricity at peak rates to move electrons into a vehicle you bought specifically to stop paying for fuel. That's the gap most solar-plus-EV articles skip right past, and it's the gap this piece closes.
 
@@ -71,7 +71,7 @@ Look specifically for:
 
 For a [solar-compatible Level 2 EVSE with adjustable amperage](https://www.amazon.com/s?k=solar+compatible+level+2+EV+charger+adjustable+amperage&tag=contentportfo-20), Amazon carries several options worth comparing. (The site may earn a commission on purchases.)
 
-Pair the charger with a [whole-home energy monitor](https://www.amazon.com/s?k=whole+home+energy+monitor+solar+EV&tag=contentportfo-20) like the Emporia Vue or Sense Energy. These install at your panel and give you real-time visibility into production, consumption, and EV charging draw simultaneously. (The site may earn a commission on purchases.) You can't optimize what you can't measure.
+Pair the charger with a [whole-home energy monitor](https://www.amazon.com/s?k=whole+home+energy+monitor+solar+EV&tag=contentportfo-20) like the Emporia Vue. It installs at your panel and gives you real-time visibility into production, consumption, and EV charging draw simultaneously. (The site may earn a commission on purchases.) You can't optimize what you can't measure.
 
 ## Battery Storage: When You Actually Need It
 

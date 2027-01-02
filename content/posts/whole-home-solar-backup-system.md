@@ -23,7 +23,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 ---
 Your neighbor's lights are on. Yours aren't. You've got a solar array on your roof, the sun came up six hours ago, and you're still sitting in the dark during a grid outage. This is the part the sales brochure skips: standard grid-tied solar shuts off automatically when the utility grid goes down. It's a safety requirement, not a bug, and it catches homeowners completely off guard. A whole home solar backup system is the fix, but it's not just "add a battery." The components, sizing, and integration decisions matter enormously, and getting them wrong is expensive.
 
@@ -95,11 +95,11 @@ HOA approval is a separate issue. Most states have solar access laws that limit 
 
 ## Equipment Comparison: What to Actually Consider
 
-| Feature | Enphase IQ Battery 5P | Tesla Powerwall 3 | Generac PWRcell | Outback Radian |
+| Feature | Enphase IQ Battery 5P | Tesla Powerwall 3 | Generac PWRcell 2 | Outback Radian |
 |---|---|---|---|---|
-| Usable Capacity | 5 kWh (stackable) | 13.5 kWh | 9-18 kWh (modular) | Depends on battery bank |
-| Continuous Output | 3.84 kW per unit | 11.5 kW | 9 kW | Configurable |
-| Chemistry | LFP | NMC (Powerwall 2) / LFP (PW3) | LFP | Varies |
+| Usable Capacity | 5 kWh (stackable) | 13.5 kWh | [9-36 kWh](https://www.generac.com/globalassets/residential/dealers--installers/generac-installer-programs/solar--battery-installer-support/pwrcell2_specsheet.pdf) (modular) | Depends on battery bank |
+| Continuous Output | 3.84 kW per unit | 11.5 kW | 5.2-11.5 kW | Configurable |
+| Chemistry | LFP | LFP | NMC | Varies |
 | Whole Home Backup | Yes (with enough units) | Yes | Yes | Yes |
 | Outdoor Rated | Yes | Yes | Yes | Some models |
 | Best For | Existing Enphase systems, modular builds | New builds, large loads | Flexible sizing | Off-grid or hybrid |

@@ -33,7 +33,7 @@ Transferring a solar lease is one of the most misunderstood parts of selling a s
 
 ## What a Solar Lease Actually Is (And Why It Complicates a Sale)
 
-When you leased your solar panels, you didn't buy the equipment. A [solar financing company](/solar-agreement-types-ppa-vs-loan-vs-lease/), often names like Sunrun, SunPower, or Tesla Energy, owns those panels. They sit on your roof, but they're not yours. Your lease is a contract, typically 20 to 25 years long, that requires you to either pay a monthly fee or let the company sell electricity back to you at a set rate.
+When you leased your solar panels, you didn't buy the equipment. A [solar financing company](/solar-agreement-types-ppa-vs-loan-vs-lease/), often names like Sunrun, SunStrong (for older SunPower leases), or Tesla Energy, owns those panels. They sit on your roof, but they're not yours. Your lease is a contract, typically 20 to 25 years long, that requires you to either pay a monthly fee or let the company sell electricity back to you at a set rate.
 
 That contract doesn't disappear when you sell your house. The panels are attached to the property, which means the lease obligation has to be resolved at closing. You have three basic options: transfer the lease to the buyer, buy out the lease before selling, or have the panels removed. Most sellers go the transfer route, but it's rarely as simple as signing a form.
 

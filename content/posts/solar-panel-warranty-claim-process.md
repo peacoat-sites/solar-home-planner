@@ -23,7 +23,7 @@ faqs:
    a: "No. Performance warranties cover panel degradation relative to their rated output under standard test conditions, not actual production losses due to cloud cover, shade, or seasonal sun angle changes. You'd need to commission an independent performance test that isolates panel-level degradation."
  - q: "My panels are underperforming but I'm not sure if it's a warranty issue. What should I do first?"
    a: "Download 12 months of production data from your monitoring system and compare it to the system's original production estimate (this should be in your installation contract as a first-year kWh projection). Also check for shading changes, soiling, and inverter error codes before calling the manufacturer. A lot of 'underperformance' turns out to be a dirty panel or a tripped breaker."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:54:10+00:00
 ---
 
 Picture a hypothetical case. A Hanwha Q CELLS panel cracks along the back sheet with no storm and no impact, just a hot Arizona summer. The panel is four years old, well within the 12-year product warranty. The owner has the original purchase invoice, the installation records, a timestamped photo from the day the crack appeared, and the installer's business card. It should be a clean claim. Instead, the warranty department keeps asking for documents that were already sent, then says the crack is "physical damage" (excluded) rather than a manufacturing defect. This is a common way claims stall. The fix is to know what the warranty entitles you to and to answer with specific language from the warranty document itself, quoting the defect definitions and the exclusion the manufacturer cites.
@@ -41,7 +41,7 @@ That experience is pretty representative of how solar panel warranty claims actu
 
 Most residential panels come with two separate warranties, and conflating them is the first mistake most homeowners make.
 
-The **product warranty** (also called the materials or equipment warranty) covers physical defects in the panel itself: delamination, cracked back sheets, cell corrosion, frame separation, junction box failures. Hanwha Q CELLS currently offers 12 years on most of their residential line. SunPower's Maxeon panels carry 25 years on the product side. LG, before they exited the solar business, was at 25 years too. Most other tier-one brands sit between 10 and 15 years.
+The **product warranty** (also called the materials or equipment warranty) covers physical defects in the panel itself: delamination, cracked back sheets, cell corrosion, frame separation, junction box failures. Hanwha Q CELLS currently offers 12 years on most of their residential line. REC covers 20 years, or 25 when a certified installer registers the system. Most other tier-one brands sit between 10 and 15 years.
 
 The **performance warranty** is different. It guarantees the panel will produce at least a specified percentage of its rated output over time, typically 80 to 87 percent at the 25-year mark. If your panels are measurably underproducing relative to that curve, you have a legitimate performance claim. These are harder to prove because you have to account for shading, soiling, inverter losses, and seasonal variation before you can isolate genuine panel degradation.
 
@@ -73,7 +73,7 @@ Once you've identified a potential defect, here's what a methodical claim proces
 
 **Expect a site visit request.** Most manufacturers will want an authorized technician to inspect the panel before approving a claim. This might be your original installer, a manufacturer-designated service provider, or in some cases a third-party inspector they hire. You're generally not paying for this, but confirm that in writing before scheduling.
 
-**Be specific about what you're requesting.** A replacement panel? A prorated refund? Reimbursement for the labor to replace it? Labor coverage varies significantly by manufacturer, and it's often negotiated. SunPower and REC Group tend to be better about including labor costs in claims. Others will replace the panel and leave you to find someone to install it.
+**Be specific about what you're requesting.** A replacement panel? A prorated refund? Reimbursement for the labor to replace it? Labor coverage varies significantly by manufacturer, and it's often negotiated. REC includes labor coverage when a certified installer registers the system. Others will replace the panel and leave you to find someone to install it.
 
 If the claim is denied and you believe it shouldn't be, request the denial in writing with the specific exclusion clause the manufacturer is citing. Then respond point by point, quoting the warranty language and attaching evidence that the damage is a defect rather than outside physical damage. A written, specific rebuttal is much harder to brush aside than a phone call.
 
@@ -85,7 +85,7 @@ Installers who don't register your panels with the manufacturer. Some warranties
 
 Panels installed without a permit. If your system didn't go through the building department and get a final inspection, a manufacturer can argue the installation was improper. That's a real exclusion in most warranty documents. Permitted work is documented, inspected, and defensible.
 
-No-name or overly discounted panels from an installer who's pushing you toward something other than the top tier brands. According to [EnergySage's market data](https://news.energysage.com/), the most commonly installed brands in U.S. residential projects are Q CELLS, REC, Canadian Solar, SunPower, and Jinko. Their warranty support infrastructure exists and functions. Some lower-tier manufacturers have warranty terms on paper that they can't actually support because they don't have U.S.-based service operations.
+No-name or overly discounted panels from an installer who's pushing you toward something other than the top tier brands. According to [EnergySage's market data](https://news.energysage.com/), commonly quoted brands in U.S. residential projects include Q CELLS, REC, and Canadian Solar. Ask any maker who handles claims in the U.S. If your panels are an older SunPower, LG or Panasonic model, those companies have left the market or changed hands, so start with our [SunPower and Maxeon guide](/sunpower-solar-panels-review/) or the maker's warranty contact. Some lower-tier manufacturers have warranty terms on paper that they can't actually support because they don't have U.S.-based service operations.
 
 ---
 

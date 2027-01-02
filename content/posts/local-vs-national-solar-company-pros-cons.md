@@ -23,7 +23,7 @@ faqs:
    a: "Focus less on the headline number and more on who's backing it. A 25-year workmanship warranty from a company founded in 2022 with no track record is worth less than a 10-year warranty from a company that's been servicing systems since 2008. Ask for customer references from installs that are at least five years old."
  - q: "What's the single most important thing to check before signing with any solar company?"
    a: "Pull their license number from your state contractor licensing board and verify it's current, in good standing, and covers electrical work. It takes about five minutes. Also check for any complaints or disciplinary actions on the record, and ask for proof of liability insurance and workers' compensation coverage. Many buyers skip this step on a five-figure purchase, and it is one of the cheapest ways to screen out a bad installer."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:54:10+00:00
 ---
 
 You've probably already gotten a few quotes. Maybe one came from a slick national brand you've seen advertised during football games, and another from a local company someone in your neighborhood used last year. The prices are different. The pitches are different. And now you're sitting there wondering which one you can actually trust with a $25,000 decision that's going to live on your roof for the next 25 years.
@@ -34,7 +34,7 @@ Neither national nor local installers are categorically better. The failure mode
 
 ## What National Companies Actually Get Right
 
-Scale is real. Companies like Sunrun, SunPower (now operating under new ownership after its 2024 bankruptcy restructuring), and Enphase-affiliated installers have standardized training programs, procurement relationships that drive down equipment costs, and customer service infrastructure that a two-person local shop simply can't replicate. If you need someone to pick up the phone at 9pm because your monitoring app is showing zero production, a national company is more likely to have that staffed.
+Scale is real. Companies like Sunrun, SunPower Inc. (a [separate company](https://www.energysage.com/solar/sunpower-is-bankrupt-what-now/) that took over the name after the original went bankrupt in 2024), and Enphase-affiliated installers have standardized training programs, procurement relationships that drive down equipment costs, and customer service infrastructure that a two-person local shop simply can't replicate. If you need someone to pick up the phone at 9pm because your monitoring app is showing zero production, a national company is more likely to have that staffed.
 
 They're also faster at permitting in markets where they've already built relationships with local utilities and AHJs (authorities having jurisdiction). National installers with a high volume of submissions in a given market may pull permits in 10 days, while a local company doing their 40th install in that jurisdiction might take three weeks.
 
@@ -62,7 +62,7 @@ Local installers typically do their own installs. The owner of a 10-person shop 
 
 Local installers may catch issues national reps miss: a roof that needs reinforcement before racking installation, a shading issue from a neighbor's tree that would reduce production, or a main panel that needs a breaker space before interconnect. Missing a roof reinforcement issue can lead to a failed final inspection and a delay.
 
-Local companies also tend to use better equipment per dollar. They're not locked into a preferred vendor relationship the way national installers often are. A good local shop will put REC, Panasonic, or Q CELLS modules on your roof because those are the right modules for your situation, not because corporate negotiated a volume deal on a tier-two brand.
+Local companies also tend to use better equipment per dollar. They're not locked into a preferred vendor relationship the way national installers often are. A good local shop will put REC, Canadian Solar, or Q CELLS modules on your roof because those are the right modules for your situation, not because corporate negotiated a volume deal on a tier-two brand.
 
 ## The Question Nobody Asks About Warranties
 

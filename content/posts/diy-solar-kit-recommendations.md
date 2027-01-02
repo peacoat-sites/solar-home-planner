@@ -23,7 +23,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 ---
 For example, suppose two neighbors on the same street have similar roofs and both want solar. The one who researches the kit and learns what the installation involves before buying is usually better placed to avoid costly surprises.
 
@@ -63,32 +63,32 @@ Also factor in whether you're planning to add an EV or go fully electric with ap
 | --- | --- | --- | --- | --- |
 | Renogy (4-8kW) | $1.20-$1.60 | Straightforward roofs, full grid-tied | Tier 1 panels, clear manuals, good support | String inverter less ideal for shading |
 | Grape Solar | Comparable to Renogy | Budget-conscious buyers | Local Home Depot returns | Sparse racking documentation |
-| EcoFlow PowerStream | Higher per-watt | Offset/balcony systems | Plug-in simplicity | Not a full grid-tied solution |
+| EcoFlow STREAM | Higher per-watt | Offset/balcony systems | Plug-in simplicity | Only allowed in some states; not a full home system |
 | Goal Zero / Bluetti | Higher per-watt | Portable or supplemental storage | Portability and flexibility | Not a full home solar solution |
-| CivicSolar / Wholesale Solar | Variable (component-based) | Experienced DIYers, custom builds | Professional-grade equipment, better selection | Requires system design knowledge |
+| Unbound Solar (formerly Wholesale Solar) | Variable (component-based) | Experienced DIYers, custom builds | Professional-grade equipment, better selection | Requires system design knowledge |
 | Contractor Install (reference) | $2.50-$3.50 | Turn-key installation | No design work required | Higher cost than DIY |
 
 These are real products, not hypotheticals. They are compared here on what actually matters for DIY success: component quality, documentation clarity, customer support, and how well the included racking handles field conditions.
 
 **Renogy Solar Kit (4kW-8kW range)**
 
-Renogy is the most widely sold DIY solar brand in the US for a reason. Their kits use Tier 1 panels and come with readable installation manuals. The 400W monocrystalline panels are efficient and widely available for replacement if needed 15 years from now. Their string inverter kits work well for straightforward roof layouts; their microinverter bundles (usually Enphase IQ7 or IQ8 series) are worth the extra cost if you have any shading or a complex multi-plane roof. Budget: $1.20 to $1.60 per watt for the kit alone before installation labor and balance-of-system costs.
+Renogy is the most widely sold DIY solar brand in the US for a reason. Their kits use Tier 1 panels and come with readable installation manuals. The 400W monocrystalline panels are efficient and widely available for replacement if needed 15 years from now. Their string inverter kits work well for straightforward roof layouts; their microinverter bundles (check that the quote lists current Enphase IQ8 units, not older IQ7 ones) are worth the extra cost if you have any shading or a complex multi-plane roof. Budget: $1.20 to $1.60 per watt for the kit alone before installation labor and balance-of-system costs.
 
 **Grape Solar**
 
 Sold through Home Depot, which matters for some buyers because you can return components locally if something arrives damaged. Component quality is solid. The main weakness: racking documentation can be sparse. If you're new to roof mounting, pair this with third-party installation guides.
 
-**EcoFlow PowerStream + Panel Bundles**
+**EcoFlow STREAM plug-in systems**
 
-These are oriented toward smaller off-grid or balcony systems rather than full grid-tied residential. If you're trying to offset a portion of usage without a full interconnection, EcoFlow's plug-in systems are legitimate. Just understand they're not a replacement for a full grid-tied system.
+These are oriented toward smaller off-grid or balcony systems rather than full grid-tied residential. EcoFlow's plug-in line for the U.S. is called STREAM. At launch, [Utah was the only state where it was sold](https://solarbuildermag.com/news/ecoflow-stream-now-available-in-utah-along-with-new-smart-meter/), so check your state's rules and EcoFlow's current list before you buy. Also understand they're not a replacement for a full grid-tied system.
 
 **Goal Zero and Bluetti bundles**
 
 Same as EcoFlow. Great for portable power or supplemental battery storage. Not a full home solar solution.
 
-**CivicSolar and Wholesale Solar (now part of IronRidge)**
+**Unbound Solar (formerly Wholesale Solar)**
 
-These suppliers sell professional-grade equipment to licensed contractors but will also sell to homeowners in most states. If you want to build your own kit from components rather than buying a boxed bundle, this is how contractors actually buy. You get better component selection and often better pricing, but you need to know what you're doing.
+Wholesale Solar [changed its name to Unbound Solar in 2020](https://unboundsolar.com/press-releases/name-change-unbound-solar). It sells kits and components to homeowners as well as installers. If you want to build your own kit from components rather than buying a boxed bundle, this is the kind of supplier to use. You get more component choice, but you need to know what you're doing.
 
 For a full grid-tied system, stick with Renogy kits or build your own from a wholesale supplier. EnergySage's market data consistently shows that DIY solar averages $1.00 to $2.00 per watt installed versus $2.50 to $3.50 per watt for contractor installs, so the savings are real even when you factor in permit fees and supplemental materials.
 
@@ -123,10 +123,10 @@ The practical guidance: if your roof is simple and unshaded, get a string invert
 | Kit/Brand | Best For | Inverter Type | Est. Cost/Watt (Kit Only) | Documentation Quality |
 |---|---|---|---|---|
 | Renogy 6kW String Kit | Simple unshaded roofs | String (Growatt) | $1.20-$1.45 | Good |
-| Renogy 6kW Microinverter Kit | Shaded or complex roofs | Enphase IQ7 | $1.50-$1.70 | Good |
+| Renogy 6kW Microinverter Kit | Shaded or complex roofs | Enphase (confirm it is IQ8) | $1.50-$1.70 | Good |
 | Grape Solar (via Home Depot) | Easy local returns, simple installs | String | $1.30-$1.60 | Fair |
-| Wholesale build (CivicSolar) | Experienced DIYers | Your choice | $0.90-$1.20 | Self-guided |
-| EcoFlow PowerStream | Partial offset, no interconnection | Microinverter | $1.80-$2.50 | Good |
+| Component build (Unbound Solar) | Experienced DIYers | Your choice | $0.90-$1.20 | Self-guided |
+| EcoFlow STREAM | Partial offset, where state rules allow | Microinverter | Check current price | Good |
 
 Note: These are kit costs only. Add $0.30 to $0.70 per watt for racking, wiring, conduit, breakers, monitoring, and permit fees if not included.
 

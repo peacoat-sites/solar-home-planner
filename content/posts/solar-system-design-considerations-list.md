@@ -1,7 +1,7 @@
 ---
 title: "Solar System Design: 8 Key Considerations for Your Home"
 date: 2026-07-20T23:32:56.686407+00:00
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:54:10+00:00
 draft: false
 description: "Plan your solar installation wisely. Learn the critical design factors that impact efficiency, cost, and long-term performance of residential solar systems."
 image: "/img/heroes/9875683.jpg"
@@ -87,7 +87,7 @@ HOA restrictions affect a significant portion of neighborhoods. 26 states curren
 
 Panel brand matters less than most people think, and inverter architecture matters more.
 
-Most Tier 1 panels (REC, Panasonic, Q CELLS, Jinko Solar) will perform within a few percentage points of each other over 25 years. The differences in degradation rate between a 370W Q CELLS and a 380W REC Alpha are real but small, maybe 2-3% lifetime production difference. Where it actually matters is the warranty: specifically, whether the company will still exist in 15 years to honor it. SunPower reorganized in 2024 and its warranty situation got complicated for existing customers. That history is worth keeping in mind when you're evaluating newer brands making big claims.
+Most Tier 1 panels (REC, Q CELLS, Jinko Solar) will perform within a few percentage points of each other over 25 years. The differences in degradation rate between a 370W Q CELLS and a 380W REC Alpha are real but small, maybe 2-3% lifetime production difference. Where it actually matters is the warranty: specifically, whether the company will still exist in 15 years to honor it. SunPower [went bankrupt in 2024](https://www.energysage.com/solar/sunpower-is-bankrupt-what-now/) and its warranty situation got complicated for existing customers. That history is worth keeping in mind when you're evaluating newer brands making big claims.
 
 Inverters deserve extra attention. A string inverter failure on a 10kW system kills all production until it's replaced; a microinverter failure on one panel costs you one panel's worth. Enphase has built a strong monitoring platform and their IQ8 series are solid. SolarEdge had some reliability issues with earlier generations of their HD-Wave inverters, though the current models have improved. Either will outperform a cheap no-name string inverter from a contractor looking to pad margin.
 

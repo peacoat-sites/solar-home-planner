@@ -2,9 +2,9 @@
 title: "About Solar Home Planner"
 hide_title: true
 date: 2026-05-18
-lastmod: 2026-12-18
+lastmod: 2027-01-01
 draft: false
-description: "What Solar Home Planner covers, who writes it and how articles are produced."
+description: "What Solar Home Planner covers, who runs it and how articles are produced."
 layout: "about-page"
 ---
 
@@ -12,7 +12,11 @@ layout: "about-page"
 
 Solar Home Planner follows a residential solar project from first quote to a working system: sizing, equipment, batteries, permits and payback.
 
-## Who writes here
+## Who runs this site
+
+Solar Home Planner is owned and run by Stephen Brenish, who is responsible for everything published here: choosing topics, the tools and data pages, the editorial process, and fixing errors readers report. Articles are not reviewed by a licensed electrician or solar installer, so treat them as background reading before you get quotes.
+
+## Who writes here
 
 Every article is published under one byline, the Solar Home Planner Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
@@ -26,7 +30,7 @@ Solar and battery systems involve high-voltage wiring and a connection to the gr
 
 ## Affiliate disclosure
 
-Some links on this site are affiliate links, including Amazon links. If you buy through them we may earn a commission at no extra cost to you.
+This site does not currently carry affiliate links. If that changes, we will say so here and next to the links.
 
 ## Contact
 

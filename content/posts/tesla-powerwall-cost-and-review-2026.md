@@ -23,7 +23,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 ---
 The Tesla Powerwall 3 starts at $9,200 before installation. That number gets quoted constantly. What rarely gets mentioned is that by the time a licensed electrician pulls the permit, runs conduit, installs a new load center or gateway, and the utility signs off on interconnection, you're realistically looking at $12,000 to $16,000 for a single unit in most U.S. markets. Sometimes more. Installation costs can reach $18,500 in high-cost markets like California for a single Powerwall 3 with a modest panel system attached, even when the installer is pricing fairly.
 
@@ -83,7 +83,7 @@ The Powerwall 3 isn't alone anymore.
 
 **FranklinWH aPower 2:** The [FranklinWH aPower 2](https://www.franklinwh.com/products/apower2-home-battery-backup) is listed at 15 kWh and 10 kW continuous, with a 15-year warranty capped at 60 MWh of throughput. That is a longer term than many rivals offer. It is worth a quote if Tesla's installer network is thin in your area.
 
-**Generac PWRcell:** Modular cabinet, 9 to 18 kWh depending on configuration, pairs with Generac's PWRgenerator for hybrid setups. If you're rural with long outages and already own a Generac generator, this ecosystem makes sense. Otherwise, the Powerwall 3 edges it out.
+**Generac PWRcell 2:** Modular cabinets, [9 to 36 kWh](https://www.generac.com/globalassets/residential/dealers--installers/generac-installer-programs/solar--battery-installer-support/pwrcell2_specsheet.pdf) depending on configuration, and it works with Generac standby generators. If you're rural with long outages and already own a Generac generator, this ecosystem makes sense. Otherwise, the Powerwall 3 edges it out.
 
 **SolarEdge Home Battery:** Tight integration with SolarEdge inverters. If you already have SolarEdge solar, price this out. Otherwise, not a top pick.
 

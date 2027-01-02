@@ -78,7 +78,7 @@ Here's a breakdown of what you're actually looking at:
 | General Contractor License | Individual/Company | Varies by state | Varies | Legal authority to manage construction |
 | Manufacturer Certification | Individual | Usually none | Often online only | Trained on that brand's product |
 
-Manufacturer certifications like being a "SunPower Dealer" or "Enphase Platinum Installer" are marketing relationships as much as technical credentials. Sales volume often comes with the deal. They're not meaningless, but they're not independent third-party verification of competence.
+Manufacturer certifications like being an "Enphase Platinum Installer" are marketing relationships as much as technical credentials. Sales volume often comes with the deal. They're not meaningless, but they're not independent third-party verification of competence.
 
 ## Red Flags That Should Make You Walk Away
 
@@ -104,7 +104,7 @@ Ask for three references from jobs completed in the last 12 months and actually 
 
 Get the permit pulled under the contractor's license, not a separate permit-pulling service they hired. This is your assurance that a licensed professional takes legal responsibility for meeting local code.
 
-Consider adding a [home energy monitor](https://www.amazon.com/s?k=home+energy+monitor&tag=contentportfo-20) to your system after installation. Devices like the Emporia Vue or Sense track actual production and consumption in real time, which is the only way to catch chronic underperformance early. *(This site may earn a commission on qualifying purchases.)*
+Consider adding a [home energy monitor](https://www.amazon.com/s?k=home+energy+monitor&tag=contentportfo-20) to your system after installation. Devices like the Emporia Vue track actual production and consumption in real time, which is the only way to catch chronic underperformance early. *(This site may earn a commission on qualifying purchases.)*
 
 If you're thinking about battery storage or EV charging down the road, ask whether the company's certified staff also holds NABCEP's Battery Storage credential or has experience with Level 2 EVSE installation. These are different skill sets. A great PV installer isn't automatically qualified to size and configure a battery system.
 

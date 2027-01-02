@@ -12,7 +12,7 @@ author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-long-does-solar-battery-last-during-outage"
 affiliate_disclosure: true
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:54:10+00:00
 ---
 
 The question "how long does a solar battery last during an outage" is actually two questions hiding inside one. How big is your battery? And what are you running on it?
@@ -68,13 +68,13 @@ For most three-bedroom homes, that lands somewhere between 8 and 15 kWh per day.
 
 One caveat: if EV charging is included in your critical loads panel, this explodes the load calculation. A Level 2 charger pulls 7-10 kW. Most installations correctly leave EV charging off backup circuits, but it can be accidentally included.
 
-A good home energy monitor (something like the Sense Energy Monitor or an Emporia Vue) is worth the $150-300 investment before you size your battery, because it shows your real consumption patterns, not guesses. (The site may earn a commission on purchases through affiliate links.)
+A good home energy monitor (something like an Emporia Vue) is worth the $150-300 investment before you size your battery, because it shows your real consumption patterns, not guesses. (The site may earn a commission on purchases through affiliate links.)
 
 ## When one battery isn't enough and nobody will tell you that
 
 This is where installers go quiet because it costs them a sale. If you live somewhere with realistic risk of multi-day or multi-week outages (coastal hurricane zones, rural areas with aging infrastructure, anywhere that sees regular ice storms), one 13.5 kWh battery paired with modest solar isn't a resilience solution. It's a short-term bridge.
 
-Real resilience, where you're actually comfortable and not rationing power on day four, requires stacked batteries (2-3 units minimum), a larger capacity system like the Enphase IQ Battery 10T (10.08 kWh per unit, designed to stack), or supplemental backup like a propane generator for the heavy loads.
+Real resilience, where you're actually comfortable and not rationing power on day four, requires stacked batteries (2-3 units minimum), a larger capacity system like the Enphase [IQ Battery 10C](https://enphase.com/store/storage/gen4/iq-battery-10c) (10 kWh per unit, designed to stack), or supplemental backup like a propane generator for the heavy loads.
 
 The marketing around residential batteries often implies independence that a single battery doesn't deliver. Some product pages claim "power your home through any outage" without mentioning the 12-hour math.
 

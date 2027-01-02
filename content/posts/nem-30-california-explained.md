@@ -23,7 +23,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 ---
 You got your solar quote in early 2023, felt pretty good about the numbers, and then your installer mentioned something about "NEM 3.0" in passing, like it was a footnote. Six months later you're reading your neighbor's utility bill and wondering why their solar system seems to be performing so differently from yours, even though you bought similar setups. That's NEM 3.0 doing its thing, and if nobody has sat down and explained it to you plainly, that's a real problem, because it changes the math on residential solar in California more than anything in the last decade.
 
@@ -55,7 +55,7 @@ The logic is straightforward: if midday export rates are near worthless, you don
 
 The National Renewable Energy Laboratory has published analysis showing that solar-plus-storage systems will generally outperform solar-only systems under avoided-cost-style net metering structures, which is precisely what NEM 3.0 creates. The pairing isn't marketing hype, it's the intended design of the new tariff.
 
-For sizing purposes, most NEM 3.0 analysis suggests pairing each 5 to 6 kW of solar capacity with roughly 10 kWh of usable battery storage as a starting point. A 10 kW system would ideally be paired with something like a Tesla Powerwall 3 (13.5 kWh usable), two LG RESU16H units, or a FranklinWH aPower 2. Battery technology moves fast, so don't let a contractor lock you into hardware decisions without showing you current specs and pricing.
+For sizing purposes, most NEM 3.0 analysis suggests pairing each 5 to 6 kW of solar capacity with roughly 10 kWh of usable battery storage as a starting point. A 10 kW system would ideally be paired with something like a Tesla Powerwall 3 (13.5 kWh usable), an Enphase IQ Battery 10C (10 kWh usable), or a FranklinWH aPower 2. Battery technology moves fast, so don't let a contractor lock you into hardware decisions without showing you current specs and pricing.
 
 If you're sizing a new system from scratch, a home energy monitor can be invaluable for understanding your real consumption patterns before you commit to equipment. The [Emporia Vue 2](https://www.amazon.com/s?k=emporia+vue+home+energy+monitor&tag=contentportfo-20) is well-regarded, gives you circuit-level data, and costs under $100. (This site may earn a commission on purchases through this link.)
 
@@ -94,7 +94,7 @@ Here's a practical process for making a smart decision under NEM 3.0:
 
 **Step 3: Size for self-consumption, not production.** Under NEM 2.0, oversizing your system was fine because you'd export the surplus at retail rates. Under NEM 3.0, every excess kilowatt-hour you send to the grid at 5 cents is a missed opportunity. Right-size your system to cover your consumption with modest battery backup, not to maximize generation.
 
-**Step 4: Get multiple battery quotes and don't let one brand dominate the conversation.** Powerwall is excellent but it's not the only option. Compare FranklinWH, Enphase IQ, SolarEdge, and LG RESU on usable capacity, warranty terms, and round-trip efficiency. These specs matter more under NEM 3.0 because your battery earns its keep every single day.
+**Step 4: Get multiple battery quotes and don't let one brand dominate the conversation.** Powerwall is excellent but it's not the only option. Compare FranklinWH, Enphase IQ, and SolarEdge on usable capacity, warranty terms, and round-trip efficiency. These specs matter more under NEM 3.0 because your battery earns its keep every single day.
 
 **Step 5: Check your interconnection application status carefully.** If you applied before April 14, 2023 and your project stalled, confirm in writing with your utility whether you're still grandfathered. Some homeowners in limbo have had to fight for their NEM 2.0 status. Get documentation.
 

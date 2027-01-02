@@ -1,7 +1,7 @@
 ---
 title: "Solar for Tiny Homes: Energy Independence Under 1000 sq ft"
 date: 2026-08-15T22:46:04.916870+00:00
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:54:10+00:00
 draft: false
 description: "Learn how solar panels work for small houses, including system sizing, costs, and whether solar makes sense for your compact home."
 image: "/img/heroes/6628274.jpg"
@@ -46,7 +46,7 @@ Here's the constraint that bites small homeowners hardest. You might have only 4
 
 A standard 400-watt panel runs about 22 square feet. Six panels need roughly 132 square feet. That's workable. But if you need eight panels and only have 160 square feet, you're suddenly in a conversation about high-efficiency panels.
 
-Panels like the Maxeon 6 (430W, ~$480/panel retail) or LG's NEON R line before LG exited the U.S. market pack more watts per square foot. Currently, Maxeon and [REC Alpha](/rec-alpha-solar-panel-review/) panels are the two options worth serious consideration for constrained roofs. You'll pay a 20 to 30% premium over standard Tier 1 panels, but the math can work out if roof space is truly your bottleneck. If it's not, save the money.
+High-efficiency panels pack more watts per square foot. [REC Alpha](/rec-alpha-solar-panel-review/) is one worth serious consideration for a constrained roof, and EnergySage's [2026 panel ranking](https://www.energysage.com/solar/best-solar-panels-complete-ranking/) lists others above 22%. Older articles often name Maxeon and LG, but LG left the solar business and Maxeon is restructuring. You'll pay a 20 to 30% premium over standard Tier 1 panels, but the math can work out if roof space is truly your bottleneck. If it's not, save the money.
 
 When counting usable roof space, measure twice. For example, estimating usable area from the ground using Google Earth can produce errors of 40 square feet or more when a dormer throws a shadow that isn't immediately visible. Use a tool like PVWatts or Aurora Solar for a sanity check, but nothing beats actually getting up there.
 

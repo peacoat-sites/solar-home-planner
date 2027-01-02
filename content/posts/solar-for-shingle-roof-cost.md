@@ -43,7 +43,7 @@ You might be wondering: why such a wide range? A few factors swing it hard.
 
 Roof pitch matters more than most people realize. A steeper pitch slows installers down, increases the number of safety setups required, and sometimes requires specialized mounting hardware. Labor on a 12/12 pitch can run 20-30% more than on a gentle 4/12. Bids on identical system sizes can differ by $3,000 based on roof angle alone.
 
-Panel brand is another variable people underestimate. There's a real difference between a system built around **SunPower Maxeon or REC Alpha panels** (premium efficiency, often $0.30-$0.50/watt more) versus mid-tier panels like **Jinko Solar or LONGi**, which are solid workhorses and where most homeowners' money is well spent. Unless there is severe shading or very limited roof space that makes maximum watts per square foot necessary, the premium efficiency panels rarely pencil out over the payback period.
+Panel brand is another variable people underestimate. There's a real difference between a system built around **REC Alpha panels** (premium efficiency, often $0.30-$0.50/watt more) versus mid-tier panels like **Jinko Solar or LONGi**, which are solid workhorses and where most homeowners' money is well spent. Unless there is severe shading or very limited roof space that makes maximum watts per square foot necessary, the premium efficiency panels rarely pencil out over the payback period.
 
 ---
 

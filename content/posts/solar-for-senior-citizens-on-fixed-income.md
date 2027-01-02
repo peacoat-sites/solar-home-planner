@@ -1,7 +1,7 @@
 ---
 title: "Solar for Seniors: How to Go Solar on a Fixed Income"
 date: 2026-07-17T23:17:40.321095+00:00
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:54:10+00:00
 draft: false
 description: "Explore affordable solar options for senior citizens on fixed incomes, including financing programs, tax credits, and installation assistance."
 image: "/img/heroes/8791184.jpg"
@@ -40,7 +40,7 @@ A common mistake is overlooking how the federal credit works for people with lit
 
 What changes the math is financing. If you take a solar loan through a lender and you don't have enough tax liability to claim the federal solar credit, some loan structures (sometimes called "dealer fee" or "tax credit bridge" loans) are built around the assumption that you'll apply the credit to your loan balance in year one. If you can't do that, your monthly payment jumps and the numbers fall apart. Note that the federal residential solar credit is no longer available for systems installed after December 31, 2025, so loans structured around that credit should be scrutinized carefully. Ask specifically about this before you sign anything.
 
-The better path for many fixed-income seniors is often a lease or a power purchase agreement (PPA). You don't own the system, you don't claim the credit, but you also don't need a big tax liability. You pay a fixed monthly rate for the electricity the panels produce, typically 10-20% below your utility's retail rate. Sunrun, Sunnova, and Tesla Energy all offer these products. As of July 2026, Sunrun is quoting PPAs in California and Arizona starting around $0.09 to $0.12 per kilowatt-hour, versus retail rates of $0.28 to $0.35 in those same markets. That's a real, immediate savings.
+The better path for many fixed-income seniors is often a lease or a power purchase agreement (PPA). You don't own the system, you don't claim the credit, but you also don't need a big tax liability. You pay a fixed monthly rate for the electricity the panels produce, typically 10-20% below your utility's retail rate. Sunrun and Tesla Energy offer these products. As of July 2026, Sunrun is quoting PPAs in California and Arizona starting around $0.09 to $0.12 per kilowatt-hour, versus retail rates of $0.28 to $0.35 in those same markets. That's a real, immediate savings.
 
 ## Income-Based Programs Most People Have Never Heard Of
 

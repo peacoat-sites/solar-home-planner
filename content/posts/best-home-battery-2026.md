@@ -23,7 +23,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-24T12:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 ---
 You finally went solar, or you're seriously thinking about it, and now someone mentioned "battery backup" and suddenly you're down a rabbit hole at 11pm trying to figure out if a Powerwall is worth $15,000 or whether some competing brand just made it obsolete. Sound familiar? The home battery market in 2025 moving into 2026 was exciting, but it was also full of marketing noise that could make even smart homeowners feel lost. The question most buyers start with is "which battery is best?" The better question is: "Do I even need one, and if I do, how do I choose without getting taken?"
 
@@ -43,7 +43,7 @@ Before any specific product is named, here are the specs that actually matter. I
 
 **Power output (kW continuous / peak).** This determines what appliances you can run simultaneously. A battery might store 13 kWh but only output 5 kW continuously. Your central air conditioner alone might pull 3-4 kW. Run the AC, the refrigerator, and a few lights and you're already at the limit.
 
-**Round-trip efficiency.** Every time you charge and discharge a battery, you lose some energy to heat. The best units operate at 90-97% round-trip efficiency. Lower efficiency means you're wasting more solar power.
+**Round-trip efficiency.** Every time you charge and discharge a battery, you lose some energy to heat. Tesla lists [89% from solar to battery to home](https://digitalassets.tesla.com/tesla-contents/image/upload/powerwall-3-datasheet-na-en.pdf) for the Powerwall 3, and Enphase lists [90%](https://enphase.com/store/storage/gen3/iq-battery-5p) for its IQ batteries. Be careful with figures near 97%. They often leave out the trip through the inverter, or describe solar power that never went into the battery.
 
 **Cycle life and warranty.** Most manufacturers warrant their batteries to retain 70% of original capacity after a certain number of cycles or years. A 10-year warranty at 3,000 cycles is meaningful. Read the fine print on what "end of warranty" capacity actually means.
 
@@ -55,8 +55,10 @@ Before any specific product is named, here are the specs that actually matter. I
 | --- | --- | --- | --- | --- | --- |
 | Tesla Powerwall 3 | 13.5 kWh | 11.5 kW | $12,000-$16,000 | LFP | High power demand, Tesla ecosystem |
 | Enphase IQ Battery 5P | 5 kWh (per unit) | 3.84 kW | $5,000-$7,000 (per unit) | LFP | Modular scaling, Enphase systems |
+| Enphase IQ Battery 10C | 10 kWh (per unit) | 7.08 kW | [About $14,000](https://www.energysage.com/energy-storage/best-home-batteries/) (per unit) | LFP | Enphase systems with larger loads |
 | FranklinWH aPower 2 | 15 kWh (stated capacity) | 10 kW | Get a quote | LFP | Larger loads, long warranty |
-| SolarEdge Home Battery | 9.7 kWh+ | Not specified | Not specified | LFP | SolarEdge inverter integration |
+| SolarEdge Home Battery | 9.7 kWh | 5 kW | [About $14,900](https://www.energysage.com/energy-storage/best-home-batteries/) | Check the datasheet | SolarEdge inverter integration |
+| Generac PWRcell 2 | [9-36 kWh](https://www.generac.com/globalassets/residential/dealers--installers/generac-installer-programs/solar--battery-installer-support/pwrcell2_specsheet.pdf) | 5.2-11.5 kW | Get a quote | NMC | Homes with a Generac dealer or generator |
 
 Here's an honest look at the leading options. No single battery is the universal winner because the right choice depends heavily on your home's size, your utility's policies, and how you plan to use it.
 
@@ -64,9 +66,9 @@ Here's an honest look at the leading options. No single battery is the universal
 
 The Powerwall 3 is impressive hardware. At 13.5 kWh of usable storage and a continuous output of 11.5 kW (with 185A solar input built in), it's one of the most powerful single units on the market. It integrates tightly with Tesla solar panels but works with other solar systems too. The catch: Tesla sells primarily through its own channels, availability has been inconsistent in some regions, and customer service is a common complaint among buyers, so ask about support and response times before you sign. Price installed typically runs $12,000 to $16,000 depending on your location.
 
-**Enphase IQ Battery 5P**
+**Enphase IQ Battery 5P and 10C**
 
-Enphase built its reputation on microinverters, and the IQ Battery 5P reflects that modular, system-level thinking. Each unit stores 5 kWh and delivers 3.84 kW continuous output, and you can stack them. The real advantage is how well it integrates with Enphase microinverter solar systems. If you have Enphase panels, this pairing is hard to beat for monitoring granularity and reliability. Per unit pricing installed is roughly $5,000 to $7,000, making it scalable.
+Enphase built its reputation on microinverters, and the IQ Battery 5P reflects that modular, system-level thinking. Each unit stores 5 kWh and delivers 3.84 kW continuous output, and you can stack them. The real advantage is how well it integrates with Enphase microinverter solar systems. If you have Enphase panels, this pairing is hard to beat for monitoring granularity and reliability. Per unit pricing installed is roughly $5,000 to $7,000, making it scalable. The newer [IQ Battery 10C](https://enphase.com/store/storage/gen4/iq-battery-10c) doubles the capacity to 10 kWh and delivers 7.08 kW from one unit.
 
 **FranklinWH aPower 2**
 
@@ -74,11 +76,11 @@ FranklinWH lists the [FranklinWH aPower 2](https://www.franklinwh.com/products/a
 
 **SolarEdge Home Battery**
 
-If you're using SolarEdge inverters, their home battery integrates seamlessly into their energy management ecosystem. It's available in 9.7 kWh and higher capacity configurations. The tight integration with SolarEdge's monitoring platform is a key advantage. One limitation: it requires the SolarEdge inverter ecosystem to function, so it's not a universal option.
+If you're using SolarEdge inverters, their home battery integrates seamlessly into their energy management ecosystem. One unit holds 9.7 kWh, and you can add more. The tight integration with SolarEdge's monitoring platform is a key advantage. One limitation: it requires the SolarEdge inverter ecosystem to function, so it's not a universal option.
 
-**Generac PWRcell / PWRwall**
+**Generac PWRcell 2**
 
-Generac brings generator-brand credibility to this space. Their modular system is flexible and particularly popular in the Midwest and Southeast where their dealer network is strong. Some early reliability issues have been addressed in newer firmware and hardware revisions. Worth considering if local installer support matters, which it should.
+Generac brings generator-brand credibility to this space. The current model is the [PWRcell 2](https://www.generac.com/globalassets/residential/dealers--installers/generac-installer-programs/solar--battery-installer-support/pwrcell2_specsheet.pdf). It holds 9 to 36 kWh depending on how many modules you buy, and power rises with size from 5.2 to 11.5 kW. Older quotes and reviews may still describe the first PWRcell, so check the model name. Worth considering if local installer support matters, which it should.
 
 ## A Side-by-Side Comparison
 
@@ -86,11 +88,12 @@ Generac brings generator-brand credibility to this space. Their modular system i
 |---|---|---|---|---|---|
 | Tesla Powerwall 3 | 13.5 kWh | 11.5 kW | LFP | $12,000-$16,000 | High-power homes, Tesla solar users |
 | Enphase IQ 5P | 5 kWh (stackable) | 3.84 kW | LFP | $5,000-$7,000 per unit | Enphase solar owners, modular builds |
+| Enphase IQ 10C | 10 kWh (stackable) | 7.08 kW | LFP | About $14,000 per unit | Enphase owners with larger loads |
 | FranklinWH aPower 2 | 15 kWh (stated capacity) | 10 kW | LFP | Get a quote | Larger loads, long warranty |
-| SolarEdge Home Battery | 9.7 kWh | 5 kW | LFP | $9,000-$13,000 | SolarEdge inverter owners |
-| Generac PWRcell | 9-18 kWh (modular) | 4.5-9 kW | NMC | $12,000-$20,000 | Strong dealer support regions |
+| SolarEdge Home Battery | 9.7 kWh | 5 kW | Check the datasheet | About $14,900 | SolarEdge inverter owners |
+| Generac PWRcell 2 | 9-36 kWh (modular) | 5.2-11.5 kW | NMC | Get a quote | Strong dealer support regions |
 
-*Prices are estimates as of mid-2025 and vary significantly by region, installer, and incentives applied.*
+*Prices are estimates and vary by region, installer and incentives. The IQ Battery 10C and SolarEdge figures are [EnergySage's average price per kWh](https://www.energysage.com/energy-storage/best-home-batteries/) times the capacity.*
 
 ## How to Actually Buy a Home Battery Without Getting Burned
 
@@ -104,15 +107,17 @@ The battery brand matters less than the installer and the incentives you capture
 
 **Confirm the battery can run your critical loads.** Have an honest conversation with your installer about which circuits matter most: refrigerator, medical equipment, lights, a single AC zone. Design the system around that, not around running everything.
 
-**Look into grid services and virtual power plant programs.** Some utilities and companies like Tesla and Swell Energy will pay you to let them briefly draw on your battery during grid stress events. This can generate $100-$500 annually and improve your overall ROI.
+**Look into grid services and virtual power plant programs.** Some utilities and companies like Tesla will pay you to let them briefly draw on your battery during grid stress events. This can generate $100-$500 annually and improve your overall ROI.
 
 **Consider a home energy monitor before or alongside your battery.** Understanding what's actually consuming power in your home changes the conversation. A device like the [Emporia Vue Energy Monitor](https://www.amazon.com/s?k=emporia+vue+energy+monitor) gives you circuit-level data that makes your battery investment smarter. You might discover your electric water heater is a bigger drain than you realized, which changes the whole storage math.
 
 ---
 
-The home battery market in 2026 is strong: better hardware, more competitive pricing, and real financial tools through tax credits and utility programs that didn't exist a few years ago. The best approach is to understand your own usage patterns, check your specific utility's policies, and get multiple quotes before committing. Do those things, and whichever battery you land on will serve you well.
+The home battery market in 2026 is strong: better hardware, more competitive pricing, and utility programs that didn't exist a few years ago. The federal tax credit is gone, so the price you negotiate matters more. The best approach is to understand your own usage patterns, check your specific utility's policies, and get multiple quotes before committing. Do those things, and whichever battery you land on will serve you well.
 
 ## Sources
 
+- [EnergySage: Best home batteries](https://www.energysage.com/energy-storage/best-home-batteries/)
+- [Generac PWRcell 2 specification sheet](https://www.generac.com/globalassets/residential/dealers--installers/generac-installer-programs/solar--battery-installer-support/pwrcell2_specsheet.pdf)
 - [EnergySage's market data](https://news.energysage.com/)
 - [the National Renewable Energy Laboratory (NREL)](https://www.nlr.gov/)

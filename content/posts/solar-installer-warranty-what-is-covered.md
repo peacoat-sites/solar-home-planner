@@ -1,7 +1,7 @@
 ---
 title: "Solar Installer Warranty: What It Covers and What It Doesn't"
 date: 2026-07-21T23:30:17.732880+00:00
-lastmod: 2026-12-21T20:00:00Z
+lastmod: 2027-01-01T23:53:36+00:00
 draft: false
 description: "Understand what solar installer warranties actually cover. Learn protection limits, exclusions, and how to maximize your coverage for long-term savings."
 image: "/img/heroes/12243093.jpg"
@@ -15,7 +15,7 @@ slug: "solar-installer-warranty-what-is-covered"
 affiliate_disclosure: true
 faqs:
   - q: "Does my solar warranty transfer if I sell my house?"
-    a: "Most panel and inverter manufacturer warranties transfer automatically to new owners, though some require written notification within 30-90 days of sale. Workmanship warranties from installers vary: national companies like Sunrun and SunPower typically allow transfer, while smaller local installers often write non-transferability into their contracts. Check yours before listing the home."
+    a: "Most panel and inverter manufacturer warranties transfer automatically to new owners, though some require written notification within 30-90 days of sale. Workmanship warranties from installers vary: large national companies often allow transfer, while smaller local installers often write non-transferability into their contracts. Check yours before listing the home."
   - q: "What voids a solar panel warranty?"
     a: "Physical damage from improper cleaning, modifications to the system not authorized by the manufacturer, installation outside the manufacturer's specified guidelines, and using incompatible components can all void a panel warranty. Abrasive cleaners and stiff brushes are a common homeowner-caused problem because they can scratch the glass coating, so check the manufacturer's cleaning instructions before you wash anything. A soft-bristle brush made for solar panels avoids that risk."
   - q: "What happens to my warranty if my installer goes out of business?"
@@ -23,7 +23,7 @@ faqs:
   - q: "How do I actually file a warranty claim?"
     a: "For equipment failures (panels, inverters, batteries), you typically contact the manufacturer directly with your system serial numbers, installation date, and documentation of the failure, often a photo or monitoring data showing underperformance. For workmanship issues (leaks, wiring failures, mounting problems), you contact your installer's service department. Keep copies of every warranty document and all serial numbers in a single folder, physical or digital, from day one."
   - q: "Is a 25-year solar warranty realistic? Will these companies still exist?"
-    a: "The research here is mixed. Large panel manufacturers like Jinko, SunPower (under its current ownership), and LONGi have been in business long enough to build credibility. Smaller inverter and battery companies are harder to evaluate. NREL has noted that most bankrupt solar manufacturers' warranties have been absorbed through acquisitions or partner programs, but that's not guaranteed. Buying equipment from established manufacturers with long track records isn't paranoia. It's how you make a 25-year warranty worth more than the paper it's on."
+    a: "The research here is mixed. Large panel manufacturers like Jinko and LONGi have been in business long enough to build credibility. Smaller inverter and battery companies are harder to evaluate. NREL has noted that most bankrupt solar manufacturers' warranties have been absorbed through acquisitions or partner programs, but that's not guaranteed. Buying equipment from established manufacturers with long track records isn't paranoia. It's how you make a 25-year warranty worth more than the paper it's on."
 ---
 
 A solar system comes with several warranties from different companies, and each one covers a different kind of failure. With so many overlapping documents, exclusions and responsible parties, it is easy to sign without knowing who pays when something breaks.
@@ -48,7 +48,7 @@ Here's how they typically break down as of July 2026:
 | Battery storage warranty | Battery manufacturer | 10 years or throughput-based | Capacity retention, usually 70% at end of term |
 | Workmanship warranty | Your installer | 1-10 years (varies widely) | Labor, roof penetrations, mounting, wiring |
 
-The panel product warranty and panel performance warranty are two entirely different things from the same manufacturer. A lot of homeowners conflate them. The product warranty handles physical defects: delamination, cracked glass, failed junction boxes. The performance warranty is about output over time. SunPower, for instance, currently offers a combined 25-year product and performance warranty through their Maxeon 6 series that covers both, which is better than average. Most commodity panels keep these separate.
+The panel product warranty and panel performance warranty are two entirely different things from the same manufacturer. A lot of homeowners conflate them. The product warranty handles physical defects: delamination, cracked glass, failed junction boxes. The performance warranty is about output over time. REC, for instance, covers [output for 25 years and the product for 20 years, or 25 with a certified installer](https://www.energysage.com/solar/best-solar-panels-complete-ranking/rec-solar-panels-complete-review/). Read both documents.
 
 ## What "Performance Guaranteed" Really Means
 
@@ -82,7 +82,7 @@ Inverters are statistically the most likely component to fail during a system's 
 
 String inverters (one central unit for the whole array) carry a 10-year standard warranty from most manufacturers, with SMA and Fronius offering extensions to 20 years for a fee, typically around $400-600 at time of purchase. If a string inverter fails outside warranty, you're looking at $1,000-2,500 for replacement including labor. Microinverters (one per panel) from Enphase come with a 25-year warranty standard on current IQ8 series. That's meaningful because it matches the panel lifespan. SolarEdge power optimizers carry a 25-year warranty on optimizers, but only 12 years standard on their central inverter, which is the weak link in that product architecture.
 
-Battery storage warranties work differently from all of these. Tesla Powerwall 3, as of this year, warrants 70% capacity retention at 10 years with unlimited cycles. LG RESU10H warrants the same 70% threshold but ties it to a throughput limit of 22.4 MWh over the warranty period, meaning if you cycle it aggressively for grid arbitrage, you can technically void it early.
+Battery storage warranties work differently from all of these. Tesla Powerwall 3, as of this year, warrants 70% capacity retention at 10 years with unlimited cycles. Enphase covers its [IQ Battery 5P for 15 years or 6,000 cycles](https://enphase.com/store/storage/gen3/iq-battery-5p), whichever comes first, so heavy daily cycling can end the coverage early.
 
 ## Before You Sign: What to Actually Verify
 

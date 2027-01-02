@@ -23,7 +23,7 @@ author: "Solar Home Planner Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Solar Home Planner Editorial Team is the single byline for every article on Solar Home Planner. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:51:53+00:00
 ---
 You've got solar panels on the roof, a new EV in the driveway, and you're realizing these two things don't automatically talk to each other the way you hoped. Maybe your installer mentioned something about "solar-aware charging" and you nodded along. Maybe you've just been plugging into a regular outlet and watching your electricity bill stay stubbornly high despite all that sunshine. Either way, you're not imagining the problem. Matching your EV charger to your solar system is one of the most consequential decisions you'll make for your home energy setup, and most people get almost zero useful guidance on it.
 
@@ -60,9 +60,9 @@ If you're building a solar home energy system that you actually want to optimize
 
 This is not a list of ten chargers with vague pros and cons. Below are the chargers recommended for solar-specific use cases, and why.
 
-**SolarEdge EV Charger (for SolarEdge inverter owners).** If your system runs on SolarEdge, this is the obvious choice. It mounts near the inverter, shares communications with it directly, and manages power flow including storage if you have a SolarEdge battery. 7.2 kW output. The setup is not trivial but the integration payoff is real.
+**SolarEdge EV Charger (for SolarEdge inverter owners).** If your system runs on SolarEdge, this is the obvious choice. It mounts near the inverter, shares communications with it directly, and manages power flow including storage if you have a SolarEdge battery. [9.6 kW output](https://solarelectricsupply.com/media/sparsh/product_attachment/se-home-ev-charger-datasheet-na.pdf). The setup is not trivial but the integration payoff is real.
 
-**Wallbox Quasar 2 (for bidirectional charging).** If you drive a compatible vehicle, the Ford F-150 Lightning, certain Hyundai and Kia models, the Quasar 2 supports V2H (vehicle to home) discharge. You can fill your truck with solar during the day and run your house off it at night. This is niche but powerful for solar homeowners who don't have a dedicated battery like a Powerwall. It's also expensive, plan on $1,500 to $2,000 before installation.
+**Wallbox Quasar 2 (for bidirectional charging).** The Quasar 2 supports V2H (vehicle to home) discharge, but only with certain cars. Wallbox is [taking orders from Kia EV9 owners and lessees](https://wallbox.com/en_us/quasar-2-v2h-bidirectional-ev-charger). You can fill the car with solar during the day and run your house off it at night. It's expensive: it launched at [$6,440 before taxes and installation](https://chargedevs.com/newswire/wallbox-opens-pre-orders-for-quasar-2-bidirectional-charger/), including the Power Recovery Unit that backup during an outage requires.
 
 **Emporia Smart EV Charger (for budget-conscious solar owners).** At roughly $250 to $300, it's one of the most affordable solar-aware chargers on the market. It works with the Emporia energy monitor to charge from solar excess. The app is functional, the hardware is solid. Because the monitor reads your whole-home flow at the panel, it suits homes with Enphase systems or other non-integrated inverters, where a native inverter-linked charger isn't an option. You can find it [on Amazon](https://www.amazon.com/s?k=emporia+smart+ev+charger&tag=contentportfo-20) alongside their monitoring ecosystem. *(Disclosure: this site may earn a commission on purchases.)*
 
@@ -74,13 +74,13 @@ This is not a list of ten chargers with vague pros and cons. Below are the charg
 
 | Charger | Max Output | Solar Integration | Bidirectional | Price Range |
 |---|---|---|---|---|
-| SolarEdge EV Charger | 7.2 kW | Native (SolarEdge only) | No | $500-$700 |
-| Wallbox Quasar 2 | 11.5 kW | Monitor-based | Yes (V2H) | $1,500-$2,000 |
+| SolarEdge EV Charger | 9.6 kW | Native (SolarEdge only) | No | $500-$700 |
+| Wallbox Quasar 2 | 11.5 kW | Monitor-based | Yes (V2H, Kia EV9) | $6,440 at launch |
 | Emporia Smart EV Charger | 9.6 kW | Via Emporia monitor | No | $250-$300 |
 | ChargePoint Home Flex | 12 kW | Scheduling only | No | $600-$750 |
 | Tesla Wall Connector | 11.5 kW | Native (Powerwall/Tesla) | No (standard) | $400-$500 |
 
-Pricing reflects hardware only. Installation adds $200 to $800 depending on your panel location, conduit run, and whether you need a dedicated 60-amp circuit added.
+Pricing reflects hardware only. For a standard charger, installation adds $200 to $800 depending on your panel location, conduit run, and whether you need a dedicated 60-amp circuit added. A bidirectional setup costs more to install, so get a written quote.
 
 ## What You Need Before Installation
 

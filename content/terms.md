@@ -34,7 +34,7 @@ Our original content is copyright protected. You may share links and brief quote
 
 ## 4. Affiliate Links
 
-We participate in affiliate programs including Amazon Associates. We earn commissions on qualifying purchases. This does not affect price or editorial independence.
+This site does not currently carry affiliate links. If that changes, we will say so here and next to the links.
 
 ---
 
